@@ -1801,7 +1801,7 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         source: "Cochrane Database of Systematic Reviews",
         title: "Karjalainen et al. – Subacromial decompression surgery for rotator cuff disease (2019)",
-        url: "https://www.cochrane.org/evidence/CD005619_subacromial-decompression-surgery-rotator-cuff-disease",
+        url: "https://pubmed.ncbi.nlm.nih.gov/30707445/",
       },
       {
         source: "The Lancet / PubMed",
