@@ -19,7 +19,9 @@ Algiatry builds patient-first, evidence-graded knowledge hubs for pain medicine.
 
 ## Contributing
 
-Clinicians, researchers, and editors interested in reviewing content: open an issue in [painmedicine](https://github.com/algiatry/painmedicine/issues) or write to the address in the repo README.
+Clinicians, researchers, and editors interested in reviewing content: open an issue in [painmedicine](https://github.com/algiatry/painmedicine/issues) or use the editorial address listed on the site when available.
+
+Set `EDITORIAL_EMAIL` in the deployment build environment to use a monitored inbox for corrections and reviewer applications. With no inbox configured, correction links prefill a public GitHub issue. Redeploy after changing the address.
 
 ---
 

@@ -6,18 +6,19 @@ export const SITE = {
   description:
     "Patient-first education on pain medicine, covering what the specialty is, how pain works, current treatments, and pain research in development.",
   /** Public inbox for reviewer applications and corrections. Empty = not shown. */
-  editorialEmail: "",
+  editorialEmail: process.env.EDITORIAL_EMAIL?.trim() ?? "",
 } as const;
 
-/**
- * mailto: link for reporting a correction, or null until an editorial inbox
- * is configured. Pass the page path so the report arrives naming its page.
- */
-export function correctionHref(path?: string): string | null {
-  const email: string = SITE.editorialEmail;
-  if (!email) return null;
-  const subject = path ? `Correction: ${SITE.url}${path}` : "Correction";
-  return `mailto:${email}?subject=${encodeURIComponent(subject)}`;
+/** Prepare a report without submitting it. GitHub is the documented public fallback. */
+export function correctionHref(path?: string): string {
+  const page = path ? `${SITE.url}${path}` : "";
+  const title = page ? `Correction: ${page}` : "PainMedicine.com correction";
+  const body = `Page: ${page}\n\nWhat needs correcting?\n\nSupporting source (if available):\n`;
+
+  if (SITE.editorialEmail) {
+    return `mailto:${SITE.editorialEmail}?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+  }
+  return `https://github.com/algiatry/painmedicine/issues/new?${new URLSearchParams({ title, body })}`;
 }
 
 export type NavItem = {

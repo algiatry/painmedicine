@@ -20,14 +20,25 @@ const INDEX = prepare(buildSearchIndex());
 
 const MAX_RESULTS = 20;
 
+function searchHref(query: string, section: string) {
+  const params = new URLSearchParams({ q: query });
+  if (section) params.set("section", section);
+  return `/search?${params}`;
+}
+
 export default async function SearchPage({
   searchParams,
 }: {
-  searchParams: Promise<{ q?: string | string[] }>;
+  searchParams: Promise<{ q?: string | string[]; section?: string | string[] }>;
 }) {
-  const raw = (await searchParams).q;
-  const q = (Array.isArray(raw) ? raw[0] : (raw ?? "")).trim();
-  const results = q ? search(INDEX, q, MAX_RESULTS) : [];
+  const { q: raw, section } = await searchParams;
+  const q = (Array.isArray(raw) ? raw[0] ?? "" : raw ?? "").trim();
+  const matches = q ? search(INDEX, q, INDEX.length) : [];
+  const sections = [...new Set(matches.map((result) => result.section))].sort((a, b) => a.localeCompare(b, "en"));
+  const activeSection = typeof section === "string" && sections.length > 1 && sections.includes(section) ? section : "";
+  // Apply the filter before the display cap so lower-ranked sections remain browsable.
+  const filtered = activeSection ? matches.filter((result) => result.section === activeSection) : matches;
+  const results = filtered.slice(0, MAX_RESULTS);
 
   return (
     <div className="mx-auto max-w-[42rem] px-4 sm:px-6 py-14">
@@ -72,9 +83,33 @@ export default async function SearchPage({
         </div>
       ) : (
         <>
+          {sections.length > 1 && (
+            <nav aria-label="Filter search results by section" className="mt-6">
+              <ul role="list" className="flex flex-wrap gap-2">
+                {["", ...sections].map((filter) => (
+                  <li key={filter}>
+                    <Link
+                      href={searchHref(q, filter)}
+                      prefetch={false}
+                      aria-current={activeSection === filter ? "page" : undefined}
+                      className={`inline-flex min-h-11 items-center rounded-md border px-3 text-sm font-semibold ${
+                        activeSection === filter
+                          ? "border-brand bg-note text-note-ink"
+                          : "border-line text-brand-strong underline underline-offset-2 hover:border-brand"
+                      }`}
+                    >
+                      {filter || "All sections"}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )}
           <p className="mt-8 text-sm text-subtle" aria-live="polite">
-            {results.length} result{results.length === 1 ? "" : "s"} for{" "}
+            {filtered.length > MAX_RESULTS && `Showing ${MAX_RESULTS} of `}
+            {filtered.length} result{filtered.length === 1 ? "" : "s"} for{" "}
             <span className="font-semibold text-ink">“{q}”</span>
+            {activeSection && <> in <strong>{activeSection}</strong></>}
           </p>
           <ul className="mt-4 flex flex-col gap-2">
             {results.map((r) => (
