@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { JournalSequence } from "@/components/science/JournalFigure";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
-import { FIG } from "@/lib/fig";
 import TreatmentPathwayInteractive from "../science/TreatmentPathwayInteractive";
 
 const link =
@@ -30,21 +29,18 @@ function MapFigure() {
 function MatchFigure() {
   const cols = [
     {
-      x: 24,
       title: "Nociceptive",
       sub: "tissue & inflammation",
       fits: ["NSAIDs", "Acetaminophen", "Topical NSAIDs"],
       miss: "Nerve-pain drugs",
     },
     {
-      x: 244,
       title: "Neuropathic",
       sub: "nerve damage",
       fits: ["Gabapentinoids", "SNRIs · tricyclics", "Topical lidocaine"],
       miss: "NSAIDs",
     },
     {
-      x: 464,
       title: "Nociplastic",
       sub: "sensitized pain system",
       fits: ["Exercise & brain-targeted care", "Duloxetine (modest)"],
@@ -53,49 +49,20 @@ function MatchFigure() {
   ];
   return (
     <Figure caption="Match the mechanism: what tends to help each pain type, and the famous poor fit in each column. Mixed pain is common, which is why real regimens are often combinations (Finnerup 2015; ACP; CDC 2022).">
-      <svg
-        role="img"
-        aria-labelledby="match-title match-desc"
-        viewBox="0 0 680 300"
-        className="mx-auto block h-auto w-full max-w-2xl"
-      >
-        <title id="match-title">Which medications fit which pain type</title>
-        <desc id="match-desc">
-          Three columns for nociceptive, neuropathic, and nociplastic pain.
-          Each lists the medication families with evidence for that type,
-          marked with teal dots, and one notable poor fit marked with a cross:
-          nerve-pain drugs for nociceptive pain, NSAIDs for neuropathic pain,
-          opioids for nociplastic pain.
-        </desc>
-
-        {cols.map((c) => (
-          <g key={c.title}>
-            <rect x={c.x} y="20" width="192" height="264" rx="14" fill={FIG.paper} stroke={FIG.soft} strokeWidth="1.5" />
-            <text x={c.x + 96} y="52" textAnchor="middle" fontSize="15" fontWeight="700" fill={FIG.ink}>
-              {c.title}
-            </text>
-            <text x={c.x + 96} y="71" textAnchor="middle" fontSize="12" fill={FIG.textMid}>
-              {c.sub}
-            </text>
-            <line x1={c.x + 20} y1="84" x2={c.x + 172} y2="84" stroke={FIG.soft} strokeWidth="1.5" />
-            {c.fits.map((f, i) => (
-              <g key={f}>
-                <circle cx={c.x + 30} cy={108 + i * 36} r="5" fill={FIG.nerve} />
-                <text x={c.x + 44} y={112 + i * 36} fontSize="12.5" fontWeight="600" fill={FIG.text}>
-                  {f}
-                </text>
-              </g>
-            ))}
-            <g stroke={FIG.faint} strokeWidth="2.4" strokeLinecap="round">
-              <line x1={c.x + 25} y1="239" x2={c.x + 35} y2="249" />
-              <line x1={c.x + 35} y1="239" x2={c.x + 25} y2="249" />
-            </g>
-            <text x={c.x + 44} y="248" fontSize="12.5" fill={FIG.muted}>
-              {c.miss} – poor fit
-            </text>
-          </g>
+      <dl className="grid gap-3 text-sm text-slate-800 sm:grid-cols-3">
+        {cols.map(({ title, sub, fits, miss }) => (
+          <div key={title} className="rounded-md border border-slate-300 bg-white/60 p-3">
+            <dt className="font-semibold">{title}</dt>
+            <dd>
+              <p className="text-slate-700">{sub}</p>
+              <ul className="my-2 list-disc space-y-1 ps-4 marker:text-teal-700">
+                {fits.map((fit) => <li key={fit}>{fit}</li>)}
+              </ul>
+              <p className="border-t border-slate-300 pt-2"><strong>Poor fit:</strong> {miss}</p>
+            </dd>
+          </div>
         ))}
-      </svg>
+      </dl>
     </Figure>
   );
 }

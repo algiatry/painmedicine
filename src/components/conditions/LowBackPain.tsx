@@ -50,53 +50,29 @@ function GeneratorsFigure() {
 
 /**
  * Figure 2 – the honest census: how often back pain has a nameable cause.
- * Segment widths 540/54/6 on a 600px bar (90% / 9% / 1%).
+ * The 9% segment illustrates the reported 5–10% range.
  */
 function CausesBarFigure() {
   return (
     <Figure caption="What's behind low back pain in primary care, to the nearest honest number: ~90% non-specific, ~5–10% nerve-root (radicular) pain, and roughly 1% serious underlying disease (Hartvigsen 2018).">
-      <svg
-        role="img"
-        aria-labelledby="bar-title bar-desc"
-        viewBox="0 0 680 220"
-        className="mx-auto block h-auto w-full max-w-2xl"
-      >
-        <title id="bar-title">Causes of low back pain, by share of cases</title>
-        <desc id="bar-desc">
-          A single horizontal bar divided into three segments: about 90 percent
-          non-specific, five to ten percent nerve-root pain, and about one
-          percent serious underlying causes such as fracture, infection,
-          inflammatory disease, or cancer.
-        </desc>
-
-        <rect x="40" y="82" width="540" height="46" rx="8" fill={FIG.nerve} />
-        <rect x="580" y="82" width="54" height="46" fill={FIG.signal} />
-        <path d="M634 82 h6 a8 8 0 0 1 8 8 v30 a8 8 0 0 1 -8 8 h-6 z" fill={FIG.caution} />
-
-        <text x="310" y="110" textAnchor="middle" fontSize="16" fontWeight="700" fill={FIG.white}>
-          Non-specific – about 9 in 10
-        </text>
-
-        <g fontSize="13.5" fontWeight="700">
-          <text x="52" y="150" fill={FIG.nerveDark}>
-            no single structure identifiable
-          </text>
-          <text x="607" y="60" textAnchor="middle" fill={FIG.signalText}>
-            Nerve-root (~5–10%)
-          </text>
-          <text x="644" y="176" textAnchor="end" fill={FIG.cautionText}>
-            Serious causes (~1%)
-          </text>
-        </g>
-        <g fontSize="12" fill={FIG.textMid}>
-          <text x="52" y="168">muscles, ligaments, discs, joints, usually self-limiting</text>
-          <text x="644" y="194" textAnchor="end">fracture · infection · inflammatory · cancer</text>
-        </g>
-        <g stroke={FIG.line} strokeWidth="1.5" fill="none">
-          <path d="M607 66 L607 78" />
-          <path d="M641 130 L641 162" />
-        </g>
+      <svg aria-hidden="true" viewBox="0 0 100 6" className="block h-auto w-full">
+        <path d="M0 0H90V6H0Z" fill={FIG.nerve} />
+        <path d="M90 0H99V6H90Z" fill={FIG.signal} />
+        <path d="M99 0H100V6H99Z" fill={FIG.caution} />
       </svg>
+      <dl className="mt-4 space-y-3 text-sm text-slate-800">
+        <div className="border-s-4 ps-3" style={{ borderColor: FIG.nerve }}>
+          <dt className="font-semibold">Non-specific · about 9 in 10</dt>
+          <dd>No single structure identifiable. Muscles, ligaments, discs, or joints may be involved. Usually self-limiting.</dd>
+        </div>
+        <div className="border-s-4 ps-3" style={{ borderColor: FIG.signal }}>
+          <dt className="font-semibold">Nerve-root pain · about 5–10%</dt>
+        </div>
+        <div className="border-s-4 ps-3" style={{ borderColor: FIG.caution }}>
+          <dt className="font-semibold">Serious causes · about 1%</dt>
+          <dd>Includes fracture, infection, inflammatory disease, or cancer.</dd>
+        </div>
+      </dl>
     </Figure>
   );
 }
