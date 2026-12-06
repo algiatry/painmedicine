@@ -118,19 +118,13 @@ export default function AboutPage() {
           If you believe something on this site is inaccurate or out of date,
           we want to know. Corrections are reviewed against primary sources
           and applied with an updated review date.
-          {correction && (
-            <>
-              {" "}
-              Write to{" "}
-              <a
-                href={correction}
-                className="text-brand underline underline-offset-2"
-              >
-                {SITE.editorialEmail}
-              </a>{" "}
-              with the page address and the source you are relying on.
-            </>
-          )}
+        </p>
+        <p className="text-body">
+          <a href={correction} className="font-medium text-brand-strong underline underline-offset-2">
+            {SITE.editorialEmail ? "Email a correction" : "Report a correction on GitHub"}
+          </a>
+          {" "}Include the page address and a source if you have one.
+          {!SITE.editorialEmail && " GitHub reports are public. Leave out personal and medical details."}
         </p>
       </section>
     </article>

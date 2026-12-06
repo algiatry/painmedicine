@@ -293,19 +293,11 @@ export default async function ArticlePage({
         medical advice. Talk with a qualified clinician about your own
         situation. {SITE.shortName} does not provide treatment or dosing
         guidance.
-        {correction && (
-          <>
-            {" "}
-            Spotted something inaccurate or out of date?{" "}
-            <a
-              href={correction}
-              className="font-medium text-brand underline underline-offset-2"
-            >
-              Report a correction
-            </a>
-            .
-          </>
-        )}
+        {" "}Spotted something inaccurate or out of date?{" "}
+        <a href={correction} className="font-medium text-brand-strong underline underline-offset-2">
+          {SITE.editorialEmail ? "Email a correction" : "Report a correction on GitHub"}
+        </a>
+        .{!SITE.editorialEmail && " GitHub reports are public. Leave out personal and medical details."}
       </p>
       </article>
 

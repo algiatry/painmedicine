@@ -66,6 +66,9 @@ export default function PipelineMatrix() {
     });
   }, [phaseFilter, modalityFilter, sortKey, sortAsc]);
 
+  const sortDirection = (key: SortKey) =>
+    sortKey === key ? (sortAsc ? "ascending" : "descending") : undefined;
+
   const toggleSort = (key: SortKey) => {
     if (sortKey === key) {
       setSortAsc((prev) => !prev);
@@ -182,42 +185,42 @@ export default function PipelineMatrix() {
         <table className="w-full border-collapse text-left text-sm">
           <thead>
             <tr className="border-b border-line text-xs font-semibold uppercase tracking-wider text-subtle">
-              <th className="py-2.5 pr-4">
+              <th scope="col" aria-sort={sortDirection("name")} className="py-2.5 pr-4">
                 <button
                   type="button"
                   onClick={() => toggleSort("name")}
                   className="hover:text-ink"
                 >
-                  Compound {sortKey === "name" ? (sortAsc ? "↑" : "↓") : ""}
+                  Compound {sortKey === "name" && <span aria-hidden="true">{sortAsc ? "↑" : "↓"}</span>}
                 </button>
               </th>
               <th className="py-2.5 pr-4">Target / Mechanism</th>
-              <th className="py-2.5 pr-4">
+              <th scope="col" aria-sort={sortDirection("sponsor")} className="py-2.5 pr-4">
                 <button
                   type="button"
                   onClick={() => toggleSort("sponsor")}
                   className="hover:text-ink"
                 >
-                  Sponsor {sortKey === "sponsor" ? (sortAsc ? "↑" : "↓") : ""}
+                  Sponsor {sortKey === "sponsor" && <span aria-hidden="true">{sortAsc ? "↑" : "↓"}</span>}
                 </button>
               </th>
-              <th className="py-2.5 pr-4">
+              <th scope="col" aria-sort={sortDirection("phase")} className="py-2.5 pr-4">
                 <button
                   type="button"
                   onClick={() => toggleSort("phase")}
                   className="hover:text-ink"
                 >
-                  Phase {sortKey === "phase" ? (sortAsc ? "↑" : "↓") : ""}
+                  Phase {sortKey === "phase" && <span aria-hidden="true">{sortAsc ? "↑" : "↓"}</span>}
                 </button>
               </th>
               <th className="py-2.5 pr-4">Indication</th>
-              <th className="py-2.5 pr-4">
+              <th scope="col" aria-sort={sortDirection("updated")} className="py-2.5 pr-4">
                 <button
                   type="button"
                   onClick={() => toggleSort("updated")}
                   className="hover:text-ink"
                 >
-                  Verified {sortKey === "updated" ? (sortAsc ? "↑" : "↓") : ""}
+                  Verified {sortKey === "updated" && <span aria-hidden="true">{sortAsc ? "↑" : "↓"}</span>}
                 </button>
               </th>
               <th className="py-2.5">Source</th>
