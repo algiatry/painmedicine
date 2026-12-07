@@ -113,6 +113,13 @@
       "format": "Ordered HTML stages with decorative inline SVG marks",
       "accessibility": "Visible labels follow the reading size setting; sequence is exposed as one ordered list",
       "source": "Article references include the central sensitisation explainer"
+    },
+    {
+      "concept": "Migraine mechanism",
+      "placement": "Below the mechanism heading in Migraine",
+      "format": "Head-profile SVG with an adjacent HTML definition-list legend that stacks at phone widths",
+      "accessibility": "Named and described SVG; visible labels follow the reading-size setting",
+      "source": "Caption links to the article references for migraine mechanisms and clinical review"
     }
   ],
   "imagePolicy": {
@@ -139,7 +146,8 @@
       ],
       "result": "All five sampled routes had one main heading, visible review status, and no page-level horizontal overflow. Verified graphic descriptions and source destinations, keyboard text disclosures, pipeline board focus and heading order, all seven medication rows, and the Larger text setting on the lead.",
       "sourceLinkContrast": "Minimum 6.61:1 across the four updated captions in light, dark, and low-glare settings.",
-      "sensitizationFollowUp": "At 320px the smallest production SVG label was 4.6px. The local replacement uses 17px at 320px, 19px at 1440px, and 21px with Larger text. Both themes passed list semantics, keyboard citation navigation and overflow checks."
+      "sensitizationFollowUp": "At 320px the smallest production SVG label was 4.6px. The local replacement uses 17px at 320px, 19px at 1440px, and 21px with Larger text. Both themes passed list semantics, keyboard citation navigation and overflow checks.",
+      "migraineMechanismFollowUp": "The smallest production anatomy label measured 4.7px at a 320px viewport. The replacement uses 17px at 320px, 19px at 1440px, and 21px with Larger text. Both themes passed accessible description, keyboard source-link, and page overflow checks."
     },
     "manualScreenReader": "Spoken output was not tested."
   }
