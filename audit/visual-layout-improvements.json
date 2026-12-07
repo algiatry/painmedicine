@@ -69,6 +69,13 @@
       "evidence": "Wide SVGs such as the sensitization schematic scale embedded text down with the viewBox. Pale decorative strokes can look faint at phone widths. Existing journal figures offer text alternatives; older figures do so inconsistently.",
       "change": "For future revisions, move essential legends into reflowing HTML and add a text equivalent beside dense schematics. Use dark text on the intentionally light figure plates, and reserve muted strokes for decoration.",
       "status": "recommended"
+    },
+    {
+      "priority": "high",
+      "area": "Understanding Pain follow-up",
+      "evidence": "The sensitization explainer's essential labels were embedded in a 720-unit SVG and shrank on mobile.",
+      "change": "Replace the labeled animation with a static three-stage illustration. Keep the labels as HTML sized with the reading preference, make the companion marks decorative, and link the caption to the existing references.",
+      "status": "implemented"
     }
   ],
   "mediaSlots": [
@@ -99,6 +106,13 @@
       "format": "Semantic table in a bounded horizontal scroll region",
       "accessibility": "Named, keyboard-scrollable board, table caption and headers, stage labels paired with colors",
       "source": "Inline candidate sources and linked tracker methodology"
+    },
+    {
+      "concept": "Central sensitization",
+      "placement": "At the start of the sensitization section in How Pain Works",
+      "format": "Ordered HTML stages with decorative inline SVG marks",
+      "accessibility": "Visible labels follow the reading size setting; sequence is exposed as one ordered list",
+      "source": "Article references include the central sensitisation explainer"
     }
   ],
   "imagePolicy": {
@@ -124,7 +138,8 @@
         "dark"
       ],
       "result": "All five sampled routes had one main heading, visible review status, and no page-level horizontal overflow. Verified graphic descriptions and source destinations, keyboard text disclosures, pipeline board focus and heading order, all seven medication rows, and the Larger text setting on the lead.",
-      "sourceLinkContrast": "Minimum 6.61:1 across the four updated captions in light, dark, and low-glare settings."
+      "sourceLinkContrast": "Minimum 6.61:1 across the four updated captions in light, dark, and low-glare settings.",
+      "sensitizationFollowUp": "At 320px the smallest production SVG label was 4.6px. The local replacement uses 17px at 320px, 19px at 1440px, and 21px with Larger text. Both themes passed list semantics, keyboard citation navigation and overflow checks."
     },
     "manualScreenReader": "Spoken output was not tested."
   }
