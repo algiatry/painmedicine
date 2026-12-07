@@ -1,9 +1,11 @@
 import { useId, type ReactNode } from "react";
+import { FigureSourceLink, type FigureSource } from "./Figure";
 
 type FigureProps = {
   title: string;
   description: string;
   caption: string;
+  source?: FigureSource;
 };
 
 type Stage = { name: string; lines: string[] };
@@ -12,6 +14,7 @@ export function JournalFigure({
   title,
   description,
   caption,
+  source,
   height,
   children,
   stages,
@@ -51,7 +54,10 @@ export function JournalFigure({
           )}
         </div>
       </details>
-      <figcaption className="journal-caption">{caption}</figcaption>
+      <figcaption className="journal-caption">
+        {caption}
+        {source && <FigureSourceLink source={source} />}
+      </figcaption>
     </figure>
   );
 }

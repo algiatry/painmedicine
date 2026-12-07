@@ -11,6 +11,7 @@ function PhasesFigure() {
   return (
     <JournalSequence
       title="The four phases of a migraine attack"
+      source={{ label: "Sources: migraine classification and clinical review", href: "#refs-heading" }}
       description="A schematic sequence of prodrome, aura when present, headache, and postdrome. The stages are not drawn to scale."
       caption="A migraine attack in four phases (phases not drawn to scale). The headache is the loudest chapter, but the attack often starts a day earlier and ends a day later, which is why 'just take something for the headache' misreads the disease."
       stages={[

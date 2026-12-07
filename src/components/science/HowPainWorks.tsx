@@ -9,6 +9,7 @@ function PathwayFigure() {
   return (
     <JournalSequence
       title="The pain signal pathway"
+      source={{ label: "Source: gate control review", href: "#refs-heading" }}
       description="A stimulus activates nociceptors. A nerve carries the signal to the spinal cord, where signaling is filtered. The brain processes the signal into the experience of pain."
       caption="The pain signal pathway: a stimulus becomes a signal, the spinal gate filters it, and the brain builds the experience of pain."
       stages={[
@@ -125,17 +126,6 @@ function SensitizationFigure() {
 export default function HowPainWorks() {
   return (
     <div>
-      <PathwayFigure />
-
-      <P>
-        It feels obvious that pain comes straight from the part of you that
-        hurts – that a stubbed toe sends &ldquo;toe pain&rdquo; up to the brain
-        like a phone call. The real path is more interesting, and understanding
-        it changes what you can do about pain.
-      </P>
-
-      <TreatmentPathwayInteractive />
-
       <KeyTakeaways
         items={[
           <>
@@ -156,6 +146,17 @@ export default function HowPainWorks() {
           </>,
         ]}
       />
+
+      <PathwayFigure />
+
+      <P>
+        It feels obvious that pain comes straight from the part of you that
+        hurts – that a stubbed toe sends &ldquo;toe pain&rdquo; up to the brain
+        like a phone call. The real path is more interesting, and understanding
+        it changes what you can do about pain.
+      </P>
+
+      <TreatmentPathwayInteractive />
 
       <H2 id="step-1">Step 1 – Nociceptors detect a threat</H2>
       <P>

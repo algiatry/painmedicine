@@ -115,7 +115,7 @@ export default async function ArticlePage({
         <h1 className="editorial-title">
           {a.title}
         </h1>
-        <p className="text-lg lg:text-xl text-body">{a.answer}</p>
+        <p className="editorial-reading text-body">{a.answer}</p>
         <ReviewByline
           status={a.status}
           review={a.review}
