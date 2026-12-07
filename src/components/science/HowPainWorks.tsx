@@ -1,26 +1,9 @@
 import Link from "next/link";
-import { JournalSequence } from "@/components/science/JournalFigure";
+import { PainSignalingFigure } from "./MedicalDiagrams";
 import { Figure, H2, KeyTakeaways, P } from "./Figure";
 import { FIG } from "@/lib/fig";
 import TreatmentPathwayInteractive from "./TreatmentPathwayInteractive";
 import GlossaryTerm from "../GlossaryTerm";
-
-function PathwayFigure() {
-  return (
-    <JournalSequence
-      title="The pain signal pathway"
-      source={{ label: "Source: gate control review", href: "#refs-heading" }}
-      description="A stimulus activates nociceptors. A nerve carries the signal to the spinal cord, where signaling is filtered. The brain processes the signal into the experience of pain."
-      caption="The pain signal pathway: a stimulus becomes a signal, the spinal gate filters it, and the brain builds the experience of pain."
-      stages={[
-        { name: "Nociceptors", lines: ["Detect a possible threat."] },
-        { name: "Peripheral nerve", lines: ["Carries the signal to the spinal cord."] },
-        { name: "Spinal gate", lines: ["Filters the signal."] },
-        { name: "Brain", lines: ["Builds the experience of pain."] },
-      ]}
-    />
-  );
-}
 
 function SensitizationFigure() {
   const stages = [
@@ -89,7 +72,7 @@ export default function HowPainWorks() {
         ]}
       />
 
-      <PathwayFigure />
+      <PainSignalingFigure />
 
       <P>
         It feels obvious that pain comes straight from the part of you that
@@ -111,7 +94,7 @@ export default function HowPainWorks() {
         . They are threat detectors. They fire when
         they sense something that could harm tissue: strong heat or cold, harsh
         pressure, or the chemicals released when cells are damaged. Firing a
-        nociceptor is not yet pain – it is the first link in a chain.
+        nociceptor is not yet pain. It is the first link in a chain.
       </P>
 
       <H2 id="step-2">Step 2 – The signal travels</H2>
@@ -153,7 +136,7 @@ export default function HowPainWorks() {
       <P>
         The world&rsquo;s pain scientists put this plainly. The International
         Association for the Study of Pain notes that pain and the raw nerve
-        signal, called nociception, are different things – pain{" "}
+        signal, called nociception, are different things. Pain{" "}
         <strong>cannot be read off from nerve activity alone</strong>. This is
         also why &ldquo;the brain builds it&rdquo; never means &ldquo;you are
         imagining it.&rdquo; Constructed pain is real pain.

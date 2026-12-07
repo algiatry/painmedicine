@@ -1,6 +1,7 @@
 import GuideCallout from "@/components/GuideCallout";
 import JsonLd from "@/components/JsonLd";
 import { Figure, H2, KeyTakeaways, P, anim } from "@/components/science/Figure";
+import { NonOpioidPipelineFigure } from "@/components/science/MedicalDiagrams";
 import PipelineMatrix from "./PipelineMatrix";
 import { SITE } from "@/lib/site";
 import {
@@ -430,6 +431,10 @@ export default function PipelineTracker() {
       <PipelineMatrix />
 
       <H2 id="pipeline-stage-board">Development stages</H2>
+      <NonOpioidPipelineFigure sources={[
+        { label: "FDA trial snapshot: suzetrigine for acute pain", href: "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-journavx" },
+        { label: "Tracker sources and verification method", href: "#method" },
+      ]} />
       <LandscapeFigure />
 
       <p className="mt-3 text-xs text-subtle">

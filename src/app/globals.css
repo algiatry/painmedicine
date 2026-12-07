@@ -479,3 +479,81 @@ html[data-text-size="large"] {
     --foreground: var(--body);
   }
 }
+
+/* Clinical accents on the journal plate. Labels and shapes carry the meaning. */
+:root {
+  --graphic-tissue: #744422;
+  --graphic-nerve: #344d75;
+  --graphic-processing: #574168;
+  --graphic-procedure: #155450;
+  --graphic-study: #414e60;
+  --graphic-approval: #155450;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --graphic-tissue: #e4bc91;
+    --graphic-nerve: #b8ceef;
+    --graphic-processing: #d8bde5;
+    --graphic-procedure: #a0d9ce;
+    --graphic-study: #c9d2df;
+    --graphic-approval: #a0d9ce;
+  }
+}
+
+@media print {
+  .medical-figure {
+    --ink: #1c1e21;
+    --body: #2d3136;
+    --subtle: #4b525a;
+    --surface: #fff;
+    --brand: #115e59;
+    --brand-strong: #115e59;
+    --graphic-tissue: #744422;
+    --graphic-nerve: #344d75;
+    --graphic-processing: #574168;
+    --graphic-procedure: #155450;
+    --graphic-study: #414e60;
+    --graphic-approval: #155450;
+  }
+}
+
+.medical-figure [data-graphic-tone="nociceptive"] { color: var(--graphic-tissue); }
+.medical-figure [data-graphic-tone="neuropathic"] { color: var(--graphic-nerve); }
+.medical-figure [data-graphic-tone="nociplastic"] { color: var(--graphic-processing); }
+.medical-figure [data-graphic-tone="interventional"] { color: var(--graphic-procedure); }
+.medical-figure [data-graphic-tone="study"] { color: var(--graphic-study); }
+.medical-figure [data-graphic-tone="review"] { color: var(--graphic-approval); }
+
+.medical-figure .journal-plate svg {
+  max-inline-size: 22rem;
+}
+
+.medical-figure :is(.medical-mark, .medical-rule, .medical-medallion) {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.medical-medallion { fill: var(--surface); }
+.medical-label { fill: var(--ink); font-size: 19px; font-weight: 650; }
+.medical-detail { fill: var(--body); font-size: 17px; }
+
+@media (forced-colors: active) {
+  .medical-figure .journal-plate svg {
+    forced-color-adjust: none;
+    --ink: CanvasText;
+    --body: CanvasText;
+    --surface: Canvas;
+    --brand-strong: CanvasText;
+    --graphic-tissue: CanvasText;
+    --graphic-nerve: CanvasText;
+    --graphic-processing: CanvasText;
+    --graphic-procedure: CanvasText;
+    --graphic-study: CanvasText;
+    --graphic-approval: CanvasText;
+  }
+}

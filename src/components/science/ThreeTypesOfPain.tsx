@@ -1,131 +1,11 @@
 import Link from "next/link";
-import { Figure, H2, KeyTakeaways, P } from "./Figure";
-import { FIG } from "@/lib/fig";
-
-const TYPES = [
-  {
-    key: "nociceptive",
-    name: "Nociceptive",
-    tag: "tissue damage",
-    accent: FIG.signalDark,
-    tint: FIG.signalTint,
-    line1: "Nociceptors fire from actual or",
-    line2: "threatened harm to tissue.",
-    examples: "sprains · arthritis · a cut",
-  },
-  {
-    key: "neuropathic",
-    name: "Neuropathic",
-    tag: "nerve damage",
-    accent: FIG.indigo,
-    tint: FIG.indigoTint,
-    line1: "A lesion or disease of the",
-    line2: "nervous system itself.",
-    examples: "sciatica · diabetic neuropathy",
-  },
-  {
-    key: "nociplastic",
-    name: "Nociplastic",
-    tag: "over-sensitive system",
-    accent: FIG.nerve,
-    tint: FIG.nerveTint,
-    line1: "Altered pain processing without",
-    line2: "clear tissue or nerve damage.",
-    examples: "fibromyalgia · widespread pain",
-  },
-];
-
-function TypeIcon({ kind, accent }: { kind: string; accent: string }) {
-  // drawn inside a 0..56 box; caller translates into place
-  if (kind === "nociceptive") {
-    return (
-      <path
-        d="M28 8 l-11 24 h13 l-9 24 26 -30 h-14 z"
-        fill={accent}
-        stroke={accent}
-        strokeWidth="1"
-      />
-    );
-  }
-  if (kind === "neuropathic") {
-    return (
-      <g fill="none" stroke={accent} strokeWidth="3" strokeLinecap="round">
-        <path d="M6 40 L 22 40 L 30 16 L 38 40 L 50 40" />
-        <circle cx="6" cy="40" r="2.5" fill={accent} />
-        <circle cx="50" cy="40" r="2.5" fill={accent} />
-      </g>
-    );
-  }
-  // nociplastic – concentric amplification ripples
-  return (
-    <g fill="none" stroke={accent} strokeWidth="2.5">
-      <circle cx="28" cy="28" r="5" fill={accent} stroke="none" />
-      <path d="M40 16 a 18 18 0 0 1 0 24" />
-      <path d="M48 8 a 30 30 0 0 1 0 40" strokeOpacity="0.55" />
-      <path d="M16 16 a 18 18 0 0 0 0 24" />
-      <path d="M8 8 a 30 30 0 0 0 0 40" strokeOpacity="0.55" />
-    </g>
-  );
-}
-
-function TypesFigure() {
-  const cards = [20, 282, 544];
-  return (
-    <Figure caption="The three mechanism-based types of pain. Most real-world pain is a mix of more than one.">
-      <svg
-        role="img"
-        aria-labelledby="types-title types-desc"
-        viewBox="0 0 796 300"
-        className="mx-auto block h-auto w-full max-w-3xl"
-      >
-      <title id="types-title">The three mechanism-based types of pain</title>
-      <desc id="types-desc">
-        Three cards comparing nociceptive pain from tissue damage, neuropathic
-        pain from nervous-system damage, and nociplastic pain from an
-        over-sensitive pain system.
-      </desc>
-      {TYPES.map((t, i) => {
-        const x = cards[i];
-        const cx = x + 116;
-        return (
-          <g key={t.key}>
-            <rect x={x} y="20" width="232" height="258" rx="14" fill={FIG.white} stroke={FIG.soft} />
-            <rect x={x} y="20" width="232" height="6" rx="3" fill={t.accent} />
-            {/* icon */}
-            <circle cx={cx} cy="82" r="34" fill={t.tint} />
-            <g transform={`translate(${cx - 28}, ${82 - 28})`}>
-              <TypeIcon kind={t.key} accent={t.accent} />
-            </g>
-            {/* title + tag */}
-            <text x={cx} y="150" textAnchor="middle" fontSize="19" fontWeight="700" fill={FIG.ink}>
-              {t.name}
-            </text>
-            <text x={cx} y="171" textAnchor="middle" fontSize="13" fontWeight="600" fill={t.accent}>
-              {t.tag}
-            </text>
-            {/* mechanism */}
-            <text x={cx} y="200" textAnchor="middle" fontSize="13.5" fill={FIG.text}>
-              {t.line1}
-            </text>
-            <text x={cx} y="218" textAnchor="middle" fontSize="13.5" fill={FIG.text}>
-              {t.line2}
-            </text>
-            {/* examples */}
-            <text x={cx} y="252" textAnchor="middle" fontSize="12.5" fill={FIG.muted}>
-              {t.examples}
-            </text>
-          </g>
-        );
-      })}
-      </svg>
-    </Figure>
-  );
-}
+import { H2, KeyTakeaways, P } from "./Figure";
+import { PainMechanismsFigure } from "./MedicalDiagrams";
 
 export default function ThreeTypesOfPain() {
   return (
     <div>
-      <TypesFigure />
+      <PainMechanismsFigure />
 
       <P>
         Not all pain is the same kind of pain, and the difference is not just
@@ -161,7 +41,7 @@ export default function ThreeTypesOfPain() {
         <strong>actual or threatened damage to body tissue</strong>, detected by
         the nerve endings called nociceptors. A sprained ankle, a burn, a
         surgical wound, and the ache of arthritis are all nociceptive. It tends
-        to be well-localized and to make sense – it eases as the tissue heals,
+        to be well-localized and to make sense. It eases as the tissue heals,
         and it maps to something you can point to.
       </P>
 
@@ -207,7 +87,7 @@ export default function ThreeTypesOfPain() {
         <strong>more than one type at once</strong>. Chronic low back pain, for
         instance, can carry nociceptive features from the joints and discs,
         neuropathic features from an irritated nerve root, and nociplastic
-        features from a sensitized system – all together. That overlap is a big
+        features from a sensitized system, all together. That overlap is a big
         reason some pain is hard to treat and benefits from a specialist&rsquo;s
         assessment.
       </P>
@@ -223,7 +103,7 @@ export default function ThreeTypesOfPain() {
         pain-focused psychological therapies.
       </P>
       <P>
-        These are general patterns, not a prescription – the right plan depends
+        These are general patterns, not a prescription. The right plan depends
         on you, and it belongs with your own care team. What matters here is the
         idea: identifying the <em>kind</em> of pain is the doorway to treating it
         well.
