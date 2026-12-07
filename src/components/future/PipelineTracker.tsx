@@ -106,6 +106,7 @@ function LandscapeFigure() {
     <Figure
       animate
       scrollLabel="Pipeline development stages"
+      source={{ label: "Sources and verification method", href: "#method" }}
       caption="The board, drawn live from the tracker data. Each row is a mechanism type and each column a development stage. Approved candidates sit past the teal rule. Halted candidates are set aside below – tanezumab fell at that line."
     >
       <div className="min-w-[43rem]">
@@ -374,47 +375,6 @@ export default function PipelineTracker() {
     <div>
       <JsonLd data={datasetJsonLd()} />
 
-      <GuideCallout
-        id="current-treatment-options"
-        title="Looking for pain treatment options available today?"
-        tocLabel="Current treatment options"
-        guides={[
-          {
-            href: "/treatments",
-            title: "Explore current pain treatments",
-            description: "Compare medications, procedures, and physical and behavioral therapies.",
-          },
-        ]}
-      />
-
-      <LandscapeFigure />
-
-      <PipelineMatrix />
-
-      <p className="mt-3 text-xs text-subtle">
-        For substance-use support, contact the SAMHSA National Helpline at{" "}
-        <a href="tel:18006624357" className="underline">
-          1-800-662-4357
-        </a>
-        .
-      </p>
-
-      <p className="mt-3 text-xs text-subtle">
-        For substance-use support, contact the SAMHSA National Helpline at{" "}
-        <a href="tel:18006624357" className="underline">
-          1-800-662-4357
-        </a>
-        .
-      </p>
-
-      <P>
-        For most of the last forty years, treating pain meant choosing among old
-        drug classes – opioids, anti-inflammatories, a handful of nerve-pain
-        medicines borrowed from other fields. That has started to change. Below
-        is what is moving through development now: what each candidate
-        is, how it works, and how far along it is.
-      </P>
-
       <KeyTakeaways
         items={[
           <>
@@ -429,6 +389,28 @@ export default function PipelineTracker() {
           </>,
         ]}
       />
+
+      <GuideCallout
+        id="current-treatment-options"
+        title="Looking for pain treatment options available today?"
+        tocLabel="Current treatment options"
+        guides={[
+          {
+            href: "/treatments",
+            title: "Explore current pain treatments",
+            description: "Compare medications, procedures, and physical and behavioral therapies.",
+          },
+        ]}
+      />
+
+      <P>
+        For most of the last forty years, treating pain meant choosing among old
+        drug classes – opioids, anti-inflammatories, a handful of nerve-pain
+        medicines borrowed from other fields. That has started to change. Below
+        is what is moving through development now: what each candidate
+        is, how it works, and how far along it is.
+      </P>
+
       <P>
         A word on how to read it, because this is a page where honesty matters
         more than hype. A candidate in a trial is <strong>not</strong> an
@@ -443,6 +425,20 @@ export default function PipelineTracker() {
         use, the SAMHSA National Helpline is free, confidential, and open 24/7
         at <strong>1-800-662-HELP (4357)</strong>.
       </P>
+
+      <H2 id="compare-candidates">Compare candidates</H2>
+      <PipelineMatrix />
+
+      <H2 id="pipeline-stage-board">Development stages</H2>
+      <LandscapeFigure />
+
+      <p className="mt-3 text-xs text-subtle">
+        For substance-use support, contact the SAMHSA National Helpline at{" "}
+        <a href="tel:18006624357" className="underline">
+          1-800-662-4357
+        </a>
+        .
+      </p>
 
       {activePhases.map((phase) => {
         const list = candidatesByPhase(phase);

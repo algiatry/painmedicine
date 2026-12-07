@@ -1,0 +1,146 @@
+{
+  "scope": {
+    "site": "https://painmedicine.com",
+    "baselineCommit": "535258c",
+    "branch": "feat/visual-layout-polish",
+    "sampledRoutes": [
+      "/understanding-pain/how-pain-works",
+      "/conditions/migraine",
+      "/conditions/low-back-pain",
+      "/treatments/medications-for-pain",
+      "/future-of-pain-medicine/pipeline"
+    ],
+    "sharedFilesInspected": [
+      "src/app/[hub]/page.tsx",
+      "src/app/[hub]/[article]/page.tsx",
+      "src/app/globals.css",
+      "src/components/science/Figure.tsx",
+      "src/components/science/JournalFigure.tsx",
+      "src/components/ArticleToc.tsx",
+      "src/app/reviewers/[slug]/page.tsx"
+    ],
+    "contentFilesInspected": [
+      "src/lib/understanding.ts",
+      "src/lib/conditions.ts",
+      "src/lib/treatments.ts",
+      "src/lib/future.ts",
+      "src/lib/pipeline.ts"
+    ]
+  },
+  "findings": [
+    {
+      "priority": "high",
+      "area": "Understanding Pain",
+      "evidence": "How Pain Works placed its takeaway box after a pathway graphic, lead paragraph, and interactive diagram.",
+      "change": "Put the existing takeaways before the first diagram. Add a descriptive reference link to the pathway caption.",
+      "status": "implemented"
+    },
+    {
+      "priority": "high",
+      "area": "Future of Pain Medicine",
+      "evidence": "The pipeline opened with a wide stage board before the mobile-friendly result list. Approval caveats followed both visualizations, and identical support notices appeared twice.",
+      "change": "Show the existing takeaways first, place the candidate list before the wide stage board, and add separate section headings and a link to verification methodology. Keep one copy of the repeated support notice and retain the distinct support paragraph.",
+      "status": "implemented"
+    },
+    {
+      "priority": "high",
+      "area": "Treatments",
+      "evidence": "The seven medication groups were presented as long bullets with the class and explanatory text on the same line.",
+      "change": "Use a definition list with ruled rows, stacked labels on phones, and an aligned label column on wider screens. Preserve examples, limitations, and safety wording. Link the mechanism map to the article references.",
+      "status": "implemented"
+    },
+    {
+      "priority": "medium",
+      "area": "Conditions",
+      "evidence": "Migraine already has a four-phase figure and text disclosure. Its caption did not provide a direct path to the cited classification and clinical review.",
+      "change": "Link the caption to the existing reference list and retain the figure description and text disclosure. The alternate anatomy figure remains inline beside the mechanism explanation.",
+      "status": "implemented"
+    },
+    {
+      "priority": "medium",
+      "area": "Shared reading templates",
+      "evidence": "Article leads used a separate fixed type utility and did not honor the reader's Larger text choice. Section heading margins were equally large at mobile and desktop widths.",
+      "change": "Share the existing 65ch reading measure and scalable type token with the lead. Balance long section headings and shorten their top margin on mobile. Keep review notices and citations visible.",
+      "status": "implemented"
+    },
+    {
+      "priority": "medium",
+      "area": "Legacy SVGs",
+      "evidence": "Wide SVGs such as the sensitization schematic scale embedded text down with the viewBox. Pale decorative strokes can look faint at phone widths. Existing journal figures offer text alternatives; older figures do so inconsistently.",
+      "change": "For future revisions, move essential legends into reflowing HTML and add a text equivalent beside dense schematics. Use dark text on the intentionally light figure plates, and reserve muted strokes for decoration.",
+      "status": "recommended"
+    },
+    {
+      "priority": "high",
+      "area": "Understanding Pain follow-up",
+      "evidence": "The sensitization explainer's essential labels were embedded in a 720-unit SVG and shrank on mobile.",
+      "change": "Replace the labeled animation with a static three-stage illustration. Keep the labels as HTML sized with the reading preference, make the companion marks decorative, and link the caption to the existing references.",
+      "status": "implemented"
+    }
+  ],
+  "mediaSlots": [
+    {
+      "concept": "Pain signaling pathway",
+      "placement": "After the key takeaways in How Pain Works",
+      "format": "Responsive inline SVG",
+      "accessibility": "SVG title and description plus an expandable ordered text version",
+      "source": "Article references include the gate control review"
+    },
+    {
+      "concept": "Migraine phases",
+      "placement": "Immediately after the migraine phases heading",
+      "format": "Responsive inline SVG",
+      "accessibility": "SVG title and description plus expandable phase labels",
+      "source": "Article references include ICHD-3 and the clinical review"
+    },
+    {
+      "concept": "Treatment comparison",
+      "placement": "After the medication overview and at the mechanism heading",
+      "format": "Responsive HTML comparison and a captioned SVG mechanism map",
+      "accessibility": "Native terms and descriptions for comparison, SVG description and text disclosure for the map",
+      "source": "Article references for medication mechanisms and guidelines"
+    },
+    {
+      "concept": "Pipeline stages",
+      "placement": "After approval caveats and the filterable candidate comparison",
+      "format": "Semantic table in a bounded horizontal scroll region",
+      "accessibility": "Named, keyboard-scrollable board, table caption and headers, stage labels paired with colors",
+      "source": "Inline candidate sources and linked tracker methodology"
+    },
+    {
+      "concept": "Central sensitization",
+      "placement": "At the start of the sensitization section in How Pain Works",
+      "format": "Ordered HTML stages with decorative inline SVG marks",
+      "accessibility": "Visible labels follow the reading size setting; sequence is exposed as one ordered list",
+      "source": "Article references include the central sensitisation explainer"
+    }
+  ],
+  "imagePolicy": {
+    "editorial": "Use diagrams for a mechanism, comparison, or decision context. Keep abstract schematics and actual reviewer portraits; avoid generic medical stock.",
+    "sizing": "Keep intrinsic dimensions or a viewBox for stable sizing. Set responsive widths for raster slots, and keep wide data graphics inside a named scroll region.",
+    "accessibility": "Use a title and description or an equivalent HTML structure. Decorative artwork should stay out of the accessibility tree. Captions explain the figure and point to supporting sources.",
+    "delivery": "Inline SVGs already render with HTML and do not fetch an image. Future below-fold raster images should use Next Image with intrinsic dimensions, accurate sizes and lazy loading. The optional reviewer portrait already reserves a fixed 144px square."
+  },
+  "verification": {
+    "fieldPerformance": "Not measured. Local browser checks cover layout and interaction only.",
+    "build": "npm run build passed",
+    "lint": "npm run lint passed",
+    "types": "npx tsc --noEmit passed",
+    "tests": "npm test passed (19 tests)",
+    "browser": {
+      "engine": "Chromium",
+      "viewportWidthsCssPx": [
+        320,
+        1440
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "result": "All five sampled routes had one main heading, visible review status, and no page-level horizontal overflow. Verified graphic descriptions and source destinations, keyboard text disclosures, pipeline board focus and heading order, all seven medication rows, and the Larger text setting on the lead.",
+      "sourceLinkContrast": "Minimum 6.61:1 across the four updated captions in light, dark, and low-glare settings.",
+      "sensitizationFollowUp": "At 320px the smallest production SVG label was 4.6px. The local replacement uses 17px at 320px, 19px at 1440px, and 21px with Larger text. Both themes passed list semantics, keyboard citation navigation and overflow checks."
+    },
+    "manualScreenReader": "Spoken output was not tested."
+  }
+}

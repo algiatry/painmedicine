@@ -1,6 +1,18 @@
 import type { CSSProperties, ReactNode } from "react";
 import AnimateOnView from "./AnimateOnView";
 
+export type FigureSource = { label: string; href: string };
+
+export function FigureSourceLink({ source }: { source: FigureSource }) {
+  return (
+    <span className="mt-1 block">
+      <a href={source.href} className="font-medium text-brand-strong underline underline-offset-2">
+        {source.label}
+      </a>
+    </span>
+  );
+}
+
 /**
  * Shared wrapper for the original SVG figures used across the
  * Understanding Pain explainers. Keeps the frame, scroll behavior, and
@@ -13,6 +25,7 @@ export function Figure({
   animate = false,
   label,
   scrollLabel,
+  source,
 }: {
   caption: string;
   children: ReactNode;
@@ -22,6 +35,7 @@ export function Figure({
   label?: string;
   /** Label a wide figure that requires keyboard scrolling. */
   scrollLabel?: string;
+  source?: FigureSource;
 }) {
   return (
     <figure className="my-8 lg:-mx-12">
@@ -45,6 +59,7 @@ export function Figure({
             </span>
           ) : null}
           {caption}
+          {source && <FigureSourceLink source={source} />}
         </span>
       </figcaption>
     </figure>
@@ -69,7 +84,7 @@ export function H2({ id, children }: { id: string; children: ReactNode }) {
   return (
     <h2
       id={id}
-      className="mt-12 scroll-mt-24 text-2xl sm:text-[1.75rem] font-bold tracking-tight text-ink"
+      className="mt-9 scroll-mt-24 text-balance text-2xl font-bold leading-tight tracking-tight text-ink sm:mt-12 sm:text-[1.75rem]"
     >
       {children}
     </h2>
