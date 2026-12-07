@@ -1,0 +1,247 @@
+{
+  "baseline": "74373fe (main after PR #100)",
+  "scope": [
+    "public/",
+    "src/assets/",
+    "brand/",
+    "src/app/",
+    "src/components/",
+    "src/lib/",
+    "content/"
+  ],
+  "files": [
+    {
+      "path": "brand/lockup.svg",
+      "format": "svg",
+      "bytes": 504,
+      "viewBox": "0 0 280 40"
+    },
+    {
+      "path": "brand/mark-1024.png",
+      "format": "png",
+      "bytes": 9477,
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "brand/mark-on-dark.svg",
+      "format": "svg",
+      "bytes": 299,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "path": "brand/mark-on-light.svg",
+      "format": "svg",
+      "bytes": 299,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "path": "brand/mark.svg",
+      "format": "svg",
+      "bytes": 306,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "path": "brand/og-b-preview.png",
+      "format": "png",
+      "bytes": 39375,
+      "dimensions": [
+        1200,
+        630
+      ]
+    },
+    {
+      "path": "brand/og-preview.png",
+      "format": "png",
+      "bytes": 50036,
+      "dimensions": [
+        1200,
+        630
+      ]
+    },
+    {
+      "path": "brand/og-production.png",
+      "format": "png",
+      "bytes": 50036,
+      "dimensions": [
+        1200,
+        630
+      ]
+    },
+    {
+      "path": "brand/signal-on-teal.svg",
+      "format": "svg",
+      "bytes": 254,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "path": "brand/signal-only.svg",
+      "format": "svg",
+      "bytes": 254,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "path": "public/brand/mark.svg",
+      "format": "svg",
+      "bytes": 306,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "path": "public/brand/social.png",
+      "format": "png",
+      "bytes": 16691,
+      "dimensions": [
+        400,
+        400
+      ]
+    },
+    {
+      "path": "public/icon-192.png",
+      "format": "png",
+      "bytes": 11542,
+      "dimensions": [
+        192,
+        192
+      ]
+    },
+    {
+      "path": "public/icon-512-maskable.png",
+      "format": "png",
+      "bytes": 16375,
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "public/icon-512.png",
+      "format": "png",
+      "bytes": 27079,
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "src/app/apple-icon.png",
+      "format": "png",
+      "bytes": 6541,
+      "dimensions": [
+        180,
+        180
+      ]
+    },
+    {
+      "path": "src/app/favicon.ico",
+      "format": "ico",
+      "bytes": 4903,
+      "dimensions": [
+        [
+          16,
+          16
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          48,
+          48
+        ]
+      ]
+    },
+    {
+      "path": "src/app/icon.svg",
+      "format": "svg",
+      "bytes": 306,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "path": "src/assets/og/SourceSans3-Bold.ttf",
+      "format": "ttf",
+      "bytes": 234640
+    },
+    {
+      "path": "src/assets/og/SourceSans3-Regular.ttf",
+      "format": "ttf",
+      "bytes": 234708
+    },
+    {
+      "path": "src/assets/og/SourceSans3-SemiBold.ttf",
+      "format": "ttf",
+      "bytes": 234680
+    }
+  ],
+  "theme": {
+    "definitions": "src/app/globals.css and src/app/layout.tsx",
+    "tokens": "Tailwind v4 @theme inline maps semantic CSS properties to utilities. Warm light (#faf9f6), OS dark (#0b1120), and explicit Low glare overrides. Body 17–19 px for editorial reading with a 21 px larger-text setting, 65ch measure, 42rem editorial shell.",
+    "fonts": [
+      "Newsreader",
+      "Source Sans 3",
+      "JetBrains Mono"
+    ],
+    "icons": "Custom inline HubIcon glyphs and article emblems; no third-party icon dependency in package.json."
+  },
+  "findings": [
+    {
+      "priority": "high",
+      "area": "Article SVG and accessibility",
+      "finding": "Comparison figure scaled three wide cards into a phone viewport. Some legacy figures expose an accessible title and desc via the same aria-labelledby attribute. Captions, source links and readable alternatives vary by template.",
+      "resolution": "Replaced comparison and pathway with vertical MedicalFigure plates, distinct accessible names and descriptions, linked source notes and HTML transcripts."
+    },
+    {
+      "priority": "high",
+      "area": "Pipeline",
+      "finding": "The candidate board is a wide keyboard-scrollable HTML table. The overview and candidate-level evidence answer different questions.",
+      "resolution": "Added a reflow-safe stage plate, kept the existing candidate data and verification links, and stated the indication limit in the visible caption."
+    },
+    {
+      "priority": "medium",
+      "area": "Theme",
+      "finding": "Legacy light illustration plates use literal colors in src/lib/fig.ts. Journal plates follow the main theme.",
+      "resolution": "Defined light and dark clinical accents and a shape-plus-text standard for new plates. Legacy illustration palette remains a migration backlog."
+    },
+    {
+      "priority": "medium",
+      "area": "Social and raster",
+      "finding": "Three dynamic OpenGraph route templates share a 1200 × 630 PNG renderer with descriptive metadata alt. Checked-in brand PNG previews are design outputs, and public PNGs are small install and social icons. The reviewer template uses next/image for optional portraits. No bundled clinical raster imagery was found.",
+      "resolution": "Updated the shared dynamic frame. Kept platform icon PNGs and archived brand previews; no raster re-encoding required for the delivered pages."
+    },
+    {
+      "priority": "medium",
+      "area": "Asset organization",
+      "finding": "No top-level assets directory. Runtime brand files use public/brand and src/app, OG fonts use src/assets/og, and brand/ contains reference exports. Most clinical visuals are inline SVG authored in TSX; article prose in src/lib and content documents does not rely on image embeds.",
+      "resolution": "Documented the conventions and required accessible metadata in docs/visual-graphic-system.md."
+    }
+  ],
+  "newPlates": [
+    {
+      "route": "/understanding-pain/how-pain-works",
+      "viewBox": "0 0 300 376",
+      "subject": "Peripheral-to-central pain signaling"
+    },
+    {
+      "route": "/understanding-pain/types-of-pain",
+      "viewBox": "0 0 300 282",
+      "subject": "Nociceptive, neuropathic, and nociplastic mechanisms"
+    },
+    {
+      "route": "/future-of-pain-medicine/pipeline",
+      "viewBox": "0 0 300 376",
+      "subject": "Non-opioid and NaV1.8 development stages"
+    }
+  ],
+  "verification": {
+    "accentContrast": {
+      "minimumLightIncludingLowGlare": 7.25,
+      "minimumDarkIncludingLowGlare": 9.86,
+      "surface": "Journal plate"
+    },
+    "browser": "Chromium at 320, 390 and 1440 CSS pixels across light, dark and Low glare. Checked SVG text bounds, figure overflow, source anchors and keyboard transcript activation. Checked system color tokens in forced-colors mode.",
+    "automatedAccessibility": "No axe violations in the three new figure components with WCAG 2.0 A/AA, 2.1 AA and 2.2 AA tags. Manual assistive technology and whole-page conformance audits remain outside this check.",
+    "social": "Home, hub, and article endpoints each returned a 1200 × 630 PNG.",
+    "tests": "19 unit tests passed."
+  }
+}
