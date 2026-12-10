@@ -230,20 +230,21 @@ export default function Kratom() {
       <P>
         In July 2026 the DEA filed notice of intent to temporarily place 7-OH
         above that natural threshold, along with three related synthetic
-        compounds, into <strong>Schedule I</strong>. The first half of that
-        action landed: on <strong>August 26, 2026</strong>, a temporary order
-        took effect placing three synthetics – mitragynine pseudoindoxyl,
-        MGM-15, and MGM-16, in Schedule I, where they remain. The plan for
-        7-OH itself then changed: on <strong>October 14, 2026</strong>, acting
-        on a new recommendation from HHS, the DEA withdrew its July notice and
-        proposed a revised one that would place 7-OH together with
-        mitragynine pseudoindoxyl into Schedule I above a new combined
-        threshold, with MGM-15 and MGM-16 carried forward in a separate
-        notice. As of today, no temporary order for 7-OH itself has taken
-        effect; it remains a proposal, not yet in force, and natural leaf
-        kratom remains federally unscheduled throughout. However the rest
-        resolves, the direction is clear: regulators are drawing a line
-        between the traditional leaf and the isolated compound.
+        compounds, into <strong>Schedule I</strong>. That process went
+        through several revisions as new threshold recommendations came in
+        from HHS, and it reached a final result on{" "}
+        <strong>December 9, 2026</strong>: DEA issued a temporary order
+        placing 7-OH and a related compound, mitragynine pseudoindoxyl, into
+        Schedule I whenever either one, or their combined amount, is present
+        above roughly 1 milligram per gram of solid product (or per
+        milliliter of liquid), or whenever the ratio of mitragynine to 7-OH
+        falls below 100 to 1. A companion order keeps two other synthetic
+        relatives, MGM-15 and MGM-16, in Schedule I as well, continuing
+        without interruption from their original August 26, 2026 placement.
+        Both orders took effect immediately on publication and run for two
+        years. None of this touches the traditional leaf: natural kratom,
+        where 7-OH occurs only in trace amounts below that threshold, remains
+        federally unscheduled.
       </P>
 
       <H2 id="legal-status">Where the law stands</H2>
@@ -252,11 +253,15 @@ export default function Kratom() {
         scheduling it in 2016 and withdrew the proposal after significant
         public and congressional pushback, an unusual reversal. It is also not
         FDA-approved for any medical use, and the agency has warned against
-        using it for pain, mood, or opioid withdrawal. States have gone
-        different ways: a half-dozen ban it outright, while a growing number
-        regulate it through Kratom Consumer Protection Acts that set age
-        limits, labeling rules, and purity standards. What is legal, and in
-        what form, depends on where you live.
+        using it for pain, mood, or opioid withdrawal. Concentrated and
+        synthetic 7-OH above the threshold described above is now a Schedule I
+        controlled substance, alongside mitragynine pseudoindoxyl, MGM-15, and
+        MGM-16; that line is drawn specifically around the isolated compound,
+        not the traditional leaf. States have gone different ways on the leaf
+        itself: a half-dozen ban it outright, while a growing number regulate
+        it through Kratom Consumer Protection Acts that set age limits,
+        labeling rules, and purity standards. What is legal, and in what form,
+        depends on where you live.
       </P>
 
       <H2 id="talk">Talking with your physician</H2>
