@@ -26,6 +26,12 @@
  *               cited → exit 1
  *   UNVERIFIED  blocked, rate-limited, timed out, or server error → reported,
  *               never fails the run (check by hand if it persists)
+ *
+ * One exception to "404 means dead": when every link we checked on one host
+ * answers 404 (and there are at least HOST_WIDE_MIN of them), that is the site
+ * turning the runner away, not every page vanishing at once. fda.gov did this
+ * to the GitHub runner on 2026-12-04 (issue #93); those links are reported as
+ * UNVERIFIED instead.
  */
 
 import * as fs from "node:fs";
@@ -33,14 +39,16 @@ import { fileURLToPath } from "node:url";
 import { ALL_ARTICLES } from "../src/lib/articles";
 import { CANDIDATES } from "../src/lib/pipeline";
 
-type Cite = { url: string; label: string; pages: Set<string> };
-type Verdict = "OK" | "DEAD" | "MISMATCH" | "UNVERIFIED";
-type Result = { cite: Cite; verdict: Verdict; detail: string };
+export type Cite = { url: string; label: string; pages: Set<string> };
+export type Verdict = "OK" | "DEAD" | "MISMATCH" | "UNVERIFIED";
+export type Result = { cite: Cite; verdict: Verdict; detail: string };
 
 const UA =
   "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36 reference-check";
 const TIMEOUT_MS = 25_000;
 const CONCURRENCY = 6;
+/** Fewest links on one host, all 404, before we blame the host, not the pages. */
+export const HOST_WIDE_MIN = 3;
 
 /* -------------------------------------------------------------- collect */
 
@@ -220,6 +228,42 @@ async function checkHttp(cite: Cite): Promise<Result> {
   return { cite, verdict: "UNVERIFIED", detail: why };
 }
 
+/**
+ * Plain HTTP 404/410 on every link checked from one host means the host is
+ * refusing us (bot wall, geo/IP block, outage page served as 404), not that
+ * every page is gone. Re-label those as UNVERIFIED. Only plain HTTP results are
+ * considered: an unregistered DOI or an unresolvable domain stays DEAD.
+ */
+export function hostWide404s(results: Result[]): Result[] {
+  const plain404 = (r: Result) => r.verdict === "DEAD" && /^HTTP (404|410)$/.test(r.detail);
+  const byHost = new Map<string, Result[]>();
+  for (const r of results) {
+    let host: string;
+    try {
+      host = new URL(r.cite.url).hostname;
+    } catch {
+      continue;
+    }
+    byHost.set(host, [...(byHost.get(host) ?? []), r]);
+  }
+  const blocked = new Set<string>();
+  for (const [host, rs] of byHost)
+    if (rs.length >= HOST_WIDE_MIN && rs.every(plain404)) blocked.add(host);
+  return results.map((r) => {
+    let host = "";
+    try {
+      host = new URL(r.cite.url).hostname;
+    } catch {}
+    if (!blocked.has(host)) return r;
+    const n = byHost.get(host)!.length;
+    return {
+      ...r,
+      verdict: "UNVERIFIED",
+      detail: `${r.detail} (all ${n} links on ${host} returned 404: likely the site blocking the runner)`,
+    };
+  });
+}
+
 async function pool<T, R>(items: T[], n: number, fn: (t: T) => Promise<R>): Promise<R[]> {
   const out: R[] = new Array(items.length);
   let next = 0;
@@ -249,7 +293,7 @@ async function main() {
   const results = [
     ...(await checkNcbi("pubmed", PUBMED, pubmed)),
     ...(await checkNcbi("pmc", PMC, pmc)),
-    ...(await pool(rest, CONCURRENCY, checkHttp)),
+    ...hostWide404s(await pool(rest, CONCURRENCY, checkHttp)),
   ];
 
   const by = (v: Verdict) => results.filter((r) => r.verdict === v);
