@@ -22,7 +22,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Kratom's active alkaloid, mitragynine, acts on opioid receptors. Reviews what clinical evidence exists for pain relief, risks including dependence and product contamination, and the legal status of concentrated 7-OH.",
     status: "sourced",
-    lastUpdated: "2026-10-18",
+    lastUpdated: "2026-12-10",
     answer:
       "Kratom is a Southeast Asian tree whose leaves contain mitragynine, a compound that acts on the same opioid receptors as prescription painkillers, though not in the same way. Roughly 1.7 million Americans use it each year, many for pain. It is not FDA-approved, the products are largely unregulated, and the evidence for pain relief, while real, is early and thin.",
     faqs: [
@@ -39,7 +39,7 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         question: "Is kratom legal in the United States?",
         answer:
-          "Leaf kratom is not a federally controlled substance, but it is not FDA-approved for any use, and a handful of states ban it while others regulate it under Kratom Consumer Protection Acts. In 2026 the DEA began temporarily scheduling the concentrated-7-OH corner of the market: three synthetic 7-OH-related compounds entered Schedule I on August 26, 2026, where they remain. The agency's plan for concentrated 7-hydroxymitragynine itself changed on October 14, 2026, when it withdrew its original proposal and floated a revised one with a new threshold, so an order covering 7-OH itself is still pending, not yet in force. None of this touches the traditional leaf.",
+          "Leaf kratom is not a federally controlled substance, but it is not FDA-approved for any use, and a handful of states ban it while others regulate it under Kratom Consumer Protection Acts. The concentrated-7-OH corner of the market is now different: on December 9, 2026, the DEA placed 7-hydroxymitragynine and a related compound, mitragynine pseudoindoxyl, into Schedule I whenever either is present above a set threshold, alongside two other synthetic relatives, MGM-15 and MGM-16, which remain in Schedule I from their original August 26, 2026 placement. None of this touches the traditional leaf.",
       },
       {
         question: "Is kratom addictive?",
@@ -49,7 +49,7 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         question: "What is 7-OH, and why is it treated differently?",
         answer:
-          "7-hydroxymitragynine (7-OH) is a minor alkaloid in kratom leaf – present only in traces, but far more potent at opioid receptors than mitragynine. Manufacturers began selling concentrated or synthetic 7-OH tablets that the FDA says are “not kratom” but effectively novel opioid products, and in 2026 the DEA moved against them: three synthetic 7-OH relatives entered Schedule I on August 26, 2026. The DEA's own proposal for high-concentration 7-OH was withdrawn and replaced with a revised one on October 14, 2026, so a temporary order for 7-OH itself is still pending, not yet in force.",
+          "7-hydroxymitragynine (7-OH) is a minor alkaloid in kratom leaf – present only in traces, but far more potent at opioid receptors than mitragynine. Manufacturers began selling concentrated or synthetic 7-OH tablets that the FDA says are “not kratom” but effectively novel opioid products, and the DEA moved against them through 2026. On December 9, 2026 it issued a temporary order placing 7-OH and mitragynine pseudoindoxyl into Schedule I whenever either substance, or their combined amount, is present above roughly 1 mg per gram (or per mL for liquids), or when the mitragynine-to-7-OH ratio falls below 100 to 1. A companion order keeps two synthetic relatives, MGM-15 and MGM-16, in Schedule I as well.",
       },
       {
         question: "Can I use kratom alongside my pain medications?",
@@ -96,6 +96,18 @@ export const TREATMENT_ARTICLES: Article[] = [
         title:
           "Temporary Placement of 7-Hydroxymitragynine and Mitragynine Pseudoindoxyl Above a Specified Threshold in Schedule I (revised notice of intent, withdrawing the July 2026 7-OH notice; October 14, 2026)",
         url: "https://www.federalregister.gov/documents/2026/10/14/2026-20943/schedules-of-controlled-substances-temporary-placement-of-7--hydroxymitragynine-and-mitragynine",
+      },
+      {
+        source: "Federal Register",
+        title:
+          "Temporary Placement of 7-Hydroxymitragynine and Mitragynine Pseudoindoxyl Above a Specified Threshold in Schedule I (temporary scheduling order, effective December 9, 2026)",
+        url: "https://www.federalregister.gov/documents/2026/12/09/2026-24914/schedules-of-controlled-substances-temporary-placement-of-7-hydroxymitragynine-and-mitragynine",
+      },
+      {
+        source: "Federal Register",
+        title:
+          "Temporary Placement of MGM-15 and MGM-16 in Schedule I (temporary scheduling order continuing the August 26, 2026 placement; December 9, 2026)",
+        url: "https://www.federalregister.gov/documents/2026/12/09/2026-24915/schedules-of-controlled-substances-temporary-placement-of-mgm-15-and-mgm-16-in-schedule-i",
       },
       {
         source: "Yale Journal of Biology and Medicine",
