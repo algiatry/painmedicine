@@ -142,6 +142,13 @@ export function buildSearchIndex(): SearchEntry[] {
 
   const pages = [
     {
+      title: "Printable first visit checklist",
+      href: "/visit-checklist",
+      section: "Page",
+      summary: "What to bring and five questions to ask at a pain appointment.",
+      body: "print preparation sheet PDF",
+    },
+    {
       title: "Find help",
       href: "/find-help",
       section: "Page",

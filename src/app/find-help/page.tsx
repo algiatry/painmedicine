@@ -1,3 +1,4 @@
+import { VISIT_QUESTIONS } from "@/lib/visit-questions";
 import Link from "next/link";
 import { SITE, HELP_LINES } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
@@ -33,14 +34,6 @@ const DIRECTORIES = [
     blurb:
       "A confidential federal locator for substance-use and mental-health treatment.",
   },
-];
-
-const QUESTIONS = [
-  "Are you board-certified in pain medicine, and through which board?",
-  "Beyond medication, what does your approach include – physical therapy, procedures, psychological support?",
-  "How will we measure whether treatment is working – my function and daily life, not just a pain score?",
-  "What is the plan if the first approach doesn't help enough?",
-  "What are the risks, benefits, and alternatives for anything you recommend?",
 ];
 
 const RED_FLAGS = [
@@ -118,8 +111,11 @@ export default function FindHelpPage() {
           A good pain clinician will welcome these. The answers tell you a lot
           about how they practice.
         </p>
+        <Link href="/visit-checklist" className="no-print inline-flex min-h-11 items-center text-brand-strong underline underline-offset-4">
+          Printable first visit checklist
+        </Link>
         <ul className="mt-5 space-y-3">
-          {QUESTIONS.map((q) => (
+          {VISIT_QUESTIONS.map((q) => (
             <li key={q} className="flex gap-3 text-body">
               <span
                 aria-hidden="true"

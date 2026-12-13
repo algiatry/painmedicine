@@ -1,0 +1,33 @@
+@media (scripting: none) {
+  .sheet button { display: none; }
+}
+
+@media print {
+  .sheet {
+    max-width: none;
+    padding: 0;
+    color-scheme: light;
+    color: black;
+    font-size: 12pt;
+    line-height: 1.3;
+  }
+
+  .sheet header { padding: 0; border: 0; }
+  .sheet header > * { margin: 0 0 6pt; }
+  .sheet h1 { font-size: 24pt; }
+  .sheet section { margin-top: 14pt; }
+  .sheet h2 { font-size: 16pt; font-weight: bold; }
+  .sheet :is(h1, h2, p, a), .sheet li::marker { color: black; }
+  .sheet :is(ul, ol, ol li) { margin-block: 6pt 0; }
+  .sheet li { border: 0; }
+  .sheet label { min-height: 0; padding: 3pt 0; }
+  .sheet input { width: 12pt; height: 12pt; accent-color: black; }
+  .sheet > p { font-size: 10pt; margin-top: 12pt; padding-top: 6pt; }
+
+  .sheet input:focus-visible { outline: none; }
+
+  .lines > div {
+    height: 26pt;
+    border-bottom: 1px solid #888;
+  }
+}
