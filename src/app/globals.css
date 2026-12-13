@@ -616,3 +616,33 @@ html[data-text-size="large"] {
     --graphic-approval: CanvasText;
   }
 }
+
+.clinical-guide {
+  --sticky-clearance: 6rem;
+  --editorial-title-size: clamp(2.5rem, 5vw, 4rem);
+}
+
+.clinical-guide [id^="guide-question-"] {
+  scroll-margin-block-start: var(--sticky-clearance);
+}
+
+@media screen and (width < 64rem) and (height >= 36rem) {
+  .clinical-guide { --sticky-clearance: 9rem; }
+  .guide-menu {
+    position: sticky;
+    top: 4.3rem;
+    z-index: 10;
+  }
+}
+
+@media screen {
+  .clinical-guide .journal-figure {
+    background: var(--note);
+    border-radius: 1rem;
+    padding: clamp(0.5rem, 2vw, 1.25rem);
+  }
+
+  .clinical-guide .journal-plate {
+    border-block-start: 1px solid var(--line);
+  }
+}
