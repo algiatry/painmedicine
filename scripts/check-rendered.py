@@ -18,6 +18,7 @@ class Page(HTMLParser):
         self.lang = ""
         self.mains = 0
         self.headings = 0
+        self.urgent_notices = []
         self.label_ids = set()
         self.duplicate_ids = set()
         self.missing_alt = 0
@@ -42,6 +43,8 @@ class Page(HTMLParser):
             self.mains += 1
         if tag == "h1":
             self.headings += 1
+        if tag == "aside" and a.get("aria-label") == "Red flags: when to seek urgent care":
+            self.urgent_notices.append(self.headings == 1 and self.review is None)
         if tag == "img" and "alt" not in a:
             self.missing_alt += 1
         for key in ("aria-labelledby", "aria-describedby"):
@@ -103,6 +106,8 @@ def check():
     for path, page in pages.items():
         if not page.lang or page.mains != 1 or page.headings != 1:
             errors.append(f"{path} expected a document language, one main and one h1")
+        if path.startswith("/conditions/") and page.urgent_notices != [True]:
+            errors.append(f"{path} expected one urgent care notice between the title and review panel")
         if "#main-content" not in page.links or "main-content" not in page.ids:
             errors.append(f"{path} missing skip link or destination")
         if page.missing_alt or page.duplicate_ids or page.label_ids - page.ids:
