@@ -116,6 +116,19 @@ export default async function ArticlePage({
         <h1 className="editorial-title">
           {a.title}
         </h1>
+        {hub === "conditions" && (
+          <aside
+            aria-label="Red flags: when to seek urgent care"
+            className="max-w-[65ch] rounded-md border border-caution-line border-s-4 border-s-caution-ink bg-caution px-4 py-4 sm:px-5 text-sm text-caution-ink"
+          >
+            <p className="font-semibold">Red flags: when to seek urgent care</p>
+            <p className="mt-1 leading-relaxed">
+              Seek immediate medical evaluation for sudden severe pain, new
+              weakness or numbness in a limb, loss of bowel or bladder control,
+              fever with back or neck pain, or pain after major trauma.
+            </p>
+          </aside>
+        )}
         <p className="editorial-reading text-body">{a.answer}</p>
         <ReviewByline
           status={a.status}
@@ -135,20 +148,6 @@ export default async function ArticlePage({
         <ArticleToc variant="inline" engagementArticle={engagementArticle} />
         <ReadingControls />
       </div>
-
-      {hub === "conditions" && (
-        <aside
-          aria-label="Red flags: when to seek urgent care"
-          className="mt-8 max-w-[65ch] rounded-md border border-caution-line border-s-4 border-s-caution-ink bg-caution px-4 py-4 sm:px-5 text-sm text-caution-ink"
-        >
-          <p className="font-semibold">Red flags: when to seek urgent care</p>
-          <p className="mt-1 leading-relaxed">
-            Seek immediate medical evaluation for sudden severe pain, new
-            weakness or numbness in a limb, loss of bowel or bladder control,
-            fever with back or neck pain, or pain after major trauma.
-          </p>
-        </aside>
-      )}
 
       {(hub === "conditions" || hub === "treatments") && (
         <p className="mt-6">
