@@ -80,10 +80,17 @@ export const SUPPORT_LINKS = [
 export const HELP_LINES = [
   {
     name: "988 Suicide & Crisis Lifeline",
+    summary: "Free, confidential support, 24/7",
+    actions: [
+      { label: "Call 988", href: "tel:988" },
+      { label: "Text 988", href: "sms:988" },
+    ],
     detail: "Call or text 988 – free, confidential, 24/7",
   },
   {
     name: "SAMHSA National Helpline",
+    summary: "Substance use and mental health treatment referrals, 24/7",
+    actions: [{ label: "1-800-662-HELP (4357)", href: "tel:+18006624357" }],
     detail:
       "1-800-662-HELP (4357) – treatment referral for substance use and mental health, 24/7",
   },

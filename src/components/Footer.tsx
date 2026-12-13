@@ -1,89 +1,98 @@
 import Link from "next/link";
-import { SITE, NAV, SUPPORT_LINKS, HELP_LINES } from "@/lib/site";
+import { SITE, NAV, SUPPORT_LINKS, HELP_LINES, TREATMENT_COMPARISON } from "@/lib/site";
 import BrandMark from "@/components/BrandMark";
+
+const patientTools = [
+  { label: "Reading paths", href: "/reading-paths" },
+  { label: "Visit checklist", href: "/visit-checklist" },
+  { label: "Compare treatments", href: TREATMENT_COMPARISON.href },
+];
+
+function FooterNav({ title, links, tools = false }: {
+  title: string;
+  links: readonly { label: string; href: string }[];
+  tools?: boolean;
+}) {
+  return (
+    <nav aria-label={title} className={tools ? "col-span-full row-start-2 border-y border-[#49706c] py-4 @min-[54rem]:col-auto @min-[54rem]:row-auto @min-[54rem]:border-0 @min-[54rem]:py-0" : undefined}>
+      <p className="mb-2 text-lg font-semibold text-[#b4f3e4]">{title}</p>
+      <ul className={tools ? "flex flex-wrap gap-x-5 @min-[54rem]:block" : undefined}>
+        {links.map(({ href, label }) => (
+          <li key={href}>
+            <Link href={href} prefetch={false} className="inline-flex min-h-11 items-center py-1 underline-offset-4 hover:underline @min-[54rem]:min-h-8">
+              {label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+}
 
 export default function Footer() {
   return (
-    <footer className="mt-auto border-t border-line bg-well">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 py-10 sm:py-12 space-y-8">
-        {/* Crisis / help lines */}
-        <div className="rounded-lg border border-note-line bg-note p-5">
-          <h2 className="text-sm font-semibold text-note-ink">
-            If you need help now
-          </h2>
-          <ul className="mt-2 space-y-1">
-            {HELP_LINES.map((line) => (
-              <li key={line.name} className="text-sm text-note-ink">
-                <span className="font-medium">{line.name}:</span>{" "}
-                {line.detail}
-              </li>
-            ))}
-          </ul>
-          <p className="mt-2 text-sm text-note-ink">
-            If you are experiencing a medical emergency, call 911.
-          </p>
-        </div>
-
-        <div className="grid gap-8 sm:grid-cols-3">
-          <div className="flex items-start gap-2.5">
-            <BrandMark
-              variant="signal"
-              size={20}
-              className="shrink-0 mt-1 text-brand"
-            />
-            <div>
-              <p className="text-base font-semibold tracking-tight text-ink">
-                {SITE.shortName}
-                <span className="ml-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-brand">
-                  .com
-                </span>
-              </p>
-              <p className="mt-0.5 text-sm text-muted">{SITE.tagline}</p>
-            </div>
+    <footer className="@container mt-auto border-t-[3px] border-brand bg-[#103d3c] text-[#e0efec] forced-colors:text-[CanvasText] forced-colors:[&_p]:text-[CanvasText] forced-colors:[&_h2]:text-[CanvasText] forced-colors:[&_a]:text-[LinkText] forced-colors:[&_svg]:text-[CanvasText]">
+      <section aria-labelledby="footer-help" className="bg-[#e6f3ef] text-[#20282a] dark:bg-[#162e33] dark:text-white">
+        <div className="mx-auto grid max-w-6xl gap-5 px-5 py-6 @min-[54rem]:grid-cols-[1fr_1.2fr_1.2fr] @min-[54rem]:gap-7 @min-[54rem]:px-6 @min-[54rem]:py-8">
+          <div>
+            <p className="mb-2 text-xs font-bold uppercase tracking-widest text-brand-strong">U.S. support</p>
+            <h2 id="footer-help" className="text-3xl font-semibold tracking-tight">If you need help now</h2>
+            <p className="mt-3">
+              For a medical emergency, <a href="tel:911" className="font-bold text-brand-strong underline underline-offset-4">call 911</a>.
+            </p>
           </div>
-          <nav aria-label="Footer sections">
-            <p className="text-sm font-semibold text-ink">Explore</p>
-            <ul className="mt-2 space-y-1">
-              {NAV.map((item) => (
-                <li key={item.href}>
-                  <Link href={item.href} className="text-sm text-muted hover:text-brand">
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-          <nav aria-label="Footer policies">
-            <p className="text-sm font-semibold text-ink">Site</p>
-            <ul className="mt-2 space-y-1">
-              {SUPPORT_LINKS.map((item) => (
-                <li key={item.href}>
-                  <Link href={item.href} className="text-sm text-muted hover:text-brand">
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
+          {HELP_LINES.map((line) => (
+            <div key={line.name} className="border-t border-[#91b9b4] pt-4 @min-[54rem]:border-t-0 @min-[54rem]:border-l @min-[54rem]:pt-0 @min-[54rem]:pl-6">
+              <p className="text-lg font-bold">{line.name}</p>
+              <p className="mt-1 text-[0.9375rem]">{line.summary}</p>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {line.actions.map(({ label, href }) => (
+                  <a key={href} href={href} className="inline-flex min-h-11 items-center rounded-md border border-brand-strong px-3 py-2 font-semibold text-brand-strong first:bg-brand-strong first:text-white hover:underline dark:first:text-[#103d3c]">
+                    {label}
+                  </a>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <div className="mx-auto max-w-6xl px-5 @min-[54rem]:px-6 [&_a:focus-visible]:outline-white">
+        <div className="grid gap-6 py-8 @min-[22rem]:grid-cols-2 @min-[54rem]:grid-cols-[1.4fr_1fr_1fr_1fr] @min-[54rem]:gap-7">
+          <div className="col-span-full @min-[54rem]:col-auto">
+            <p className="flex items-center gap-2 text-2xl font-semibold tracking-tight text-white">
+              <BrandMark variant="signal" size={28} className="shrink-0 text-[#b4f3e4]" />
+              {SITE.shortName}
+            </p>
+            <p className="mt-3 font-[family-name:var(--font-serif)] text-lg text-balance @min-[54rem]:text-2xl">
+              {SITE.tagline}
+            </p>
+          </div>
+          <FooterNav title="Explore" links={NAV} />
+          <FooterNav title="Patient tools" links={patientTools} tools />
+          <FooterNav title="Site" links={SUPPORT_LINKS} />
         </div>
 
         {/* Medical disclaimer – required on every page */}
-        <div className="border-t border-line pt-6">
-          <p className="text-xs leading-relaxed text-subtle">
+        <div className="border-t border-[#49706c] py-5 text-[0.9375rem]">
+          <p className="leading-relaxed">
             <strong>Medical disclaimer:</strong> The content on {SITE.name} is for
             educational purposes only. It is not medical advice, and it is not a
             substitute for diagnosis, treatment, or guidance from a licensed
             clinician. Never disregard professional medical advice or delay
             seeking it because of something you read here. Always talk to your
             physician before starting, stopping, or changing any treatment.{" "}
-            <Link href="/medical-disclaimer" className="underline hover:text-brand">
+            <Link href="/medical-disclaimer" className="underline underline-offset-4">
               Read the full disclaimer
             </Link>
             .
           </p>
-          <p className="mt-3 text-xs text-subtle">
-            © {new Date().getFullYear()} {SITE.name}. Educational content only.
-          </p>
+          <div className="mt-3 flex flex-wrap items-center justify-between gap-x-4">
+            <p>© {new Date().getFullYear()} {SITE.name}</p>
+            <a href="#main-content" className="inline-flex min-h-11 items-center text-[#b4f3e4] underline underline-offset-4">
+              Back to top ↑
+            </a>
+          </div>
         </div>
       </div>
     </footer>
