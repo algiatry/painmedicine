@@ -839,7 +839,7 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         source: "NIH / NIDA",
         title: "Opioid Overdose Reversal Medications (Naloxone, Nalmefene)",
-        url: "https://nida.nih.gov/research-topics/opioid-overdose-reversal-medications",
+        url: "https://nida.nih.gov/research-topics/overdose-reversal-medications",
       },
     ],
     related: [
