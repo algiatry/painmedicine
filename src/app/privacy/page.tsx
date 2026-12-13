@@ -29,6 +29,12 @@ export default function PrivacyPage() {
           identifying details out of searches.
         </p>
         <p>
+          The pain toolkit keeps notes, saved guides and visit selections in memory
+          on this page. They are never submitted to the site or included in analytics.
+          Reloading clears them. On a shared device, clear the session before
+          leaving. Printed or downloaded copies remain outside the toolkit.
+        </p>
+        <p>
           That is a deliberate design choice, not an oversight. Health reading
           is sensitive. What you look up about your own pain is your business,
           and the site is built so that it stays that way.

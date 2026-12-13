@@ -135,6 +135,7 @@ test("everyday questions lead to relevant guides and care navigation", () => {
     ["pain management", "/what-is-pain-medicine"],
     ["where do I start", "/reading-paths"],
     ["reading paths", "/reading-paths"],
+    ["pain journal", "/pain-toolkit"],
     ["printable appointment checklist", "/visit-checklist"],
     ["first appointment", "/what-is-pain-medicine/your-first-visit"],
   ]) assert.equal(search(index, query)[0]?.href, href, query);

@@ -1,0 +1,7 @@
+@media (scripting: none) {
+  .interactive { display: none; }
+}
+@media print {
+  .interactive, .private, .planner label:not(:has(input:checked)) { display: none; }
+  .planner label { padding-bottom: 3rem; break-inside: avoid; }
+}

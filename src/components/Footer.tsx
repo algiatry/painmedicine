@@ -3,6 +3,7 @@ import { SITE, NAV, SUPPORT_LINKS, HELP_LINES, TREATMENT_COMPARISON } from "@/li
 import BrandMark from "@/components/BrandMark";
 
 const patientTools = [
+  { label: "Pain toolkit", href: "/pain-toolkit" },
   { label: "Reading paths", href: "/reading-paths" },
   { label: "Visit checklist", href: "/visit-checklist" },
   { label: "Compare treatments", href: TREATMENT_COMPARISON.href },
