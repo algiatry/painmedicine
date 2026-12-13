@@ -1,5 +1,4 @@
-import { getReviewer } from "./reviewers";
-import type { PageMeta } from "./schema";
+import { verifiedReviewer, type PageMeta } from "./schema";
 import { HUBS } from "./hubs";
 import { ALL_ARTICLES } from "./articles";
 import { GLOSSARY, termSlug } from "./glossary";
@@ -106,7 +105,7 @@ export const ALIASES: Record<string, string> = {
 };
 
 function reviewLabel(page: PageMeta): SearchEntry["reviewLabel"] {
-  if (page.status === "reviewed" && page.review && getReviewer(page.review.reviewer)) {
+  if (verifiedReviewer(page.status, page.review)) {
     return "Medically reviewed";
   }
   return page.status === "sourced" ? "Not yet medically reviewed" : "In editorial review";
@@ -179,6 +178,14 @@ const normalize = (s: string) =>
     .toLowerCase();
 
 const tokens = (s: string) => normalize(s).split(/[^a-z0-9]+/).filter(Boolean);
+
+/** Only hidden body terms are unordered. Preserve phrases in titles and aliases. */
+export function compactSearchIndex(entries: SearchEntry[]): SearchEntry[] {
+  return entries.map((entry) => ({
+    ...entry,
+    body: [...new Set(tokens(entry.body))].join(" "),
+  }));
+}
 
 /** How well one query term matches a block of text: whole word > word start > inside a word. */
 function termScore(term: string, words: string[]): number {

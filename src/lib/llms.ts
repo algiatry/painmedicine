@@ -15,7 +15,7 @@ export function renderLlmsTxt(): string {
     "## What this site is",
     "",
     "- Educational content only — not medical advice, not a clinic, nothing for sale.",
-    "- Live pages are written from primary sources and publish as \"sourced.\" None currently has a named medical reviewer. Each page carries a \"not yet medically reviewed\" notice. Live pages do not carry an in-review hold notice.",
+    "- Check each guide’s review notice. A named reviewer, credentials and sign-off date identify medical review. An update date alone does not establish review.",
     "- Claims cite primary sources (peer-reviewed research, NIH/CDC/FDA, professional society guidelines).",
     "",
     "## Key sections",

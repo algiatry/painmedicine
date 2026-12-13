@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   path: "/privacy",
 });
 
-const LAST_UPDATED = "November 14, 2026";
+const LAST_UPDATED = "December 13, 2026";
 
 export default function PrivacyPage() {
   return (
@@ -24,9 +24,9 @@ export default function PrivacyPage() {
       <section className="space-y-4 text-body">
         <p className="text-lg">
           {SITE.name} is a reading site. There are no accounts, no logins, no
-          comment sections, no newsletters, and no forms. The only thing you
-          can type into is the search box, and what you type there never
-          leaves your device. The site never asks for personal information.
+          comment sections or newsletters. You can read guides without
+          providing personal information. Please leave names and other
+          identifying details out of searches.
         </p>
         <p>
           That is a deliberate design choice, not an oversight. Health reading
@@ -71,12 +71,17 @@ export default function PrivacyPage() {
           Site search
         </h2>
         <p>
-          Search works entirely in your browser. When you open it, your
-          browser downloads one file listing the site&apos;s pages and
-          glossary terms – the same file for every visitor – and matches what
-          you type against it on your own device. Your search terms are not
-          sent to this site, to its host, or to anyone else, and they are not
-          stored. Choosing a result opens that page like any other link.
+          When you open the search box in the header, your browser downloads
+          the same index of guides and glossary terms as everyone else.
+          Matching happens on your device as you type. Choosing a suggested
+          guide opens that page directly.
+        </p>
+        <p>
+          Choosing “See all results” or submitting the search page sends your
+          words to this site in the page address. That address can appear in
+          browser history and server logs. You can also{" "}
+          <Link href="/conditions" className="underline hover:text-brand">browse conditions</Link>{" "}
+          without entering a search.
         </p>
         {SITE.editorialEmail && (
           <p>
@@ -96,8 +101,7 @@ export default function PrivacyPage() {
           <li>No advertising, ad networks, or ad-tech scripts of any kind.</li>
           <li>No sale, sharing, or rental of data to anyone – there is nothing to sell.</li>
           <li>
-            No collection of health information. The site never knows who you
-            are, what condition you have, or why you are reading.
+            No requests for medical records or personal health histories.
           </li>
           <li>No social-media pixels, fingerprinting, or cross-site identifiers.</li>
           <li>No email capture and no marketing lists.</li>
