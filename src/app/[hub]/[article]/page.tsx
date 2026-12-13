@@ -58,16 +58,16 @@ export default async function ArticlePage({
       : undefined;
 
   const relatedGroups = [
-    { labels: ["understanding-pain"], title: "Understanding the mechanism" },
-    { labels: ["treatments"], title: "Today’s treatments" },
-    { labels: ["future-of-pain-medicine"], title: "What’s next" },
+    { labels: ["understanding-pain"], title: "How pain works" },
+    { labels: ["treatments"], title: "Treatment options" },
+    { labels: ["future-of-pain-medicine"], title: "Research in progress" },
     { labels: ["conditions"], title: "Related conditions" },
     { labels: ["what-is-pain-medicine", "glossary", "find-help"], title: "More guides" },
   ];
   const knownSections = relatedGroups.flatMap(({ labels }) => labels);
   return (
     <div className="mx-auto max-w-6xl px-4 sm:px-6 py-10 sm:py-14 xl:grid xl:grid-cols-[minmax(0,42rem)_15rem] xl:justify-center xl:gap-16">
-      <article data-toc-root className="mx-auto max-w-[var(--editorial-measure)] xl:mx-0">
+      <article data-toc-root className="mx-auto min-w-0 max-w-[var(--editorial-measure)] xl:mx-0">
       <JsonLd
         data={medicalWebPageJsonLd({
           title: a.title,
@@ -198,7 +198,7 @@ export default async function ArticlePage({
           {a.faqs.map((f) => (
             <div key={f.question}>
               <dt className="font-semibold text-ink">{f.question}</dt>
-              <dd className="mt-1.5 text-body">{f.answer}</dd>
+              <dd className="mt-2 text-body">{f.answer}</dd>
             </div>
           ))}
         </dl>
@@ -249,7 +249,7 @@ export default async function ArticlePage({
               href={`/${a.hub}`}
               className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4"
             >
-              Browse all guides in {parentTitle}
+              Back to {parentTitle}
             </Link>
           )}
           {relatedGroups.map(({ labels, title }) => {
@@ -259,26 +259,26 @@ export default async function ArticlePage({
             });
             if (!items.length) return null;
             return (
-              <div key={title} className="mt-5 border-t border-line pt-3">
-                <h3 className="text-base font-semibold text-ink">{title}</h3>
+              <div key={title} className="mt-6">
+                <h3 className="mb-1 text-xl font-semibold text-ink">{title}</h3>
                 <ul role="list">
                   {items.map((r) => (
                     <li key={r.href}>
                       <Link
                         href={r.href}
-                        className="group flex gap-4 rounded-xl border border-transparent px-3 py-4 transition-colors hover:border-line hover:bg-paper/70 sm:px-4"
+                        className="group flex gap-3 rounded-xl py-4 transition-colors hover:bg-paper focus-visible:bg-paper sm:gap-4 sm:px-3"
                       >
-                        <span className="mt-0.5 flex size-11 shrink-0 items-center justify-center rounded-lg border border-edge bg-plate transition-colors group-hover:border-brand/50 group-hover:bg-white">
+                        <span className="mt-0.5 flex size-11 shrink-0 items-center justify-center rounded-lg bg-plate">
                           <ArticleEmblem
                             slug={r.href.split("/").filter(Boolean).pop() ?? ""}
                             className="size-7"
                           />
                         </span>
-                        <span className="flex flex-col gap-1">
+                        <span className="flex min-w-0 flex-col gap-1 wrap-anywhere">
                           <span className="font-semibold text-ink group-hover:text-brand">
                             {r.title}
                           </span>
-                          <span className="text-sm text-muted">{r.blurb}</span>
+                          <span className="text-base leading-relaxed text-muted">{r.blurb}</span>
                         </span>
                       </Link>
                     </li>
@@ -292,8 +292,8 @@ export default async function ArticlePage({
 
       {(hub === "conditions" || hub === "treatments") && (
         <nav aria-label="Help with pain medicine" className="mt-8 flex flex-wrap gap-x-5 border-t border-line">
-          <Link href="/find-help" className="inline-flex min-h-11 items-center text-brand-strong underline underline-offset-4">Find help</Link>
-          <Link href="/glossary" className="inline-flex min-h-11 items-center text-brand-strong underline underline-offset-4">Look up a term</Link>
+          <Link href="/find-help" className="inline-flex min-h-11 items-center text-brand-strong underline underline-offset-4">Find a pain specialist</Link>
+          <Link href="/glossary" className="inline-flex min-h-11 items-center text-brand-strong underline underline-offset-4">Look up a pain term</Link>
         </nav>
       )}
 

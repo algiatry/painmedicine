@@ -19,6 +19,8 @@ html[data-low-glare="true"] {
   --paper: #eae6de;
   --ink: #26292e;
   --body: #363a40;
+  --subtle: #565d64;
+  --brand: #115e59;
 }
 
 :root {
@@ -54,7 +56,7 @@ html[data-low-glare="true"] {
 }
 
 @media print {
-  header,
+  body > header,
   footer,
   nav,
   .no-print {
@@ -72,6 +74,10 @@ html[data-low-glare="true"] {
     content: " (" attr(href) ")";
     font-size: 0.85em;
     color: #444444;
+  }
+
+  article > header :is(h1, p, strong, a, time) {
+    color: #000 !important;
   }
 
   figure,
@@ -184,6 +190,17 @@ body {
     0 10px 28px -14px rgb(15 118 110 / 0.18);
 }
 @media (prefers-color-scheme: dark) {
+  /* Keep reduced glare within the reader’s dark color scheme. */
+  html[data-low-glare="true"] {
+    --background: #121518;
+    --surface: #1b1e21;
+    --paper: #202327;
+    --ink: #e4e1da;
+    --body: #cdcac4;
+    --subtle: #a4adb6;
+    --brand: #82d5c7;
+  }
+
   .figure-plate {
     border-color: rgb(51 65 85); /* slate-700 */
     box-shadow:
@@ -314,7 +331,8 @@ body {
   font-size: var(--editorial-title-size);
   font-weight: 650;
   letter-spacing: -0.025em;
-  line-height: 1.08;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
   text-wrap: balance;
 }
 
@@ -331,7 +349,33 @@ body {
   border-inline-start: 3px solid var(--edge);
   border-radius: 0 var(--editorial-radius) var(--editorial-radius) 0;
   background: var(--paper);
-  padding: 0.75rem 1rem;
+  padding: 0.875rem 1rem;
+  font-size: max(0.9375rem, calc(var(--editorial-reading-size) - 0.25rem));
+  line-height: 1.6;
+}
+
+/* The panel already groups status and date. Keep both visible without nested boxes. */
+.review-panel .trust-badge {
+  display: inline;
+  font-size: inherit;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  background: transparent;
+}
+
+.review-panel > p {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.review-panel[data-review-state="sourced"] strong {
+  color: var(--ink);
+}
+
+.review-panel time {
+  color: inherit;
+  font-variant-numeric: tabular-nums;
 }
 
 .review-panel[data-review-state="reviewed"] {
@@ -354,14 +398,23 @@ body {
 .editorial-reading {
   max-inline-size: 65ch;
   font-size: var(--editorial-reading-size);
-  line-height: 1.7;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.editorial-reading > p + p {
+  margin-block-start: 1.15em;
+}
+
+.editorial-reading > p {
+  text-wrap: pretty;
 }
 
 html[data-text-size="large"] {
   --editorial-reading-size: 1.3125rem;
 }
 
-#main-content, #refs-heading {
+#main-content, [data-toc-root] h2[id] {
   scroll-margin-block-start: var(--sticky-clearance);
 }
 
