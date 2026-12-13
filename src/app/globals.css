@@ -55,6 +55,12 @@ html[data-low-glare="true"] {
   --plate-to: #f1f6f5;
 }
 
+/* Allow long names and links to reflow inside grid tracks at larger text sizes. */
+main,
+footer {
+  overflow-wrap: anywhere;
+}
+
 @media print {
   body > header,
   footer,
