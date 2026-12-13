@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 112" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="background:#e4eee6">
+<path d="M0 0 Q180 180 360 0" stroke="#40857c" opacity=".65" fill="none"/>
+<path d="M0 5 Q180 174 360 5" stroke="#40857c" opacity=".65" fill="none"/>
+<path d="M0 10 Q180 168 360 10" stroke="#40857c" opacity=".65" fill="none"/>
+<path d="M0 15 Q180 162 360 15" stroke="#40857c" opacity=".65" fill="none"/>
+<path d="M0 20 Q180 156 360 20" stroke="#40857c" opacity=".65" fill="none"/>
+<path d="M0 25 Q180 150 360 25" stroke="#40857c" opacity=".65" fill="none"/>
+<path d="M0 30 Q180 144 360 30" stroke="#40857c" opacity=".65" fill="none"/>
+<path d="M0 35 Q180 138 360 35" stroke="#40857c" opacity=".65" fill="none"/>
+<path d="M0 40 Q180 132 360 40" stroke="#40857c" opacity=".65" fill="none"/>
+<path d="M0 45 Q180 126 360 45" stroke="#40857c" opacity=".65" fill="none"/>
+<path d="M0 50 Q180 120 360 50" stroke="#40857c" opacity=".65" fill="none"/>
+<path d="M0 55 Q180 114 360 55" stroke="#40857c" opacity=".65" fill="none"/>
+<path d="M0 60 Q180 108 360 60" stroke="#40857c" opacity=".65" fill="none"/>
+<path d="M0 65 Q180 102 360 65" stroke="#40857c" opacity=".65" fill="none"/>
+<path d="M0 70 Q180 96 360 70" stroke="#40857c" opacity=".65" fill="none"/>
+<path d="M0 75 Q180 90 360 75" stroke="#40857c" opacity=".65" fill="none"/>
+<path d="M0 80 Q180 84 360 80" stroke="#40857c" opacity=".65" fill="none"/>
+<path d="M0 85 Q180 78 360 85" stroke="#40857c" opacity=".65" fill="none"/>
+<circle cx="180" cy="45" r="15" fill="#f3ae58"/>
+</svg>
