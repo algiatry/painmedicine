@@ -650,3 +650,28 @@ html[data-text-size="large"] {
 @media (scripting: none), print {
   .atlas-tools, .signal-tools, .treatment-control { display: none; }
 }
+
+@media (scripting: none) {
+  .care-controls { display: none; }
+}
+
+@media print {
+  .care-hub > :not(.visit-plan),
+  .visit-questions label:not(:has(input:checked)) { display: none; }
+
+  .care-hub, .visit-plan, .visit-questions {
+    display: block;
+    margin: 0;
+    padding: 0;
+    background: white;
+    color: black;
+    color-scheme: light;
+    font-size: 12pt;
+    line-height: 1.3;
+  }
+
+  .visit-plan h2 { font-size: 22pt; }
+  .visit-plan h3 { margin: 12pt 0 4pt; font-size: 16pt; }
+  .visit-plan label { min-height: 0; padding: 4pt 0; border: none; }
+  .visit-plan input { width: 12pt; height: 12pt; margin-top: 2pt; accent-color: black; }
+}

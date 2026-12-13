@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
-import { VISIT_QUESTIONS } from "@/lib/visit-questions";
+import { VISIT_ITEMS, VISIT_QUESTIONS } from "@/lib/visit-questions";
 import PrintButton from "./PrintButton";
 import styles from "./checklist.module.css";
 
@@ -10,14 +10,6 @@ export const metadata = pageMetadata({
     "Prepare for your first pain appointment with a printable one-page checklist, five questions to ask your clinician and room for notes.",
   path: "/visit-checklist",
 });
-
-// Short labels from the first visit guide’s “Before you go” section.
-const items = [
-  "A complete medication list with doses, including what you’ve tried and how it went",
-  "Records and imaging, or contact information for the clinicians who have them",
-  "Your referring doctor’s information and your insurance card",
-  "A pain diary or notes, if you keep them",
-];
 
 export default function VisitChecklist() {
   return (
@@ -42,7 +34,7 @@ export default function VisitChecklist() {
       <section className="mt-8">
         <h2 className="text-2xl font-bold text-ink">What to bring</h2>
         <ul className="mt-3 divide-y divide-faint">
-          {items.map((item) => (
+          {VISIT_ITEMS.map((item) => (
             <li key={item}>
               <label className="flex min-h-11 cursor-pointer items-start gap-3 py-3">
                 <input type="checkbox" className="mt-0.5 size-5 shrink-0 accent-brand-strong" />
