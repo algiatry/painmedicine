@@ -19,7 +19,7 @@ import * as path from "node:path";
 import { HUBS } from "../src/lib/hubs";
 import { ALL_ARTICLES } from "../src/lib/articles";
 import type { PageMeta } from "../src/lib/schema";
-import { defaultReviewDue, getReviewer } from "../src/lib/reviewers";
+import { defaultReviewDue, getReviewer, isEditorialDate } from "../src/lib/reviewers";
 import { ALIASES as SEARCH_ALIASES } from "../src/lib/search";
 
 const REPO = path.resolve(__dirname, "..");
@@ -71,7 +71,6 @@ function proseFor(slug: string): string {
   return parts.join("\n");
 }
 
-const isoDate = /^\d{4}-\d{2}-\d{2}$/;
 const wordCount = (s: string) => s.trim().split(/\s+/).length;
 
 /* ------------------------------------------------------- banned language */
@@ -133,7 +132,7 @@ const TIC_CAPS = { dashesPer1000: 8, honest: 5, actually: 1 } as const;
 
 /* ------------------------------------------------------- review status */
 
-function checkReviewModel(page: string, meta: PageMeta, hub: string) {
+function checkReviewModel(page: string, meta: PageMeta) {
   if (meta.status === "reviewed") {
     const r = meta.review;
     if (!r || !r.reviewer || !r.reviewedAt)
@@ -144,24 +143,26 @@ function checkReviewModel(page: string, meta: PageMeta, hub: string) {
         err(page, `review.reviewer "${r.reviewer}" is not in REVIEWERS (src/lib/reviewers.ts) — a byline may only name a verified, registered reviewer`);
       else {
         for (const k of ["name", "credentials", "headline", "disclosures", "joinedAt"] as const)
-          if (!profile[k]) err(page, `reviewer profile "${r.reviewer}" is missing ${k}`);
+          if (!profile[k]?.trim()) err(page, `reviewer profile "${r.reviewer}" is missing ${k}`);
         if (!profile.bio?.length) err(page, `reviewer profile "${r.reviewer}" has no bio`);
         if (!profile.boards?.length) err(page, `reviewer profile "${r.reviewer}" lists no board certification`);
         if (!profile.sameAs?.length) warn(page, `reviewer profile "${r.reviewer}" has no sameAs identity links — add NPI/ABMS/institutional URLs`);
       }
-      if (!isoDate.test(r.reviewedAt))
+      if (!isEditorialDate(r.reviewedAt))
         err(page, `review.reviewedAt is not an ISO date: "${r.reviewedAt}"`);
-      if (r.reviewDue && !isoDate.test(r.reviewDue))
+      else if (new Date(r.reviewedAt) > new Date())
+        err(page, `reviewedAt is in the future: ${r.reviewedAt}`);
+      if (r.reviewDue !== undefined && !isEditorialDate(r.reviewDue))
         err(page, `review.reviewDue is not an ISO date: "${r.reviewDue}"`);
-      const due = r.reviewDue ?? defaultReviewDue(hub, r.reviewedAt);
-      if (due < r.reviewedAt) err(page, `review.reviewDue (${due}) precedes reviewedAt (${r.reviewedAt})`);
+      const due = r.reviewDue;
+      if (due && due < r.reviewedAt) err(page, `review.reviewDue (${due}) precedes reviewedAt (${r.reviewedAt})`);
       if (r.reviewedAt > meta.lastUpdated)
         warn(page, `reviewedAt (${r.reviewedAt}) is after lastUpdated (${meta.lastUpdated}) — bump lastUpdated on sign-off`);
     }
   } else if (meta.review) {
     err(page, `review record present but status is "${meta.status}" — a byline may only appear on reviewed pages`);
   }
-  if (!isoDate.test(meta.lastUpdated))
+  if (!isEditorialDate(meta.lastUpdated))
     err(page, `lastUpdated is not an ISO date: "${meta.lastUpdated}"`);
   else {
     const updated = new Date(meta.lastUpdated);
@@ -176,12 +177,12 @@ function checkReviewModel(page: string, meta: PageMeta, hub: string) {
   // a page cannot be modified before it was published. No "missing" warning:
   // the field is intentionally absent until an editorial publish date exists.
   if (meta.publishedAt !== undefined) {
-    if (!isoDate.test(meta.publishedAt))
+    if (!isEditorialDate(meta.publishedAt))
       err(page, `publishedAt is not an ISO date: "${meta.publishedAt}"`);
     else {
       if (new Date(meta.publishedAt) > new Date())
         err(page, `publishedAt is in the future: ${meta.publishedAt}`);
-      if (isoDate.test(meta.lastUpdated) && meta.publishedAt > meta.lastUpdated)
+      if (isEditorialDate(meta.lastUpdated) && meta.publishedAt > meta.lastUpdated)
         err(page, `publishedAt (${meta.publishedAt}) is after lastUpdated (${meta.lastUpdated}) — a page cannot be updated before it was published`);
     }
   }
@@ -197,7 +198,7 @@ function cadenceCheck(): string[] {
     const anchor = a.review?.reviewedAt ?? a.lastUpdated;
     const ageDays = Math.floor((now - new Date(anchor).getTime()) / DAY);
     const limit = a.hub === "future-of-pain-medicine" ? 92 : 366; // quarterly vs annual
-    if (a.review) {
+    if (a.review && isEditorialDate(anchor)) {
       // Reviewed pages: the explicit (or policy-default) reviewDue date governs.
       const due = a.review.reviewDue ?? defaultReviewDue(a.hub, a.review.reviewedAt);
       if (new Date(due).getTime() < now)
@@ -208,6 +209,12 @@ function cadenceCheck(): string[] {
       );
   }
   for (const h of HUBS) {
+    if (h.review && isEditorialDate(h.review.reviewedAt)) {
+      const due = h.review.reviewDue ?? defaultReviewDue(h.slug, h.review.reviewedAt);
+      if (new Date(due).getTime() < now)
+        overdue.push(`OVERDUE re-review: /${h.slug} (hub) — due ${due}, reviewed ${h.review.reviewedAt}`);
+      continue;
+    }
     const ageDays = Math.floor((now - new Date(h.lastUpdated).getTime()) / DAY);
     if (ageDays > 366)
       overdue.push(`OVERDUE re-review: /${h.slug} (hub) — last ${h.lastUpdated} (${ageDays}d ago; policy: annual)`);
@@ -235,7 +242,7 @@ for (const h of HUBS) {
   const page = `/${h.slug}`;
   if (hubSlugs.has(h.slug)) err(page, "duplicate hub slug");
   hubSlugs.add(h.slug);
-  checkReviewModel(page, h, h.slug);
+  checkReviewModel(page, h);
   scanText(page, allStrings(h).join("\n"), "hubs.ts");
 }
 
@@ -246,7 +253,7 @@ for (const a of ALL_ARTICLES) {
   if (seen.has(page)) err(page, "duplicate article (hub+slug)");
   seen.add(page);
   if (!hubSlugs.has(a.hub)) err(page, `article hub "${a.hub}" has no matching hub in hubs.ts`);
-  checkReviewModel(page, a, a.hub);
+  checkReviewModel(page, a);
 
   // Required sections (CONTENT-TEMPLATE.md)
   if (!a.answer?.trim()) err(page, "missing plain-English answer (AEO first 60 words rule)");
@@ -320,7 +327,7 @@ for (const a of ALL_ARTICLES) {
 
 // -- internal links: every site-relative href in content and components must
 // resolve to a page that exists, so a renamed slug cannot leave a dead link.
-const STATIC_ROUTES = ["/", "/about", "/find-help", "/glossary", "/medical-disclaimer", "/privacy", "/reviewers", "/terms", "/llms.txt"];
+const STATIC_ROUTES = ["/", "/about", "/find-help", "/glossary", "/medical-disclaimer", "/privacy", "/reviewers", "/search", "/terms", "/llms.txt"];
 const routes = new Set<string>([
   ...STATIC_ROUTES,
   ...HUBS.map((h) => `/${h.slug}`),

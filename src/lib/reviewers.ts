@@ -58,3 +58,10 @@ export function defaultReviewDue(hub: string, reviewedAt: string): string {
   else d.setUTCFullYear(d.getUTCFullYear() + 1);
   return d.toISOString().slice(0, 10);
 }
+
+/** Reject impossible calendar dates as well as malformed input. */
+export function isEditorialDate(value: string): boolean {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const date = new Date(value);
+  return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === value;
+}
