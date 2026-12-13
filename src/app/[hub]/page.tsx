@@ -1,3 +1,4 @@
+import ScienceHub from "@/components/ScienceHub";
 import ConditionsHub from "@/components/ConditionsHub";
 import TreatmentsHub from "@/components/TreatmentsHub";
 import ReadingControls from "@/components/ReadingControls";
@@ -68,6 +69,10 @@ export default async function HubPage({
 
   if (hub.slug === "treatments") {
     return <>{metadata}<TreatmentsHub hub={hub} /></>;
+  }
+
+  if (hub.slug === "understanding-pain") {
+    return <>{metadata}<ScienceHub hub={hub} /></>;
   }
 
   if (isConditions) {
