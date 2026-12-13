@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 112" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="background:#e0efe9">
+<path d="M0 90 Q100 96 180 52 T360 45" stroke="#288073" opacity=".65" fill="none"/>
+<path d="M0 93 Q100 90 180 55 T360 48" stroke="#288073" opacity=".65" fill="none"/>
+<path d="M0 96 Q100 84 180 58 T360 51" stroke="#288073" opacity=".65" fill="none"/>
+<path d="M0 99 Q100 78 180 61 T360 54" stroke="#288073" opacity=".65" fill="none"/>
+<path d="M0 102 Q100 72 180 64 T360 57" stroke="#288073" opacity=".65" fill="none"/>
+<path d="M0 105 Q100 66 180 67 T360 60" stroke="#288073" opacity=".65" fill="none"/>
+<path d="M0 108 Q100 60 180 70 T360 63" stroke="#288073" opacity=".65" fill="none"/>
+<path d="M0 111 Q100 54 180 73 T360 66" stroke="#288073" opacity=".65" fill="none"/>
+<path d="M0 114 Q100 48 180 76 T360 69" stroke="#288073" opacity=".65" fill="none"/>
+<path d="M0 117 Q100 42 180 79 T360 72" stroke="#288073" opacity=".65" fill="none"/>
+<path d="M0 120 Q100 36 180 82 T360 75" stroke="#288073" opacity=".65" fill="none"/>
+<path d="M0 123 Q100 30 180 85 T360 78" stroke="#288073" opacity=".65" fill="none"/>
+<path d="M0 126 Q100 24 180 88 T360 81" stroke="#288073" opacity=".65" fill="none"/>
+<path d="M0 129 Q100 18 180 91 T360 84" stroke="#288073" opacity=".65" fill="none"/>
+<path d="M0 132 Q100 12 180 94 T360 87" stroke="#288073" opacity=".65" fill="none"/>
+<path d="M0 135 Q100 6 180 97 T360 90" stroke="#288073" opacity=".65" fill="none"/>
+<path d="M0 138 Q100 0 180 100 T360 93" stroke="#288073" opacity=".65" fill="none"/>
+<path d="M0 141 Q100 -6 180 103 T360 96" stroke="#288073" opacity=".65" fill="none"/>
+<circle cx="180" cy="45" r="15" fill="#f3ae58"/>
+</svg>

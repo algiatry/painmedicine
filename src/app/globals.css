@@ -675,3 +675,12 @@ html[data-text-size="large"] {
   .visit-plan label { min-height: 0; padding: 4pt 0; border: none; }
   .visit-plan input { width: 12pt; height: 12pt; margin-top: 2pt; accent-color: black; }
 }
+
+@media screen and (scripting: enabled) {
+  .research-inactive { display: none; }
+}
+
+@media (scripting: none), print {
+  .research-controls { display: none; }
+  .research-inactive { margin-block: 1rem; }
+}

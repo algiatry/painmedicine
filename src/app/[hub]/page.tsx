@@ -13,7 +13,8 @@ import { breadcrumbJsonLd, faqJsonLd, medicalWebPageJsonLd } from "@/lib/schema"
 import { HUBS, getHub } from "@/lib/hubs";
 import { pageMetadata } from "@/lib/metadata";
 import ArticleEmblem from "@/components/ArticleEmblem";
-import TreatmentAccess, { accessQuestions } from "@/components/future/TreatmentAccess";
+import ResearchHub from "@/components/future/ResearchHub";
+import { accessQuestions } from "@/components/future/TreatmentAccess";
 
 export const dynamicParams = false;
 
@@ -80,6 +81,10 @@ export default async function HubPage({
     return <>{metadata}<CareHub hub={hub} /></>;
   }
 
+  if (isFutureHub) {
+    return <>{metadata}<ResearchHub hub={hub} /></>;
+  }
+
   if (isConditions) {
     return <>{metadata}<ConditionsHub hub={hub} /></>;
   }
@@ -115,40 +120,12 @@ export default async function HubPage({
         ))}
       </div>
 
-      {isFutureHub && (
-        <>
-          <section aria-labelledby="treatment-availability" className="mt-8">
-            <h2 id="treatment-availability" className="text-2xl font-bold tracking-tight text-ink">
-              What’s available now, and what’s still in trials?
-            </h2>
-            <ul className="mt-4 space-y-3 text-body">
-              <li>
-                <Link href="/treatments" className="font-medium text-brand underline underline-offset-2">
-                  Explore pain treatments available today
-                </Link>
-                {" "}for an overview of medicines, procedures, and physical and behavioral therapies.
-              </li>
-              <li>
-                <Link href="/future-of-pain-medicine/pipeline" className="font-medium text-brand underline underline-offset-2">
-                  See treatments in development
-                </Link>
-                {" "}and check the status of selected drugs and devices. For approved treatments,
-                check which conditions the approval covers.
-              </li>
-            </ul>
-          </section>
-          <TreatmentAccess />
-        </>
-      )}
-
       <section aria-labelledby={`${hub.slug}-coverage`} className="mt-12">
         <h2
           id={`${hub.slug}-coverage`}
           className="text-2xl font-bold tracking-tight text-ink"
         >
-          {isFutureHub
-            ? "New and emerging approaches to pain treatment"
-            : hub.planned.some((p) => p.href)
+          {hub.planned.some((p) => p.href)
               ? "Explore this section"
               : "What this section will cover"}
         </h2>
