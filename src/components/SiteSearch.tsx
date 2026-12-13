@@ -40,6 +40,9 @@ export default function SiteSearch() {
   function open() {
     const dialog = dialogRef.current;
     if (!dialog || dialog.open) return;
+    setQuery("");
+    setActive(0);
+    scrollRef.current?.scrollTo(0, 0);
     dialog.showModal();
     inputRef.current?.select();
     if (!index) loadIndex();
@@ -113,9 +116,9 @@ export default function SiteSearch() {
       <dialog
         ref={dialogRef}
         aria-label="Search the site"
-        onClose={() => {
-          setQuery("");
-          setActive(0);
+        onClose={(event) => {
+          // Native close events are queued and can arrive after a quick reopen.
+          if (!event.currentTarget.open) setQuery("");
         }}
         // A click on the backdrop lands on the dialog element itself.
         onClick={(e) => e.target === e.currentTarget && close()}
