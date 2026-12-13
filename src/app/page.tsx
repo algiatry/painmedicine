@@ -170,6 +170,9 @@ export default function Home() {
           >
             Start where you are
           </h2>
+          <Link href="/reading-paths" className="mt-2 inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4">
+            Choose a reading path by goal
+          </Link>
           <div className="mt-8 grid gap-8 lg:grid-cols-12 lg:gap-12">
             <Link
               href={START.href}
