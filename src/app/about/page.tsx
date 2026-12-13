@@ -4,9 +4,9 @@ import { SITE, correctionHref } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
-  title: "About & Editorial Policy",
+  title: "How We Write and Review Pain Guides",
   description:
-    "Who we are, how content is produced, and the editorial and medical review standards behind PainMedicine.com.",
+    "Read our editorial policy, how we choose sources and check medical claims, what review labels mean and how to report an error.",
   path: "/about",
 });
 

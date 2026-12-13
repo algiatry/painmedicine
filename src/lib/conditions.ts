@@ -19,8 +19,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "low-back-pain",
     title: "Low back pain",
+    seoTitle: "Low Back Pain Causes and When to Get Help",
     description:
-      "Most low back pain has no single identifiable structural cause. Learn which tissues can hurt, what an MRI can and cannot show, which red flags need urgent care, and how guidelines approach treatment.",
+      "Learn what can cause lower back pain, which warning signs need urgent care, when MRI can help and how guidelines approach treatment.",
     status: "sourced",
     lastUpdated: "2026-08-28",
     answer:
@@ -138,8 +139,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "sciatica",
     title: "Sciatica",
+    seoTitle: "Sciatica Symptoms and Treatment Options",
     description:
-      "Sciatica starts when a spinal nerve root is compressed or inflamed, often by a herniated disc. Most herniated discs shrink on their own over time; here is how symptoms behave and when surgery helps.",
+      "Find out why pain can travel down the leg, how a herniated disc affects nerve roots and when surgery may help.",
     status: "sourced",
     lastUpdated: "2026-08-28",
     answer:
@@ -252,8 +254,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "neuropathic-pain",
     title: "Neuropathic pain",
+    seoTitle: "Burning or Tingling Nerve Pain Explained",
     description:
-      "Damaged nerves can fire pain signals on their own, causing burning, tingling, or pain in numb areas. Covers why feet are often affected first and the range of treatments from medications to spinal cord stimulation.",
+      "Learn how neuropathic pain can cause burning in numb areas, why symptoms often start in the feet and what treatment options exist.",
     status: "sourced",
     lastUpdated: "2026-08-28",
     answer:
@@ -367,8 +370,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "migraine",
     title: "Migraine",
+    seoTitle: "Migraine Symptoms, Phases and Treatments",
     description:
-      "Migraine is an inherited neurological condition involving the trigeminal-CGRP pathway. Covers the four phases of an attack, medication-overuse headache, and newer targeted treatments.",
+      "Explore the four phases of a migraine attack, the role of CGRP, medication-overuse headache and newer targeted treatments.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
@@ -481,8 +485,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "arthritis-pain",
     title: "Arthritis pain",
+    seoTitle: "Arthritis Pain and How the Types Differ",
     description:
-      "Arthritis covers both osteoarthritis, which affects the whole joint, and inflammatory types like rheumatoid arthritis, psoriatic arthritis, and gout. Explains how the patterns differ, why X-rays often mismatch symptoms, and current treatments.",
+      "Compare osteoarthritis, rheumatoid arthritis and gout. Learn why X-rays may tell only part of the story and how treatments differ.",
     status: "sourced",
     lastUpdated: "2026-08-28",
     answer:
@@ -590,8 +595,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "fibromyalgia",
     title: "Fibromyalgia",
+    seoTitle: "Fibromyalgia Symptoms, Diagnosis and Care",
     description:
-      "Fibromyalgia involves heightened pain processing in the central nervous system. Reviews how it is diagnosed, why exercise and sleep are central to care, and what to expect from the three FDA-approved medications.",
+      "Learn how the nervous system processes widespread pain, how clinicians diagnose fibromyalgia and where sleep, exercise and medicines fit.",
     status: "sourced",
     lastUpdated: "2026-08-28",
     answer:
@@ -695,8 +701,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "cancer-pain",
     title: "Cancer pain",
+    seoTitle: "Cancer Pain Causes and Relief Options",
     description:
-      "Cancer pain can come from the tumor itself, from treatment, or linger after treatment ends. Explains how clinicians approach opioids in this setting, the role of palliative care, and non-medication options.",
+      "Learn why pain can occur during or after cancer treatment and how palliative care teams approach opioids and other ways to relieve pain.",
     status: "sourced",
     lastUpdated: "2026-08-28",
     answer:
@@ -796,8 +803,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "persistent-postsurgical-pain",
     title: "Persistent postsurgical pain",
+    seoTitle: "Why Pain Can Persist After Surgery",
     description:
-      "Pain lasting three months or more after surgery can stem from nerve injury or central sensitization. Covers risk factors, what needs to be ruled out, and how transitional pain clinics help.",
+      "Learn about persistent postsurgical pain, nerve injury and sensitization, what clinicians check for and how transitional pain clinics help.",
     status: "sourced",
     lastUpdated: "2026-09-05",
     answer:
@@ -895,8 +903,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "endometriosis",
     title: "Endometriosis",
+    seoTitle: "Endometriosis Pain, Diagnosis and Treatment Options",
     description:
-      "Endometriosis can cause pain that extends beyond visible lesions. Covers how diagnosis has shifted away from mandatory surgery and how hormonal therapy, surgery, pelvic-floor care, and fertility goals fit together.",
+      "Learn why pain can extend beyond visible lesions and how hormones, surgery, pelvic floor care and fertility goals shape treatment decisions.",
     status: "sourced",
     lastUpdated: "2026-09-05",
     answer:
@@ -994,8 +1003,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "diabetic-neuropathy",
     title: "Diabetic neuropathy",
+    seoTitle: "Diabetic Nerve Pain and Foot Numbness",
     description:
-      "High blood sugar can damage peripheral nerves, usually starting in the toes and causing numbness alongside burning pain. Covers daily foot checks, prevention, and guideline-backed treatments.",
+      "Recognize the signs of diabetic neuropathy, learn why burning and numbness can occur together and explore foot checks and treatment options.",
     status: "sourced",
     lastUpdated: "2026-09-05",
     answer:
@@ -1098,8 +1108,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "spinal-stenosis",
     title: "Lumbar spinal stenosis",
+    seoTitle: "Leg Pain When Walking and Lumbar Spinal Stenosis",
     description:
-      "Lumbar spinal stenosis narrows the spinal canal, often making standing and walking painful while leaning forward brings relief. Covers why MRI findings alone do not make a diagnosis, physical therapy, injections, and decompression surgery.",
+      "Learn why leaning forward may ease symptoms, how clinicians interpret MRI findings and how therapy, injections and surgery compare.",
     status: "sourced",
     lastUpdated: "2026-09-05",
     answer:
@@ -1208,8 +1219,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "neck-pain",
     title: "Neck pain",
+    seoTitle: "Neck Pain and When to Seek Care",
     description:
-      "Most neck pain is mechanical and resolves with time and movement. Explains when arm symptoms point to a nerve or spinal cord issue, when imaging is useful, and what guidelines recommend.",
+      "Find out when arm symptoms can point to a nerve or spinal cord problem, when imaging helps and how clinicians approach neck pain.",
     status: "sourced",
     lastUpdated: "2026-09-05",
     answer:
@@ -1317,8 +1329,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "crps",
     title: "Complex regional pain syndrome",
+    seoTitle: "Pain After Injury and Complex Regional Pain Syndrome",
     description:
-      "CRPS causes pain out of proportion after an injury alongside visible limb changes. Covers the Budapest diagnostic criteria, why early movement matters, and treatments including mirror therapy.",
+      "Learn which limb changes can suggest CRPS, how the Budapest criteria guide diagnosis and where movement and mirror therapy fit.",
     status: "sourced",
     lastUpdated: "2026-08-28",
     answer:
@@ -1417,8 +1430,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "tmj-disorders",
     title: "TMJ pain and jaw disorders (TMD)",
+    seoTitle: "Jaw Pain and Clicking With TMJ Disorders",
     description:
-      "What temporomandibular disorders are: the three places jaw pain lives, why a clicking jaw is usually harmless, what the OPPERA studies found predicts TMD, and why conservative, reversible care comes first.",
+      "Explore common sources of jaw pain, what clicking can mean and why clinicians usually start with reversible care for TMD.",
     status: "sourced",
     lastUpdated: "2026-09-08",
     answer:
@@ -1522,8 +1536,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "chronic-pelvic-pain",
     title: "Chronic pelvic pain",
+    seoTitle: "Why Chronic Pelvic Pain Can Be Hard to Diagnose",
     description:
-      "Why pelvic pain rarely has one source: the shared nerve supply, the pelvic floor muscles found in most cases, the six-domain approach used in men and women, and why a normal scan does not mean nothing is wrong.",
+      "Learn how shared nerves and pelvic floor muscles contribute to pelvic pain, what scans can miss and how clinicians assess symptoms.",
     status: "sourced",
     lastUpdated: "2026-09-08",
     answer:
@@ -1633,8 +1648,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "central-post-stroke-pain",
     title: "Central post-stroke pain",
+    seoTitle: "Why Nerve Pain Can Start Months After a Stroke",
     description:
-      "Pain generated by the stroke's damage to the brain's own pain pathways: what it feels like, why it starts months later and is often missed, the thalamic lesion science, and the state of treatment.",
+      "Recognize central post-stroke pain, learn how damage to brain pathways changes sensation and explore the evidence for treatment.",
     status: "sourced",
     lastUpdated: "2026-09-08",
     answer:
@@ -1743,9 +1759,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "shoulder-pain",
     title: "Shoulder pain",
-    seoTitle: "Shoulder Pain: Causes, Cortisone Shot vs Physical Therapy, and When to Worry",
+    seoTitle: "Shoulder Pain Causes and When to Get Help",
     description:
-      "What shoulder pain means: the rotator cuff, bursa, frozen shoulder, arthritis, and pain referred from the neck; what one-year trials say about a cortisone shot versus exercise therapy; why a scan can mislead; and the signs that need urgent care.",
+      "Learn about rotator cuff pain, frozen shoulder and urgent warning signs. Compare what trials found for cortisone shots and exercise therapy.",
     status: "sourced",
     lastUpdated: "2026-10-04",
     answer:
@@ -1868,8 +1884,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "shingles-pain",
     title: "Shingles pain and postherpetic neuralgia",
+    seoTitle: "Why Pain Can Last After Shingles",
     description:
-      "Why shingles hurts and why the pain sometimes stays: the reactivated chickenpox virus, the 72-hour treatment window, what postherpetic neuralgia is, how it is treated today, and how well the vaccine prevents it.",
+      "Learn about early shingles treatment, lingering nerve pain called postherpetic neuralgia and the role of vaccination in prevention.",
     status: "sourced",
     lastUpdated: "2026-11-20",
     answer:
@@ -1990,8 +2007,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "trigeminal-neuralgia",
     title: "Trigeminal neuralgia",
+    seoTitle: "Facial Pain and Trigeminal Neuralgia",
     description:
-      "What trigeminal neuralgia is: the electric-shock facial pain set off by a touch, the blood vessel pressing on a nerve behind most cases, why ordinary painkillers fail, the medicines that work, and what surgery offers when they stop working.",
+      "Learn why a light touch can trigger electric-shock facial pain, how clinicians treat trigeminal neuralgia and when surgery is considered.",
     status: "sourced",
     lastUpdated: "2026-11-20",
     answer:
@@ -2097,8 +2115,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "tension-and-cluster-headache",
     title: "Tension-type and cluster headache",
+    seoTitle: "Tension vs. Cluster Headaches and How to Tell Them Apart",
     description:
-      "Tension-type headache is common and bilateral, while cluster headache causes severe one-sided attacks around the eye. Covers how to tell them apart, treatments for each, medication overuse, and red flags.",
+      "Compare headache location, timing and symptoms. Learn about treatments, medication overuse and warning signs that need attention.",
     status: "sourced",
     lastUpdated: "2026-11-14",
     answer:
@@ -2220,8 +2239,9 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "knee-and-hip-osteoarthritis",
     title: "Knee and hip osteoarthritis",
+    seoTitle: "Knee and Hip Osteoarthritis Relief Options",
     description:
-      "What helps knee and hip osteoarthritis, in the order guidelines suggest: exercise and weight loss, anti-inflammatory gels and tablets, what steroid injections can and cannot do, the injections guidelines recommend against, and when joint replacement makes sense.",
+      "Compare exercise, anti-inflammatory medicines and injections for knee and hip arthritis. Learn when joint replacement enters the discussion.",
     status: "sourced",
     lastUpdated: "2026-11-14",
     answer:

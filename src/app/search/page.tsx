@@ -4,9 +4,9 @@ import SearchBrowsePaths from "@/components/SearchBrowsePaths";
 import { buildSearchIndex, prepare, search } from "@/lib/search";
 
 export const metadata: Metadata = {
-  title: "Search",
+  title: "Search Pain Guides and Definitions",
   description:
-    "Search PainMedicine.com — conditions, treatments, how pain works, and the glossary.",
+    "Search by symptom, condition, treatment or medical term to find patient guides and glossary definitions on PainMedicine.com.",
   // An internal search-results page: keep the result listings out of the
   // index (they are thin and infinitely variable by query), but let crawlers
   // follow through to the pages they link. This is also the target of the

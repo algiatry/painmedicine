@@ -34,8 +34,12 @@ export function pageMetadata(opts: {
   path: string;
 }): Metadata {
   const { title, description, path } = opts;
+  // Keep the layout's brand suffix only when the full title fits.
+  const pageTitle = title && `${title} | ${SITE.shortName}`.length > 60
+    ? { absolute: title }
+    : title;
   return {
-    ...(title !== undefined ? { title } : {}),
+    ...(pageTitle !== undefined ? { title: pageTitle } : {}),
     ...(description !== undefined ? { description } : {}),
     alternates: { canonical: path },
     openGraph: { ...OG_BASE, url: path },

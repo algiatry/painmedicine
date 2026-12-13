@@ -2,9 +2,9 @@ import { HELP_LINES, SITE } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
-  title: "Medical Disclaimer",
+  title: "Medical Disclaimer for Patient Guides",
   description:
-    "PainMedicine.com provides educational content only. It is not medical advice and is not a substitute for care from a licensed clinician.",
+    "Learn the limits of our educational guides and why questions about diagnosis and treatment belong with a licensed clinician.",
   path: "/medical-disclaimer",
 });
 

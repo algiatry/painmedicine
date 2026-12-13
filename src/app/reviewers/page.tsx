@@ -7,9 +7,9 @@ import { ALL_ARTICLES } from "@/lib/articles";
 import { breadcrumbJsonLd, personJsonLd } from "@/lib/schema";
 
 export const metadata = pageMetadata({
-  title: "Editorial Board & Medical Reviewers",
+  title: "Medical Review Process and Editorial Board",
   description:
-    "The credentialed physicians who review the clinical pages on PainMedicine.com, the checklist every page is held to, and how to join the board.",
+    "See the checklist for medical review, how to identify a signed review and what clinicians need to join the editorial board.",
   path: "/reviewers",
 });
 

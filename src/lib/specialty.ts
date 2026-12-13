@@ -23,8 +23,9 @@ export const SPECIALTY_ARTICLES: Article[] = [
     hub: HUB,
     slug: "how-pain-physicians-train",
     title: "How pain physicians train",
+    seoTitle: "How to Check a Pain Doctor’s Training",
     description:
-      "Pain medicine physicians complete medical school, a four-year residency in one of six specialties, a 12-month accredited fellowship, and a shared board exam. Explains how the credential works and how to verify it.",
+      "Follow the path from residency to pain medicine fellowship and board exams. Learn how to verify a specialist’s credentials.",
     status: "sourced",
     lastUpdated: LAST_UPDATED,
     answer:
@@ -114,8 +115,9 @@ export const SPECIALTY_ARTICLES: Article[] = [
     hub: HUB,
     slug: "the-pain-team",
     title: "The pain team",
+    seoTitle: "Who Is on Your Pain Care Team?",
     description:
-      "Modern pain care relies on a coordinated team based on the biopsychosocial model. Covers who sits on a pain team, how multidisciplinary and interdisciplinary care differ, and what outcomes the evidence supports.",
+      "Meet the professionals involved in pain care and learn how multidisciplinary and interdisciplinary teams coordinate treatment.",
     status: "sourced",
     lastUpdated: LAST_UPDATED,
     answer:
@@ -200,8 +202,9 @@ export const SPECIALTY_ARTICLES: Article[] = [
     hub: HUB,
     slug: "your-first-visit",
     title: "Your first visit",
+    seoTitle: "Your First Pain Clinic Visit and How to Prepare",
     description:
-      "A first pain-medicine appointment typically includes a detailed history, questionnaires, and a physical exam. Covers how long it takes, what to bring, and the safety practices of a careful clinic.",
+      "Find out what to bring, how long the appointment may take and what to expect from the questionnaires, medical history and physical exam.",
     status: "sourced",
     lastUpdated: LAST_UPDATED,
     answer:
@@ -279,8 +282,9 @@ export const SPECIALTY_ARTICLES: Article[] = [
     hub: HUB,
     slug: "pain-clinics-vs-pain-medicine",
     title: "Pain clinics vs. pain medicine",
+    seoTitle: "How to Evaluate a Pain Clinic",
     description:
-      "Anyone can open a \"pain clinic,\" whereas pain medicine is a board-certified specialty. Explains how to check a clinic's training, evaluation process, team structure, safety habits, and care coordination.",
+      "Learn the difference between a clinic name and board certification in pain medicine. See what to ask about training, safety and follow-up care.",
     status: "sourced",
     lastUpdated: LAST_UPDATED,
     answer:

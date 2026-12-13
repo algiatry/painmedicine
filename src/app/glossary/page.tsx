@@ -5,9 +5,9 @@ import { pageMetadata } from "@/lib/metadata";
 import { GLOSSARY, glossaryByLetter, termSlug } from "@/lib/glossary";
 
 export const metadata = pageMetadata({
-  title: "Glossary of Pain Terms",
+  title: "Pain Terms Explained in Plain Language",
   description:
-    "Plain-language definitions of the pain terms used across PainMedicine.com – from nociceptive and nociplastic pain to central sensitization, neuromodulation, and pharmacogenomics.",
+    "Look up pain terms from allodynia to spinal cord stimulation. Find plain-language definitions and links to guides that explain each topic.",
   path: "/glossary",
 });
 

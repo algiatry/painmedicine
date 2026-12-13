@@ -13,9 +13,9 @@ export const FUTURE_ARTICLES: Article[] = [
     hub: "future-of-pain-medicine",
     slug: "pipeline",
     title: "The pain treatment pipeline",
-    seoTitle: "VX-993: Which Companies Are Researching Non-Opioid Pain Treatments?",
+    seoTitle: "New Non-Opioid Pain Drugs and Devices in Development",
     description:
-      "Tracks non-opioid pain drugs in development from Vertex (suzetrigine, VX-993), Adneuris/Tris (cebranopadol), Grünenthal, Lexicon, Levicept, Sangamo, and Saluda, including trial phase, mechanism, and approval status.",
+      "Track pain treatments including suzetrigine and VX-993 by company, trial phase and approval status. See how each drug or device works.",
     status: "sourced",
     lastUpdated: LAST_REVIEWED,
     answer:
@@ -113,8 +113,9 @@ export const FUTURE_ARTICLES: Article[] = [
     hub: "future-of-pain-medicine",
     slug: "neuromodulation",
     title: "Next-generation neuromodulation",
+    seoTitle: "How New Nerve Stimulators Target Pain",
     description:
-      "Electrical stimulation for pain has evolved to include paresthesia-free high-frequency stimulation, closed-loop devices that read spinal cord signals, dorsal-root-ganglion targeting, and non-invasive brain stimulation.",
+      "Explore advances in neuromodulation, from spinal cord devices that adjust as you move to targeted nerve and noninvasive brain stimulation.",
     status: "sourced",
     lastUpdated: "2026-10-04",
     answer:
@@ -185,8 +186,9 @@ export const FUTURE_ARTICLES: Article[] = [
     hub: "future-of-pain-medicine",
     slug: "biologics-and-gene-therapy",
     title: "Biologics & gene-targeted therapy",
+    seoTitle: "Biologics and Gene Therapy for Pain",
     description:
-      "Antibodies that block a single pain molecule (like CGRP drugs for migraine) and gene therapies that dial down pain-signaling genes at their source.",
+      "Find out how CGRP antibodies work for migraine and what researchers are studying in gene therapy for pain.",
     status: "sourced",
     lastUpdated: "2026-10-04",
     answer:
@@ -255,8 +257,9 @@ export const FUTURE_ARTICLES: Article[] = [
     hub: "future-of-pain-medicine",
     slug: "precision-pain-medicine",
     title: "Precision pain medicine",
+    seoTitle: "Can Genetic Tests Help Match Pain Treatments to You?",
     description:
-      "Precision pain medicine tailors care using pharmacogenomics (such as why codeine fails or harms some patients), mechanism-based treatment, and emerging biomarkers.",
+      "Learn why people respond differently to codeine and how precision pain medicine uses genes, pain mechanisms and emerging biological markers.",
     status: "sourced",
     lastUpdated: "2026-10-04",
     answer:
@@ -315,8 +318,9 @@ export const FUTURE_ARTICLES: Article[] = [
     hub: "future-of-pain-medicine",
     slug: "mind-and-brain",
     title: "Mind, brain & new frontiers",
+    seoTitle: "Virtual Reality and Brain-Based Therapies for Pain",
     description:
-      "Reviews brain-targeted pain approaches, including pain reprocessing therapy, an FDA-authorized virtual-reality program, nature and sound adjuncts, and early research on psychedelics for chronic pain.",
+      "Explore the evidence for pain reprocessing therapy and virtual reality, plus early research on sound, nature and psychedelics for chronic pain.",
     status: "sourced",
     lastUpdated: "2026-10-04",
     answer:

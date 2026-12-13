@@ -21,8 +21,9 @@ export const HUBS: Hub[] = [
   {
     slug: "what-is-pain-medicine",
     title: "What is pain medicine?",
+    seoTitle: "What Does a Pain Specialist Do?",
     description:
-      "Pain medicine is a board-certified medical specialty dedicated to diagnosing, treating, and managing pain. Learn who pain specialists are and how the specialty works.",
+      "Learn how pain medicine works, who is on a pain care team and when to ask about a referral to a specialist.",
     status: "sourced",
     lastUpdated: "2026-08-27",
     heading: "What is pain medicine?",
@@ -73,8 +74,9 @@ export const HUBS: Hub[] = [
   {
     slug: "understanding-pain",
     title: "Understanding pain",
+    seoTitle: "Why We Feel Pain and Why It Can Last",
     description:
-      "How pain works: acute vs. chronic pain, the three recognized types of pain, and why pain is more than tissue damage.",
+      "Explore the different types of pain and learn how sleep, stress and the nervous system can affect what you feel.",
     status: "sourced",
     lastUpdated: "2026-08-26",
     heading: "Understanding pain",
@@ -148,8 +150,9 @@ export const HUBS: Hub[] = [
   {
     slug: "treatments",
     title: "Pain treatments today",
+    seoTitle: "Pain Relief Options and How They Compare",
     description:
-      "The full landscape of evidence-based pain treatment: medications, interventional procedures, and physical and behavioral therapies.",
+      "Compare pain medicines, injections, physical therapy and behavioral approaches. See what the evidence says about each option.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     heading: "Pain treatments today",
@@ -331,8 +334,9 @@ export const HUBS: Hub[] = [
   {
     slug: "conditions",
     title: "Pain conditions",
+    seoTitle: "Pain Conditions A–Z and Treatment Options",
     description:
-      "Condition-by-condition guides to common pain conditions: why it hurts, today's treatment approaches, and when to see a specialist.",
+      "Find your condition by name and learn about possible causes, treatment options and when to ask for specialist care.",
     status: "sourced",
     lastUpdated: "2026-09-08",
     heading: "Pain conditions",
@@ -472,6 +476,7 @@ export const HUBS: Hub[] = [
   {
     slug: "future-of-pain-medicine",
     title: "Future of Pain Medicine: New and Emerging Treatments",
+    seoTitle: "New Pain Treatments and Clinical Trials",
     description:
       "See which new pain treatments are available, which are still in trials, and what to ask about study evidence, coverage, and access.",
     status: "sourced",

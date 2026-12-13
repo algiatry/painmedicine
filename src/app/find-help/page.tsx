@@ -3,9 +3,9 @@ import { SITE, HELP_LINES } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
-  title: "Finding Pain Care You Can Trust",
+  title: "How to Find a Qualified Pain Specialist",
   description:
-    "How to find and evaluate a qualified pain specialist: what board certification means, where to verify it, the questions worth asking at a first visit, and the red flags of an illegitimate pain clinic.",
+    "Check a pain doctor’s board certification, prepare questions for your first visit and learn how to spot warning signs at a clinic.",
   path: "/find-help",
 });
 

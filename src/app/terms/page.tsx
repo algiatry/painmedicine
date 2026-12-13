@@ -3,9 +3,9 @@ import { SITE } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
-  title: "Terms of Use",
+  title: "Terms of Use for Pain Education Materials",
   description:
-    "The terms that govern reading PainMedicine.com: educational content only, no medical advice, no warranties, and how the material may be used.",
+    "Read the terms for using and sharing PainMedicine.com materials, including educational use, medical advice limitations and warranties.",
   path: "/terms",
 });
 

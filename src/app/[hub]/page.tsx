@@ -26,7 +26,7 @@ export async function generateMetadata({
   const hub = getHub(slug);
   if (!hub) return {};
   return pageMetadata({
-    title: hub.title,
+    title: hub.seoTitle ?? hub.title,
     description: hub.description,
     path: `/${hub.slug}`,
   });
