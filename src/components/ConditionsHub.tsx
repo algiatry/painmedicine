@@ -5,7 +5,7 @@ import ConditionExplorer from "./ConditionExplorer";
 import ReviewByline from "./ReviewByline";
 
 const steps = [
-  ["/find-help#red-flags", "When to seek urgent care"],
+  ["/find-help#red-flags", "Warning signs when choosing a pain clinic"],
   ["/treatments/comparing-your-options", "Compare treatment options"],
   ["/treatments/physical-and-behavioral-therapies", "Explore physical therapy and movement"],
   ["/treatments/medications-for-pain", "Understand pain medicines"],

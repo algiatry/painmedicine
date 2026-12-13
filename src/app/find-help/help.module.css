@@ -1,0 +1,41 @@
+.page { overflow-wrap: anywhere; }
+.page :is(section, nav, a, button, input, summary) { scroll-margin-top: 12rem; }
+.paper, .controls { display: none; }
+
+@media screen and (scripting: enabled) {
+  .controls { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin-top: 1rem; }
+}
+
+@media screen and (min-height: 35rem) and (min-width: 20rem) {
+  .support { position: sticky; top: calc(4.25rem + 1px); z-index: 20; }
+}
+@media screen and (min-width: 70rem) {
+  .support { top: calc(4.75rem + 1px); }
+}
+
+@media screen and (scripting: enabled) {
+    .panels[data-active] > section { display: none; }
+    .panels[data-active="certified"] > :global(#certified) { display: block; }
+    .panels[data-active="questions"] > :global(#questions) { display: block; }
+    .panels[data-active="red-flags"] > :global(#red-flags) { display: block; }
+    .panels[data-active="crisis"] > :global(#crisis) { display: block; }
+    .panels[data-active="caregiver"] > :global(#caregiver) { display: block; }
+
+    .page:has([data-active="certified"]) a[href="#certified"].tile,
+    .page:has([data-active="questions"]) a[href="#questions"].tile,
+    .page:has([data-active="red-flags"]) a[href="#red-flags"].tile,
+    .page:has([data-active="crisis"]) a[href="#crisis"].tile,
+    .page:has([data-active="caregiver"]) a[href="#caregiver"].tile {
+      background: #155951;
+      color: white;
+      outline: 2px solid;
+      outline-offset: 2px;
+      text-decoration: underline;
+    }
+}
+
+@media print {
+  .printing .page :is(header, .support, nav, aside, p, fieldset, a, section:not(:has(.paper)), section > h2) { display: none; }
+  .printing .paper { display: block; }
+  .printing .panels > section { border: 0; padding: 0; }
+}
