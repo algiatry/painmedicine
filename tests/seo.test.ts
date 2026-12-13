@@ -1,0 +1,71 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import robots from "../src/app/robots";
+import sitemap from "../src/app/sitemap";
+import { ALL_ARTICLES } from "../src/lib/articles";
+import { HUBS } from "../src/lib/hubs";
+import { pageMetadata } from "../src/lib/metadata";
+import { medicalWebPageJsonLd } from "../src/lib/schema";
+import { SITE } from "../src/lib/site";
+
+test("schema distinguishes publication, updates and verified reviews", () => {
+  const page = {
+    title: "Guide",
+    description: "Guide summary",
+    path: "/guide",
+    lastUpdated: "2026-10-01",
+    status: "sourced" as const,
+  };
+  const schema = medicalWebPageJsonLd(page);
+  assert.equal(schema.headline, page.title);
+  assert.equal(schema.mainEntityOfPage, SITE.url + page.path);
+  assert.equal(schema.dateModified, page.lastUpdated);
+  assert.equal(schema.author["@id"], SITE.url + "/#organization");
+  assert.ok(!("datePublished" in schema));
+
+  const publishedAt = "2026-09-01";
+  const unresolved = medicalWebPageJsonLd({
+    ...page, publishedAt, status: "reviewed",
+    review: { reviewer: "missing", reviewedAt: "2026-09-30" },
+  });
+  assert.equal(unresolved.datePublished, publishedAt);
+  assert.ok(!("reviewedBy" in unresolved));
+  assert.ok(!("lastReviewed" in unresolved));
+});
+
+test("hub and guide titles fit with any brand suffix and remain unique", () => {
+  const titles = new Set<string>();
+  for (const page of [...HUBS, ...ALL_ARTICLES]) {
+    const { title } = pageMetadata({
+      path: "/" + page.slug,
+      title: page.seoTitle ?? page.title,
+    });
+    const rendered = typeof title === "string"
+      ? `${title} | ${SITE.shortName}`
+      : title && "absolute" in title ? title.absolute : undefined;
+    assert.ok(rendered && rendered.length <= 60, page.slug);
+    assert.ok(!titles.has(rendered), rendered);
+    titles.add(rendered);
+    assert.ok(page.description.trim() && page.description.length <= 155, page.slug);
+  }
+});
+
+test("every guide is discoverable and sitemap dates match editorial records", () => {
+  const entries = sitemap();
+  const dates = new Map(entries.map(({ url, lastModified }) => [url, lastModified]));
+  assert.equal(entries.length, dates.size);
+  assert.equal(robots().sitemap, SITE.url + "/sitemap.xml");
+  assert.ok(!dates.has(SITE.url + "/search"));
+  for (const hub of HUBS) {
+    assert.deepEqual(dates.get(`${SITE.url}/${hub.slug}`), new Date(hub.lastUpdated));
+  }
+  for (const article of ALL_ARTICLES) {
+    const path = `/${article.hub}/${article.slug}`;
+    const hub = HUBS.find((h) => h.slug === article.hub);
+    assert.ok(hub?.planned.some(({ href }) => href === path), path);
+    assert.deepEqual(dates.get(SITE.url + path), new Date(article.lastUpdated), path);
+    for (const { href } of article.related) {
+      assert.ok(dates.has(SITE.url + href.split("#")[0]), href);
+    }
+  }
+});

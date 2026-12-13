@@ -25,7 +25,7 @@ export const HUBS: Hub[] = [
     description:
       "Learn how pain medicine works, who is on a pain care team and when to ask about a referral to a specialist.",
     status: "sourced",
-    lastUpdated: "2026-08-27",
+    lastUpdated: "2026-11-15",
     heading: "What is pain medicine?",
     intro: [
       "Pain medicine is a recognized medical specialty – physicians who complete additional fellowship training focused specifically on diagnosing and treating pain, then earn board certification in the field.",
@@ -78,7 +78,7 @@ export const HUBS: Hub[] = [
     description:
       "Explore the different types of pain and learn how sleep, stress and the nervous system can affect what you feel.",
     status: "sourced",
-    lastUpdated: "2026-08-26",
+    lastUpdated: "2026-11-15",
     heading: "Understanding pain",
     intro: [
       "Pain is not a simple alarm wire from body to brain. It is an experience the nervous system constructs, which is why two people with the same injury can hurt very differently, and why pain can persist after tissue has healed.",
@@ -343,7 +343,7 @@ export const HUBS: Hub[] = [
     description:
       "Find your condition by name and learn about possible causes, treatment options and when to ask for specialist care.",
     status: "sourced",
-    lastUpdated: "2026-09-08",
+    lastUpdated: "2026-11-15",
     heading: "Pain conditions",
     intro: [
       "Every pain condition has its own mechanism, its own treatment ladder, and its own research pipeline. These guides connect all three – what it is, what helps today, and what science is working on next.",
