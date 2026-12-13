@@ -37,17 +37,17 @@ export default function Header() {
         setOpen(false);
         menuButton.current?.focus();
       }}
-      className={`sticky top-0 z-40 border-b bg-chrome/85 backdrop-blur transition-shadow ${
+      className={`@container sticky top-0 z-40 border-b bg-chrome/85 backdrop-blur transition-shadow ${
         scrolled
           ? "border-line shadow-[0_1px_12px_-4px_rgb(15_23_42/0.12)] dark:shadow-[0_1px_12px_-4px_rgb(0_0_0/0.5)]"
           : "border-line/70"
       }`}
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="flex items-center justify-between gap-6 py-3">
+        <div className="flex items-center justify-between gap-2 py-3 @min-[64rem]:gap-6">
           <Link
             href="/"
-            className="flex items-center gap-2 min-h-11"
+            className="flex min-h-11 min-w-[44px] items-center gap-2"
             aria-label={`${SITE.shortName} home`}
           >
             <BrandMark
@@ -55,18 +55,18 @@ export default function Header() {
               size={22}
               className="shrink-0 text-brand"
             />
-            <span className="text-xl font-semibold tracking-tight text-ink">
+            <span className="hidden @min-[20rem]:inline text-xl font-semibold tracking-tight text-ink">
               {SITE.shortName}
             </span>
           </Link>
 
-          <nav aria-label="Primary" className="ml-auto hidden lg:block">
-            <ul className="flex items-center gap-3 xl:gap-5">
+          <nav aria-label="Primary" className="ml-auto hidden @min-[64rem]:block">
+            <ul className="flex items-center gap-3 @min-[80rem]:gap-5">
               <NavLinks />
             </ul>
           </nav>
 
-          <div className="ml-auto flex items-center lg:ml-0">
+          <div className="ml-auto flex items-center @min-[64rem]:ml-0">
           <SiteSearch />
           <button
             ref={menuButton}
@@ -75,7 +75,7 @@ export default function Header() {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
-            className="-mr-1 inline-flex size-11 items-center justify-center rounded-md text-body transition-colors hover:bg-sunken hover:text-brand lg:hidden"
+            className="-mr-1 inline-flex size-11 items-center justify-center rounded-md text-body transition-colors hover:bg-sunken hover:text-brand @min-[64rem]:hidden"
           >
             <svg
               aria-hidden="true"
@@ -105,7 +105,7 @@ export default function Header() {
       <div
           id="mobile-menu"
           hidden={!open}
-          className="max-h-[calc(100dvh-4.5rem)] overflow-y-auto overscroll-contain border-t border-line bg-chrome lg:hidden"
+          className="max-h-[calc(100dvh-4.5rem)] overflow-y-auto overscroll-contain border-t border-line bg-chrome @min-[64rem]:hidden"
         >
           <nav
             aria-label="Primary mobile"
@@ -122,15 +122,15 @@ export default function Header() {
                       href={item.href}
                       onClick={() => setOpen(false)}
                       aria-current={active ? "page" : undefined}
-                      className={`flex items-center gap-3 rounded-lg px-3 py-3 text-[15px] transition-colors ${
+                      className={`flex items-center gap-3 rounded-lg px-1 py-3 @min-[20rem]:px-3 wrap-anywhere text-[0.9375rem] transition-colors ${
                         active
                           ? "bg-note font-semibold text-brand-strong"
                           : "font-medium text-body hover:bg-sunken hover:text-brand"
                       }`}
                     >
-                      <HubIcon href={item.href} className="size-4 shrink-0" />
+                      <HubIcon href={item.href} className="hidden size-4 shrink-0 @min-[20rem]:block" />
                       {item.label}
-                      <span aria-hidden="true" className="ml-auto text-faint">
+                      <span aria-hidden="true" className="ml-auto hidden text-faint @min-[20rem]:inline">
                         →
                       </span>
                     </Link>
@@ -138,13 +138,13 @@ export default function Header() {
                 );
               })}
             </ul>
-            <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-2 border-t border-line px-3 pt-3">
+            <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-2 border-t border-line px-1 pt-3 @min-[20rem]:px-3">
               {MOBILE_UTILITY.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
                     onClick={() => setOpen(false)}
-                    className="inline-flex min-h-11 items-center text-sm font-medium text-subtle underline underline-offset-2 hover:text-brand"
+                    className="inline-flex min-h-11 items-center wrap-anywhere text-sm font-medium text-subtle underline underline-offset-2 hover:text-brand"
                   >
                     {item.label}
                   </Link>
