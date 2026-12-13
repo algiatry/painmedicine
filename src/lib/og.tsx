@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
-import { BRAND, SIGNAL_PATH } from "@/lib/brand";
+import { BRAND, MARK } from "@/lib/brand";
 import { SITE } from "@/lib/site";
 import { emblemDataUri } from "@/lib/emblems";
 
@@ -33,7 +33,7 @@ async function loadFonts() {
   ];
 }
 
-const MARK_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="${BRAND.teal}"/><path d="${SIGNAL_PATH}" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const MARK_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="${MARK.tile}"/><circle cx="16" cy="8" r="3.8" fill="${MARK.sun}"/><path d="${MARK.path}" fill="none" stroke="${MARK.pages}" stroke-width="${MARK.stroke}" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 export const MARK_URI = `data:image/svg+xml,${encodeURIComponent(MARK_SVG)}`;
 
 export async function brandCard({

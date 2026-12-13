@@ -76,11 +76,7 @@ const PRINCIPLES = [
   },
 ];
 
-const TRUST = [
-  "Primary sources",
-  "Clinician review in progress",
-  "No ads, ever",
-];
+const TRUST = ["Independent education", "Primary sources", "No advertising"];
 
 const START = NAV[0];
 const MORE_HUBS = NAV.slice(1);
@@ -89,73 +85,43 @@ const GUIDE_COUNT = ALL_ARTICLES.length;
 export default function Home() {
   return (
     <div>
-      <section className="border-b border-line bg-paper">
-        <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
-          <div className="grid items-center gap-8 pt-14 pb-10 sm:pt-20 sm:pb-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,28rem)] lg:gap-12 lg:pb-20">
-            <div className="max-w-2xl">
-              <p className="inline-flex items-center gap-2 rounded-full border border-brand/20 bg-surface/70 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-brand shadow-sm backdrop-blur">
-                <span
-                  aria-hidden="true"
-                  className="size-1.5 rounded-full bg-brand"
-                />
-                Patient-first pain education
-              </p>
-              <h1 className="mt-5 editorial-title">
-                Pain is real.
-                <br className="hidden sm:block" />{" "}
-                <span className="text-brand">So are your options.</span>
-              </h1>
-              <p className="mt-6 text-lg leading-relaxed text-muted">
-                Start with what you’re feeling, explore treatment options, or
-                prepare for a visit. Our guides use plain language and link to
-                the research behind them. Nothing here is for sale.
-              </p>
-              <div className="mt-8 flex flex-wrap gap-3">
-                <Link
-                  href="/conditions"
-                  className="rounded-md bg-teal-700 px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-teal-800 hover:shadow-md motion-reduce:transition-none"
-                >
-                  Browse conditions
-                </Link>
-                <Link
-                  href="/treatments"
-                  className="rounded-md border border-faint bg-surface/80 px-5 py-3 text-sm font-semibold text-body shadow-sm backdrop-blur transition-all hover:border-brand hover:text-brand motion-reduce:transition-none"
-                >
-                  See treatment options
-                </Link>
-                <Link
-                  href="/what-is-pain-medicine/your-first-visit"
-                  className="inline-flex min-h-11 items-center px-2 text-sm font-semibold text-brand-strong underline underline-offset-4"
-                >
-                  Prepare for your first visit
-                </Link>
-              </div>
-              <ul className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-subtle">
-                {TRUST.map((t) => (
-                  t === "Clinician review in progress" ? (
-                    <li key={t}><TrustBadge>{t}</TrustBadge></li>
-                  ) : <li key={t} className="inline-flex items-center gap-1.5">
-                    <svg
-                      aria-hidden="true"
-                      viewBox="0 0 20 20"
-                      className="size-4 text-brand"
-                      fill="currentColor"
-                    >
-                      <path
-                        fillRule="evenodd"
-                        d="M16.7 5.3a1 1 0 0 1 0 1.4l-7.5 7.5a1 1 0 0 1-1.4 0l-3.5-3.5a1 1 0 1 1 1.4-1.4l2.8 2.8 6.8-6.8a1 1 0 0 1 1.4 0Z"
-                        clipRule="evenodd"
-                      />
-                    </svg>
-                    {t}
-                  </li>
-                ))}
-              </ul>
+      <section aria-labelledby="home-title">
+        <div className="mx-auto grid max-w-6xl items-center gap-4 px-5 py-10 sm:px-6 lg:min-h-[31.5rem] lg:grid-cols-[1.2fr_1fr] lg:gap-8 lg:py-12">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-brand-strong">
+              Independent pain education
+            </p>
+            <h1 id="home-title" className="mt-6 text-[clamp(2.125rem,10.8vw,4.5rem)] leading-[1.04] font-semibold tracking-[-0.045em] text-ink lg:text-[clamp(3rem,5.5vw,4.5rem)]">
+              Pain is real. <br />
+              <span className="text-brand">So are your options.</span>
+            </h1>
+            <p className="mt-4 max-w-[31rem] text-[1.0625rem] leading-relaxed text-body sm:text-xl">
+              Understand what you’re feeling, explore treatment options, or
+              prepare for a visit. Start with what matters to you.
+            </p>
+            <div className="mt-6 flex flex-wrap gap-2 text-[0.9375rem] font-semibold sm:gap-3 sm:text-[1.0625rem]">
+              <Link href="/conditions" className="rounded-md border border-transparent bg-teal-700 px-3 py-3 text-white hover:bg-teal-800 sm:px-5">
+                Browse conditions
+              </Link>
+              <Link href="/treatments" className="rounded-md border border-brand px-3 py-3 text-brand-strong hover:bg-note sm:px-5">
+                See treatment options
+              </Link>
             </div>
-            <figure className="figure-plate rounded-md border p-4 sm:p-5">
-              <HeroFigure className="mx-auto block h-auto w-full max-w-md" />
-            </figure>
+            <Link href="/what-is-pain-medicine/your-first-visit" className="mt-2 inline-flex min-h-11 items-center gap-2 font-semibold text-brand-strong underline underline-offset-4">
+              Prepare for your first visit <span aria-hidden="true">→</span>
+            </Link>
           </div>
+          <HeroFigure />
+        </div>
+        <div className="bg-[#e6f3ef] text-[#154c49] dark:bg-[#162e33] dark:text-white">
+          <ul className="mx-auto grid max-w-6xl grid-cols-2 gap-3 px-5 py-5 text-sm font-medium sm:px-6 md:flex md:flex-wrap md:justify-between md:text-base">
+            {TRUST.map((item) => (
+              <li key={item} className="flex items-baseline gap-2">
+                <span aria-hidden="true">✓</span>{item}
+              </li>
+            ))}
+            <li><TrustBadge>Clinician review in progress</TrustBadge></li>
+          </ul>
         </div>
       </section>
 

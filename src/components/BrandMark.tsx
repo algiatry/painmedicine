@@ -1,49 +1,15 @@
-import {
-  BRAND,
-  MARK_RADIUS,
-  MARK_STROKE,
-  SIGNAL_PATH,
-  SIGNAL_VIEWBOX,
-} from "@/lib/brand";
+import { MARK } from "@/lib/brand";
 
-type BrandMarkProps = {
-  size?: number;
-  className?: string;
-  title?: string;
-  /** `tile` = favicon-style app icon. `signal` = editorial lockup (no square). */
-  variant?: "tile" | "signal";
-};
-
-export default function BrandMark({
-  size = 32,
-  className,
-  title,
-  variant = "tile",
-}: BrandMarkProps) {
-  const isSignal = variant === "signal";
-  const width = isSignal ? Math.round(size * (25.6 / 21.2)) : size;
-  const height = size;
-
+export default function BrandMark({ size = 32, className }: { size?: number; className?: string }) {
   return (
-    <svg
-      width={width}
-      height={height}
-      viewBox={isSignal ? SIGNAL_VIEWBOX : "0 0 32 32"}
-      className={className}
-      xmlns="http://www.w3.org/2000/svg"
-      aria-hidden={title ? undefined : true}
-      role={title ? "img" : undefined}
-      focusable="false"
-    >
-      {title ? <title>{title}</title> : null}
-      {isSignal ? null : (
-        <rect width="32" height="32" rx={MARK_RADIUS} fill={BRAND.teal} />
-      )}
+    <svg aria-hidden="true" width={size} height={size} viewBox="0 0 32 32" className={className}>
+      <rect width="32" height="32" rx="9" fill={MARK.tile} />
+      <circle cx="16" cy="8" r="3.8" fill={MARK.sun} />
       <path
-        d={SIGNAL_PATH}
+        d={MARK.path}
         fill="none"
-        stroke={isSignal ? "currentColor" : BRAND.white}
-        strokeWidth={MARK_STROKE}
+        stroke={MARK.pages}
+        strokeWidth={MARK.stroke}
         strokeLinecap="round"
         strokeLinejoin="round"
       />

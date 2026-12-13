@@ -37,36 +37,35 @@ export default function Header() {
         setOpen(false);
         menuButton.current?.focus();
       }}
-      className={`@container sticky top-0 z-40 border-b bg-chrome/85 backdrop-blur transition-shadow ${
+      className={`@container sticky top-0 z-40 border-b bg-[#103d3c] transition-shadow ${
         scrolled
           ? "border-line shadow-[0_1px_12px_-4px_rgb(15_23_42/0.12)] dark:shadow-[0_1px_12px_-4px_rgb(0_0_0/0.5)]"
           : "border-line/70"
       }`}
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="flex items-center justify-between gap-2 py-3 @min-[64rem]:gap-6">
+        <div className="flex items-center justify-between gap-2 py-3 text-white @min-[70rem]:py-4 @min-[70rem]:gap-6">
           <Link
             href="/"
-            className="flex min-h-11 min-w-[44px] items-center gap-2"
+            className="flex min-h-11 min-w-[44px] items-center gap-2 focus-visible:outline-white"
             aria-label={`${SITE.shortName} home`}
           >
             <BrandMark
-              variant="signal"
-              size={22}
-              className="shrink-0 text-brand"
+              size={40}
+              className="size-8 shrink-0 rounded-[28%] ring-1 ring-white/35 @min-[70rem]:size-10"
             />
-            <span className="hidden @min-[20rem]:inline text-xl font-semibold tracking-tight text-ink">
+            <span className="hidden @min-[20rem]:inline text-xl font-semibold tracking-tight @min-[70rem]:text-[1.4375rem]">
               {SITE.shortName}
             </span>
           </Link>
 
-          <nav aria-label="Primary" className="ml-auto hidden @min-[64rem]:block">
+          <nav aria-label="Primary" className="ml-auto hidden @min-[70rem]:block">
             <ul className="flex items-center gap-3 @min-[80rem]:gap-5">
               <NavLinks />
             </ul>
           </nav>
 
-          <div className="ml-auto flex items-center @min-[64rem]:ml-0">
+          <div className="ml-auto flex items-center @min-[70rem]:ml-0">
           <SiteSearch />
           <button
             ref={menuButton}
@@ -75,7 +74,7 @@ export default function Header() {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
-            className="-mr-1 inline-flex size-11 items-center justify-center rounded-md text-body transition-colors hover:bg-sunken hover:text-brand @min-[64rem]:hidden"
+            className="-mr-1 inline-flex size-11 items-center justify-center rounded-md transition-colors hover:bg-white/10 focus-visible:outline-white @min-[70rem]:hidden"
           >
             <svg
               aria-hidden="true"
@@ -105,7 +104,7 @@ export default function Header() {
       <div
           id="mobile-menu"
           hidden={!open}
-          className="max-h-[calc(100dvh-4.5rem)] overflow-y-auto overscroll-contain border-t border-line bg-chrome @min-[64rem]:hidden"
+          className="max-h-[calc(100dvh-4.5rem)] overflow-y-auto overscroll-contain border-t border-line bg-chrome @min-[70rem]:hidden"
         >
           <nav
             aria-label="Primary mobile"

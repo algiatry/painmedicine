@@ -1,200 +1,28 @@
-import Link from "next/link";
-import { FIG } from "@/lib/fig";
-
-/**
- * The homepage hero figure — the brand's settling signal, drawn poster-size,
- * carrying two stories in one shape:
- *
- *   Brand:      Pain          →  Understanding    →  Options
- *   Mechanism:  the signal    →  the spinal gate  →  the brain (which can
- *               fires             filters it          turn it down)
- *
- * A damped waveform starts as a big AMBER spike (the pain signal, per the
- * site-wide FIG legend) and resolves into a TEAL rest — the nervous system
- * bringing it under control. The shape is the same settling signal as the
- * logo/favicon (lib/brand.ts), so every visit reinforces the mark. Three
- * quiet glyphs on the baseline carry the mechanism without competing with
- * the wave.
- *
- * The wave draws itself once via the shared `.signal-draw` class (globals.css,
- * behind prefers-reduced-motion); the glyphs, pulses and descending-control
- * arrow fade in after via `.signal-rest-dot`. No-motion / SSR = finished figure.
- */
-
-const VB_W = 560;
-const VB_H = 252;
-const X0 = 70;
-const X1 = 500;
-const MID = 150;
-const AMP = 104;
-
-/** Damped sine: agitated at the periphery, settling to rest at the brain. */
-function wy(x: number): number {
-  const t = x - X0;
-  return MID - AMP * Math.exp(-t / 150) * Math.sin(t / 24);
-}
-
-const POINTS: string[] = [];
-// Seven-unit sampling keeps the plotted curve within one SVG unit of the
-// damped sine and reduces the number of serialized points.
-for (let x = X0; x < X1; x += 7) POINTS.push(`${x},${wy(x).toFixed(1)}`);
-const REST_Y = wy(X1);
-POINTS.push(`${X1},${REST_Y.toFixed(1)}`);
-
-/** The three beats, left → right. */
-const B1 = 90; // the signal starts (body)
-const B2 = 285; // the spinal gate
-const B3 = 480; // the brain
-
-const TICKS = [116, 208, 300, 392, 470];
-const PULSES = [100, 140, 182]; // signal pulses riding the first spike
-
-const HERO_LINKS = [
-  { title: "Pain", detail: "The signal fires", href: "/understanding-pain/how-pain-works" },
-  { title: "Understanding", detail: "The gate filters it", href: "/understanding-pain" },
-  { title: "Options", detail: "The brain can turn it down", href: "/treatments" },
-];
-
-export default function HeroFigure({ className }: { className?: string }) {
+// Mirror the page contours around the book's spine. The illustration is decorative.
+export default function HeroFigure() {
   return (
-    <>
-      <svg
-        viewBox={`0 0 ${VB_W} ${VB_H}`}
-        className={className}
-        role="img"
-        aria-labelledby="hero-fig-title"
-        aria-describedby="hero-fig-desc"
-        xmlns="http://www.w3.org/2000/svg"
-      >
-        <title id="hero-fig-title">
-          From pain to understanding to options
-        </title>
-        <desc id="hero-fig-desc">
-          A pain signal fires at the body, is filtered at the spinal gate, and
-          reaches the brain, which sends control back down the pathway — the
-          signal settling from an agitated spike to rest, mirroring the path from
-          pain to understanding to your options.
-        </desc>
-
-        <defs>
-          <linearGradient id="hero-wave" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0" stopColor={FIG.signal} />
-            <stop offset="0.28" stopColor={FIG.signalDark} />
-            <stop offset="0.55" stopColor={FIG.nerve} />
-            <stop offset="1" stopColor={FIG.nerveDark} />
-          </linearGradient>
-        </defs>
-
-        {/* faint time ticks behind the wave */}
-        {TICKS.map((x) => (
-          <line
-            key={x}
-            x1={x}
-            y1={70}
-            x2={x}
-            y2={215}
-            stroke={FIG.nerveDark}
-            strokeOpacity="0.07"
-            strokeWidth="1"
-          />
-        ))}
-
-        {/* baseline: where the signal comes to rest */}
-        <line
-          x1={X0}
-          y1={MID}
-          x2={X1 + 8}
-          y2={MID}
-          stroke={FIG.faint}
-          strokeOpacity="0.5"
-          strokeWidth="1.5"
-          strokeDasharray="1 7"
-          strokeLinecap="round"
-        />
-
-        {/* descending control — the brain reaches back down the pathway */}
-        <g className="signal-rest-dot">
-          <path
-            d={`M462 ${(REST_Y - 26).toFixed(1)} C 430 92, 372 92, 336 118`}
-            fill="none"
-            stroke={FIG.nerve}
-            strokeOpacity="0.55"
-            strokeWidth="2"
-            strokeDasharray="2 7"
-            strokeLinecap="round"
-          />
-          <path d="M336 118 l9 -3 -1 8 z" fill={FIG.nerve} fillOpacity="0.7" />
-        </g>
-
-        {/* the settling signal — the brand mark, poster-size */}
-        <polyline
-          points={POINTS.join(" ")}
-          fill="none"
-          stroke="url(#hero-wave)"
-          strokeWidth="5.5"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          className="signal-draw"
-        />
-
-        {/* signal pulses riding the first spike */}
-        {PULSES.map((x) => (
-          <circle
-            key={x}
-            cx={x}
-            cy={wy(x).toFixed(1)}
-            r="4.5"
-            fill={FIG.signal}
-            className="signal-rest-dot"
-          />
-        ))}
-
-        {/* rest dot = options */}
-        <g className="signal-rest-dot">
-          <circle cx={X1} cy={REST_Y.toFixed(1)} r="8" fill={FIG.nerveBright} fillOpacity="0.22" />
-          <circle cx={X1} cy={REST_Y.toFixed(1)} r="4.5" fill={FIG.nerveDark} />
-        </g>
-
-        {/* Baseline glyphs follow the same order as the text links. */}
-        <g>
-          <circle cx={B1} cy={215} r="17" fill="none" stroke={FIG.signal} strokeOpacity="0.25" strokeWidth="2" />
-          <circle cx={B1} cy={215} r="10.5" fill="none" stroke={FIG.signal} strokeOpacity="0.55" strokeWidth="2" />
-          <circle cx={B1} cy={215} r="5" fill={FIG.signal} />
-        </g>
-
-        <g>
-          <rect x={B2 - 11} y={200} width="22" height="30" rx="5" fill={FIG.nerveTint} stroke={FIG.nerve} strokeWidth="2.4" />
-          <line x1={B2} y1={200} x2={B2} y2={230} stroke={FIG.nerve} strokeWidth="2" />
-        </g>
-
-        <g>
-          <g transform={`translate(${B3 - 21},${214 - 20})`}>
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 480 390"
+      className="mx-auto block h-auto w-full max-w-[18rem] text-brand lg:max-w-[30rem]"
+    >
+      <circle cx="240" cy="195" r="181" className="fill-[#e4f1eb] dark:fill-[#143736]" />
+      <circle cx="240" cy="195" r="160" fill="none" stroke="#86b8ad" strokeDasharray="2 7" />
+      <circle cx="240" cy="96" r="31" fill="#e5a459" />
+      <defs>
+        <g id="book-pages" stroke="currentColor" fill="none">
+          {Array.from({ length: 24 }, (_, i) => (
             <path
-              d="M21 3 C13 2 7 7 7 13 C2 15 1 22 5 26 C5 32 12 35 18 32 C19 35 24 35 25 32 C31 35 38 31 37 25 C41 22 40 15 35 13 C35 7 29 2 21 3 Z"
-              fill={FIG.nerveTint}
-              stroke={FIG.nerveDark}
-              strokeWidth="2.4"
-              strokeLinejoin="round"
+              key={i}
+              d={`M${10 + i * 2} ${92 + i * 5} C${178 - i * 3} ${146 + i * 5} ${215 - i * 2} ${155 + i * 6} 240 ${345 - i * 2}`}
+              strokeWidth={i === 0 || i === 23 ? 3 : 1.5}
+              opacity={1 - i * 0.018}
             />
-            <path d="M21 4 C19 10 23 12 21 17 C19 22 23 26 21 32" fill="none" stroke={FIG.nerveDark} strokeWidth="1.5" strokeLinecap="round" />
-            <path d="M8 14 C13 14 13 19 9 21" fill="none" stroke={FIG.nerveDark} strokeWidth="1.3" strokeLinecap="round" />
-            <path d="M8 25 C12 25 14 28 13 30" fill="none" stroke={FIG.nerveDark} strokeWidth="1.3" strokeLinecap="round" />
-            <path d="M34 14 C29 14 29 19 33 21" fill="none" stroke={FIG.nerveDark} strokeWidth="1.3" strokeLinecap="round" />
-            <path d="M34 25 C30 25 28 28 29 30" fill="none" stroke={FIG.nerveDark} strokeWidth="1.3" strokeLinecap="round" />
-            <path d="M21 32 q0 5 -3 7" fill="none" stroke={FIG.nerveDark} strokeWidth="2.2" strokeLinecap="round" />
-          </g>
+          ))}
         </g>
-      </svg>
-      <ul role="list" className="mx-auto mt-2 grid max-w-md divide-y divide-slate-300 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
-        {HERO_LINKS.map(({ title, detail, href }) => (
-          <li key={href} className="min-w-0">
-            <Link href={href} className="block min-h-11 rounded-sm px-2 py-2 text-sm leading-snug text-slate-700 hover:bg-white/50 focus-visible:outline-teal-800">
-              <span className="block font-semibold text-teal-800 underline underline-offset-2">{title}</span>
-              <span className="block">{detail}</span>
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </>
+      </defs>
+      <use href="#book-pages" />
+      <use href="#book-pages" transform="translate(480 0) scale(-1 1)" />
+    </svg>
   );
 }
