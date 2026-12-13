@@ -7,7 +7,7 @@ import { REVIEWERS } from "@/lib/reviewers";
 // Use the displayed policy date or the last substantive page edit.
 // Metadata and shared layout changes alone do not reset these dates.
 const STATIC_PAGES: { path: string; lastModified: string }[] = [
-  { path: "", lastModified: "2026-11-27" },
+  { path: "", lastModified: "2026-12-13" },
   { path: "/about", lastModified: "2026-12-13" },
   { path: "/medical-disclaimer", lastModified: "2026-11-15" },
   { path: "/find-help", lastModified: "2026-11-15" },

@@ -108,9 +108,10 @@ export default function SiteSearch() {
         type="button"
         onClick={open}
         aria-label="Search the site"
-        className="inline-flex size-11 items-center justify-center rounded-md text-body transition-colors hover:bg-sunken hover:text-brand"
+        className="inline-flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-full font-semibold text-white hover:bg-white/10 focus-visible:outline-white @min-[70rem]:border @min-[70rem]:border-white/60 @min-[70rem]:px-4"
       >
         <SearchIcon className="size-5" />
+        <span className="hidden @min-[70rem]:inline">Search</span>
       </button>
 
       <dialog

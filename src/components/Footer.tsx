@@ -61,7 +61,7 @@ export default function Footer() {
         <div className="grid gap-6 py-8 @min-[22rem]:grid-cols-2 @min-[54rem]:grid-cols-[1.4fr_1fr_1fr_1fr] @min-[54rem]:gap-7">
           <div className="col-span-full @min-[54rem]:col-auto">
             <p className="flex items-center gap-2 text-2xl font-semibold tracking-tight text-white">
-              <BrandMark variant="signal" size={28} className="shrink-0 text-[#b4f3e4]" />
+              <BrandMark size={36} className="shrink-0" />
               {SITE.shortName}
             </p>
             <p className="mt-3 font-[family-name:var(--font-serif)] text-lg text-balance @min-[54rem]:text-2xl">

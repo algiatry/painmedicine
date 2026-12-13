@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import HubIcon from "@/components/HubIcon";
 import { usePathname } from "next/navigation";
 import { NAV } from "@/lib/site";
 
@@ -22,13 +21,12 @@ export default function NavLinks({ className }: { className?: string }) {
             <Link
               href={item.href}
               aria-current={active ? "true" : undefined}
-              className={`${className ?? ""} inline-flex items-center gap-1.5 border-b-2 pb-1 text-sm transition-colors ${
+              className={`${className ?? ""} inline-flex items-center min-h-11 border-b-2 text-[0.9375rem] focus-visible:outline-white transition-colors ${
                 active
-                  ? "border-brand font-semibold text-brand-strong"
-                  : "border-transparent font-medium text-muted hover:border-faint hover:text-brand"
+                  ? "border-[#acfae5] font-semibold text-[#acfae5]"
+                  : "border-transparent hover:border-white/70 hover:text-[#acfae5]"
               }`}
             >
-              <HubIcon href={item.href} className="size-4 shrink-0" />
               {item.label}
             </Link>
           </li>

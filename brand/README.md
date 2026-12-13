@@ -1,17 +1,13 @@
-# Pain Medicine brand kit
+# PainMedicine.com brand kit
 
-The mark is a **settling signal**: a damped waveform that starts agitated and comes to rest. It is not a heartbeat, not a QRS complex, not a vital-signs glyph.
-
-```
-large oscillation  →  smaller oscillation  →  rest
-pain               →  understanding        →  options
-```
+The open book doubles as a person with raised arms. The mint pages and amber circle sit on a deep teal tile.
 
 ## Tokens
 
 | Token | Value | Use |
 |---|---|---|
-| Teal | `#0f766e` | tile, links, buttons, theme-color |
+| Teal | `#0f766e` | links and buttons |
+| Deep teal | `#103d3c` | tile, header and theme color |
 | Ink | `#0f172a` | headlines |
 | Muted | `#475569` | secondary type |
 | Paper | `#f4f8f7` | share cards |
@@ -35,15 +31,8 @@ Canonical path lives in `src/lib/brand.ts`. Raster pipeline: `npm run brand` (`s
 | `public/brand/social.png` | Circle-cropped avatars (X, GitHub, LinkedIn) |
 | `src/app/opengraph-image.tsx` | 1200×630 share card |
 | `src/app/twitter-image.tsx` | Same card, `summary_large_image` |
-| `src/components/BrandMark.tsx` | `variant="tile"` for icons; `variant="signal"` for header/footer lockup |
+| `src/components/BrandMark.tsx` | Shared header and footer mark |
 
 ## Rules
 
-1. **Do not** redraw it as a stock ECG / heartbeat. The rest line on the right is the whole point.
-2. **Do not** recolor to alarm red, clinical blue, or a gradient.
-3. **Do not** drop the rounded tile in the header and use a free-floating stroke on white — too thin, too medical-device.
-4. On dark, invert: teal tile stays teal; free-floating signal (rare) goes white.
-5. Minimum digital size: 16px tile. Below that, use the wordmark only.
-6. Regenerate rasters from the script. Do not hand-edit PNGs.
-
-Open `brand/board.html` for the visual system.
+Keep the amber circle and two mirrored mint curves together on the deep teal tile. Use at least 16px for digital icons. Regenerate the raster assets with `npm run brand`.
