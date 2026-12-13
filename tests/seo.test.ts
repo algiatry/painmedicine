@@ -1,5 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { isEditorialDate } from "../src/lib/reviewers";
+import { GLOSSARY, termSlug } from "../src/lib/glossary";
 import robots from "../src/app/robots";
 import sitemap from "../src/app/sitemap";
 import { ALL_ARTICLES } from "../src/lib/articles";
@@ -68,4 +70,17 @@ test("every guide is discoverable and sitemap dates match editorial records", ()
       assert.ok(dates.has(SITE.url + href.split("#")[0]), href);
     }
   }
+});
+
+test("editorial dates must exist on the calendar", () => {
+  assert.ok(isEditorialDate("2024-02-29"));
+  for (const invalid of ["2025-02-29", "2026-02-30", "2026-13-01", "2026-04-31", "2026-1-1", ""]) {
+    assert.equal(isEditorialDate(invalid), false, invalid);
+  }
+});
+
+test("glossary anchors are unique and nonempty", () => {
+  const anchors = GLOSSARY.map(({ term }) => termSlug(term));
+  assert.ok(anchors.every(Boolean));
+  assert.equal(new Set(anchors).size, anchors.length);
 });

@@ -8,7 +8,7 @@ import { SITE } from "@/lib/site";
 import { REVIEWERS, getReviewer } from "@/lib/reviewers";
 import { ALL_ARTICLES } from "@/lib/articles";
 import { HUBS } from "@/lib/hubs";
-import { breadcrumbJsonLd, personJsonLd } from "@/lib/schema";
+import { breadcrumbJsonLd, personJsonLd, verifiedReviewer } from "@/lib/schema";
 import { pageMetadata } from "@/lib/metadata";
 
 export const dynamicParams = false;
@@ -43,14 +43,14 @@ export default async function ReviewerPage({
 
   const reviewed = [
     ...ALL_ARTICLES.filter(
-      (a) => a.status === "reviewed" && a.review?.reviewer === r.slug
+      (a) => verifiedReviewer(a.status, a.review)?.slug === r.slug
     ).map((a) => ({
       title: a.title,
       href: `/${a.hub}/${a.slug}`,
       reviewedAt: a.review!.reviewedAt,
     })),
     ...HUBS.filter(
-      (h) => h.status === "reviewed" && h.review?.reviewer === r.slug
+      (h) => verifiedReviewer(h.status, h.review)?.slug === r.slug
     ).map((h) => ({
       title: h.title,
       href: `/${h.slug}`,

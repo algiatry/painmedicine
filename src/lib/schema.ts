@@ -1,5 +1,5 @@
 import { SITE } from "./site";
-import { getReviewer, type Reviewer } from "./reviewers";
+import { getReviewer, isEditorialDate, type Reviewer } from "./reviewers";
 
 /**
  * Review status gates how a page presents its credibility.
@@ -33,6 +33,14 @@ export type PageReview = {
   /** Public, one-sentence "what changed in review" note. */
   note?: string;
 };
+
+/** Keep the visible byline, profile listings and structured data in sync. */
+export function verifiedReviewer(status: ReviewStatus, review?: PageReview) {
+  if (status !== "reviewed" || !review || !isEditorialDate(review.reviewedAt)) return;
+  if (review.reviewedAt > new Date().toISOString().slice(0, 10)) return;
+  const profile = getReviewer(review.reviewer);
+  if (profile?.name.trim() && profile.credentials.trim()) return profile;
+}
 
 export type PageMeta = {
   slug: string;
@@ -108,7 +116,7 @@ export function medicalWebPageJsonLd(meta: {
   status: ReviewStatus;
   citations?: string[];
 }) {
-  const profile = meta.status === "reviewed" && meta.review ? getReviewer(meta.review.reviewer) : undefined;
+  const profile = verifiedReviewer(meta.status, meta.review);
   return {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",

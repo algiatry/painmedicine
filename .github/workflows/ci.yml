@@ -42,3 +42,6 @@ jobs:
 
       - name: Build
         run: npm run build
+
+      - name: Check rendered metadata, review signals and internal links
+        run: python3 scripts/check-rendered.py

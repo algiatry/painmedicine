@@ -1,7 +1,7 @@
 import Link from "next/link";
 import TrustBadge from "@/components/TrustBadge";
-import type { PageReview, ReviewStatus } from "@/lib/schema";
-import { defaultReviewDue, getReviewer } from "@/lib/reviewers";
+import { verifiedReviewer, type PageReview, type ReviewStatus } from "@/lib/schema";
+import { defaultReviewDue } from "@/lib/reviewers";
 
 /**
  * Credibility line for a page. Renders one of three things, matched to the
@@ -31,7 +31,7 @@ export default function ReviewByline({
   hub?: string;
   referencesHref?: string;
 }) {
-  const profile = review ? getReviewer(review.reviewer) : undefined;
+  const profile = verifiedReviewer(status, review);
   const updated = (
     <TrustBadge>
       <strong>Last updated <time dateTime={lastUpdated}>{formatDate(lastUpdated)}</time></strong>
