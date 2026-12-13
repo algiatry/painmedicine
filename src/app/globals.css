@@ -684,3 +684,7 @@ html[data-text-size="large"] {
   .research-controls { display: none; }
   .research-inactive { margin-block: 1rem; }
 }
+
+@media (scripting: none), print {
+  .glossary-controls { display: none; }
+}
