@@ -29,19 +29,14 @@ export default function GlossaryExplorer({ comparison }: { comparison: ReactNode
   const input = useRef<HTMLInputElement>(null);
   const results = browse(query, filter);
 
-  function clearAnchor() {
-    if (location.hash) history.replaceState(history.state, "", location.pathname + location.search);
-  }
-
   function select(value: string) {
-    clearAnchor();
     setQuery("");
     setFilter(value);
   }
 
   // Restore the full index before following links from filtered results or browser history.
   useEffect(() => {
-    function follow(event?: HashChangeEvent) {
+    function follow(event?: Event) {
       const id = location.hash.slice(1);
       if (!entries.some(item => item.id === id || "letter-" + item.term[0] === id)) return;
       if (event) {
@@ -57,13 +52,22 @@ export default function GlossaryExplorer({ comparison }: { comparison: ReactNode
       }
       target?.scrollIntoView();
     }
+    function repeat(event: MouseEvent) {
+      const link = event.target instanceof Element && event.target.closest("a");
+      if (link && link.hash && link.href === location.href && !event.ctrlKey && !event.metaKey && !event.shiftKey) {
+        follow(event);
+      }
+    }
     follow();
+    document.addEventListener("click", repeat);
     window.addEventListener("hashchange", follow);
-    return () => window.removeEventListener("hashchange", follow);
+    return () => {
+      document.removeEventListener("click", repeat);
+      window.removeEventListener("hashchange", follow);
+    };
   }, []);
 
   function search(value: string) {
-    clearAnchor();
     setFilter("");
     setQuery(value);
   }
