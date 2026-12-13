@@ -646,3 +646,7 @@ html[data-text-size="large"] {
     border-block-start: 1px solid var(--line);
   }
 }
+
+@media (scripting: none), print {
+  .atlas-tools { display: none; }
+}
