@@ -52,7 +52,7 @@ export default function ReadingControls() {
 
   return (
     <div
-      className="no-print flex flex-wrap items-center gap-2 text-xs"
+      className="no-print flex flex-wrap items-center gap-2 text-sm"
       role="group"
       aria-label="Reading preferences"
     >
@@ -60,25 +60,25 @@ export default function ReadingControls() {
         type="button"
         onClick={() => update(!largeText, lowGlare)}
         aria-pressed={largeText}
-        className={`min-h-11 rounded-md border px-3 py-2 font-mono transition-colors ${
+        className={`min-h-11 rounded-md border px-3 py-2 font-medium transition-colors ${
           largeText
             ? "border-brand bg-note text-note-ink"
             : "border-line bg-background text-muted hover:border-brand/50 hover:text-ink"
         }`}
       >
-        {largeText ? "A− Default text" : "A+ Larger text"}
+        <span aria-hidden="true">{largeText ? "✓ " : "A+ "}</span>Larger text
       </button>
       <button
         type="button"
         onClick={() => update(largeText, !lowGlare)}
         aria-pressed={lowGlare}
-        className={`min-h-11 rounded-md border px-3 py-2 font-mono transition-colors ${
+        className={`min-h-11 rounded-md border px-3 py-2 font-medium transition-colors ${
           lowGlare
             ? "border-brand bg-note text-note-ink"
             : "border-line bg-background text-muted hover:border-brand/50 hover:text-ink"
         }`}
       >
-        {lowGlare ? "Low glare: On" : "Low glare"}
+        {lowGlare && <span aria-hidden="true">✓ </span>}Low glare
       </button>
     </div>
   );

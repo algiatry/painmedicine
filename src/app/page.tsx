@@ -106,16 +106,16 @@ export default function Home() {
                 <span className="text-brand">So are your options.</span>
               </h1>
               <p className="mt-6 text-lg leading-relaxed text-muted">
-                Plain-language guides to why pain happens, what treats it
-                today, and what is in development. Every claim is cited, and
-                nothing here is for sale.
+                Start with what you’re feeling, explore treatment options, or
+                prepare for a visit. Our guides use plain language and link to
+                the research behind them. Nothing here is for sale.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link
                   href="/conditions"
                   className="rounded-md bg-teal-700 px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-teal-800 hover:shadow-md motion-reduce:transition-none"
                 >
-                  Find your condition
+                  Browse conditions
                 </Link>
                 <Link
                   href="/treatments"
@@ -127,7 +127,7 @@ export default function Home() {
                   href="/what-is-pain-medicine/your-first-visit"
                   className="inline-flex min-h-11 items-center px-2 text-sm font-semibold text-brand-strong underline underline-offset-4"
                 >
-                  What to ask your clinician
+                  Prepare for your first visit
                 </Link>
               </div>
               <ul className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-subtle">
@@ -184,7 +184,7 @@ export default function Home() {
               </h3>
               <p className="relative mt-3 text-muted">{START.description}</p>
               <span className="relative mt-6 inline-flex items-center gap-1 text-sm font-semibold text-brand">
-                Read the specialty
+                Explore pain medicine
                 <span
                   aria-hidden="true"
                   className="transition-transform group-hover:translate-x-0.5"
@@ -308,8 +308,7 @@ export default function Home() {
             Good first reads
           </h2>
           <p className="mt-2 max-w-2xl text-sm text-muted">
-            {FEATURED.length} pages that show what the site aims for. Pick
-            whichever is closest to what you&rsquo;re living with.
+            Start with the topic that feels most relevant to you today.
           </p>
           <ol className="mt-8 grid gap-x-10 sm:grid-cols-2">
             {FEATURED.map((item) => (

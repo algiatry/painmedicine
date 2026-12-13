@@ -105,12 +105,12 @@ export function KeyTakeaways({ items }: { items: ReactNode[] }) {
   return (
     <aside
       aria-label="Key takeaways"
-      className="my-7 rounded-md border border-line border-s-4 border-s-brand bg-paper px-4 py-4 sm:px-6"
+      className="my-8 rounded-xl bg-paper px-4 py-5 sm:px-6"
     >
-      <p className="text-xs font-semibold uppercase tracking-widest text-brand-strong">
+      <p className="text-base font-semibold text-brand-strong">
         Key takeaways
       </p>
-      <ul className="mt-3 space-y-2">
+      <ul className="mt-3 space-y-3">
         {items.map((item, i) => (
           <li key={i} className="flex gap-3 text-body">
             <svg
