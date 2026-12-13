@@ -4,19 +4,17 @@ import { HUBS } from "@/lib/hubs";
 import { ALL_ARTICLES } from "@/lib/articles";
 import { REVIEWERS } from "@/lib/reviewers";
 
-/**
- * Static routes. lastModified is the last commit that touched the page file
- * (2026-10-13). Bump the date when that copy changes — do not stamp build time.
- */
+// Use the displayed policy date or the last substantive page edit.
+// Metadata and shared layout changes alone do not reset these dates.
 const STATIC_PAGES: { path: string; lastModified: string }[] = [
-  { path: "", lastModified: "2026-10-13" },
-  { path: "/about", lastModified: "2026-11-14" },
-  { path: "/medical-disclaimer", lastModified: "2026-10-13" },
-  { path: "/find-help", lastModified: "2026-10-13" },
-  { path: "/glossary", lastModified: "2026-10-13" },
-  { path: "/reviewers", lastModified: "2026-10-13" },
+  { path: "", lastModified: "2026-11-27" },
+  { path: "/about", lastModified: "2026-12-06" },
+  { path: "/medical-disclaimer", lastModified: "2026-11-15" },
+  { path: "/find-help", lastModified: "2026-11-15" },
+  { path: "/glossary", lastModified: "2026-11-15" },
+  { path: "/reviewers", lastModified: "2026-11-15" },
   { path: "/privacy", lastModified: "2026-11-14" },
-  { path: "/terms", lastModified: "2026-10-13" },
+  { path: "/terms", lastModified: "2026-08-30" },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

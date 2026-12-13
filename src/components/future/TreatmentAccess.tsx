@@ -1,20 +1,20 @@
 import Link from "next/link";
 import ArticleEmblem from "@/components/ArticleEmblem";
 
-const questions = [
+export const accessQuestions = [
   {
     question: "Who was studied?",
-    detail: "Look for people with your condition, age, or health history.",
+    answer: "Look for people with your condition, age, or health history.",
     emblem: "precision-pain-medicine",
   },
   {
     question: "Is it available?",
-    detail: "Check whether the treatment is approved for your condition or is still being studied.",
+    answer: "Check whether the treatment is approved for your condition or is still being studied.",
     emblem: "pipeline",
   },
   {
     question: "What will it take to get care?",
-    detail: "Ask about insurance, out-of-pocket costs, referrals, travel, and follow-up. You can also ask about interpreters, disability accommodations, or visits by phone or video.",
+    answer: "Ask about insurance, out-of-pocket costs, referrals, travel, and follow-up. You can also ask about interpreters, disability accommodations, or visits by phone or video.",
     emblem: "your-first-visit",
   },
 ];
@@ -26,14 +26,14 @@ export default function TreatmentAccess() {
         Who can access new pain treatments?
       </h2>
       <ul className="mt-5 divide-y divide-line rounded-xl border border-line bg-surface px-4 shadow-card sm:px-6">
-        {questions.map(({ question, detail, emblem }) => (
+        {accessQuestions.map(({ question, answer, emblem }) => (
           <li key={question} className="grid grid-cols-[auto_minmax(0,1fr)] items-start gap-4 py-4">
             <span className="flex size-11 items-center justify-center rounded-lg border border-edge bg-plate">
               <ArticleEmblem slug={emblem} className="size-8" />
             </span>
             <div>
               <h3 className="font-semibold text-ink">{question}</h3>
-              <p className="mt-1 text-base text-body">{detail}</p>
+              <p className="mt-1 text-base text-body">{answer}</p>
             </div>
           </li>
         ))}

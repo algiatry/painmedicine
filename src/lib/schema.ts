@@ -114,6 +114,8 @@ export function medicalWebPageJsonLd(meta: {
     "@type": "MedicalWebPage",
     "@id": `${SITE.url}${meta.path}#webpage`,
     name: meta.title,
+    headline: meta.title,
+    mainEntityOfPage: `${SITE.url}${meta.path}`,
     description: meta.description,
     url: `${SITE.url}${meta.path}`,
     ...(meta.publishedAt ? { datePublished: meta.publishedAt } : {}),
@@ -122,9 +124,7 @@ export function medicalWebPageJsonLd(meta: {
     ...(meta.citations?.length ? { citation: meta.citations } : {}),
     // Link into the site's entity graph. The Organization and WebSite nodes
     // (with these @ids) are emitted site-wide from the root layout, so these
-    // references resolve without re-declaring them here. No datePublished:
-    // there is no honest per-article publish date in the data model, and
-    // dateModified (lastUpdated) is not the same thing.
+    // references resolve without re-declaring them here.
     isPartOf: { "@id": `${SITE.url}/#website` },
     author: { "@id": `${SITE.url}/#organization` },
     publisher: { "@id": `${SITE.url}/#organization` },

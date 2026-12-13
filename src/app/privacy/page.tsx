@@ -3,9 +3,9 @@ import { SITE } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
-  title: "Privacy Policy",
+  title: "Privacy Policy and Site Analytics",
   description:
-    "PainMedicine.com has no accounts, no forms, no ad tracking, and no data to sell. Site search runs in your browser. What little the site sees, and what it never collects.",
+    "Learn what PainMedicine.com collects when you read a guide or search the site, how analytics work and why you can browse without an account.",
   path: "/privacy",
 });
 

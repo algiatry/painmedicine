@@ -1,3 +1,4 @@
+import GlossaryLink from "@/components/GlossaryLink";
 import Link from "next/link";
 import { JournalFigure } from "@/components/science/JournalFigure";
 import { Callout, Figure, H2, KeyTakeaways, P, PullQuote } from "../science/Figure";
@@ -214,7 +215,7 @@ export default function LowBackPain() {
         urgent care, same day, for new <strong>numbness in the groin or
         inner thighs</strong>, <strong>trouble controlling bladder or
         bowels</strong>, or <strong>progressive leg weakness</strong>. Together
-        these suggest cauda equina syndrome, a rare compression of the nerve
+        these suggest <GlossaryLink>cauda equina syndrome</GlossaryLink>, a rare compression of the nerve
         bundle at the base of the spine that is treated as a surgical
         emergency. See a clinician promptly, if less urgently, for back pain
         with fever; pain after significant trauma; pain that is worst at rest

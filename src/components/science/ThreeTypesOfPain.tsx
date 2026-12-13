@@ -1,3 +1,4 @@
+import GlossaryLink from "@/components/GlossaryLink";
 import Link from "next/link";
 import { H2, KeyTakeaways, P } from "./Figure";
 import { PainMechanismsFigure } from "./MedicalDiagrams";
@@ -61,7 +62,7 @@ export default function ThreeTypesOfPain() {
         The third type is the one most people, and many older resources, have
         never heard named. In <strong>2017</strong> the International Association
         for the Study of Pain formally recognized{" "}
-        <strong>nociplastic pain</strong>: real pain that arises from a{" "}
+        <strong><GlossaryLink>nociplastic pain</GlossaryLink></strong>: real pain that arises from a{" "}
         <em>changed, over-sensitive pain system</em>, without the clear tissue
         damage of nociceptive pain or the nerve injury of neuropathic pain.
       </P>

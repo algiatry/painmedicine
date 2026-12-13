@@ -32,6 +32,11 @@ export default function ReviewByline({
   referencesHref?: string;
 }) {
   const profile = review ? getReviewer(review.reviewer) : undefined;
+  const updated = (
+    <TrustBadge>
+      <strong>Last updated <time dateTime={lastUpdated}>{formatDate(lastUpdated)}</time></strong>
+    </TrustBadge>
+  );
 
   if (review && profile && status === "reviewed") {
     const due = review.reviewDue ?? defaultReviewDue(hub ?? "", review.reviewedAt);
@@ -44,12 +49,13 @@ export default function ReviewByline({
             className="font-medium text-body underline decoration-brand/40 underline-offset-2 hover:text-brand"
           >
             {profile.name}, {profile.credentials}
-          </Link></TrustBadge>{" "}
-          on <time dateTime={review.reviewedAt}>{formatDate(review.reviewedAt)}</time>
+          </Link>
+          {" — "}<strong><time dateTime={review.reviewedAt}>{formatDate(review.reviewedAt)}</time></strong>
+          </TrustBadge>
         </p>
         {review.note && <p className="text-muted">In review: {review.note}</p>}
         <p>
-          <TrustBadge>Last updated <time dateTime={lastUpdated}>{formatDate(lastUpdated)}</time></TrustBadge> · Next review by <time dateTime={due}>{formatDate(due)}</time>
+          {updated} · Next review by <time dateTime={due}>{formatDate(due)}</time>
         </p>
       </div>
     );
@@ -68,7 +74,7 @@ export default function ReviewByline({
           ) : "primary sources cited below"}; independent clinician
           review is pending. Educational information, not medical advice.
         </p>
-        <p><TrustBadge>Last updated <time dateTime={lastUpdated}>{formatDate(lastUpdated)}</time></TrustBadge></p>
+        <p>{updated}</p>
       </div>
     );
   }
@@ -80,6 +86,7 @@ export default function ReviewByline({
         our medical review board and currently provides general orientation
         only. Detailed clinical content publishes after physician review.
       </p>
+      <p>{updated}</p>
     </div>
   );
 }

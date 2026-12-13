@@ -19,8 +19,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "kratom",
     title: "Kratom",
+    seoTitle: "Kratom for Pain Relief and Its Risks",
     description:
-      "Kratom's active alkaloid, mitragynine, acts on opioid receptors. Reviews what clinical evidence exists for pain relief, risks including dependence and product contamination, and the legal status of concentrated 7-OH.",
+      "Review the evidence for kratom and pain, how mitragynine affects opioid receptors and what to know about dependence, contamination and 7-OH.",
     status: "sourced",
     lastUpdated: "2026-12-10",
     answer:
@@ -152,9 +153,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "medications-for-pain",
     title: "Medications for pain",
-    seoTitle: "Pain Medications: Types of Pain Relievers and Which Is Right for You",
+    seoTitle: "Types of Pain Relievers and How They Work",
     description:
-      "Covers the main classes of pain medication (acetaminophen, NSAIDs, topicals, nerve-pain drugs, muscle relaxants, opioids, and newer non-opioid options) and how clinicians match each to the underlying pain mechanism.",
+      "Compare acetaminophen, NSAIDs, topical treatments, nerve pain drugs and opioids. Learn how clinicians match medicines to different kinds of pain.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
@@ -301,8 +302,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "interventional-procedures",
     title: "Interventional procedures",
+    seoTitle: "Pain Procedures From Injections to Implants",
     description:
-      "Image-guided procedures sit between medication and surgery, including epidural injections, nerve blocks, radiofrequency ablation, spinal cord and DRG stimulators, and intrathecal pumps. Reviews what each does and the evidence behind them.",
+      "Explore epidural injections, nerve blocks, radiofrequency ablation, stimulators and pain pumps. Learn how each works and what studies show.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
@@ -429,9 +431,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "spinal-cord-stimulation",
     title: "Spinal cord stimulation",
-    seoTitle: "Spinal Cord Stimulator: How It Works, Success Rate, Risks",
+    seoTitle: "Spinal Cord Stimulators for Pain Relief and Their Risks",
     description:
-      "An implanted device that sends mild electrical pulses to the spinal cord to quiet nerve pain. Covers who it helps, the test-first trial, success rates, the newer waveforms and closed-loop devices, and the real limits and risks.",
+      "Learn who may benefit from spinal cord stimulation, what happens during a trial and how to interpret success rates and device risks.",
     status: "sourced",
     lastUpdated: "2026-11-25",
     answer:
@@ -543,8 +545,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "physical-and-behavioral-therapies",
     title: "Physical & behavioral therapies",
+    seoTitle: "Physical Therapy and Behavioral Care for Pain",
     description:
-      "Physical therapy, cognitive behavioral therapy, mindfulness, and activity pacing help retrain a sensitized nervous system. Covers what clinical trials show and what an effective active-care program includes.",
+      "See how physical therapy, CBT, mindfulness and activity pacing fit into chronic pain care and what clinical trials have found.",
     status: "sourced",
     lastUpdated: "2026-08-28",
     answer:
@@ -655,8 +658,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "medication-organ-safety",
     title: "Pain medications & your organs: liver, kidneys, heart, and gut",
+    seoTitle: "How Pain Medicines Affect Your Liver, Kidneys and Heart",
     description:
-      "Organ-by-organ safety guide for common pain relievers: acetaminophen and the liver, NSAIDs and the kidneys, heart, blood pressure, and stomach, including label limits and risky drug combinations.",
+      "Review safety concerns with acetaminophen and NSAIDs, including stomach risks, blood pressure and overlapping ingredients in medicines.",
     status: "sourced",
     lastUpdated: "2026-09-05",
     answer:
@@ -754,8 +758,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "opioid-stewardship",
     title: "Opioids, honestly: dependence, tolerance, and staying safe",
+    seoTitle: "Opioid Safety, Dependence and Tolerance",
     description:
-      "Covers how opioids work, how physical dependence differs from addiction, tolerance and opioid-induced hyperalgesia, overdose risks, naloxone, safe storage, and what the CDC guideline recommends.",
+      "Learn how physical dependence differs from addiction, what increases overdose risk and where naloxone and safe storage fit in opioid safety.",
     status: "sourced",
     lastUpdated: "2026-10-04",
     answer:
@@ -834,7 +839,7 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         source: "NIH / NIDA",
         title: "Opioid Overdose Reversal Medications (Naloxone, Nalmefene)",
-        url: "https://nida.nih.gov/research-topics/opioid-overdose-reversal-medications",
+        url: "https://nida.nih.gov/research-topics/overdose-reversal-medications",
       },
     ],
     related: [
@@ -874,8 +879,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "comparing-your-options",
     title: "Comparing your options",
+    seoTitle: "How to Compare Pain Treatment Options",
     description:
-      "Summarizes the strength of evidence across pain treatments, why individual therapies often show modest average effects, how combining them helps, and how to evaluate treatment claims.",
+      "Learn how to weigh research on pain relief, understand average benefits, evaluate treatment claims and ask about combining approaches.",
     status: "sourced",
     lastUpdated: "2026-08-28",
     answer:
@@ -972,8 +978,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "piriformis-syndrome",
     title: "Piriformis syndrome and the deep hip",
+    seoTitle: "Deep Hip Pain and Piriformis Syndrome",
     description:
-      "Piriformis syndrome causes sciatica-like pain when the deep-hip muscle irritates the sciatic nerve. Covers its four defining features, diagnostic challenges, and targeted physical therapy.",
+      "Learn why piriformis syndrome can feel like sciatica, which signs clinicians look for and how targeted physical therapy fits into care.",
     status: "sourced",
     lastUpdated: "2026-09-10",
     answer:
@@ -1080,9 +1087,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "opioids-for-acute-pain",
     title: "Opioids for acute pain",
-    seoTitle: "Do Opioids Work for Acute Pain? What the Largest Evidence Review Found",
+    seoTitle: "Do Opioids Help With Acute Pain?",
     description:
-      "What the 2026 University of Sydney overview of 59 systematic reviews found about opioids for short-term pain: real benefit after painful procedures and in acute abdominal pain, very small benefit for sprains and strains, none for acute back and neck pain, and why an ibuprofen-and-acetaminophen prescription is often the evidence working.",
+      "Compare evidence for short-term pain relief after procedures, sprains and strains, and episodes of back or neck pain.",
     status: "sourced",
     lastUpdated: "2026-10-04",
     answer:
@@ -1181,10 +1188,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "ketamine",
     title: "Ketamine",
-    seoTitle:
-      "Ketamine for Chronic Pain: What the Evidence Says and Why At-Home Use Is Different",
+    seoTitle: "Ketamine for Chronic Pain and the Risks of Home Use",
     description:
-      "What ketamine is, how blocking the NMDA receptor turns down amplified pain signals, what the trials and the 2025 Cochrane review show, why a monitored infusion differs from a mailed lozenge, and what the ASA and FDA are asking for.",
+      "See what trials show about ketamine for pain, how monitored infusions differ from at-home use and why safety precautions matter.",
     status: "sourced",
     lastUpdated: "2026-10-04",
     answer:
@@ -1290,10 +1296,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "buprenorphine-for-pain",
     title: "Buprenorphine for chronic pain",
-    seoTitle:
-      "Buprenorphine for Chronic Pain: What It Is and What the Trial Showed",
+    seoTitle: "Buprenorphine for Chronic Pain Explained",
     description:
-      "Buprenorphine is a partial-agonist opioid with a ceiling on breathing suppression, FDA-approved for chronic pain in patch and buccal-film forms. Reviews how it works and what the 2025 JAMA Internal Medicine switching trial showed.",
+      "Learn how buprenorphine patches and films work and what a clinical trial found about switching from other opioids for chronic pain.",
     status: "sourced",
     lastUpdated: "2026-10-04",
     answer:
@@ -1413,8 +1418,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "cannabis-and-cannabinoids",
     title: "Cannabis and cannabinoids for pain",
+    seoTitle: "Can Cannabis, THC or CBD Ease Chronic Pain?",
     description:
-      "What the trials show about cannabis, THC, and CBD for chronic pain: a small average benefit, common side effects, thin long-term data, what the FDA has and has not approved, and what a leading guideline recommends.",
+      "Review the evidence on pain relief, side effects, FDA approvals and the limits of long-term research on cannabis and cannabinoids.",
     status: "sourced",
     lastUpdated: "2026-11-20",
     answer:
@@ -1515,8 +1521,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "tapering-opioids",
     title: "Tapering opioids safely",
+    seoTitle: "How Opioid Tapering Works and What to Expect",
     description:
-      "What the evidence and the CDC's 2022 guideline say about lowering long-term opioid doses: why slow and agreed is the standard, why abrupt or forced tapers are dangerous, what withdrawal means, and what to expect for pain afterwards.",
+      "Learn what CDC guidance says about planning a taper with your clinician, withdrawal symptoms and the risks of sudden dose changes.",
     status: "sourced",
     lastUpdated: "2026-11-14",
     answer:
@@ -1608,9 +1615,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "cgrp-and-headache-treatments",
     title: "CGRP therapies and headache medications",
-    seoTitle: "CGRP Migraine Drugs: Antibodies, Gepants, and Triptans",
+    seoTitle: "Migraine Medicines Compared From Triptans to CGRP Drugs",
     description:
-      "The CGRP antibodies and gepants designed for migraine, how they differ from triptans, what the trials show, and where Botox and cluster-headache care fit.",
+      "Compare CGRP antibodies, gepants and triptans for migraine. Learn what the trials show and where Botox and cluster headache treatments fit.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
@@ -1721,9 +1728,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "antidepressants-and-anticonvulsants",
     title: "Antidepressants and anticonvulsants for pain",
-    seoTitle: "Gabapentin, Pregabalin, and Duloxetine for Nerve Pain",
+    seoTitle: "Nerve Pain Medicines Compared",
     description:
-      "Gabapentin, pregabalin, duloxetine, and the tricyclics for nerve pain: why the names confuse, where the evidence holds, where a sciatica trial found nothing, and the breathing warning with sedating drugs.",
+      "Compare gabapentin, pregabalin and duloxetine for nerve pain. See what trials found for sciatica and why sedating drug combinations matter.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
@@ -1835,9 +1842,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "topicals-for-pain",
     title: "Topical treatments for pain",
-    seoTitle: "Lidocaine, Capsaicin, and Diclofenac Gel for Pain",
+    seoTitle: "Pain Relief With Patches, Creams and Gels",
     description:
-      "Lidocaine patches, capsaicin, and diclofenac gel: local tools for a joint or a strip of skin you can reach, what osteoarthritis trials add over rubbing, and why a hip is not a knee.",
+      "Compare lidocaine patches, capsaicin and diclofenac gel. Learn how the location of pain affects what a topical treatment can reach.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
@@ -1930,9 +1937,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "nerve-blocks-and-rfa",
     title: "Nerve blocks and radiofrequency ablation",
-    seoTitle: "Nerve Blocks and RFA: Facet Pain, How Long It Lasts",
+    seoTitle: "How Long Do Nerve Blocks and RFA Relieve Facet Pain?",
     description:
-      "Medial branch blocks and radiofrequency ablation for facet-joint pain: the test-then-treat sequence, how long relief lasts, what the MINT trials found, and why NICE still considers denervation after a positive block.",
+      "Learn why clinicians test a medial branch nerve before radiofrequency ablation and what trials found about relief from facet joint pain.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
@@ -2032,9 +2039,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "epidural-steroid-injections",
     title: "Epidural steroid injections",
-    seoTitle: "Epidural Steroid Injection: What It Helps, How Long It Lasts",
+    seoTitle: "When Do Epidural Steroid Injections Help?",
     description:
-      "Epidural steroid injections for radiating nerve-root pain: what Chou's review measured, why they do little for ordinary back pain, the LESS trial in stenosis, and the FDA's rare neurologic warning.",
+      "Learn how results differ for radiating nerve pain, back pain and spinal stenosis, how long relief may last and what risks to discuss.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
@@ -2130,9 +2137,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "muscle-relaxants-for-pain",
     title: "Muscle relaxants for pain",
-    seoTitle: "Muscle Relaxants for Back Pain: Cyclobenzaprine, What They Do",
+    seoTitle: "Do Muscle Relaxants Help Back Pain?",
     description:
-      "Most muscle relaxants sedate the nervous system rather than loosening a muscle. Covers ACP's acute-back listing, Cashin's 2021 review, the Friedman trial that adding cyclobenzaprine to naproxen did not help, and why they are a short course.",
+      "Review the evidence on cyclobenzaprine and other muscle relaxants for acute back pain, including sedation and limits on longer use.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
@@ -2217,9 +2224,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "joint-steroid-injections",
     title: "Joint steroid injections",
-    seoTitle: "Cortisone Shot in a Joint: How Long It Lasts, Knee vs Hip",
+    seoTitle: "How Long Does a Cortisone Shot in a Joint Last?",
     description:
-      "Cortisone into a knee, shoulder, or hip is not an epidural. Cochrane evidence for knee osteoarthritis is short-term. The joint is still the joint when the window closes.",
+      "Learn what to expect from steroid injections in the knee, shoulder or hip and what research shows about short-term osteoarthritis relief.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
@@ -2297,9 +2304,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "suzetrigine",
     title: "Suzetrigine (Journavx)",
-    seoTitle: "Journavx (Suzetrigine): The New NaV1.8 Pain Pill",
+    seoTitle: "How Journavx (Suzetrigine) Works for Acute Pain",
     description:
-      "Suzetrigine is a NaV1.8 blocker approved in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Covers the trials, the label, and what Vertex is still studying.",
+      "Find out how suzetrigine blocks NaV1.8, what its approval covers and which questions about chronic pain are still under study.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
@@ -2376,9 +2383,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "vertebroplasty-and-kyphoplasty",
     title: "Vertebroplasty and kyphoplasty",
-    seoTitle: "Vertebroplasty vs Kyphoplasty: Do They Work for Compression Fractures?",
+    seoTitle: "Spinal Fractures and Vertebroplasty vs. Kyphoplasty",
     description:
-      "Two 2009 sham-controlled NEJM trials found vertebroplasty no better than a simulated procedure for osteoporotic compression fractures. Kyphoplasty is a cousin, not a rebuttal.",
+      "Compare two procedures for painful spinal compression fractures and see what trials comparing vertebroplasty with a simulated procedure found.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
@@ -2455,9 +2462,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "intrathecal-pumps",
     title: "Intrathecal pumps",
-    seoTitle: "Intrathecal Pain Pump: Cancer Pain, How It Works, Risks",
+    seoTitle: "How an Intrathecal Pain Pump Works",
     description:
-      "A pump under the skin delivers medicine into spinal fluid. Strongest evidence is in cancer pain when pills are failing. Covers the Smith trial, ziconotide, hardware risks, and who refills it.",
+      "Learn how a pump delivers medicine into spinal fluid, when it is considered for cancer pain and what to ask about refills and device risks.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
@@ -2535,9 +2542,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "acetaminophen-and-nsaids",
     title: "Acetaminophen and NSAIDs",
-    seoTitle: "Tylenol vs Ibuprofen: Acetaminophen, NSAIDs, and When to Use Each",
+    seoTitle: "Tylenol vs. Ibuprofen for Pain Relief",
     description:
-      "Acetaminophen acts centrally with little anti-inflammatory effect. NSAIDs block prostaglandins at the tissue. Covers the stacking trap in cold medicines, ACP's back-pain listing, and why stomach, kidney, and heart history decide.",
+      "Compare acetaminophen and NSAIDs, learn how to spot duplicate ingredients in cold medicines and see why kidney, heart and stomach history matters.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
@@ -2625,9 +2632,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "movement-as-medicine",
     title: "Movement as medicine",
-    seoTitle: "Exercise for Pain: Why Guidelines Put Movement First",
+    seoTitle: "How Exercise Can Help Chronic Pain",
     description:
-      "Exercise treats pain through chemistry and threat-unlearning, not fitness culture. Hayden's Cochrane review found it probably reduces chronic low back pain versus usual care. Effects are modest. Adherence is the active ingredient.",
+      "Explore how movement affects the nervous system, what trials show for chronic low back pain and why sticking with activity matters.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
@@ -2685,9 +2692,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "pacing-for-pain",
     title: "Pacing for pain",
-    seoTitle: "Pacing for Chronic Pain: Stop the Boom-Bust Cycle",
+    seoTitle: "Pacing With Chronic Pain to Avoid a Crash",
     description:
-      "Boom-bust is a good day that becomes a crash. Pacing is a bad-day baseline, increased by plan not by pain. It is a skill, not a personality trait.",
+      "Learn how the boom-bust cycle develops and how activity pacing uses a steady baseline and planned increases to manage daily tasks.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
@@ -2744,9 +2751,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "cbt-and-mindfulness-for-pain",
     title: "CBT and mindfulness for pain",
-    seoTitle: "CBT vs Mindfulness for Chronic Pain: What the Trials Show",
+    seoTitle: "CBT vs. Mindfulness for Chronic Pain",
     description:
-      "CBT retrains thoughts and behaviors that amplify pain. MBSR trains attention. Cochrane finds modest CBT benefits. Cherkin's JAMA trial found MBSR and CBT both beat usual care for chronic low back pain, and tied with each other.",
+      "Compare cognitive behavioral therapy and mindfulness training. See what a trial found when it tested both approaches for chronic low back pain.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
@@ -2805,9 +2812,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "complementary-pain-treatments",
     title: "Complementary treatments for pain",
-    seoTitle: "Acupuncture, TENS, and Chiropractic for Pain: What Trials Show",
+    seoTitle: "Do Acupuncture, TENS and Chiropractic Care Ease Pain?",
     description:
-      "Vickers found acupuncture better than sham and better than no acupuncture, with a small extra versus sham. TENS evidence is mixed. Rubinstein found spinal manipulation's effect versus other care may not be clinically important.",
+      "Compare research on acupuncture, electrical nerve stimulation and spinal manipulation, including the size and limits of reported benefits.",
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:

@@ -21,10 +21,11 @@ export const HUBS: Hub[] = [
   {
     slug: "what-is-pain-medicine",
     title: "What is pain medicine?",
+    seoTitle: "What Does a Pain Specialist Do?",
     description:
-      "Pain medicine is a board-certified medical specialty dedicated to diagnosing, treating, and managing pain. Learn who pain specialists are and how the specialty works.",
+      "Learn how pain medicine works, who is on a pain care team and when to ask about a referral to a specialist.",
     status: "sourced",
-    lastUpdated: "2026-08-27",
+    lastUpdated: "2026-11-15",
     heading: "What is pain medicine?",
     intro: [
       "Pain medicine is a recognized medical specialty – physicians who complete additional fellowship training focused specifically on diagnosing and treating pain, then earn board certification in the field.",
@@ -73,10 +74,11 @@ export const HUBS: Hub[] = [
   {
     slug: "understanding-pain",
     title: "Understanding pain",
+    seoTitle: "Why We Feel Pain and Why It Can Last",
     description:
-      "How pain works: acute vs. chronic pain, the three recognized types of pain, and why pain is more than tissue damage.",
+      "Explore the different types of pain and learn how sleep, stress and the nervous system can affect what you feel.",
     status: "sourced",
-    lastUpdated: "2026-08-26",
+    lastUpdated: "2026-11-15",
     heading: "Understanding pain",
     intro: [
       "Pain is not a simple alarm wire from body to brain. It is an experience the nervous system constructs, which is why two people with the same injury can hurt very differently, and why pain can persist after tissue has healed.",
@@ -148,10 +150,11 @@ export const HUBS: Hub[] = [
   {
     slug: "treatments",
     title: "Pain treatments today",
+    seoTitle: "Pain Relief Options and How They Compare",
     description:
-      "The full landscape of evidence-based pain treatment: medications, interventional procedures, and physical and behavioral therapies.",
+      "Compare pain medicines, injections, physical therapy and behavioral approaches. See what the evidence says about each option.",
     status: "sourced",
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-12",
     heading: "Pain treatments today",
     intro: [
       "Pain medicine today offers far more than pills. Treatment spans medication classes with very different mechanisms, image-guided procedures, neuromodulation devices, and physical and psychological therapies with real evidence behind them.",
@@ -315,6 +318,11 @@ export const HUBS: Hub[] = [
         href: "/treatments/buprenorphine-for-pain",
       },
       {
+        title: "Kratom",
+        blurb: "What studies say about pain relief, dependence and concentrated 7-OH products.",
+        href: "/treatments/kratom",
+      },
+      {
         title: "Cannabis and cannabinoids for pain",
         blurb:
           "Neither wonder drug nor nothing: the small average benefit in trials, the common side effects, and what the FDA has and has not approved.",
@@ -331,10 +339,11 @@ export const HUBS: Hub[] = [
   {
     slug: "conditions",
     title: "Pain conditions",
+    seoTitle: "Pain Conditions A–Z and Treatment Options",
     description:
-      "Condition-by-condition guides to common pain conditions: why it hurts, today's treatment approaches, and when to see a specialist.",
+      "Find your condition by name and learn about possible causes, treatment options and when to ask for specialist care.",
     status: "sourced",
-    lastUpdated: "2026-09-08",
+    lastUpdated: "2026-11-15",
     heading: "Pain conditions",
     intro: [
       "Every pain condition has its own mechanism, its own treatment ladder, and its own research pipeline. These guides connect all three – what it is, what helps today, and what science is working on next.",
@@ -472,6 +481,7 @@ export const HUBS: Hub[] = [
   {
     slug: "future-of-pain-medicine",
     title: "Future of Pain Medicine: New and Emerging Treatments",
+    seoTitle: "New Pain Treatments and Clinical Trials",
     description:
       "See which new pain treatments are available, which are still in trials, and what to ask about study evidence, coverage, and access.",
     status: "sourced",

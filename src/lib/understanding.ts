@@ -44,8 +44,9 @@ export const ARTICLES: Article[] = [
     hub: HUB,
     slug: "how-pain-works",
     title: "How pain works",
+    seoTitle: "How Pain Signals Reach the Brain",
     description:
-      "Pain signals start at peripheral nerve endings, pass through a spinal cord filter, and are interpreted by the brain. Explains why tissue damage and pain intensity do not always match.",
+      "Follow a pain signal from nerve endings through the spinal cord to the brain and learn why pain intensity can differ from the extent of an injury.",
     status: "sourced",
     lastUpdated: LAST_UPDATED,
     answer:
@@ -113,8 +114,9 @@ export const ARTICLES: Article[] = [
     hub: HUB,
     slug: "types-of-pain",
     title: "The three types of pain",
+    seoTitle: "Three Types of Pain and How They Differ",
     description:
-      "Clinicians group pain into nociceptive, neuropathic, and nociplastic mechanisms. Knowing which type is active helps guide which treatments are likely to work.",
+      "Learn the differences between nociceptive, neuropathic and nociplastic pain and why the distinction matters for treatment.",
     status: "sourced",
     lastUpdated: LAST_UPDATED,
     answer:
@@ -182,8 +184,9 @@ export const ARTICLES: Article[] = [
     hub: HUB,
     slug: "acute-vs-chronic-pain",
     title: "Acute vs. chronic pain",
+    seoTitle: "Acute vs. Chronic Pain and Why It Matters",
     description:
-      "Acute pain fades as tissues heal, whereas chronic pain lasts beyond three months and involves changes in how the nervous system processes signals. Explains why treatment shifts after that mark.",
+      "Learn what the three-month mark means, how the nervous system changes when pain persists and why care may change over time.",
     status: "sourced",
     lastUpdated: LAST_UPDATED,
     answer:
@@ -251,8 +254,9 @@ export const ARTICLES: Article[] = [
     hub: HUB,
     slug: "measuring-pain",
     title: "Measuring pain",
+    seoTitle: "How to Describe Pain Beyond a 0–10 Rating",
     description:
-      "Explains why pain is difficult to quantify, the 1947 \"dol\" scale experiment, what the 0-to-10 rating misses, and practical ways to describe pain to your care team.",
+      "See what a pain score can miss and how to talk with your care team about the ways pain affects your daily life.",
     status: "sourced",
     lastUpdated: "2026-08-31",
     answer:
@@ -344,8 +348,9 @@ export const ARTICLES: Article[] = [
     hub: HUB,
     slug: "pain-and-sleep",
     title: "Pain and sleep",
+    seoTitle: "Why Poor Sleep Can Make Pain Worse",
     description:
-      "Poor sleep lowers the nervous system's pain threshold the next day more reliably than daytime pain disrupts sleep. Covers the biology behind that link and what improves sleep in chronic pain.",
+      "Explore the two-way link between sleep and pain, how sleep affects pain sensitivity and what researchers have learned about improving sleep.",
     status: "sourced",
     lastUpdated: "2026-08-27",
     answer:
@@ -432,8 +437,9 @@ export const ARTICLES: Article[] = [
     hub: HUB,
     slug: "pain-and-emotion",
     title: "Pain and emotion",
+    seoTitle: "How Stress and Fear Can Affect Pain",
     description:
-      "Pain and emotion share overlapping brain circuits, so stress and fear can amplify physical pain. Explains why psychological therapies work through measurable biology.",
+      "Learn how emotion and physical pain share brain pathways and why psychological therapies are part of some pain treatment plans.",
     status: "sourced",
     lastUpdated: "2026-08-27",
     answer:
@@ -534,9 +540,9 @@ export const ARTICLES: Article[] = [
     hub: HUB,
     slug: "the-placebo-effect",
     title: "The placebo effect",
-    seoTitle: "The Placebo Effect: What It Is and How It Works",
+    seoTitle: "The Placebo Effect and How It Works",
     description:
-      "Expectation can trigger the brain's own pain-relief chemistry, producing real but limited analgesia. Explains how a placebo differs from the placebo effect and what it does and cannot do.",
+      "What happens when you expect pain relief? Learn how the brain responds, how trials measure the placebo effect and where its limits lie.",
     status: "sourced",
     lastUpdated: "2026-09-20",
     answer:
@@ -672,8 +678,9 @@ export const ARTICLES: Article[] = [
     hub: HUB,
     slug: "the-nocebo-effect",
     title: "The nocebo effect",
+    seoTitle: "Why Expecting Pain Can Make It Worse",
     description:
-      "Expecting harm can amplify pain or trigger side effects through measurable brain chemistry. Covers clinical trials where framing changed drug response and how clinicians reduce nocebo effects.",
+      "Learn about the nocebo effect, how expectations can influence pain and side effects, and why the words clinicians use matter.",
     status: "sourced",
     lastUpdated: "2026-09-08",
     answer:
@@ -793,9 +800,9 @@ export const ARTICLES: Article[] = [
     hub: HUB,
     slug: "attention-and-distraction",
     title: "Attention and distraction",
-    seoTitle: "Why Distraction Reduces Pain: The Science of Attention and Pain",
+    seoTitle: "Why Distraction Can Ease Pain",
     description:
-      "Why distraction reduces pain: attention is a dial on the brain's descending pain-control pathway, cortex to periaqueductal grey to spinal cord, caught on brain scans. Why a child's cartoon and an adult's absorbing task work, why focusing on pain turns the dial up, and the limits for persistent pain.",
+      "See how attention changes pain signals between the brain and spinal cord, what brain scans reveal and where distraction has limits.",
     status: "sourced",
     lastUpdated: "2026-10-04",
     answer:
@@ -904,8 +911,9 @@ export const ARTICLES: Article[] = [
     hub: HUB,
     slug: "central-sensitization",
     title: "Central sensitization",
+    seoTitle: "Why Pain Gets Amplified in Central Sensitization",
     description:
-      "Why pain can be far greater than any injury explains: how the spinal cord and brain turn up their own gain, what that feels like, how it relates to nociplastic pain, and why it changes which treatments help.",
+      "Learn what central sensitization feels like, how the brain and spinal cord amplify signals and how it relates to nociplastic pain.",
     status: "sourced",
     lastUpdated: "2026-11-14",
     answer:

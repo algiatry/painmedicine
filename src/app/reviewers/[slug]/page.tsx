@@ -27,7 +27,7 @@ export async function generateMetadata({
   if (!r) return {};
   return pageMetadata({
     title: `${r.name}, ${r.credentials} – Medical Reviewer`,
-    description: `${r.headline}. ${r.bio[0]}`,
+    description: `Explore ${r.name}’s credentials, disclosures and medical reviews on ${SITE.name}.`,
     path: `/reviewers/${r.slug}`,
   });
 }

@@ -9,7 +9,7 @@ import { breadcrumbJsonLd, faqJsonLd, medicalWebPageJsonLd } from "@/lib/schema"
 import { HUBS, getHub } from "@/lib/hubs";
 import { pageMetadata } from "@/lib/metadata";
 import ArticleEmblem from "@/components/ArticleEmblem";
-import TreatmentAccess from "@/components/future/TreatmentAccess";
+import TreatmentAccess, { accessQuestions } from "@/components/future/TreatmentAccess";
 
 export const dynamicParams = false;
 
@@ -26,7 +26,7 @@ export async function generateMetadata({
   const hub = getHub(slug);
   if (!hub) return {};
   return pageMetadata({
-    title: hub.title,
+    title: hub.seoTitle ?? hub.title,
     description: hub.description,
     path: `/${hub.slug}`,
   });
@@ -53,11 +53,13 @@ export default async function HubPage({
   const directory = isConditions ? [...groups] : [["", hub.planned] as const];
   const isFutureHub = hub.slug === "future-of-pain-medicine";
 
+  const questions = [...(hub.faqs ?? []), ...(isFutureHub ? accessQuestions : [])];
+
   return (
     <article className="editorial-shell">
       <JsonLd
         data={medicalWebPageJsonLd({
-          title: hub.title,
+          title: hub.heading,
           description: hub.description,
           path: `/${hub.slug}`,
           lastUpdated: hub.lastUpdated,
@@ -66,7 +68,7 @@ export default async function HubPage({
           status: hub.status,
         })}
       />
-      {hub.faqs && hub.faqs.length > 0 && <JsonLd data={faqJsonLd(hub.faqs)} />}
+      {questions.length > 0 && <JsonLd data={faqJsonLd(questions)} />}
 
       <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: hub.title, path: `/${hub.slug}` }])} />
       <nav aria-label="Breadcrumb" className="mb-4 text-sm text-subtle">
