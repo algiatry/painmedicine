@@ -27,7 +27,7 @@ export default function CareHub({ hub }: { hub: Hub }) {
             <Link href="/find-help#certified" className="rounded-lg bg-teal-700 px-4 py-3 font-semibold text-white hover:bg-teal-800">Find a specialist</Link>
             <a href="#plan-visit" className="rounded-lg border border-brand px-4 py-3 font-semibold text-brand-strong hover:underline">Plan my visit</a>
           </div>
-          <Link href="/find-help#red-flags" className={link}>When to seek urgent care</Link>
+          <Link href="/find-help#red-flags" className={link}>Warning signs when choosing a pain clinic</Link>
           <ReadingControls />
           <ReviewByline status={hub.status} review={hub.review} lastUpdated={hub.lastUpdated} hub={hub.slug} />
         </div>

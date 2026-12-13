@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 440 270">
+<circle cx="210" cy="115" r="70" fill="#ffb960"/>
+<circle cx="210" cy="115" r="75" fill="none" stroke="#df9c51" stroke-dasharray="1 7"/>
+<circle cx="210" cy="115" r="80" fill="none" stroke="#df9c51" stroke-dasharray="1 7"/>
+<circle cx="210" cy="115" r="85" fill="none" stroke="#df9c51" stroke-dasharray="1 7"/>
+<circle cx="210" cy="115" r="90" fill="none" stroke="#df9c51" stroke-dasharray="1 7"/>
+<circle cx="210" cy="115" r="95" fill="none" stroke="#df9c51" stroke-dasharray="1 7"/>
+<circle cx="210" cy="115" r="100" fill="none" stroke="#df9c51" stroke-dasharray="1 7"/>
+<circle cx="210" cy="115" r="105" fill="none" stroke="#df9c51" stroke-dasharray="1 7"/>
+<circle cx="210" cy="115" r="110" fill="none" stroke="#df9c51" stroke-dasharray="1 7"/>
+<circle cx="210" cy="115" r="115" fill="none" stroke="#df9c51" stroke-dasharray="1 7"/>
+<circle cx="210" cy="115" r="120" fill="none" stroke="#df9c51" stroke-dasharray="1 7"/>
+<circle cx="210" cy="115" r="125" fill="none" stroke="#df9c51" stroke-dasharray="1 7"/>
+<circle cx="210" cy="115" r="130" fill="none" stroke="#df9c51" stroke-dasharray="1 7"/>
+<path fill="#84bfad" d="M10 135 Q120 73 222 135 T430 115 Q220 310 10 135"/>
+<path fill="#40998c" d="M10 169 Q120 107 222 169 T430 149 Q220 310 10 169"/>
+<path fill="#166961" d="M10 203 Q120 141 222 203 T430 183 Q220 310 10 203"/>
+<path fill="#ffebbc" d="M206 143C420 173 70 191 255 245L184 245C30 176 395 181 206 143"/>
+<path fill="#0d514e" d="M100 116l-15 54h30Z"/>
+<path stroke="#0d514e" stroke-width="3" d="M100 116v65"/>
+<path fill="#0d514e" d="M320 145l-15 54h30Z"/>
+<path stroke="#0d514e" stroke-width="3" d="M320 145v65"/>
+<path fill="#0d514e" d="M361 131l-15 54h30Z"/>
+<path stroke="#0d514e" stroke-width="3" d="M361 131v65"/>
+</svg>
