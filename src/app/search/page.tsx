@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import SearchBrowsePaths from "@/components/SearchBrowsePaths";
-import { buildSearchIndex, prepare, search } from "@/lib/search";
+import { buildSearchIndex, prepare, search, suggestSpelling } from "@/lib/search";
 
 export const metadata: Metadata = {
   title: "Search Pain Guides and Definitions",
@@ -20,25 +20,31 @@ const INDEX = prepare(buildSearchIndex());
 
 const MAX_RESULTS = 20;
 
-function searchHref(query: string, section: string) {
+function searchHref(query: string, section: string, page = 1) {
   const params = new URLSearchParams({ q: query });
   if (section) params.set("section", section);
+  if (page > 1) params.set("page", String(page));
   return `/search?${params}`;
 }
 
 export default async function SearchPage({
   searchParams,
 }: {
-  searchParams: Promise<{ q?: string | string[]; section?: string | string[] }>;
+  searchParams: Promise<{ q?: string | string[]; section?: string | string[]; page?: string | string[] }>;
 }) {
-  const { q: raw, section } = await searchParams;
+  const { q: raw, section, page } = await searchParams;
   const q = (Array.isArray(raw) ? raw[0] ?? "" : raw ?? "").trim();
   const matches = q ? search(INDEX, q, INDEX.length) : [];
   const sections = [...new Set(matches.map((result) => result.section))].sort((a, b) => a.localeCompare(b, "en"));
   const activeSection = typeof section === "string" && sections.length > 1 && sections.includes(section) ? section : "";
   // Apply the filter before the display cap so lower-ranked sections remain browsable.
   const filtered = activeSection ? matches.filter((result) => result.section === activeSection) : matches;
-  const results = filtered.slice(0, MAX_RESULTS);
+  const pageCount = Math.max(1, Math.ceil(filtered.length / MAX_RESULTS));
+  const requested = typeof page === "string" ? Number(page) : 1;
+  const current = Number.isSafeInteger(requested) && requested > 0 ? Math.min(requested, pageCount) : 1;
+  const start = (current - 1) * MAX_RESULTS;
+  const results = filtered.slice(start, start + MAX_RESULTS);
+  const suggestion = q && !matches.length ? suggestSpelling(INDEX, q) : undefined;
 
   return (
     <div className="mx-auto max-w-[42rem] px-4 sm:px-6 py-14">
@@ -55,7 +61,9 @@ export default async function SearchPage({
         <input
           type="search"
           name="q"
+          key={q}
           defaultValue={q}
+          aria-describedby="search-help"
           placeholder="Search conditions, treatments, terms…"
           aria-label="Search PainMedicine.com"
           enterKeyHint="search"
@@ -69,16 +77,27 @@ export default async function SearchPage({
         </button>
       </form>
 
+      <p id="search-help" className="mt-3 text-sm text-muted">
+        Search for a symptom or topic. Leave out personal details because your words appear in the page address.
+      </p>
+
       {q === "" ? (
-        <p className="mt-8 text-body">
-          Type a word or two — a condition, a treatment, or a term you saw —
-          and press Search.
-        </p>
+        <div className="mt-8">
+          <h2 className="text-xl font-semibold text-ink">Browse by topic</h2>
+          <SearchBrowsePaths />
+        </div>
       ) : results.length === 0 ? (
-        <div className="mt-8 space-y-2">
-          <p className="break-words text-body">
-            No results for <strong>“{q}”</strong>. Try a shorter term or browse by topic.
-          </p>
+        <div className="mt-8 space-y-2 wrap-anywhere">
+          <p>No results for <strong>“{q}”</strong>.</p>
+          {suggestion && (
+            <p>
+              Did you mean{" "}
+              <Link href={searchHref(suggestion, "")} prefetch={false} className="font-semibold text-brand-strong underline underline-offset-4">
+                {suggestion}
+              </Link>?
+            </p>
+          )}
+          <p>Try fewer words, like “back pain” or “first visit”, or browse a guide.</p>
           <SearchBrowsePaths />
         </div>
       ) : (
@@ -105,8 +124,8 @@ export default async function SearchPage({
               </ul>
             </nav>
           )}
-          <p className="mt-8 text-sm text-subtle" aria-live="polite">
-            {filtered.length > MAX_RESULTS && `Showing ${MAX_RESULTS} of `}
+          <p className="mt-8 wrap-anywhere text-sm text-subtle" aria-live="polite">
+            {filtered.length > MAX_RESULTS && `Showing ${start + 1}–${start + results.length} of `}
             {filtered.length} result{filtered.length === 1 ? "" : "s"} for{" "}
             <span className="font-semibold text-ink">“{q}”</span>
             {activeSection && <> in <strong>{activeSection}</strong></>}
@@ -116,6 +135,7 @@ export default async function SearchPage({
               <li key={r.href}>
                 <Link
                   href={r.href}
+                  prefetch={false}
                   className="group block rounded-xl border border-transparent px-3 py-4 transition-colors hover:border-line hover:bg-paper/70 sm:px-4"
                 >
                   <span className="text-xs font-medium uppercase tracking-wide text-subtle">
@@ -132,6 +152,21 @@ export default async function SearchPage({
               </li>
             ))}
           </ul>
+          {pageCount > 1 && (
+            <nav aria-label="Search result pages" className="mt-6 flex flex-wrap items-center justify-between gap-3 text-sm">
+              {current > 1 && (
+                <Link href={searchHref(q, activeSection, current - 1)} prefetch={false} className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4">
+                  Previous results
+                </Link>
+              )}
+              <span>Page {current} of {pageCount}</span>
+              {current < pageCount && (
+                <Link href={searchHref(q, activeSection, current + 1)} prefetch={false} className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4">
+                  Next results
+                </Link>
+              )}
+            </nav>
+          )}
         </>
       )}
     </div>

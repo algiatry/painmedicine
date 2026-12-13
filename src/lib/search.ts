@@ -7,7 +7,7 @@ import { GLOSSARY, termSlug } from "./glossary";
 /**
  * Site search. The index is built from the same typed records the pages are
  * rendered from, served once as static JSON (/search-index.json), and ranked
- * in the browser – no third-party service, no query ever leaves the device.
+ * locally in the header. The full results page ranks submitted GET queries on the server.
  */
 export type SearchEntry = {
   /** Title shown in results. */
@@ -37,21 +37,24 @@ const SECTION: Record<string, string> = {
  * covers – this is a ranking aid, never a promise of content that isn't there.
  */
 export const ALIASES: Record<string, string> = {
+  "/what-is-pain-medicine": "pain management pain specialist pain clinic",
+  "/what-is-pain-medicine/your-first-visit": "first appointment what to bring questions to ask my doctor",
+  "/understanding-pain/pain-and-sleep": "trouble sleeping sleep problems insomnia",
   "/understanding-pain/central-sensitization": "sensitisation nociplastic amplified pain hypersensitivity pain with normal scan",
-  "/conditions/low-back-pain": "backache back ache lumbar spine",
-  "/conditions/sciatica": "pinched nerve leg pain herniated disc slipped disc radiculopathy",
-  "/conditions/neuropathic-pain": "nerve pain neuropathy burning tingling numbness",
+  "/conditions/low-back-pain": "lower back pain my back hurts backache back ache lumbar spine",
+  "/conditions/sciatica": "pain down my leg shooting pain down leg pinched nerve leg pain herniated disc slipped disc radiculopathy",
+  "/conditions/neuropathic-pain": "nerve pain burning feet pins and needles neuropathy burning tingling numbness",
   "/conditions/migraine": "headache headaches",
   "/conditions/tension-and-cluster-headache":
-    "headache headaches tension headache stress headache rebound headache medication overuse",
+    "head hurts headache headaches tension headache stress headache rebound headache medication overuse",
   "/conditions/arthritis-pain": "osteoarthritis rheumatoid joint pain",
-  "/conditions/knee-and-hip-osteoarthritis": "knee pain hip pain knee arthritis hip arthritis knee replacement cortisone shot glucosamine prp",
+  "/conditions/knee-and-hip-osteoarthritis": "pain in my knees knee pain hip pain knee arthritis hip arthritis knee replacement cortisone shot glucosamine prp",
   "/conditions/fibromyalgia": "fibro widespread pain",
   "/conditions/persistent-postsurgical-pain": "pain after surgery operation postoperative",
   "/conditions/diabetic-neuropathy": "diabetes nerve pain feet peripheral neuropathy",
   "/conditions/spinal-stenosis": "narrowing spine neurogenic claudication",
   "/conditions/crps": "complex regional pain syndrome reflex sympathetic dystrophy rsd",
-  "/conditions/tmj-disorders": "jaw pain temporomandibular",
+  "/conditions/tmj-disorders": "jaw pain jaw clicking jaw hurts temporomandibular",
   "/conditions/chronic-pelvic-pain": "pelvis pelvic floor",
   "/conditions/central-post-stroke-pain": "stroke thalamic pain",
   "/conditions/shoulder-pain": "rotator cuff frozen shoulder",
@@ -127,6 +130,7 @@ export function buildSearchIndex(): SearchEntry[] {
     summary: h.description,
     reviewLabel: reviewLabel(h),
     body: h.intro.join(" "),
+    aliases: ALIASES[`/${h.slug}`],
   }));
 
   const glossary = GLOSSARY.map((t) => ({
@@ -144,6 +148,7 @@ export function buildSearchIndex(): SearchEntry[] {
       section: "Page",
       summary:
         "Crisis lines, how to find a board-certified pain specialist, and where to turn for urgent help.",
+      aliases: "pain doctor near me find a pain specialist pain clinic near me",
       body: "988 SAMHSA helpline emergency referral directory doctor near me",
     },
     {
@@ -157,7 +162,7 @@ export function buildSearchIndex(): SearchEntry[] {
       title: "Editorial board",
       href: "/reviewers",
       section: "Page",
-      summary: "The medical reviewers behind the site, and the open call for new ones.",
+      summary: "How medical review works, what reviewers check and how to join the board.",
       body: "reviewers physicians credentials medically reviewed",
     },
   ];
@@ -199,7 +204,8 @@ export function prepare(entries: SearchEntry[]): PreparedEntry[] {
     _title: tokens(e.title),
     _aliases: tokens(e.aliases ?? ""),
     _summary: tokens(e.summary),
-    _body: tokens(e.body),
+    // Scoring only uses the best match per word. Repetitions add no weight.
+    _body: [...new Set(tokens(e.body))],
   }));
 }
 
@@ -233,7 +239,11 @@ export function search(entries: PreparedEntry[], query: string, limit = 8): Prep
     if (title === phrase) score += 60;
     else if (title.startsWith(phrase)) score += 30;
     else if (title.includes(phrase)) score += 15;
-    else if (terms.length > 1 && entry._aliases.join(" ").includes(phrase)) score += 15;
+    else if (terms.length > 1) {
+      const aliases = entry._aliases.join(" ");
+      if (aliases.startsWith(phrase)) score += 30;
+      else if (aliases.includes(phrase)) score += 15;
+    }
     // Full guides answer a search better than a one-line definition.
     if (entry.section !== "Glossary") score += 2;
     scored.push({ entry, score });
@@ -242,4 +252,35 @@ export function search(entries: PreparedEntry[], query: string, limit = 8): Prep
     .sort((a, b) => b.score - a.score || a.entry.title.localeCompare(b.entry.title))
     .slice(0, limit)
     .map((s) => s.entry);
+}
+
+/** One substitution, omitted/extra letter, or adjacent transposition. */
+function oneEdit(a: string, b: string): boolean {
+  if (Math.abs(a.length - b.length) > 1 || a === b) return false;
+  if (a.length < b.length) return oneEdit(b, a);
+  let i = 0;
+  while (a[i] === b[i]) i++;
+  if (a.length !== b.length) return a.slice(i + 1) === b.slice(i);
+  return a.slice(i + 1) === b.slice(i + 1) ||
+    (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
+}
+
+/** Offer a single unambiguous title correction after a miss. Never redirect a query. */
+export function suggestSpelling(entries: PreparedEntry[], query: string): string | undefined {
+  const terms = tokens(query);
+  if (!terms.length || terms.length > 6) return;
+  const words = new Set(entries.flatMap((entry) => entry._title));
+  const candidates = new Set<string>();
+  for (const [i, term] of terms.entries()) {
+    if (!/^[a-z]{5,32}$/.test(term) || words.has(term)) continue;
+    for (const word of words) {
+      if (!/^[a-z]{5,32}$/.test(word) || !oneEdit(term, word)) continue;
+      const corrected = [...terms];
+      corrected[i] = word;
+      const candidate = corrected.join(" ");
+      if (search(entries, candidate, 1).length) candidates.add(candidate);
+      if (candidates.size > 1) return;
+    }
+  }
+  return candidates.values().next().value;
 }
