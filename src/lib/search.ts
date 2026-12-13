@@ -145,6 +145,14 @@ export function buildSearchIndex(): SearchEntry[] {
 
   const pages = [
     {
+      title: "Reading paths by goal",
+      href: "/reading-paths",
+      section: "Page",
+      summary: "Find guides about pain, daily life, treatment options and preparing for a visit.",
+      aliases: "where do I start getting started guides by goal",
+      body: "",
+    },
+    {
       title: "Printable first visit checklist",
       href: "/visit-checklist",
       section: "Page",

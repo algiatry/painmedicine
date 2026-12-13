@@ -133,6 +133,8 @@ test("everyday questions lead to relevant guides and care navigation", () => {
     ["nerve pain", "/conditions/neuropathic-pain"],
     ["pain in my knees", "/conditions/knee-and-hip-osteoarthritis"],
     ["pain management", "/what-is-pain-medicine"],
+    ["where do I start", "/reading-paths"],
+    ["reading paths", "/reading-paths"],
     ["printable appointment checklist", "/visit-checklist"],
     ["first appointment", "/what-is-pain-medicine/your-first-visit"],
   ]) assert.equal(search(index, query)[0]?.href, href, query);

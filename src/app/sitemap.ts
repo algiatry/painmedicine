@@ -11,6 +11,7 @@ const STATIC_PAGES: { path: string; lastModified: string }[] = [
   { path: "/about", lastModified: "2026-12-13" },
   { path: "/medical-disclaimer", lastModified: "2026-11-15" },
   { path: "/find-help", lastModified: "2026-11-15" },
+  { path: "/reading-paths", lastModified: "2026-12-13" },
   { path: "/visit-checklist", lastModified: "2026-12-13" },
   { path: "/glossary", lastModified: "2026-11-15" },
   { path: "/reviewers", lastModified: "2026-11-15" },
