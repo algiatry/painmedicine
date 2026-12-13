@@ -138,6 +138,22 @@ test("everyday questions lead to relevant guides and care navigation", () => {
   ]) assert.equal(search(index, query)[0]?.href, href, query);
 });
 
+test("comparison searches find the guide while broad searches find the treatments hub", () => {
+  const index = prepare(buildSearchIndex());
+  for (const query of [
+    "compare treatments",
+    "compare pain treatments",
+    "compare pain treatment options",
+    "treatment comparison",
+    "how do I compare my options",
+  ]) {
+    assert.equal(search(index, query)[0]?.href, "/treatments/comparing-your-options", query);
+  }
+  for (const query of ["pain treatments", "pain treatment options", "treatment options"]) {
+    assert.equal(search(index, query)[0]?.href, "/treatments", query);
+  }
+});
+
 test("spelling suggestions are optional and preserve other terms", () => {
   const index = prepare(buildSearchIndex());
   for (const [query, suggestion] of [

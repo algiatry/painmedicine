@@ -60,6 +60,9 @@ export const ALIASES: Record<string, string> = {
   "/conditions/trigeminal-neuralgia": "facial pain face pain tic douloureux electric shock",
   "/conditions/shingles-pain": "herpes zoster phn nerve pain after shingles rash vaccine shingrix",
   "/conditions/neck-pain": "cervical spine pinched nerve arm",
+  "/treatments": "pain treatment options",
+  "/treatments/comparing-your-options":
+    "compare pain treatments treatment comparison compare my options",
   "/treatments/cannabis-and-cannabinoids": "marijuana weed thc cbd cbd oil medical marijuana hemp",
   "/treatments/medications-for-pain":
     "painkillers pain relievers medicine drugs pills nsaids ibuprofen acetaminophen tylenol gabapentin",
