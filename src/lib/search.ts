@@ -145,6 +145,13 @@ export function buildSearchIndex(): SearchEntry[] {
 
   const pages = [
     {
+      title: "Your pain toolkit",
+      href: "/pain-toolkit",
+      section: "Page",
+      summary: "Keep a temporary pain journal, save guides and choose questions for your visit.",
+      body: "pain diary saved guides",
+    },
+    {
       title: "Reading paths by goal",
       href: "/reading-paths",
       section: "Page",
