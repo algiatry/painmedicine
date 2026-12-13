@@ -12,7 +12,7 @@ import {
 import { getHub } from "@/lib/hubs";
 import { ALL_ARTICLES, getArticle } from "@/lib/articles";
 import { ARTICLE_BODIES } from "@/components/bodies";
-import { SITE, correctionHref } from "@/lib/site";
+import { SITE, TREATMENT_COMPARISON, correctionHref } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
 import ArticleEmblem from "@/components/ArticleEmblem";
 import ArticleToc from "@/components/ArticleToc";
@@ -51,7 +51,8 @@ export default async function ArticlePage({
   const parentHub = getHub(a.hub);
   const parentTitle = parentHub?.title ?? "Understanding pain";
   const Body = ARTICLE_BODIES[a.slug];
-  const correction = correctionHref(`/${a.hub}/${a.slug}`);
+  const articlePath = `/${a.hub}/${a.slug}`;
+  const correction = correctionHref(articlePath);
   const engagementArticle =
     a.slug === "interventional-procedures" || a.slug === "pipeline"
       ? a.slug
@@ -72,7 +73,7 @@ export default async function ArticlePage({
         data={medicalWebPageJsonLd({
           title: a.title,
           description: a.description,
-          path: `/${a.hub}/${a.slug}`,
+          path: articlePath,
           lastUpdated: a.lastUpdated,
           publishedAt: a.publishedAt,
           review: a.review,
@@ -85,7 +86,7 @@ export default async function ArticlePage({
         data={breadcrumbJsonLd([
           { name: "Home", path: "/" },
           { name: parentTitle, path: `/${a.hub}` },
-          { name: a.title, path: `/${a.hub}/${a.slug}` },
+          { name: a.title, path: articlePath },
         ])}
       />
 
@@ -296,6 +297,12 @@ export default async function ArticlePage({
 
       {(hub === "conditions" || hub === "treatments") && (
         <nav aria-label="Help with pain medicine" className="mt-8 flex flex-wrap gap-x-5 border-t border-line">
+          {articlePath !== TREATMENT_COMPARISON.href &&
+            !a.related.some(({ href }) => href === TREATMENT_COMPARISON.href) && (
+              <Link href={TREATMENT_COMPARISON.href} className="inline-flex min-h-11 items-center text-brand-strong underline underline-offset-4">
+                {TREATMENT_COMPARISON.label}
+              </Link>
+            )}
           <Link href="/find-help" className="inline-flex min-h-11 items-center text-brand-strong underline underline-offset-4">Find a pain specialist</Link>
           <Link href="/glossary" className="inline-flex min-h-11 items-center text-brand-strong underline underline-offset-4">Look up a pain term</Link>
         </nav>

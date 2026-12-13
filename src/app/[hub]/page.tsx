@@ -1,3 +1,4 @@
+import { TREATMENT_COMPARISON } from "@/lib/site";
 import ReadingControls from "@/components/ReadingControls";
 import HubIcon from "@/components/HubIcon";
 import type { Metadata } from "next";
@@ -90,6 +91,17 @@ export default async function HubPage({
       </header>
 
       <div className="mt-4"><ReadingControls /></div>
+
+      {hub.slug === "treatments" && (
+        <p className="mt-4">
+          <Link
+            href={TREATMENT_COMPARISON.href}
+            className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4"
+          >
+            {TREATMENT_COMPARISON.label}
+          </Link>
+        </p>
+      )}
 
       <div className="editorial-reading mt-6 space-y-5">
         {hub.intro.map((p, i) => (

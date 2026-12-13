@@ -27,6 +27,11 @@ export type NavItem = {
   description: string;
 };
 
+export const TREATMENT_COMPARISON = {
+  href: "/treatments/comparing-your-options",
+  label: "Compare pain treatment options",
+} as const;
+
 export const NAV: NavItem[] = [
   {
     label: "What is pain medicine",
