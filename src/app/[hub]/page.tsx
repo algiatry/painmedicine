@@ -1,3 +1,4 @@
+import CareHub from "@/components/CareHub";
 import ScienceHub from "@/components/ScienceHub";
 import ConditionsHub from "@/components/ConditionsHub";
 import TreatmentsHub from "@/components/TreatmentsHub";
@@ -73,6 +74,10 @@ export default async function HubPage({
 
   if (hub.slug === "understanding-pain") {
     return <>{metadata}<ScienceHub hub={hub} /></>;
+  }
+
+  if (hub.slug === "what-is-pain-medicine") {
+    return <>{metadata}<CareHub hub={hub} /></>;
   }
 
   if (isConditions) {
