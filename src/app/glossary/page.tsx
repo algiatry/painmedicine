@@ -1,4 +1,5 @@
 import Link from "next/link";
+import PainResponseFigure from "@/components/science/PainResponseFigure";
 import JsonLd from "@/components/JsonLd";
 import { SITE } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
@@ -100,6 +101,12 @@ export default function GlossaryPage() {
                           Learn more →
                         </Link>
                       </>
+                    )}
+                    {t.term === "Allodynia" && <PainResponseFigure />}
+                    {t.term === "Hyperalgesia" && (
+                      <a href="#allodynia" className="flex min-h-11 items-center text-sm font-medium text-brand-strong underline underline-offset-4">
+                        See the illustrated comparison with allodynia
+                      </a>
                     )}
                   </dd>
                 </div>
