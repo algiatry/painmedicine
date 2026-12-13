@@ -7,7 +7,7 @@ import JsonLd from "@/components/JsonLd";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/schema";
 import { OG_BASE } from "@/lib/metadata";
 import { SITE } from "@/lib/site";
-import { Analytics } from "@vercel/analytics/next";
+import SiteAnalytics from "@/components/SiteAnalytics";
 
 const sourceSans = Source_Sans_3({
   variable: "--font-source-sans",
@@ -58,7 +58,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Header />
         <main id="main-content" tabIndex={-1} className="flex-1">{children}</main>
         <Footer />
-        <Analytics />
+        <SiteAnalytics />
       </body>
     </html>
   );

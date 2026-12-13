@@ -4,7 +4,7 @@ import { SITE } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
 import { REVIEWERS } from "@/lib/reviewers";
 import { ALL_ARTICLES } from "@/lib/articles";
-import { breadcrumbJsonLd, personJsonLd } from "@/lib/schema";
+import { breadcrumbJsonLd, personJsonLd, verifiedReviewer } from "@/lib/schema";
 
 export const metadata = pageMetadata({
   title: "Medical Review Process and Editorial Board",
@@ -26,7 +26,7 @@ const CHECKLIST = [
 ];
 
 export default function ReviewersPage() {
-  const reviewedCount = ALL_ARTICLES.filter((a) => a.status === "reviewed").length;
+  const reviewedCount = ALL_ARTICLES.filter((a) => verifiedReviewer(a.status, a.review)).length;
 
   return (
     <article className="editorial-shell space-y-10">

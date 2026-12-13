@@ -447,9 +447,10 @@ export default function PipelineTracker() {
 
       {activePhases.map((phase) => {
         const list = candidatesByPhase(phase);
+        const headingId = `grp-${phase.replaceAll(" ", "-")}`;
         return (
-          <section key={phase} aria-labelledby={`grp-${phase}`}>
-            <H2 id={`grp-${phase}`}>
+          <section key={phase} aria-labelledby={headingId}>
+            <H2 id={headingId}>
               {PHASE_GROUP_LABEL[phase]}
               <span data-toc-skip className="ml-2 text-base font-normal text-subtle">
                 {list.length}

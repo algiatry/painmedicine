@@ -1,4 +1,5 @@
 """Check the static Next.js output after npm run build. Uses only Python's standard library."""
+import gzip
 import json
 from html.parser import HTMLParser
 from pathlib import Path
@@ -14,6 +15,12 @@ class Page(HTMLParser):
         super().__init__()
         self.ids = set()
         self.links = []
+        self.lang = ""
+        self.mains = 0
+        self.headings = 0
+        self.label_ids = set()
+        self.duplicate_ids = set()
+        self.missing_alt = 0
         self.titles = []
         self.descriptions = []
         self.canonicals = []
@@ -29,7 +36,19 @@ class Page(HTMLParser):
         if tag == "head":
             self.in_head = True
         a = dict(attrs)
+        if tag == "html":
+            self.lang = a.get("lang", "")
+        if tag == "main":
+            self.mains += 1
+        if tag == "h1":
+            self.headings += 1
+        if tag == "img" and "alt" not in a:
+            self.missing_alt += 1
+        for key in ("aria-labelledby", "aria-describedby"):
+            self.label_ids.update(a.get(key, "").split())
         if "id" in a:
+            if a["id"] in self.ids:
+                self.duplicate_ids.add(a["id"])
             self.ids.add(a["id"])
         if "data-review-state" in a:
             self.review = a["data-review-state"]
@@ -66,9 +85,29 @@ def check():
         path = urlsplit(entry.findtext("{*}loc")).path or "/"
         dates[path] = entry.findtext("{*}lastmod")[:10]
     pages = {path: Page(path) for path in dates}
+    index = (APP / "search-index.json.body").read_bytes()
+    labels = {entry["href"]: entry["reviewLabel"] for entry in json.loads(index) if "reviewLabel" in entry}
+    expected_labels = {
+        "sourced": "Not yet medically reviewed",
+        "in-review": "In editorial review",
+        "reviewed": "Medically reviewed",
+    }
     titles = set()
     errors = []
+    # The compact index is about 49 KiB gzipped. Flag regressions back to the
+    # full 70 KiB payload while allowing room for new guides.
+    size = len(gzip.compress(index))
+    print(f"Search index: {size:,} bytes gzipped")
+    if size > 64 * 1024:
+        print("::warning::Search index exceeds 64 KiB gzipped. Check for redundant text or content growth.")
     for path, page in pages.items():
+        if not page.lang or page.mains != 1 or page.headings != 1:
+            errors.append(f"{path} expected a document language, one main and one h1")
+        if "#main-content" not in page.links or "main-content" not in page.ids:
+            errors.append(f"{path} missing skip link or destination")
+        if page.missing_alt or page.duplicate_ids or page.label_ids - page.ids:
+            errors.append(f"{path} missing alt: {page.missing_alt}, duplicate IDs: {page.duplicate_ids}, "
+                          f"missing ARIA targets: {page.label_ids - page.ids}")
         url = SITE + path
         if len(page.titles) != 1 or not page.titles[0] or page.titles[0] in titles:
             errors.append(f"{path} missing or duplicate title")
@@ -97,6 +136,8 @@ def check():
             if not page.review or len(nodes) != 1:
                 errors.append(f"{path} expected a byline and one MedicalWebPage")
                 continue
+            if page.review not in expected_labels or labels.get(path) != expected_labels[page.review]:
+                errors.append(f"{path} search review label disagrees with byline")
             node = nodes[0]
             if (node.get("mainEntityOfPage") != url or not node.get("headline")
                     or node.get("dateModified") != dates[path]

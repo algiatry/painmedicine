@@ -1,7 +1,7 @@
-import { buildSearchIndex } from "@/lib/search";
+import { buildSearchIndex, compactSearchIndex } from "@/lib/search";
 
 export const dynamic = "force-static";
 
 export function GET() {
-  return Response.json(buildSearchIndex());
+  return Response.json(compactSearchIndex(buildSearchIndex()));
 }

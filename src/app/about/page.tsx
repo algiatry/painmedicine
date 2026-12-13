@@ -39,11 +39,12 @@ export default function AboutPage() {
         </h2>
         <ul className="list-disc pl-6 space-y-2 text-body">
           <li>
-            <strong>Medical review.</strong> Clinical content publishes only
-            after review by a credentialed medical reviewer, whose name,
-            credentials, and review date appear on the page. Pages still in
-            review carry a visible notice and contain general orientation
-            only.
+            <strong>Medical review.</strong> Look below the title for the
+            review notice. A guide marked “Not yet medically reviewed” cites
+            primary sources and is awaiting independent review. “In editorial
+            review” means the page offers general orientation only. After
+            sign-off, we show the reviewer’s name, credentials and review date.
+            The last update date tells you when the page changed.
           </li>
           <li>
             <strong>Primary sources.</strong> Clinical claims cite primary and
@@ -57,7 +58,7 @@ export default function AboutPage() {
             a specific treatment, drug, or dose for any individual.
           </li>
           <li>
-            <strong>Update discipline.</strong> Every page carries a
+            <strong>Update discipline.</strong> Every guide carries a
             last-updated date. Fast-moving topics, including our future-of-pain-medicine
             coverage, are re-reviewed on a set schedule.
           </li>
@@ -73,10 +74,8 @@ export default function AboutPage() {
           Join the editorial board
         </h2>
         <p className="text-body">
-          Every clinical page on this site is written from primary sources and
-          then held to one further standard: sign-off by a credentialed
-          physician whose name, credentials, and review date are published on
-          the page and who keeps a public profile on our{" "}
+          We invite qualified clinicians to review guides against their cited
+          sources. Reviewers who sign off on a guide have a public profile on our{" "}
           <Link href="/reviewers" className="text-brand underline underline-offset-2">
             editorial board
           </Link>
