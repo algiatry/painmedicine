@@ -1,3 +1,4 @@
+import GlossaryLink from "@/components/GlossaryLink";
 import Link from "next/link";
 import { PainSignalingFigure } from "./MedicalDiagrams";
 import { Figure, H2, KeyTakeaways, P } from "./Figure";
@@ -152,8 +153,8 @@ export default function HowPainWorks() {
         output.
       </P>
       <P>
-        When that happens, light touch can hurt (<em>allodynia</em>) and painful
-        things hurt more than expected (<em>hyperalgesia</em>). It is a normal
+        When that happens, light touch can hurt (<em><GlossaryLink>allodynia</GlossaryLink></em>) and painful
+        things hurt more than expected (<em><GlossaryLink>hyperalgesia</GlossaryLink></em>). It is a normal
         property of the nervous system, but when it persists it becomes a
         driver of long-term pain – the bridge from a passing injury to{" "}
         <Link

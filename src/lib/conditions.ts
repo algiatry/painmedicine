@@ -90,6 +90,11 @@ export const CONDITION_ARTICLES: Article[] = [
     ],
     related: [
       {
+        title: "Sciatica",
+        href: "/conditions/sciatica",
+        blurb: "How to recognize pain that travels from the lower back down a leg.",
+      },
+      {
         title: "The three types of pain",
         href: "/understanding-pain/types-of-pain",
         blurb:
@@ -666,6 +671,11 @@ export const CONDITION_ARTICLES: Article[] = [
     ],
     related: [
       {
+        title: "Pacing for chronic pain",
+        href: "/treatments/pacing-for-pain",
+        blurb: "How to plan activity around good days and flare-ups.",
+      },
+      {
         title: "The three types of pain",
         href: "/understanding-pain/types-of-pain",
         blurb:
@@ -772,6 +782,11 @@ export const CONDITION_ARTICLES: Article[] = [
       },
     ],
     related: [
+      {
+        title: "Intrathecal pain pumps",
+        href: "/treatments/intrathecal-pumps",
+        blurb: "When a pain team might discuss a pump and what ongoing care involves.",
+      },
       {
         title: "Neuropathic pain",
         href: "/conditions/neuropathic-pain",
@@ -976,6 +991,11 @@ export const CONDITION_ARTICLES: Article[] = [
     ],
     related: [
       {
+        title: "Chronic pelvic pain",
+        href: "/conditions/chronic-pelvic-pain",
+        blurb: "How nerves and pelvic floor muscles can contribute to persistent pain.",
+      },
+      {
         title: "The three types of pain",
         href: "/understanding-pain/types-of-pain",
         blurb: "Why inflammation, nerve signaling, muscle guarding, and sensitization can overlap.",
@@ -1075,6 +1095,11 @@ export const CONDITION_ARTICLES: Article[] = [
       },
     ],
     related: [
+      {
+        title: "Spinal cord stimulation",
+        href: "/treatments/spinal-cord-stimulation",
+        blurb: "What studies of stimulation for painful diabetic neuropathy have found.",
+      },
       {
         title: "Neuropathic pain",
         href: "/conditions/neuropathic-pain",
@@ -1400,6 +1425,11 @@ export const CONDITION_ARTICLES: Article[] = [
       },
     ],
     related: [
+      {
+        title: "Spinal cord stimulation",
+        href: "/treatments/spinal-cord-stimulation",
+        blurb: "What a stimulation trial involves and how to weigh benefits and risks.",
+      },
       {
         title: "Neuropathic pain",
         href: "/conditions/neuropathic-pain",
@@ -1851,6 +1881,11 @@ export const CONDITION_ARTICLES: Article[] = [
       },
     ],
     related: [
+      {
+        title: "Joint steroid injections",
+        href: "/treatments/joint-steroid-injections",
+        blurb: "What to ask about cortisone shots and how long relief may last.",
+      },
       {
         title: "Neck pain",
         href: "/conditions/neck-pain",

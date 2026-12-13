@@ -1,3 +1,4 @@
+import GlossaryLink from "@/components/GlossaryLink";
 import Link from "next/link";
 import { JournalSequence } from "@/components/science/JournalFigure";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
@@ -186,7 +187,7 @@ export default function Migraine() {
         If you or someone you love is struggling with opioid or other substance use, the SAMHSA National Helpline is free, confidential, and open 24/7 at 1-800-662-HELP (4357). And one
         honest warning belongs in bold type: acute relief used on too many
         days a month, for months, can flip episodic migraine into a
-        near-daily <strong>medication-overuse headache</strong> that the
+        near-daily <strong><GlossaryLink>medication-overuse headache</GlossaryLink></strong> that the
         same pills no longer touch. Counting days is not pedantry. It is
         how you keep your rescue medicines working.
       </P>

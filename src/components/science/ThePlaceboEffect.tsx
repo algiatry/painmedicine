@@ -1,3 +1,4 @@
+import GlossaryLink from "@/components/GlossaryLink";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P, anim } from "./Figure";
 import { FIG } from "@/lib/fig";
@@ -230,7 +231,7 @@ export default function ThePlaceboEffect() {
       <P>
         The pivotal experiment is nearly fifty years old. In 1978, researchers
         studied patients recovering from dental surgery and found that placebo
-        pain relief could be undone by <strong>naloxone</strong> – a drug whose
+        pain relief could be undone by <strong><GlossaryLink>naloxone</GlossaryLink></strong> – a drug whose
         only job is to block opioid receptors. If blocking the body&rsquo;s
         opioid system erases the relief, the relief was running on the
         body&rsquo;s <em>own</em> opioids. Imagination has no receptor to

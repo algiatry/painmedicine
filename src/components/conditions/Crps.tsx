@@ -1,3 +1,4 @@
+import GlossaryLink from "@/components/GlossaryLink";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -191,7 +192,7 @@ export default function Crps() {
         That visibility matters. If a limb weeks after injury is hurting
         far more than it should <em>and</em> looks different from its
         partner, say the letters C-R-P-S to your clinician out loud. The
-        diagnosis is clinical, the Budapest criteria above, and asking
+        diagnosis is clinical, the <GlossaryLink>Budapest criteria</GlossaryLink> above, and asking
         the question early is the single highest-value move available.
       </P>
 

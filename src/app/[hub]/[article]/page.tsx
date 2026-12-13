@@ -61,7 +61,8 @@ export default async function ArticlePage({
     { labels: ["understanding-pain"], title: "Understanding the mechanism" },
     { labels: ["treatments"], title: "Today’s treatments" },
     { labels: ["future-of-pain-medicine"], title: "What’s next" },
-    { labels: ["conditions", "what-is-pain-medicine", "glossary", "find-help"], title: "More guides" },
+    { labels: ["conditions"], title: "Related conditions" },
+    { labels: ["what-is-pain-medicine", "glossary", "find-help"], title: "More guides" },
   ];
   const knownSections = relatedGroups.flatMap(({ labels }) => labels);
   return (
@@ -241,8 +242,16 @@ export default async function ArticlePage({
             id="related-heading"
             className="text-2xl sm:text-[1.75rem] font-bold tracking-tight text-ink"
           >
-            Keep reading
+            Related guides
           </h2>
+          {parentHub && !a.related.some(({ href }) => href === `/${a.hub}`) && (
+            <Link
+              href={`/${a.hub}`}
+              className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4"
+            >
+              Browse all guides in {parentTitle}
+            </Link>
+          )}
           {relatedGroups.map(({ labels, title }) => {
             const items = a.related.filter(({ href }) => {
               const section = href.split("/")[1];

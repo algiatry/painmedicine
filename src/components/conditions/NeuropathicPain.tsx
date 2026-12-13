@@ -1,3 +1,4 @@
+import GlossaryLink from "@/components/GlossaryLink";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -195,7 +196,7 @@ export default function NeuropathicPain() {
         the spinal cord, bombarded by this traffic, amplifies: circuits
         sensitize, and touch fibers that never carried pain get rewired into
         the alarm. The result is the neuropathic signature – spontaneous
-        burning and electric shocks, <strong>allodynia</strong> (pain from a
+        burning and electric shocks, <strong><GlossaryLink>allodynia</GlossaryLink></strong> (pain from a
         light touch), and the paradox that bewilders almost every patient:
         a region that is <em>numb and in pain at the same time</em>, because
         the same damage that loses real signal also manufactures false

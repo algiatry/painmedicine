@@ -1,3 +1,4 @@
+import GlossaryLink from "@/components/GlossaryLink";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -197,7 +198,7 @@ export default function TaperingOpioids() {
         One danger deserves its own sentence. As the dose comes down, so does
         tolerance. A dose the body once handled can become an overdose after a
         taper. The CDC tells clinicians to warn patients about this, to teach
-        overdose response, and to offer naloxone, the medicine that reverses
+        overdose response, and to offer <GlossaryLink>naloxone</GlossaryLink>, the medicine that reverses
         an opioid overdose.
       </P>
 

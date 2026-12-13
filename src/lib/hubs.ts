@@ -154,7 +154,7 @@ export const HUBS: Hub[] = [
     description:
       "Compare pain medicines, injections, physical therapy and behavioral approaches. See what the evidence says about each option.",
     status: "sourced",
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-12",
     heading: "Pain treatments today",
     intro: [
       "Pain medicine today offers far more than pills. Treatment spans medication classes with very different mechanisms, image-guided procedures, neuromodulation devices, and physical and psychological therapies with real evidence behind them.",
@@ -316,6 +316,11 @@ export const HUBS: Hub[] = [
         blurb:
           "Not only the addiction drug: a partial-agonist opioid with a ceiling on breathing suppression, its pain-specific products, and what the 2025 trial of switching from high-dose opioids found.",
         href: "/treatments/buprenorphine-for-pain",
+      },
+      {
+        title: "Kratom",
+        blurb: "What studies say about pain relief, dependence and concentrated 7-OH products.",
+        href: "/treatments/kratom",
       },
       {
         title: "Cannabis and cannabinoids for pain",
