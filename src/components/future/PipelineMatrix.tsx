@@ -96,7 +96,7 @@ export default function PipelineMatrix() {
       </div>
 
       <div className="mt-4 flex flex-wrap gap-3">
-        <label className="flex items-center gap-2 text-xs font-medium text-muted">
+        <label className="flex max-w-full flex-wrap items-center gap-2 text-xs font-medium text-muted">
           Phase
           <select
             value={phaseFilter}
@@ -105,7 +105,7 @@ export default function PipelineMatrix() {
               setPhaseFilter(value);
               track("pipeline_filter_change", { filter: "phase", value });
             }}
-            className="min-h-11 rounded-lg border border-line bg-background px-2.5 text-base text-ink md:min-h-0 md:py-1.5 md:text-xs"
+            className="min-h-11 max-w-full rounded-lg border border-line bg-background px-2.5 text-base text-ink md:min-h-0 md:py-1.5 md:text-xs"
           >
             {PHASES.map((p) => (
               <option key={p} value={p}>
@@ -115,7 +115,7 @@ export default function PipelineMatrix() {
           </select>
         </label>
 
-        <label className="flex items-center gap-2 text-xs font-medium text-muted">
+        <label className="flex max-w-full flex-wrap items-center gap-2 text-xs font-medium text-muted">
           Modality
           <select
             value={modalityFilter}
@@ -124,7 +124,7 @@ export default function PipelineMatrix() {
               setModalityFilter(value);
               track("pipeline_filter_change", { filter: "modality", value });
             }}
-            className="min-h-11 rounded-lg border border-line bg-background px-2.5 text-base text-ink md:min-h-0 md:py-1.5 md:text-xs"
+            className="min-h-11 max-w-full rounded-lg border border-line bg-background px-2.5 text-base text-ink md:min-h-0 md:py-1.5 md:text-xs"
           >
             {MODALITIES.map((m) => (
               <option key={m} value={m}>
