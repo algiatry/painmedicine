@@ -124,6 +124,11 @@ export default async function ArticlePage({
           hub={a.hub}
           referencesHref="#refs-heading"
         />
+        {a.slug === "your-first-visit" && (
+          <Link href="/visit-checklist" className="no-print inline-flex min-h-11 items-center text-brand-strong underline underline-offset-4">
+            Printable first visit checklist
+          </Link>
+        )}
       </header>
 
       <div className="mt-6 max-w-[65ch] space-y-3">
