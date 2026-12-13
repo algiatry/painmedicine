@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import SearchBrowsePaths from "@/components/SearchBrowsePaths";
-import { prepare, search, type PreparedEntry, type SearchEntry } from "@/lib/search";
+import { prepare, search, suggestSpelling, type PreparedEntry, type SearchEntry } from "@/lib/search";
 
 /** Starting points shown before anything is typed. */
 const SUGGESTIONS = ["Low back pain", "Sciatica", "Nerve pain", "Opioids", "Nociplastic"];
@@ -11,11 +11,12 @@ const SUGGESTIONS = ["Low back pain", "Sciatica", "Nerve pain", "Opioids", "Noci
 /**
  * Header search: a button that opens a native <dialog> (focus trap, Escape,
  * and backdrop come from the platform). The index is fetched the first time
- * the dialog opens and ranked in the browser – queries never leave the device.
+ * the dialog opens and ranked in the browser – only “See all results” submits the query.
  */
 export default function SiteSearch() {
   const router = useRouter();
   const dialogRef = useRef<HTMLDialogElement>(null);
+  const scrollRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const [index, setIndex] = useState<PreparedEntry[] | null>(null);
   const [failed, setFailed] = useState(false);
@@ -24,17 +25,35 @@ export default function SiteSearch() {
 
   const results = useMemo(() => (index ? search(index, query) : []), [index, query]);
 
+  const suggestion = useMemo(
+    () => index && !results.length && query.trim() ? suggestSpelling(index, query) : undefined,
+    [index, query, results],
+  );
+
+  function chooseQuery(value: string) {
+    scrollRef.current?.scrollTo(0, 0);
+    setQuery(value);
+    setActive(0);
+    inputRef.current?.focus();
+  }
+
   function open() {
     const dialog = dialogRef.current;
     if (!dialog || dialog.open) return;
     dialog.showModal();
     inputRef.current?.select();
-    if (!index) {
-      setFailed(false);
-      fetch("/search-index.json")
-        .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
-        .then((entries: SearchEntry[]) => setIndex(prepare(entries)))
-        .catch(() => setFailed(true));
+    if (!index) loadIndex();
+  }
+
+  async function loadIndex() {
+    setFailed(false);
+    try {
+      const response = await fetch("/search-index.json");
+      if (!response.ok) throw new Error(String(response.status));
+      const entries: SearchEntry[] = await response.json();
+      setIndex(prepare(entries));
+    } catch {
+      setFailed(true);
     }
   }
 
@@ -63,15 +82,15 @@ export default function SiteSearch() {
   }, [index]);
 
   function onInputKey(e: React.KeyboardEvent<HTMLInputElement>) {
+    if (e.nativeEvent.isComposing) return;
     if (e.key === "Escape") {
       e.preventDefault();
       close();
-    } else if (e.key === "ArrowDown") {
+    } else if (results.length && (e.key === "ArrowDown" || e.key === "ArrowUp")) {
       e.preventDefault();
-      setActive((i) => Math.min(i + 1, Math.max(0, results.length - 1)));
-    } else if (e.key === "ArrowUp") {
-      e.preventDefault();
-      setActive((i) => Math.max(i - 1, 0));
+      const next = Math.max(0, Math.min(active + (e.key === "ArrowDown" ? 1 : -1), results.length - 1));
+      setActive(next);
+      document.getElementById(`site-search-option-${next}`)?.scrollIntoView({ block: "nearest" });
     } else if (e.key === "Enter" && results[active]) {
       e.preventDefault();
       go(results[active].href);
@@ -119,6 +138,7 @@ export default function SiteSearch() {
             enterKeyHint="search"
             value={query}
             onChange={(e) => {
+              scrollRef.current?.scrollTo(0, 0);
               setQuery(e.target.value);
               setActive(0);
             }}
@@ -128,13 +148,13 @@ export default function SiteSearch() {
           <button
             type="button"
             onClick={close}
-            className="shrink-0 rounded-md border border-edge px-2 py-1 text-xs font-medium text-subtle hover:border-faint hover:text-body"
+            className="min-h-11 shrink-0 rounded-md px-2 py-1 text-sm font-medium text-subtle hover:border-faint hover:text-body"
           >
             Close
           </button>
         </div>
 
-        <div className="max-h-[min(60vh,28rem)] overflow-y-auto overscroll-contain p-2">
+        <div ref={scrollRef} className="max-h-[min(60vh,28rem)] overflow-y-auto overscroll-contain p-2">
           <ul id="site-search-results" role="listbox" aria-label="Results">
             {results.map((r, i) => (
               <li
@@ -176,7 +196,10 @@ export default function SiteSearch() {
               onClick={() => go(`/search?q=${encodeURIComponent(trimmed)}`)}
               className="mt-1 flex w-full items-center justify-between gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-brand hover:bg-note"
             >
-              <span>See all results for &ldquo;{trimmed}&rdquo;</span>
+              <span className="text-start wrap-anywhere">
+                See all results for &ldquo;{trimmed}&rdquo;
+                <span className="block text-xs font-normal text-muted">Opens a page with your search in the address.</span>
+              </span>
               <span aria-hidden="true">&rarr;</span>
             </button>
           )}
@@ -189,8 +212,8 @@ export default function SiteSearch() {
                   type="button"
                   className="font-medium text-brand underline"
                   onClick={() => {
-                    close();
-                    open();
+                    inputRef.current?.focus();
+                    void loadIndex();
                   }}
                 >
                   try again
@@ -200,9 +223,16 @@ export default function SiteSearch() {
             ) : !index ? (
               <p className="py-6">Loading…</p>
             ) : trimmed && results.length === 0 ? (
-              <p className="break-words pt-4">
-                No results for &ldquo;{trimmed}&rdquo;. Try a shorter term or browse by topic.
-              </p>
+              <div className="pt-4 wrap-anywhere">
+                <p>No results for &ldquo;{trimmed}&rdquo;.</p>
+                {suggestion && (
+                  <button type="button" onClick={() => chooseQuery(suggestion)}
+                    className="min-h-11 text-start font-semibold text-brand-strong underline underline-offset-4">
+                    Did you mean {suggestion}?
+                  </button>
+                )}
+                <p>Try fewer words, like “back pain”, or browse a guide.</p>
+              </div>
             ) : !trimmed ? (
               <div className="py-4">
                 <p>Try one of these:</p>
@@ -211,12 +241,8 @@ export default function SiteSearch() {
                     <li key={s}>
                       <button
                         type="button"
-                        onClick={() => {
-                          setQuery(s);
-                          setActive(0);
-                          inputRef.current?.focus();
-                        }}
-                        className="rounded-full border border-edge px-3 py-1.5 text-sm font-medium text-body hover:border-brand hover:text-brand"
+                        onClick={() => chooseQuery(s)}
+                        className="min-h-11 rounded-full border border-edge px-3 py-1.5 text-sm font-medium text-body hover:border-brand hover:text-brand"
                       >
                         {s}
                       </button>
@@ -224,9 +250,11 @@ export default function SiteSearch() {
                   ))}
                 </ul>
               </div>
-            ) : null}
+            ) : (
+              <p className="sr-only">{results.length} suggestions available. Use the arrow keys to explore.</p>
+            )}
           </div>
-          {index && trimmed && results.length === 0 && (
+          {(failed || (index && results.length === 0)) && (
             <div className="px-3 pb-2 text-sm"><SearchBrowsePaths onNavigate={close} /></div>
           )}
         </div>

@@ -4,6 +4,7 @@ import {
   buildSearchIndex,
   prepare,
   search,
+  suggestSpelling,
   type SearchEntry,
   type PreparedEntry,
 } from "../src/lib/search";
@@ -122,4 +123,36 @@ test("the real site index builds and is searchable end to end", () => {
     results.some((r) => r.href === "/conditions/sciatica"),
     "the sciatica guide should appear for its own name",
   );
+});
+
+test("everyday questions lead to relevant guides and care navigation", () => {
+  const index = prepare(buildSearchIndex());
+  for (const [query, href] of [
+    ["pain down my leg", "/conditions/sciatica"],
+    ["pain doctor near me", "/find-help"],
+    ["nerve pain", "/conditions/neuropathic-pain"],
+    ["pain in my knees", "/conditions/knee-and-hip-osteoarthritis"],
+    ["pain management", "/what-is-pain-medicine"],
+    ["first appointment", "/what-is-pain-medicine/your-first-visit"],
+  ]) assert.equal(search(index, query)[0]?.href, href, query);
+});
+
+test("spelling suggestions are optional and preserve other terms", () => {
+  const index = prepare(buildSearchIndex());
+  for (const [query, suggestion] of [
+    ["migrane symptoms", "migraine symptoms"],
+    ["sciatcia", "sciatica"],
+    ["migrainne", "migraine"],
+    ["fibromylagia", "fibromyalgia"],
+  ]) {
+    assert.deepEqual(search(index, query), []);
+    assert.equal(suggestSpelling(index, query), suggestion);
+  }
+  assert.equal(suggestSpelling(index, "migrane unrelatedword"), undefined);
+  assert.equal(suggestSpelling(index, "migraine"), undefined);
+  assert.equal(suggestSpelling(index, "cbt"), undefined);
+  assert.equal(suggestSpelling(prepare([
+    entry({ title: "Spine", href: "/a" }),
+    entry({ title: "Shine", href: "/b" }),
+  ]), "sline"), undefined);
 });

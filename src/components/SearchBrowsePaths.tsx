@@ -3,6 +3,8 @@ import Link from "next/link";
 const paths = [
   { href: "/conditions#conditions-coverage", label: "Conditions A–Z" },
   { href: "/treatments", label: "Treatment options" },
+  { href: "/what-is-pain-medicine/your-first-visit", label: "Your first visit" },
+  { href: "/find-help", label: "Find a pain specialist" },
   { href: "/glossary", label: "Glossary" },
 ];
 
