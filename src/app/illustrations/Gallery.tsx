@@ -2,9 +2,9 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { regions } from "@/lib/conditionRegions";
-import { fromRegion, categories, collections, guidePath, matchesFigure, type Illustration } from "@/lib/illustrations";
+import { guideFromHash, fromRegion, categories, collections, guidePath, matchesFigure, type Illustration } from "@/lib/illustrations";
 import Viewer from "./Viewer";
 
 const pill = "min-h-11 rounded-full border border-edge bg-surface px-4 py-2 font-semibold text-brand-strong hover:underline aria-pressed:border-teal-700 aria-pressed:bg-evergreen aria-pressed:text-white";
@@ -14,13 +14,14 @@ export default function Gallery({ items, covers }: { items: Illustration[]; cove
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState("");
   const region = regions.find((area) => area.label === filter);
+  const [guide, setGuide] = useState<Illustration>();
   const [collection, setCollection] = useState<(typeof collections)[number]>();
   const [page, setPage] = useState(0);
   const [saved, setSaved] = useState<string[]>([]);
   const [viewer, setViewer] = useState<{ list: Illustration[]; index: number }>();
   const heading = useRef<HTMLHeadingElement>(null);
   const byTitle = new Map(items.map((item) => [item.title, item]));
-  const pool = collection ? collection.titles.map((title) => byTitle.get(title)!) :
+  const pool = guide ? items.filter((item) => item.slug === guide.slug) : collection ? collection.titles.map((title) => byTitle.get(title)!) :
     [...featured.map((title) => byTitle.get(title)!), ...items.filter((item) => !featured.includes(item.title))];
   const results = pool.filter((item) =>
     (region ? fromRegion(item, region) : filter === "saved" ? saved.includes(item.title) : !filter || item.hub === filter) &&
@@ -30,7 +31,28 @@ export default function Gallery({ items, covers }: { items: Illustration[]; cove
   const pages = Math.ceil(results.length / limit);
   const current = Math.max(0, Math.min(page, pages - 1));
   const cards = results.slice(current * limit, (current + 1) * limit);
-  const spotlight = collection || (!filter && !query && !current);
+  const spotlight = collection || (!guide && !filter && !query && !current) || results.length === 1;
+
+  // Resolve only known guide fragments. Keep free-text searches and saves in memory.
+  useEffect(() => {
+    function followGuide() {
+      const match = guideFromHash(items, window.location.hash);
+      setGuide(match);
+      if (!match) return;
+      setQuery("");
+      setCollection(undefined);
+      setPage(0);
+      setFilter("");
+      heading.current?.focus({ preventScroll: true });
+      heading.current?.scrollIntoView();
+    }
+    const frame = requestAnimationFrame(followGuide);
+    window.addEventListener("hashchange", followGuide);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("hashchange", followGuide);
+    };
+  }, [items]);
 
   function jump(next: number) {
     setPage(next);
@@ -38,6 +60,10 @@ export default function Gallery({ items, covers }: { items: Illustration[]; cove
     heading.current?.scrollIntoView();
   }
   function browse(key: string, clear = false) {
+    if (guide) {
+      setGuide(undefined);
+      window.history.replaceState(window.history.state, "", window.location.pathname + window.location.search);
+    }
     setFilter(key);
     setPage(0);
     setCollection(undefined);
@@ -70,32 +96,43 @@ export default function Gallery({ items, covers }: { items: Illustration[]; cove
           ))}
         </div>
       </div>
-      <div className="flex flex-wrap items-center gap-3">
-        <h2 ref={heading} tabIndex={-1} className="w-full scroll-mt-24 text-3xl font-semibold tracking-tight wrap-anywhere text-ink">
-          {collection?.question ?? region?.label ?? (filter === "saved" ? "Saved illustrations" : "Browse illustrations")}
-        </h2>
-        <input type="search" autoComplete="off" aria-label="Search illustrations" placeholder="Search by topic or guide…"
-          className="atlas-tools min-h-12 w-full rounded-full border border-brand bg-surface px-5 sm:w-auto sm:min-w-0 sm:flex-1"
-          value={query} onChange={(e) => { setQuery(e.target.value); setCollection(undefined); setPage(0); }} />
-        <label className="atlas-tools flex w-full flex-wrap items-center gap-2 font-semibold text-brand-strong sm:w-auto">
-          Body area
-          <select className="min-h-12 min-w-0 flex-1 rounded-full border border-edge bg-surface px-3"
-            value={region?.label ?? ""} onChange={(event) => browse(event.target.value)}>
-            <option value="">All areas</option>
-            {regions.map((area) => <option key={area.label}>{area.label}</option>)}
-          </select>
-        </label>
-      </div>
-      {region && <p className="mt-3 text-muted">Illustrations from condition guides that cover this area.</p>}
-      <div className="atlas-tools my-4 flex flex-wrap gap-2 text-base">
-        {Object.entries({ "": "All", ...categories }).map(([key, label]) => (
-          <button key={key} className={pill} aria-pressed={!collection && filter === key} onClick={() => browse(key)}>{label}</button>
-        ))}
-        <button className={pill + " sm:ms-auto"} aria-pressed={filter === "saved"} onClick={() => browse("saved")}>Saved · {saved.length}</button>
-      </div>
+      <h2 ref={heading} tabIndex={-1} className="scroll-mt-24 text-3xl font-semibold tracking-tight wrap-anywhere text-ink">
+        {guide ? `Illustrations from ${guide.guide}` : collection?.question ?? region?.label ?? (filter === "saved" ? "Saved illustrations" : "Browse illustrations")}
+      </h2>
+      {!guide && (
+        <>
+          <div className="mt-3 flex flex-wrap items-center gap-3">
+            <input type="search" autoComplete="off" aria-label="Search illustrations" placeholder="Search by topic or guide…"
+              className="atlas-tools min-h-12 w-full rounded-full border border-brand bg-surface px-5 sm:w-auto sm:min-w-0 sm:flex-1"
+              value={query} onChange={(e) => { setQuery(e.target.value); setCollection(undefined); setPage(0); }} />
+            <label className="atlas-tools flex w-full flex-wrap items-center gap-2 font-semibold text-brand-strong sm:w-auto">
+              Body area
+              <select className="min-h-12 min-w-0 flex-1 rounded-full border border-edge bg-surface px-3"
+                value={region?.label ?? ""} onChange={(event) => browse(event.target.value)}>
+                <option value="">All areas</option>
+                {regions.map((area) => <option key={area.label}>{area.label}</option>)}
+              </select>
+            </label>
+          </div>
+          {region && <p className="mt-3 text-muted">Illustrations from condition guides that cover this area.</p>}
+          <div className="atlas-tools my-4 flex flex-wrap gap-2 text-base">
+            {Object.entries({ "": "All", ...categories }).map(([key, label]) => (
+              <button key={key} className={pill} aria-pressed={!collection && filter === key} onClick={() => browse(key)}>{label}</button>
+            ))}
+            <button className={pill + " sm:ms-auto"} aria-pressed={filter === "saved"} onClick={() => browse("saved")}>Saved · {saved.length}</button>
+          </div>
+        </>
+      )}
       <div className="atlas-tools my-3 flex flex-wrap items-center justify-between gap-2 text-base text-muted">
         <span role="status">{results.length} {results.length === 1 ? "illustration" : "illustrations"}{pages > 1 && ` · ${collection ? "Step" : "Page"} ${current + 1} of ${pages}`}</span>
-        {(query || filter || collection) && <button className="min-h-11 font-semibold underline" onClick={() => browse("", true)}>Reset filters</button>}
+        {(query || filter || collection || guide) && (
+          <button className="min-h-11 font-semibold underline" onClick={() => {
+            browse("", true);
+            jump(0);
+          }}>
+            {guide ? "Browse all illustrations" : "Reset filters"}
+          </button>
+        )}
       </div>
       {!cards.length && <p className="rounded-xl bg-paper p-5">{filter === "saved" && !saved.length ? "Save an illustration to revisit it here." : "No matches. Try a shorter search or reset the filters."}</p>}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -113,7 +150,7 @@ export default function Gallery({ items, covers }: { items: Illustration[]; cove
                 <Image unoptimized src={item.image} width={640} height={330} alt={item.description} className="h-auto w-full bg-plate p-3" />
               </noscript>
               <div className="flex flex-1 flex-col gap-3 p-5">
-                <p className="text-xs font-bold uppercase tracking-widest text-brand-strong">{wide && !collection ? "Featured illustration" : categories[item.hub]}</p>
+                <p className="text-xs font-bold uppercase tracking-widest text-brand-strong">{wide && !guide && !collection && !query && !filter ? "Featured illustration" : categories[item.hub]}</p>
                 <h3 className={`font-semibold tracking-tight text-ink ${wide ? "text-3xl" : "text-2xl"}`}>{item.title}</h3>
                 <p className="text-sm text-muted">{item.review}</p>
                 <div className="atlas-tools mt-auto flex flex-wrap gap-2 text-base">
