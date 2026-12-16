@@ -1,5 +1,5 @@
 import GuideCallout from "@/components/GuideCallout";
-import JsonLd from "@/components/JsonLd";
+import { ORGANIZATION_ID, type JsonLdNode } from "@/lib/schema";
 import { Figure, H2, KeyTakeaways, P, anim } from "@/components/science/Figure";
 import { NonOpioidPipelineFigure } from "@/components/science/MedicalDiagrams";
 import PipelineMatrix from "./PipelineMatrix";
@@ -342,10 +342,11 @@ function CandidateCard({ c }: { c: Candidate }) {
   );
 }
 
-function datasetJsonLd() {
+/** Dataset node; emitted in the pipeline article's page-level @graph. */
+export function pipelineDataset(): JsonLdNode {
   return {
-    "@context": "https://schema.org",
     "@type": "Dataset",
+    "@id": `${SITE.url}/future-of-pain-medicine/pipeline#dataset`,
     name: "Pain Treatment Pipeline Tracker",
     description:
       "A source-cited tracker of drugs and devices in development to treat pain, with mechanism, development phase, sponsor, and lead indication for each candidate.",
@@ -353,7 +354,7 @@ function datasetJsonLd() {
     dateModified: LAST_REVIEWED,
     isAccessibleForFree: true,
     license: `${SITE.url}/terms`,
-    creator: { "@type": "Organization", name: SITE.name, url: SITE.url },
+    creator: { "@id": ORGANIZATION_ID },
     keywords: [
       "VX-993",
       "cebranopadol",
@@ -374,8 +375,6 @@ export default function PipelineTracker() {
 
   return (
     <div>
-      <JsonLd data={datasetJsonLd()} />
-
       <KeyTakeaways
         items={[
           <>

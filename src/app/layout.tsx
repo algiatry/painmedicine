@@ -3,8 +3,6 @@ import { Source_Sans_3, Newsreader, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import JsonLd from "@/components/JsonLd";
-import { organizationJsonLd, websiteJsonLd } from "@/lib/schema";
 import { OG_BASE } from "@/lib/metadata";
 import { SITE } from "@/lib/site";
 import SiteAnalytics from "@/components/SiteAnalytics";
@@ -49,8 +47,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${sourceSans.variable} ${newsreader.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-background text-body">
-        <JsonLd data={organizationJsonLd()} />
-        <JsonLd data={websiteJsonLd()} />
         <a href="#main-content" className="skip-link no-print">Skip to content</a>
         <Header />
         <main id="main-content" tabIndex={-1} className="flex-1">{children}</main>

@@ -4,7 +4,7 @@ import { SITE } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
 import { REVIEWERS } from "@/lib/reviewers";
 import { ALL_ARTICLES } from "@/lib/articles";
-import { breadcrumbJsonLd, personJsonLd, verifiedReviewer } from "@/lib/schema";
+import { breadcrumbList, jsonLdGraph, verifiedReviewer } from "@/lib/schema";
 
 export const metadata = pageMetadata({
   title: "Medical Review Process and Editorial Board",
@@ -31,25 +31,24 @@ export default function ReviewersPage() {
   return (
     <article className="editorial-shell space-y-10">
       <JsonLd
-        data={breadcrumbJsonLd([
-          { name: "Home", path: "/" },
-          { name: "Editorial board", path: "/reviewers" },
-        ])}
-      />
-      {REVIEWERS.length > 0 && (
-        <JsonLd
-          data={{
-            "@context": "https://schema.org",
+        data={jsonLdGraph(
+          breadcrumbList([
+            { name: "Home", path: "/" },
+            { name: "Editorial board", path: "/reviewers" },
+          ]),
+          REVIEWERS.length > 0 && {
             "@type": "ItemList",
+            "@id": `${SITE.url}/reviewers#board`,
             name: `${SITE.name} editorial board`,
+            // Each Person is declared on its own profile page; reference it.
             itemListElement: REVIEWERS.map((r, i) => ({
               "@type": "ListItem",
               position: i + 1,
-              item: personJsonLd(r),
+              item: { "@id": `${SITE.url}/reviewers/${r.slug}#person` },
             })),
-          }}
-        />
-      )}
+          },
+        )}
+      />
 
       <header className="editorial-header space-y-4">
         <p className="text-sm font-semibold uppercase tracking-widest text-brand">
