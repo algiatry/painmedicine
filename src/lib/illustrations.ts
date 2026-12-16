@@ -1,0 +1,70 @@
+export const categories = {
+  conditions: "Conditions",
+  "understanding-pain": "Pain science",
+  treatments: "Treatments",
+  "future-of-pain-medicine": "Research",
+  "what-is-pain-medicine": "Finding care",
+};
+
+export type Illustration = {
+  title: string;
+  description: string;
+  caption: string;
+  legend: string;
+  image: string;
+  guide: string;
+  slug: string;
+  hub: keyof typeof categories;
+  review: string;
+  sources: { label: string; href: string }[];
+};
+
+export function matchesFigure(item: Illustration, query: string) {
+  const text = [item.title, item.description, item.caption, item.legend, item.guide,
+    item.slug.replaceAll("-", " ")].join(" ").toLowerCase();
+  return query.trim().toLowerCase().split(/\s+/).every((word) => text.includes(word));
+}
+
+export function guidePath(item: Illustration) {
+  return `/${item.hub}/${item.slug}`;
+}
+
+// Use original figure titles so reordering guides cannot change a collection.
+export const collections = [
+  {
+    question: "Why does pain travel down my leg?",
+    titles: [
+      "Where sciatica starts and where it hurts",
+      "What can hurt in the lower back",
+      "Healthy nerve vs. damaged nerve",
+      "Piriformis and the sciatic nerve, posterior view",
+    ],
+  },
+  {
+    question: "How does migraine work?",
+    titles: [
+      "The trigeminal nerve in migraine",
+      "The four phases of a migraine attack",
+      "How CGRP drugs interrupt a migraine attack",
+      "Acute, preventive, and dual headache drugs",
+    ],
+  },
+  {
+    question: "How does the body sense pain?",
+    titles: [
+      "Peripheral-to-central pain signaling pathway",
+      "The three mechanism-based types of pain",
+      "The same input, felt by a typical and a sensitized pain system",
+      "Shared brain circuitry of pain and emotion",
+    ],
+  },
+  {
+    question: "How can I prepare for care?",
+    titles: [
+      "The four stages of a first pain evaluation",
+      "The multidisciplinary pain team",
+      "Five signals of a credentialed pain practice",
+      "Same pain number, different lives",
+    ],
+  },
+];

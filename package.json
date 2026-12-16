@@ -6,6 +6,8 @@
     "node": "24.x"
   },
   "scripts": {
+    "predev": "tsx scripts/illustrations.ts",
+    "prebuild": "tsx scripts/illustrations.ts",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",

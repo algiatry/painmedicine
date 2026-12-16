@@ -93,7 +93,7 @@ export default function SearchDialog({ onClose }: { onClose: () => void }) {
       onClose={onClose}
       // A click on the backdrop lands on the dialog element itself.
       onClick={(e) => e.target === e.currentTarget && close()}
-      className="m-0 mx-auto h-dvh max-h-dvh w-full max-w-none sm:mt-[8vh] sm:h-auto sm:max-h-[87dvh] sm:max-w-2xl sm:rounded-2xl border border-edge bg-surface p-0 text-ink shadow-2xl backdrop:bg-slate-900/50 backdrop:backdrop-blur-sm"
+      className="m-0 mx-auto h-dvh max-h-dvh w-full max-w-none sm:bottom-auto sm:mt-[8vh] sm:h-fit sm:max-h-[87dvh] sm:max-w-2xl sm:rounded-2xl border border-edge bg-surface p-0 text-ink shadow-2xl backdrop:bg-slate-900/50 backdrop:backdrop-blur-sm"
     >
       <form className="min-h-full wrap-anywhere sm:min-h-0" role="search" onSubmit={event => {
         event.preventDefault();

@@ -206,6 +206,13 @@ export default function Home() {
               ))}
             </ul>
           </div>
+          <Link href="/illustrations" prefetch={false} className="group mt-5 flex items-center gap-4 rounded-2xl border border-line bg-note p-5 text-note-ink hover:border-brand">
+            <span className="flex-1">
+              <strong className="block font-serif text-2xl font-semibold tracking-tight group-hover:underline">Pain, illustrated</strong>
+              Explore the medical illustration library, one diagram at a time.
+            </span>
+            <span aria-hidden="true" className="text-2xl">→</span>
+          </Link>
         </div>
       </section>
 

@@ -182,6 +182,14 @@ export function buildSearchIndex(): SearchEntry[] {
       body: "research digest clinical trial stages by condition",
     },
     {
+      title: "Medical illustration library",
+      href: "/illustrations",
+      section: "Page",
+      summary: "Explore original illustrations, diagrams and visual explanations from patient guides.",
+      aliases: "pain illustrated pictures drawings anatomy",
+      body: "",
+    },
+    {
       title: "Your pain toolkit",
       href: "/pain-toolkit",
       section: "Page",

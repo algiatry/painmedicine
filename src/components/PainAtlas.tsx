@@ -134,6 +134,7 @@ export default function PainAtlas({ guides }: { guides: AtlasGuide[] }) {
       </div>
       <div className={styles.tools}>
         <a href="#conditions-coverage">Browse {guides.length} guides</a>
+        <Link href="/illustrations" prefetch={false}>Illustration library</Link>
         <a href="#today">Relief options</a>
         <div className="atlas-tools">
           <button aria-pressed={night} onClick={() => setNight(!night)}>Night mode</button>

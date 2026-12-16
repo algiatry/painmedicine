@@ -1,0 +1,85 @@
+import { mkdirSync, writeFileSync } from "node:fs";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { ARTICLE_BODIES } from "../src/components/bodies";
+import { ALL_ARTICLES } from "../src/lib/articles";
+import { categories, collections, type Illustration } from "../src/lib/illustrations";
+import { reviewLabel } from "../src/lib/search";
+
+// Self-contained SVG images isolate local SVG ids and keep the light figure
+// palette even in dark mode. No requests identify a figure being viewed.
+const styles = `
+svg { color:#115e59; font-family:Arial,sans-serif; --surface:#fdfcfa }
+.diagram-label { fill:#1c1e21 }
+.diagram-detail { fill:#4b525a }
+.diagram-rule { stroke:#e5e4df }
+.medical-mark,.medical-rule,.medical-medallion {
+  stroke:currentColor; fill:none; stroke-width:1.75; stroke-linecap:round;
+  stroke-linejoin:round; vector-effect:non-scaling-stroke
+}
+.medical-medallion { fill:var(--surface) }
+.medical-label { fill:#1c1e21; font-size:19px; font-weight:650 }
+.medical-detail { fill:#2d3136; font-size:17px }
+[data-graphic-tone=nociceptive] { color:#744422 }
+[data-graphic-tone=neuropathic] { color:#344d75 }
+[data-graphic-tone=nociplastic] { color:#574168 }
+[data-graphic-tone=study] { color:#414e60 }
+`;
+
+// Only parse our own Figure and JournalFigure markup. Keep React's escaped
+// text as plain strings and never inject HTML into the library.
+function text(markup: string) {
+  return markup.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim()
+    .replaceAll("&#x27;", "'").replaceAll("&quot;", '"')
+    .replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("&amp;", "&");
+}
+
+export function buildIllustrations(): Illustration[] {
+  const figures: Illustration[] = [];
+  for (const article of ALL_ARTICLES) {
+    const { slug, hub } = article;
+    if (!(hub in categories)) throw new Error("Unknown figure category " + hub);
+    const body = renderToStaticMarkup(createElement(ARTICLE_BODIES[slug]));
+    for (const [figure] of body.matchAll(/<figure\b[^>]*>[\s\S]*?<\/figure>/g)) {
+      const svg = figure.match(/<svg\b[^>]*>[\s\S]*?<\/svg>/)?.[0];
+      const caption = figure.match(/<figcaption\b[^>]*>([\s\S]*?)<\/figcaption>/)?.[1];
+      const title = svg?.match(/<title\b[^>]*>([\s\S]*?)<\/title>/)?.[1];
+      const description = svg?.match(/<desc\b[^>]*>([\s\S]*?)<\/desc>/)?.[1];
+      // Skip quotations, interactive widgets and figures made of HTML lists.
+      if (!svg?.includes("<desc") || !svg.includes('role="img"')) continue;
+      if (!caption || !title || !description) {
+        throw new Error(`Check the illustration and text alternative in ${slug}`);
+      }
+      const links = /<a [^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g;
+      const path = `/${hub}/${slug}`;
+      const image = svg.replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" ')
+        .replace(">", `><style>${styles}</style>`);
+      figures.push({
+        title: text(title), description: text(description),
+        caption: text(caption.replace(links, "")),
+        legend: text(figure.match(/<dl\b[\s\S]*?<\/dl>/)?.[0] ?? ""),
+        image: "data:image/svg+xml;base64," + Buffer.from(image).toString("base64"),
+        guide: article.title, slug, hub: hub as Illustration["hub"],
+        review: reviewLabel(article),
+        sources: Array.from(caption.matchAll(links), ([, href, label]) => ({
+          label: text(label), href: href.startsWith("#") ? path + href : href,
+        })),
+      });
+    }
+  }
+  const titles = new Set(figures.map((item) => item.title));
+  if (titles.size !== figures.length) throw new Error("Duplicate illustration title");
+  for (const { titles: steps } of collections) {
+    for (const title of steps) if (!titles.has(title)) throw new Error("Missing illustration " + title);
+  }
+  return figures;
+}
+
+if (require.main === module) {
+  const items = buildIllustrations();
+  const guides = [...new Set(items.map((item) => item.slug))];
+  mkdirSync("src/generated", { recursive: true });
+  writeFileSync("src/generated/illustrations.json", JSON.stringify(items));
+  writeFileSync("src/generated/illustratedGuides.json", JSON.stringify(guides));
+  console.log(`Indexed ${items.length} figures from ${guides.length} guides`);
+}

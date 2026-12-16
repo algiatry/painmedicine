@@ -50,3 +50,6 @@ next-env.d.ts
 
 # reviewer packets (contain nothing secret, but are generated + returned signed)
 reports/review/
+
+# Generated from the article components before dev and build
+/src/generated/
