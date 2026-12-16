@@ -14,6 +14,7 @@
     "lint:content": "tsx scripts/content-lint.ts",
     "check:refs": "tsx scripts/check-references.ts",
     "gsc": "node scripts/gsc-report.mjs",
+    "seo:report": "python3 scripts/check-rendered.py && node scripts/gsc-report.mjs --monthly",
     "bing": "node scripts/bing-keywords.mjs",
     "indexnow": "node scripts/indexnow.mjs",
     "review:packet": "tsx scripts/review-packet.ts",
