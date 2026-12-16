@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { SITE, NAV } from "@/lib/site";
 import BrandMark from "@/components/BrandMark";
@@ -8,6 +9,7 @@ import NavLinks from "@/components/NavLinks";
 import SiteSearch from "@/components/SiteSearch";
 
 export default function Header() {
+  const pathname = usePathname();
   const header = useRef<HTMLElement>(null);
   const [scrolled, setScrolled] = useState(false);
   const menu = useRef<HTMLDialogElement>(null);
@@ -64,7 +66,7 @@ export default function Header() {
           <div className="ml-auto flex items-center justify-end gap-1 @min-[18rem]:whitespace-nowrap text-base font-semibold @min-[62rem]:gap-4">
             <button type="button" aria-haspopup="dialog" onClick={() => menu.current?.showModal()}
               className="order-last inline-flex min-h-11 min-w-[44px] items-center justify-center rounded-md hover:bg-note focus-visible:outline-brand @min-[62rem]:order-first @min-[62rem]:text-brand-strong @min-[62rem]:px-4 [@media(scripting:none)]:hidden">
-              <span className="hidden @min-[62rem]:inline">Explore guides <svg aria-hidden="true" className="ms-1 inline size-4" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="m4 6 4 4 4-4" /></svg></span>
+              <span className="hidden @min-[62rem]:inline">Explore <svg aria-hidden="true" className="ms-1 inline size-4" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="m4 6 4 4 4-4" /></svg></span>
               <span className="@min-[62rem]:hidden">
                 <span className="sr-only">Open menu</span>
                 <svg aria-hidden="true" viewBox="0 0 24 24" className="size-6 max-h-[32px] max-w-[32px]" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
@@ -72,12 +74,18 @@ export default function Header() {
                 </svg>
               </span>
             </button>
-            <Link href="/pain-toolkit" prefetch={false} className="hidden py-3 hover:underline @min-[62rem]:block">Pain Toolkit</Link>
-            <Link href="/find-help" className="hidden py-3 hover:underline @min-[62rem]:block">Find help</Link>
-            <Link href="/pain-relief-today" prefetch={false}
-              className="hidden min-h-11 items-center px-2 hover:underline @min-[62rem]:inline-flex">
-              Relief today
-            </Link>
+            {[
+              ["/illustrations", "Illustration library"],
+              ["/conditions", "Conditions"],
+              ["/treatments", "Treatments"],
+              ["/pain-relief-today", "Relief today"],
+            ].map(([href, label]) => (
+              <Link key={href} href={href} prefetch={false}
+                aria-current={pathname === href ? "page" : pathname.startsWith(href + "/") ? "location" : undefined}
+                className="hidden min-h-11 items-center border-b-2 border-transparent hover:underline aria-[current]:border-brand aria-[current]:text-brand-strong @min-[62rem]:inline-flex">
+                {label}
+              </Link>
+            ))}
             <SiteSearch open={searchOpen} onOpen={search} onClose={() => setSearchOpen(false)} />
           </div>
         </div>

@@ -1,21 +1,26 @@
 "use client";
 
 import PainAtlas, { type AtlasGuide } from "./PainAtlas";
+import { GuideImage, FigureLink, LayoutSwitch } from "./LibraryTools";
 import Link from "next/link";
 import { useState, type ReactNode } from "react";
-import ArticleEmblem from "./ArticleEmblem";
+import { regions } from "@/lib/conditionRegions";
 import ReadingControls from "./ReadingControls";
 
-export default function ConditionExplorer({ guides, byline, children }: {
+export default function ConditionExplorer({ illustrated, guides, byline, children }: {
+  illustrated: string[];
   guides: AtlasGuide[];
   byline: ReactNode;
   children: ReactNode;
 }) {
   // The initial server render always includes every link and A–Z anchor.
+  const [list, setList] = useState(false);
   const [query, setQuery] = useState("");
+  const [area, setArea] = useState("");
+  const region = regions.find(item => item.label === area);
   const term = query.trim().toLowerCase();
   const matches = guides.filter(({ title, slug }) =>
-    [title, slug.replaceAll("-", " ")].some((label) => label.toLowerCase().includes(term)),
+    (!region || region.slugs.includes(slug)) && [title, slug.replaceAll("-", " ")].some((label) => label.toLowerCase().includes(term)),
   );
   const letters = new Set(matches.map(({ title }) => title[0].toUpperCase()));
 
@@ -34,7 +39,12 @@ export default function ConditionExplorer({ guides, byline, children }: {
           <h2 id="conditions-coverage" tabIndex={-1} className="scroll-mt-24 text-4xl font-semibold tracking-tight text-ink sm:text-5xl">
             {term ? "Search results" : "Conditions A–Z"}
           </h2>
-          <input
+          <select aria-label="Filter by body area" className="atlas-tools min-h-11 max-w-full rounded-lg border border-edge bg-surface px-3"
+            value={area} onChange={e=>setArea(e.target.value)}>
+            <option value="">All body areas</option>
+            {regions.map(r=><option key={r.label}>{r.label}</option>)}
+          </select>
+          <input autoComplete="off"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             type="search"
@@ -44,11 +54,12 @@ export default function ConditionExplorer({ guides, byline, children }: {
           />
         </div>
         <div className="my-3 flex flex-wrap items-center justify-between gap-2">
+          <LayoutSwitch list={list} change={setList} />
           <span role="status" className="text-muted">
             {matches.length ? `${matches.length} ${matches.length === 1 ? "guide" : "guides"}` : "No matches. Try a shorter name or show all guides."}
           </span>
-          {query ? (
-            <button type="button" onClick={() => setQuery("")} className="min-h-11 font-semibold text-brand-strong underline">Show all guides</button>
+          {query || area ? (
+            <button type="button" onClick={() => {setQuery(""); setArea("")}} className="min-h-11 font-semibold text-brand-strong underline">Show all guides</button>
           ) : (
             <nav aria-label="Jump to conditions by letter" className="flex flex-wrap">
               {[...letters].map((letter) => (
@@ -57,23 +68,22 @@ export default function ConditionExplorer({ guides, byline, children }: {
             </nav>
           )}
         </div>
-        <ul className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+        <ul className={list?"grid gap-3":"grid gap-4 sm:grid-cols-2 lg:grid-cols-3"}>
           {matches.map(({ slug, href, title, blurb }, index) => (
-            <li key={href}>
+            <li key={href} className="flex flex-col rounded-lg border border-line bg-surface p-4 hover:border-brand">
               <Link
                 prefetch={false}
                 href={href}
                 id={matches[index - 1]?.title[0] !== title[0] ? `conditions-${title[0].toUpperCase()}` : undefined}
-                className="group flex h-full scroll-mt-24 items-start gap-3 rounded-xl border border-line bg-surface p-4 hover:border-brand"
+                className="group block flex-1 scroll-mt-24"
               >
-                <span className="grid size-12 shrink-0 place-items-center rounded-full bg-plate">
-                  <ArticleEmblem slug={slug} className="size-8" />
-                </span>
+                {!list && <GuideImage hub="conditions" slug={slug} />}
                 <span className="min-w-0 wrap-anywhere">
-                  <span className="font-semibold text-ink group-hover:underline">{title}</span>
+                  <span className="font-serif text-2xl font-semibold leading-tight text-ink group-hover:underline">{title}</span>
                   <span className="mt-1 block text-[0.92em] text-muted">{blurb}</span>
                 </span>
               </Link>
+              {illustrated.includes(slug) && <FigureLink slug={slug} title={title} />}
             </li>
           ))}
         </ul>

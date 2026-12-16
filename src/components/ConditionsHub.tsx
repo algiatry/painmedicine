@@ -1,3 +1,4 @@
+import figures from "@/generated/illustrations.json";
 import { CONDITION_ARTICLES } from "@/lib/conditions";
 import { reviewLabel } from "@/lib/search";
 import { atlasFigures } from "./AtlasFigures";
@@ -45,7 +46,7 @@ export default function ConditionsHub({ hub }: { hub: Hub }) {
         <span aria-hidden="true"> / </span>
         <span aria-current="page">{hub.title}</span>
       </nav>
-      <ConditionExplorer
+      <ConditionExplorer illustrated={figures.filter(f => f.hub === "conditions").map(f => f.slug)}
         guides={guides}
         byline={<ReviewByline status={hub.status} review={hub.review} lastUpdated={hub.lastUpdated} hub={hub.slug} />}
       >
