@@ -15,3 +15,10 @@ test("site search still strips queries and ordinary pages retain their URL", () 
   assert.equal(analyticsUrl("/search/results/migraine?q=migraine", home), home + "search");
   assert.equal(analyticsUrl(home + "about", home), home + "about");
 });
+
+test("situation navigation is excluded in either direction", () => {
+  const path = "/pain-relief-by-situation";
+  assert.equal(analyticsUrl(path, home), null);
+  assert.equal(analyticsUrl(path + "/?q=test#fragment", home), null);
+  assert.equal(analyticsUrl("/conditions", home + path.slice(1)), null);
+});

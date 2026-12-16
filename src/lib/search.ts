@@ -148,6 +148,14 @@ export function buildSearchIndex(): SearchEntry[] {
   }));
 
   const pages = [
+    {
+      title: "Pain relief by situation",
+      href: "/pain-relief-by-situation",
+      section: "Page",
+      summary: "Choose a concern, find guides and print questions for a clinician.",
+      aliases: "pain keeping me awake treatment hasn’t helped alternatives to surgery questions for my doctor",
+      body: "sleep medication specialist appointment new worsening pain",
+    },
     ...researchTopics.map(topic => ({
       title: topic.title,
       href: topic.path,

@@ -1,6 +1,7 @@
 import { NAV, SUPPORT_LINKS, TREATMENT_COMPARISON } from "./site";
 
 const patientTools = [
+  { label: "Pain relief by situation", href: "/pain-relief-by-situation" },
   { label: "Pain toolkit", href: "/pain-toolkit" },
   { label: "Reading paths", href: "/reading-paths" },
   { label: "Visit checklist", href: "/visit-checklist" },
