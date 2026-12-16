@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 72" aria-hidden="true">
+  <defs>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="#ffdb92"/>
+      <stop offset="1" stop-color="#ec914d"/>
+    </linearGradient>
+    <linearGradient id="mist">
+      <stop stop-color="#328e83" stop-opacity="0"/>
+      <stop offset=".4" stop-color="#328e83"/>
+      <stop offset=".6" stop-color="#328e83"/>
+      <stop offset="1" stop-color="#328e83" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <circle cx="360" cy="36" r="31" fill="none" stroke="#d49b54" stroke-dasharray="1 4"/>
+  <circle cx="360" cy="36" r="20" fill="url(#light)"/>
+  <path fill="#80bfac" d="M219 48Q275 42 306 29T367 39T438 33L410 52H259Z"/>
+  <path fill="#408e80" d="M225 48Q283 24 338 42T418 35T507 48Q351 77 225 48"/>
+  <path fill="#175957" d="M245 48Q311 60 382 37T464 42Q422 44 394 54T245 48"/>
+  <path fill="none" stroke="url(#mist)" stroke-width="1.5" d="M0 44Q142 44 235 48T361 59T480 48T720 44"/>
+  <path fill="none" stroke="#ffda94" stroke-linecap="round" d="M341 46h33m-28 4h19m-12 4h7"/>
+  <path fill="none" stroke="#419989" stroke-width="1.6" stroke-linecap="round" d="M299 13q6 0 9 5 2-6 8-7m-29 10q4 0 6 3 1-4 5-5"/>
+</svg>

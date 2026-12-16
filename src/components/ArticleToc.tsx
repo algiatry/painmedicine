@@ -101,7 +101,7 @@ export default function ArticleToc({
 
   const list = (
     <ol className="text-base leading-snug">
-      {headings.map((h) => {
+      {headings.map((h, index) => {
         const active = h.id === activeId;
         return (
           <li key={h.id}>
@@ -116,12 +116,15 @@ export default function ArticleToc({
                 });
               }}
               aria-current={active ? "location" : undefined}
-              className={`flex items-center rounded-e border-s-2 ps-3 py-2 ${
+              className={`flex min-h-11 items-baseline gap-3 rounded-xl border px-3 py-2.5 ${
                 active
                   ? "border-brand bg-note font-semibold text-brand-strong"
-                  : "border-line text-subtle hover:border-subtle hover:text-brand"
+                  : "border-transparent text-muted hover:bg-paper hover:text-brand-strong"
               }`}
             >
+              <span aria-hidden="true" className="shrink-0 whitespace-nowrap text-sm font-semibold tabular-nums text-brand-strong">
+                {String(index + 1).padStart(2, "0")}
+              </span>
               {h.text}
             </a>
           </li>

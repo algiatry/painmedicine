@@ -41,10 +41,29 @@
     text-decoration: underline;
     text-underline-offset: 3px;
   }
+  .reader-progress {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    flex: 1;
+    margin-inline: 1rem;
+  }
+  .reader-progress span { min-width: 5ch; text-align: end; }
+  @media (width < 44rem) {
+    .reader-progress {
+      order: 1;
+      flex-basis: 100%;
+      margin-inline: .5rem;
+      font-size: .8125rem;
+    }
+  }
   .guide-toolbar progress {
     display: block;
     width: 100%;
-    height: 4px;
+    min-width: 0;
+    height: .375rem;
+    border-radius: 1rem;
+    overflow: hidden;
     border: 0;
     appearance: none;
     background: var(--line);
@@ -73,16 +92,51 @@
     .guide-emblem { display: none; }
   }
   .guide-rail { top: var(--sticky-clearance); max-height: calc(100dvh - var(--sticky-clearance) - 1rem); }
-  .guide-layout > div > p:first-child { font-size: calc(var(--editorial-reading-size) * 1.15); line-height: 1.55; }
-  .guide-copy > h2:is(:nth-of-type(3), :nth-of-type(6))::before {
+  .guide-layout > div > p:first-child {
+    font-size: calc(var(--editorial-reading-size) * 1.15);
+    line-height: 1.55;
+    text-wrap: pretty;
+    border-inline-start: .2rem solid var(--brand);
+    padding-inline-start: 1em;
+  }
+
+  .guide-copy {
+    --section-gap: clamp(2.25rem, 5vw, 3.5rem);
+    line-height: 1.72;
+  }
+  .guide-copy > div > p { text-wrap: pretty; }
+  .guide-copy > div > p + p { margin-block-start: 1.15em; }
+  .guide-copy > div > h2 {
+    margin-block-start: var(--section-gap);
+    font-size: max(1.4em, clamp(1.625rem, 1.25rem + 1vw, 2rem));
+    line-height: 1.18;
+    font-weight: 600;
+    letter-spacing: -.025em;
+  }
+  .guide-copy > div > h2::before {
     content: "";
     display: block;
-    height: 4rem;
-    margin-bottom: 1rem;
-    border-radius: .8rem;
-    background: var(--color-evergreen) url(/discovery/signal.svg) center / contain no-repeat;
+    height: 1px;
+    margin-block-end: 1.25rem;
+    background: linear-gradient(to right, var(--brand) 3rem, var(--line) 3rem);
   }
-  .guide-copy > h2:nth-of-type(6)::before { background-image: url(/valley.svg); }
+  .guide-copy > div > h2:is(:nth-of-type(3), :nth-of-type(6))::before {
+    height: clamp(3rem, 6vw, 4rem);
+    background: url(/discovery/horizon.svg) center / cover no-repeat;
+  }
+  .guide-copy > div > h2:nth-of-type(6)::before { transform: scaleX(-1); }
+
+  .guide-copy figure { scroll-margin-block-start: var(--sticky-clearance); }
+  .guide-copy .journal-figure {
+    margin-block: var(--section-gap);
+    border: 1px solid var(--note-line);
+  }
+  .guide-copy .journal-plate { border-radius: .75rem .75rem 0 0; }
+  .guide-copy figcaption { font-size: max(.975rem, .85em); line-height: 1.6; color: var(--muted); }
+  @media (width < 40rem) {
+    .guide-copy .journal-figure { margin-inline: -.5rem; }
+    .guide-copy .journal-plate { padding-inline: .25rem; }
+  }
   .clinical-guide:has(.guide-toolbar[data-night="true"]) {
     .guide-hero { background: #142f3b; color: white; }
     .guide-emblem { opacity: .85; }
@@ -90,7 +144,7 @@
   .clinical-guide:has(.guide-toolbar[data-focus="true"]) {
     .guide-layout, .guide-hero > div:has(.guide-emblem) { display: block; }
     .guide-layout > aside, .guide-emblem, nav[aria-label="Quick questions"],
-    .guide-copy > h2::before { display: none; }
+    .guide-copy > div > h2::before { display: none; }
     .guide-hero { color: var(--ink); background: var(--background); }
     .guide-estimate, .guide-hero a:hover { color: var(--brand-strong); }
   }
