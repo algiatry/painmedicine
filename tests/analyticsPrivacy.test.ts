@@ -22,3 +22,10 @@ test("situation navigation is excluded in either direction", () => {
   assert.equal(analyticsUrl(path + "/?q=test#fragment", home), null);
   assert.equal(analyticsUrl("/conditions", home + path.slice(1)), null);
 });
+
+test("pain relief today is excluded in either direction", () => {
+  const path = "/pain-relief-today";
+  assert.equal(analyticsUrl(path, home), null);
+  assert.equal(analyticsUrl(path + "/?q=test#fragment", home), null);
+  assert.equal(analyticsUrl("/conditions", home + path.slice(1)), null);
+});

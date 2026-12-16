@@ -149,6 +149,14 @@ export function buildSearchIndex(): SearchEntry[] {
 
   const pages = [
     {
+      title: "Pain relief today",
+      href: "/pain-relief-today",
+      section: "Page",
+      summary: "Find self-care, flare, sleep and urgent care guides.",
+      aliases: "I need relief now flare up sleep tonight",
+      body: "simple view night mode",
+    },
+    {
       title: "Pain relief by situation",
       href: "/pain-relief-by-situation",
       section: "Page",

@@ -105,6 +105,9 @@ export default function Home() {
               Understand what you’re feeling, explore treatment options, or
               prepare for a visit. Start with what matters to you.
             </p>
+            <Link href="/pain-relief-today" prefetch={false} className="mt-4 inline-flex min-h-11 items-center font-semibold text-brand-strong underline">
+              Pain relief today — help with a flare or sleep
+            </Link>
             <Link href="/pain-relief-by-situation" prefetch={false}
               className="mt-5 flex max-w-[31rem] items-center gap-3 rounded-xl border border-line bg-note p-3 text-brand-strong hover:border-brand hover:underline">
               <span className="min-w-0 flex-1">
