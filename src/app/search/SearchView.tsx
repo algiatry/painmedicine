@@ -1,3 +1,4 @@
+import SearchResult from "@/components/SearchResult";
 import SearchForm from "@/components/SearchForm";
 import Link from "next/link";
 import SearchBrowsePaths from "@/components/SearchBrowsePaths";
@@ -34,7 +35,7 @@ export default function SearchView({ q = "", section, page }: {
   const suggestion = q && !matches.length ? suggestSpelling(INDEX, q) : undefined;
 
   return (
-    <div className="mx-auto max-w-[42rem] px-4 sm:px-6 py-14">
+    <div className="mx-auto max-w-3xl px-4 py-8 sm:px-6 sm:py-12">
       <h1 className="text-4xl sm:text-[2.75rem] sm:leading-[1.1] font-bold tracking-tight text-ink">
         Search
       </h1>
@@ -71,10 +72,10 @@ export default function SearchView({ q = "", section, page }: {
                       href={searchHref(q, filter)}
                       prefetch={false}
                       aria-current={activeSection === filter ? "page" : undefined}
-                      className={`inline-flex min-h-11 items-center rounded-md border px-3 text-sm font-semibold ${
+                      className={`inline-flex min-h-11 items-center rounded-full border px-3 text-sm font-semibold ${
                         activeSection === filter
-                          ? "border-brand bg-note text-note-ink"
-                          : "border-line text-brand-strong underline underline-offset-2 hover:border-brand"
+                          ? "border-evergreen bg-evergreen text-white"
+                          : "border-edge text-brand-strong hover:underline hover:border-brand"
                       }`}
                     >
                       {filter || "All sections"}
@@ -96,18 +97,9 @@ export default function SearchView({ q = "", section, page }: {
                 <Link
                   href={r.href}
                   prefetch={false}
-                  className="group block rounded-xl border border-transparent px-3 py-4 transition-colors hover:border-line hover:bg-paper/70 sm:px-4"
+                  className="group block rounded-xl border border-line bg-surface px-3 py-4 hover:border-brand sm:px-4"
                 >
-                  <span className="text-xs font-medium uppercase tracking-wide text-subtle">
-                    {r.section}
-                  </span>
-                  {r.reviewLabel && <span className="ms-2 text-xs text-subtle">· {r.reviewLabel}</span>}
-                  <span className="mt-1 block font-semibold text-ink group-hover:text-brand">
-                    {r.title}
-                  </span>
-                  <span className="mt-1 block text-sm text-muted">
-                    {r.summary}
-                  </span>
+                  <SearchResult entry={r} />
                 </Link>
               </li>
             ))}
