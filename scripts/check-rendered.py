@@ -143,6 +143,9 @@ def check():
     }
     titles = set()
     errors = []
+    landing = pages.get("/search")
+    if not landing or "noindex" in landing.robots or "nofollow" in landing.robots:
+        errors.append("Expected an indexable search landing page in the sitemap")
     # The 404 intentionally lives outside the sitemap.
     missing = Page("/_not-found")
     if missing.titles != ["Page not found | PainMedicine.com"] or "noindex" not in missing.robots:
@@ -165,6 +168,8 @@ def check():
             errors.append(f"{path} expected a document language, one main and one h1")
         if path.startswith("/conditions/") and page.urgent_notices != [True]:
             errors.append(f"{path} expected one urgent care notice between the title and review panel")
+        if "/search" not in page.links or "site-search-results" in page.ids:
+            errors.append(f"{path} expected a search link without the initial dialog")
         if "#main-content" not in page.links or "main-content" not in page.ids:
             errors.append(f"{path} missing skip link or destination")
         if page.missing_alt or page.duplicate_ids or page.label_ids - page.ids:
@@ -185,10 +190,9 @@ def check():
                 continue
             route = target.path.rstrip("/") or "/"
             if route not in pages:
-                # Search is dynamic and deliberately excluded from the sitemap.
                 asset = (Path("public") / route[1:]).is_file()
                 generated = (APP / (route[1:] + ".body")).is_file()
-                if route != "/search" and not asset and not generated:
+                if not asset and not generated:
                     errors.append(f"{path} broken link {href}")
             elif target.fragment and unquote(target.fragment) not in pages[route].ids:
                 errors.append(f"{path} missing anchor {href}")

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="pages" viewBox="0 0 480 390" stroke="currentColor" fill="none">
+    <path d="M10 92 C178 146 215 155 240 345" stroke-width="3" opacity="1.000" />
+    <path d="M12 97 C175 151 213 161 240 343" stroke-width="1.5" opacity="0.982" />
+    <path d="M14 102 C172 156 211 167 240 341" stroke-width="1.5" opacity="0.964" />
+    <path d="M16 107 C169 161 209 173 240 339" stroke-width="1.5" opacity="0.946" />
+    <path d="M18 112 C166 166 207 179 240 337" stroke-width="1.5" opacity="0.928" />
+    <path d="M20 117 C163 171 205 185 240 335" stroke-width="1.5" opacity="0.910" />
+    <path d="M22 122 C160 176 203 191 240 333" stroke-width="1.5" opacity="0.892" />
+    <path d="M24 127 C157 181 201 197 240 331" stroke-width="1.5" opacity="0.874" />
+    <path d="M26 132 C154 186 199 203 240 329" stroke-width="1.5" opacity="0.856" />
+    <path d="M28 137 C151 191 197 209 240 327" stroke-width="1.5" opacity="0.838" />
+    <path d="M30 142 C148 196 195 215 240 325" stroke-width="1.5" opacity="0.820" />
+    <path d="M32 147 C145 201 193 221 240 323" stroke-width="1.5" opacity="0.802" />
+    <path d="M34 152 C142 206 191 227 240 321" stroke-width="1.5" opacity="0.784" />
+    <path d="M36 157 C139 211 189 233 240 319" stroke-width="1.5" opacity="0.766" />
+    <path d="M38 162 C136 216 187 239 240 317" stroke-width="1.5" opacity="0.748" />
+    <path d="M40 167 C133 221 185 245 240 315" stroke-width="1.5" opacity="0.730" />
+    <path d="M42 172 C130 226 183 251 240 313" stroke-width="1.5" opacity="0.712" />
+    <path d="M44 177 C127 231 181 257 240 311" stroke-width="1.5" opacity="0.694" />
+    <path d="M46 182 C124 236 179 263 240 309" stroke-width="1.5" opacity="0.676" />
+    <path d="M48 187 C121 241 177 269 240 307" stroke-width="1.5" opacity="0.658" />
+    <path d="M50 192 C118 246 175 275 240 305" stroke-width="1.5" opacity="0.640" />
+    <path d="M52 197 C115 251 173 281 240 303" stroke-width="1.5" opacity="0.622" />
+    <path d="M54 202 C112 256 171 287 240 301" stroke-width="1.5" opacity="0.604" />
+    <path d="M56 207 C109 261 169 293 240 299" stroke-width="3" opacity="0.586" />
+  </symbol>
+</svg>

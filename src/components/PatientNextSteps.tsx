@@ -1,9 +1,8 @@
 import Link from "next/link";
-import Image from "next/image";
 import { TREATMENT_COMPARISON } from "@/lib/site";
 
 type Step = { question: string; label: string; href: string };
-type Pathway = { art: string; steps: [Step, Step]; toolkit: string };
+type Pathway = { art: `/${string}.svg`; steps: [Step, Step]; toolkit: string };
 
 // Exact routes keep this pilot out of other articles sharing the template.
 const pathways = new Map<string, Pathway>([
@@ -56,31 +55,26 @@ export default function PatientNextSteps({ path }: { path: string }) {
   return (
     <nav aria-labelledby="patient-next-steps"
       className="no-print @container mt-6 rounded-2xl border border-line bg-surface p-4 shadow-sm sm:p-5">
-      <div className="grid items-center gap-3 @min-[52rem]:grid-cols-[12rem_1fr] @min-[52rem]:gap-6">
-        <Image src={pathway.art} width={192} height={120} alt=""
-          className="hidden w-full rounded-xl bg-[#103d3c] @min-[52rem]:block" />
-        <div className="min-w-0">
-          <div className="flex items-center justify-between gap-3">
-            <span id="patient-next-steps" className="text-sm font-bold tracking-widest text-brand-strong uppercase">
-              Choose your next step
-            </span>
-            <Image src={pathway.art} width={72} height={44} alt=""
-              className="w-16 shrink-0 rounded-lg bg-[#103d3c] @min-[52rem]:hidden" />
-          </div>
-          <div className="my-3 grid gap-3 @min-[32rem]:grid-cols-2">
-            {pathway.steps.map(step => (
-              <a key={step.href} href={step.href}
-                className="group rounded-xl bg-[#ebf4ed] p-4 text-[#103d3c] even:bg-[#fcf0dc] hover:ring-2 hover:ring-brand">
-                <span className="block text-lg font-semibold">{step.question}</span>
-                <span className="mt-1 block text-base text-[#095d57] underline underline-offset-4 group-hover:decoration-2">{step.label}</span>
-              </a>
-            ))}
-          </div>
-          <Link className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4"
-            href="/pain-toolkit" prefetch={false}>
-            {pathway.toolkit} in the Pain Toolkit
-          </Link>
+      <div className="grid grid-cols-[1fr_auto] items-center gap-3 @min-[52rem]:grid-cols-[12rem_1fr] @min-[52rem]:gap-x-6">
+        {/* eslint-disable-next-line @next/next/no-img-element -- Local SVG needs no image optimizer. */}
+        <img src={pathway.art} width={192} height={120} alt="" loading="lazy" decoding="async"
+          className="col-start-2 row-start-1 w-16 rounded-lg bg-[#103d3c] @min-[52rem]:col-start-1 @min-[52rem]:row-span-3 @min-[52rem]:w-full @min-[52rem]:rounded-xl" />
+        <span id="patient-next-steps" className="col-start-1 row-start-1 text-sm font-bold tracking-widest text-brand-strong uppercase @min-[52rem]:col-start-2">
+          Choose your next step
+        </span>
+        <div className="col-span-full grid gap-3 @min-[52rem]:col-span-1 @min-[32rem]:grid-cols-2">
+          {pathway.steps.map(step => (
+            <a key={step.href} href={step.href}
+              className="group rounded-xl bg-[#ebf4ed] p-4 text-[#103d3c] even:bg-[#fcf0dc] hover:ring-2 hover:ring-brand">
+              <span className="block text-lg font-semibold">{step.question}</span>
+              <span className="mt-1 block text-base text-[#095d57] underline underline-offset-4 group-hover:decoration-2">{step.label}</span>
+            </a>
+          ))}
         </div>
+        <Link className="col-span-full inline-flex min-h-11 items-center justify-self-start font-semibold text-brand-strong underline underline-offset-4 @min-[52rem]:col-span-1"
+          href="/pain-toolkit" prefetch={false}>
+          {pathway.toolkit} in the Pain Toolkit
+        </Link>
       </div>
     </nav>
   );

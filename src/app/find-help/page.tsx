@@ -1,4 +1,3 @@
-import Image from "next/image";
 import HelpPanels from "./HelpPanels";
 import VisitPlanner from "./VisitPlanner";
 import styles from "./help.module.css";
@@ -80,7 +79,8 @@ export default function FindHelpPage() {
               What would<br /><em className="text-[#ffd399] forced-colors:text-[CanvasText]">help today?</em>
             </h1>
           </div>
-          <Image src="/find-help.svg" alt="" width={440} height={270} className="sm:row-span-2" />
+          {/* eslint-disable-next-line @next/next/no-img-element -- Local SVG needs no image optimizer. */}
+          <img src="/find-help.svg" alt="" width={440} height={270} className="sm:row-span-2" />
           <p className="col-span-full mt-4 sm:col-span-1">Start wherever you are. You can take this one step at a time.</p>
         </div>
       </header>

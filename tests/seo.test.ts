@@ -7,8 +7,27 @@ import sitemap from "../src/app/sitemap";
 import { ALL_ARTICLES } from "../src/lib/articles";
 import { HUBS } from "../src/lib/hubs";
 import { pageMetadata } from "../src/lib/metadata";
-import { medicalWebPage } from "../src/lib/schema";
+import { searchMetadata } from "../src/app/search/metadata";
+import { medicalWebPage, website } from "../src/lib/schema";
 import { SITE } from "../src/lib/site";
+
+test("only the search landing page is indexable and SearchAction uses the public GET URL", () => {
+  const landing = searchMetadata("");
+  assert.deepEqual(landing.robots, { index: true, follow: true });
+  assert.equal(landing.alternates?.canonical, "/search");
+
+  const results = searchMetadata("back pain & sleep");
+  assert.deepEqual(results.robots, { index: false, follow: true });
+  assert.equal(results.alternates?.canonical, "/search?q=back+pain+%26+sleep");
+  assert.deepEqual(website().potentialAction, {
+    "@type": "SearchAction",
+    target: {
+      "@type": "EntryPoint",
+      urlTemplate: SITE.url + "/search?q={search_term_string}",
+    },
+    "query-input": "required name=search_term_string",
+  });
+});
 
 test("schema distinguishes publication, updates and verified reviews", () => {
   const page = {
@@ -57,7 +76,8 @@ test("every guide is discoverable and sitemap dates match editorial records", ()
   const dates = new Map(entries.map(({ url, lastModified }) => [url, lastModified]));
   assert.equal(entries.length, dates.size);
   assert.equal(robots().sitemap, SITE.url + "/sitemap.xml");
-  assert.ok(!dates.has(SITE.url + "/search"));
+  assert.ok(dates.has(SITE.url + "/search"));
+  assert.ok(!entries.some(({ url }) => url.startsWith(SITE.url + "/search?")));
   for (const hub of HUBS) {
     assert.deepEqual(dates.get(`${SITE.url}/${hub.slug}`), new Date(hub.lastUpdated));
   }
