@@ -33,6 +33,23 @@ export function fromRegion(item: Illustration, region: Region) {
   return item.hub === "conditions" && region.slugs.includes(item.slug);
 }
 
+export function filterFigures(pool: Illustration[], filters: {
+  topic: string;
+  region?: Region;
+  saved?: string[];
+  query: string;
+  alphabetical: boolean;
+}) {
+  const { topic, region, saved, query, alphabetical } = filters;
+  const results = pool.filter(item =>
+    (!region || fromRegion(item, region)) &&
+    (!saved || saved.includes(item.title)) &&
+    (!topic || item.hub === topic) &&
+    (!query.trim() || matchesFigure(item, query)),
+  );
+  return alphabetical ? results.sort((a,b) => a.title.localeCompare(b.title, "en")) : results;
+}
+
 export function guidePath(item: Illustration) {
   return `/${item.hub}/${item.slug}`;
 }

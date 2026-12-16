@@ -1,3 +1,4 @@
+import figures from "@/generated/illustrations.json";
 import { readingLinks } from "@/lib/treatmentReading";
 import { reviewLabel } from "@/lib/search";
 import Link from "next/link";
@@ -28,7 +29,7 @@ export default function TreatmentsHub({ hub }: { hub: Hub }) {
         <span aria-hidden="true"> / </span>
         <span aria-current="page">{hub.title}</span>
       </nav>
-      <TreatmentExplorer guides={guides}>
+      <TreatmentExplorer illustrated={figures.filter(f => f.hub === "treatments").map(f => f.slug)} guides={guides}>
         <ReviewByline status={hub.status} review={hub.review} lastUpdated={hub.lastUpdated} hub={hub.slug} />
         <ReadingControls />
       </TreatmentExplorer>

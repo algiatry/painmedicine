@@ -33,15 +33,7 @@
   color: var(--paper-atlas);
 }
 .atlas :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-.hero {
-  border-radius: .65rem .65rem 0 0;
-  background: linear-gradient(90deg, #102f4b 56%, transparent 77%), #102f4b url(/clinical/spine.webp) right center / 44% auto no-repeat;
-  padding: 2rem 43% 2rem 4%;
-  color: white;
-}
 .kicker { font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
-.hero h1 { font-size: clamp(3rem, 6vw, 5rem); line-height: 1.1; letter-spacing: -.04em; margin: .4rem 0 .8rem; }
-.hero em { color: #c4e4fa; font-style: normal; }
 .notice, .tools {
   display: flex;
   flex-wrap: wrap;
@@ -166,10 +158,4 @@
   .tools div { margin-inline: auto; }
   .stage { width: min(100%, 16rem); }
   .map { padding-block: .5rem; }
-  .hero { padding: 1.25rem 42% 1.25rem 1.25rem; background-size: auto, auto 100%; }
-  .hero h1 { font-size: clamp(2rem, 8vw, 3rem); }
-  .hero .kicker { font-size: .68rem; }
-}
-@media (width < 38rem) {
-  .hero { padding: 1.25rem; background: #102f4b; }
 }

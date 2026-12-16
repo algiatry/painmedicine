@@ -1,11 +1,11 @@
-import Image from "next/image";
+import ClinicalIcon from "./ClinicalIcon";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import SearchIcon from "./SearchIcon";
 
 const groups = [
   {
-    title: "Understand pain", art: "/clinical/neuron.webp",
+    title: "Understand pain", icon: "book",
     links: [
       ["Conditions · Pain Atlas", "/conditions"],
       ["How pain works", "/understanding-pain"],
@@ -15,7 +15,7 @@ const groups = [
     ],
   },
   {
-    title: "Explore relief", art: "/clinical/pool.webp",
+    title: "Explore relief", icon: "visit",
     links: [
       ["Pain relief today", "/pain-relief-today"],
       ["Treatments · Compare options", "/treatments"],
@@ -25,7 +25,7 @@ const groups = [
     ],
   },
   {
-    title: "Plan your care", art: "/clinical/visit.webp",
+    title: "Plan your care", icon: "care",
     links: [
       ["Find help", "/find-help"],
       ["Pain Toolkit", "/pain-toolkit"],
@@ -41,20 +41,18 @@ export default function NavLinks({ close, search }: { close: () => void; search:
   return (
     <nav aria-label="Primary">
       <div className="grid gap-5 md:grid-cols-3">
-        {groups.map(({ title, art, links }) => (
+        {groups.map(({ title, icon, links }) => (
           <section key={title} className="min-w-0">
-            <div className="flex items-center gap-3 md:block">
-              <div className="overflow-hidden rounded-md bg-plate">
-                <Image unoptimized src={art} width={300} height={100} alt="" className="h-11 w-20 object-cover object-[center_34%] md:h-32 md:w-full" />
-              </div>
-              <h3 className="text-2xl font-semibold tracking-tight md:mt-4">{title}</h3>
+            <div className="flex items-center gap-3">
+              <span className="grid size-11 shrink-0 place-items-center rounded-md bg-note text-brand-strong"><ClinicalIcon name={icon} /></span>
+              <h3 className="text-2xl font-semibold tracking-tight">{title}</h3>
             </div>
-            <ul className="mt-2 divide-y divide-line">
+            <ul className="mt-3 grid gap-2">
               {links.map(([label, href]) => (
                 <li key={href}>
                   <Link href={href} prefetch={false} onNavigate={close}
                     aria-current={pathname === href ? "page" : pathname.startsWith(href + "/") ? "location" : undefined}
-                    className="group flex min-h-11 items-center justify-between gap-2 rounded-lg px-1 py-2 font-semibold text-brand-strong hover:bg-note hover:underline aria-[current]:bg-note aria-[current]:underline">
+                    className="group flex min-h-11 items-center justify-between gap-2 rounded-md border border-line px-3 py-2 font-semibold text-brand-strong hover:bg-note hover:underline aria-[current]:bg-note aria-[current]:underline">
                     {label}<span aria-hidden="true" className="motion-safe:transition-transform group-hover:translate-x-0.5">→</span>
                   </Link>
                 </li>

@@ -1,6 +1,7 @@
 "use client";
 
-import Image from "next/image";
+import ClinicalBanner from "./ClinicalBanner";
+import { GuideImage, FigureLink, LayoutSwitch } from "./LibraryTools";
 import Link from "next/link";
 import { useRef, useState, type ReactNode } from "react";
 import { comparisonDefaults, approaches, beyondMedication, filterGuides, procedures, safety, type Topic, type TreatmentGuide } from "@/lib/treatmentTopics";
@@ -15,8 +16,9 @@ const link = "inline-block py-2 font-semibold text-brand-strong underline underl
 const kicker = "text-xs font-bold uppercase tracking-widest text-brand-strong";
 const heading = "text-3xl font-semibold tracking-tight text-ink sm:text-4xl";
 
-export default function TreatmentExplorer({ guides, children }: { guides: TreatmentGuide[]; children: ReactNode }) {
+export default function TreatmentExplorer({ illustrated, guides, children }: { illustrated: string[]; guides: TreatmentGuide[]; children: ReactNode }) {
   const [topic, setTopic] = useState<Topic | null>(null);
+  const [list, setList] = useState(false);
   const [query, setQuery] = useState("");
   const [choices, setChoices] = useState(comparisonDefaults);
   const pair = choices.map((slug) => guides.find((guide) => guide.slug === slug)!);
@@ -37,16 +39,16 @@ export default function TreatmentExplorer({ guides, children }: { guides: Treatm
 
   return (
     <>
-      <header className="mt-4 grid grid-cols-[1fr_auto] items-center gap-x-2 rounded-lg bg-evergreen p-5 text-white sm:grid-cols-[2fr_1fr] sm:p-8">
-        <div>
-          <p className="text-xs font-bold uppercase tracking-widest">Treatment explorer</p>
-          <h1 className="my-3 text-[clamp(2.2rem,5vw,4.25rem)] leading-tight font-semibold tracking-tight">
-            Know your <em className="text-sunlight not-italic">options</em>
-          </h1>
+      <div className="mt-4">
+        <ClinicalBanner art="therapy" title="Treatments" label="Patient guides">
+          Compare two guides, explore the evidence and bring your questions to a visit.
+        </ClinicalBanner>
+        <div className="flex flex-wrap gap-x-6 rounded-b-lg border border-line p-3 font-semibold text-brand-strong">
+          <a href="#treatments-coverage" className={link}>Browse {guides.length} guides</a>
+          <a href="#compare" className={link}>Compare treatments</a>
+          <a href="#approaches" className={link}>Explore by approach</a>
         </div>
-        <Image unoptimized loading="eager" src="/clinical/therapy.webp" width={760} height={504} alt="" className="hidden rounded-md sm:block sm:row-span-2 sm:w-full" />
-        <p className="col-span-full sm:col-span-1">Compare two guides, explore the evidence and bring your questions to a visit.</p>
-      </header>
+      </div>
       <div className="my-4 grid items-center gap-3 lg:grid-cols-[1fr_auto]">{children}</div>
       <TreatmentComparison guides={guides} pair={pair} choose={choose} />
       <section id="approaches" tabIndex={-1} className="treatment-control scroll-mt-24">
@@ -78,16 +80,19 @@ export default function TreatmentExplorer({ guides, children }: { guides: Treatm
             className="treatment-control min-h-11 w-full rounded-lg border border-edge bg-surface px-4 py-2 sm:max-w-xs" />
         </div>
         <div className="flex flex-wrap items-center justify-between gap-2">
+          <LayoutSwitch list={list} change={setList} />
           <span role="status">{matches.length ? `${matches.length} ${matches.length === 1 ? "guide" : "guides"}` : "No matches. Try a shorter name."}</span>
           {(query || topic) && <button type="button" className={link} onClick={() => browse(null)}>Show all guides</button>}
         </div>
-        <ul className="my-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className={list?"my-5 grid gap-3":"my-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"}>
           {matches.map((g) => (
             <li key={g.href} className="flex flex-col rounded-xl border border-line bg-surface p-4">
-              <Link prefetch={false} href={g.href} className="flex justify-between gap-2 py-2 font-semibold text-brand-strong hover:underline">
+              {!list && <GuideImage hub="treatments" slug={g.slug} />}
+              <Link prefetch={false} href={g.href} className="flex justify-between gap-2 py-2 font-serif text-2xl font-semibold leading-tight text-ink hover:underline">
                 {g.title}<span aria-hidden="true">→</span>
               </Link>
               <p className="mb-3 text-base text-muted">{g.blurb}</p>
+              {illustrated.includes(g.slug) && <FigureLink slug={g.slug} title={g.title} />}
               <details className="mb-3 text-base">
                 <summary className="min-h-11 cursor-pointer py-2 font-semibold text-brand-strong">Inside this guide</summary>
                 {Object.values(g.reading).map(({ id, title }) => (

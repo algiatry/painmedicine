@@ -1,14 +1,10 @@
 .today {
-  --sky: #173f3a;
-  --art: url("/clinical/pool.webp");
   --card: white;
   --border: #bed3cc;
   background: #fff;
   color: #102942;
 }
 .today[data-night="true"] {
-  --sky: #18384a;
-  --art: none;
   --card: #1b414b;
   --border: #668788;
   background: #112f39;
@@ -27,18 +23,9 @@
 }
 .today button[aria-pressed="true"] { background: #dceefa; color: #102942; }
 .today button[aria-pressed="true"]::before { content: "✓ "; }
-.hero {
-  background: linear-gradient(90deg, var(--sky) 44%, transparent 68%),
-    var(--art) center right / 58% auto no-repeat var(--sky);
-  border-radius: 10px;
-  color: white;
-  padding: 4% 4%;
-}
-.hero h1 { font-size: clamp(2rem, 4.5vw, 4rem); }
-.hero em { color: #c4e4fa; font-style: normal; }
-.hero p { max-width: min(42%, 24rem); }
 .grid { display: grid; gap: 1rem; align-items: start; }
 .grid details { border: 1px solid var(--border); background: var(--card); border-radius: 8px; }
+.grid details[open] { border-color: currentColor; }
 .grid summary {
   display: flex;
   align-items: center;
@@ -50,23 +37,14 @@
 .grid summary::-webkit-details-marker { display: none; }
 .grid summary:hover { text-decoration: underline; }
 .grid details[open] summary > :last-child { transform: rotate(-90deg); }
-.grid img { background: #edf4f9; border-radius: .5rem; padding: 9px; }
 @media (min-width: 52rem) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 51.99rem) {
-  .hero {
-    background: var(--sky);
-    padding: 1.25rem;
-  }
-  .hero p { max-width: none; }
   .grid summary { padding: 1rem .75rem; gap: .6rem; }
-  .grid img { width: 44px; }
 }
-.today[data-simple="true"] .hero { background: none; padding: 0; color: inherit; }
-.today[data-simple="true"] em { color: inherit; }
 .today[data-simple="true"] .grid { grid-template-columns: 1fr; }
-.today[data-simple="true"] :is(.hero p, .grid img, summary strong + span) { display: none; }
+.today[data-simple="true"] :is(summary strong + span) { display: none; }
 @media (scripting: none) {
   .today button { display: none; }
 }

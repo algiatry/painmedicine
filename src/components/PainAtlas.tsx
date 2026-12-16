@@ -1,5 +1,6 @@
 "use client";
 
+import ClinicalBanner from "./ClinicalBanner";
 import Image from "next/image";
 import Link from "next/link";
 import { useRef, useState, useSyncExternalStore, type ReactNode } from "react";
@@ -123,11 +124,9 @@ export default function PainAtlas({ guides }: { guides: AtlasGuide[] }) {
 
   return (
     <div className={styles.atlas} data-night={night} id="atlas" tabIndex={-1}>
-      <header className={styles.hero}>
-        <p className={styles.kicker}>Conditions &nbsp; / &nbsp; Illustrated guide</p>
-        <h1>Pain <em>Atlas</em></h1>
-        <p>Choose an area to explore guides. You don’t need a diagnosis to begin.</p>
-      </header>
+      <ClinicalBanner art="spine" title="Conditions" label="Pain Atlas" night={night}>
+        Choose an area to explore guides. You don’t need a diagnosis to begin.
+      </ClinicalBanner>
       <div className={styles.notice}>
         <span>This map can’t assess symptoms or diagnose pain.</span>
         <a href="#urgent-care">When to get urgent care →</a>

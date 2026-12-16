@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { buildIllustrations } from "../scripts/illustrations";
 import { regions } from "../src/lib/conditionRegions";
-import { guideAnchor, guideFromHash, fromRegion, collections, guidePath, matchesFigure } from "../src/lib/illustrations";
+import { filterFigures, guideAnchor, guideFromHash, fromRegion, collections, guidePath, matchesFigure } from "../src/lib/illustrations";
 import { ALL_ARTICLES } from "../src/lib/articles";
 
 const figures = buildIllustrations();
@@ -49,4 +49,17 @@ test("illustration shortcuts resolve only exact guide fragments", () => {
   for (const unknown of ["", "#guide-", "#guide-pain", "#migraine", "#guide-migraine-extra"]) {
     assert.equal(guideFromHash(figures, unknown), undefined);
   }
+});
+
+test("library filters intersect and sorting leaves the original sequence intact", () => {
+  const region = regions.find(area => area.slugs.includes("migraine"))!;
+  const title = collections[1].titles[0];
+  const filters = { region, query: "migraine", topic: "conditions", saved: [title], alphabetical: false };
+  assert.deepEqual(filterFigures(figures, filters).map(f => f.title), [title]);
+  assert.deepEqual(filterFigures(figures, { ...filters, topic: "treatments" }), []);
+  assert.deepEqual(filterFigures(figures, { ...filters, saved: [] }), []);
+  const original = [...figures];
+  const sorted = filterFigures(figures, { query: "", topic: "", alphabetical: true });
+  assert.deepEqual(sorted, [...original].sort((a,b) => a.title.localeCompare(b.title, "en")));
+  assert.deepEqual(figures, original);
 });

@@ -2,7 +2,7 @@ export const choices = [
   {
     "title": "I need relief now",
     "subtitle": "Explore self-care options",
-    "icon": "progress",
+    "icon": "progress" as const,
     "intro": "Start with one topic that feels manageable. For new or worsening pain, check when to seek care first.",
     "guides": [
       {
@@ -22,7 +22,7 @@ export const choices = [
   {
     "title": "I’m having a flare",
     "subtitle": "Plan around a difficult day",
-    "icon": "visit",
+    "icon": "visit" as const,
     "intro": "If this feels different from your usual pain, start with the urgent care guide. For a familiar flare, explore pacing or put what’s changed into words.",
     "guides": [
       {
@@ -42,7 +42,7 @@ export const choices = [
   {
     "title": "I need sleep",
     "subtitle": "Find support for tonight",
-    "icon": "sleep",
+    "icon": "sleep" as const,
     "intro": "Read about the connection between sleep and pain, or choose questions for your next appointment.",
     "guides": [
       {
@@ -58,7 +58,7 @@ export const choices = [
   {
     "title": "Do I need care?",
     "subtitle": "Know when to get help",
-    "icon": "care",
+    "icon": "care" as const,
     "intro": "If this is a medical emergency in the US, call 911 now. This page cannot assess symptoms.",
     "guides": [
       {

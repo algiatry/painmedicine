@@ -1,6 +1,7 @@
 "use client";
 
-import Image from "next/image";
+import ClinicalBanner from "@/components/ClinicalBanner";
+import ClinicalIcon from "@/components/ClinicalIcon";
 import Link from "next/link";
 import { useState, useSyncExternalStore } from "react";
 import { choices } from "./choices";
@@ -32,16 +33,17 @@ export default function Today() {
           <button aria-pressed={night} onClick={() => setOverride(!night)}>Night mode</button>
           <button aria-pressed={simple} onClick={() => setSimple(!simple)}>Simple view</button>
         </div>
-        <div className={styles.hero}>
-          <h1 className="font-semibold leading-tight tracking-tight">Pain relief <em>today</em></h1>
-          <p className="mt-3 max-w-sm text-lg">You don’t have to figure it all out at once. Choose what you need right now.</p>
-        </div>
+        {simple ? <h1 className="text-4xl font-semibold">Pain relief today</h1> : (
+          <ClinicalBanner art="pool" label="Everyday support" title="Pain relief today" night={night}>
+            You don’t have to figure it all out at once. Choose what you need right now.
+          </ClinicalBanner>
+        )}
         <h2 className="my-5 text-3xl font-semibold">What do you need right now?</h2>
         <div className={styles.grid}>
           {choices.map(choice => (
             <details key={choice.title} name="today">
               <summary>
-                <Image src={`/situations/${choice.icon}.svg`} width={52} height={52} alt="" />
+                {!simple && <ClinicalIcon name={choice.icon} className="size-11 shrink-0 rounded-md bg-[#edf6f6] p-2.5 text-[#005d59]" />}
                 <span>
                   <strong className="block font-serif text-xl leading-tight sm:text-2xl">{choice.title}</strong>
                   <span className="mt-1 block text-base">{choice.subtitle}</span>
