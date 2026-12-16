@@ -59,16 +59,19 @@ export default async function ReviewerPage({
     })),
   ].sort((a, b) => b.reviewedAt.localeCompare(a.reviewedAt));
 
+  const trail = breadcrumbTrail({ segments: ["reviewers", r.slug], currentLabel: r.name });
+
   return (
     <article className="editorial-shell space-y-10">
       <JsonLd
         data={jsonLdGraph(
           personJsonLd(r),
           breadcrumbList(breadcrumbTrail({ segments: ["reviewers", r.slug], currentLabel: r.name })),
+          breadcrumbList(trail),
         )}
       />
 
-      <Breadcrumbs segments={["reviewers", r.slug]} currentLabel={r.name} />
+      <Breadcrumbs trail={trail} />
 
       <header className="flex flex-col gap-5 sm:flex-row sm:items-start">
         {r.photo && (

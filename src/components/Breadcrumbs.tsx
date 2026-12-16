@@ -27,6 +27,10 @@ export function breadcrumbTrail({ segments, currentLabel }: Props) {
 export default function Breadcrumbs(props: Props) {
   const trail = breadcrumbTrail(props);
 
+  return trail;
+}
+
+export default function Breadcrumbs({ trail }: { trail: ReturnType<typeof breadcrumbTrail> }) {
   return (
     <nav aria-label={`Breadcrumb: ${trail.map(item => item.name).join(" / ")}`} className="text-sm text-subtle">
       <ol className="flex items-center gap-x-2 sm:flex-wrap sm:gap-y-1">

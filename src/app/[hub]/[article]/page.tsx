@@ -81,6 +81,8 @@ export default async function ArticlePage({
     shortcuts.unshift(...shortcuts.splice(priority, 1));
   }
 
+  const trail = breadcrumbTrail({ segments: [a.hub, a.slug], currentLabel: a.title });
+
   return (
     <article data-toc-root className="clinical-guide pb-14">
       <JsonLd
@@ -98,6 +100,7 @@ export default async function ArticlePage({
             breadcrumb: true,
           }),
           breadcrumbList(breadcrumbTrail({ segments: [a.hub, a.slug], currentLabel: a.title })),
+          breadcrumbList(trail),
           // Same array the visible FAQ section below maps over.
           a.faqs.length > 0 && faqPage(articlePath, a.faqs),
           a.hub === "future-of-pain-medicine" && a.slug === "pipeline" && pipelineDataset(),
@@ -106,7 +109,7 @@ export default async function ArticlePage({
 
       <header className="border-b border-line bg-[#e4f3ed] dark:bg-note">
         <div className="mx-auto max-w-6xl px-4 pt-5 pb-6 sm:px-6 sm:pt-7">
-          <Breadcrumbs segments={[a.hub, a.slug]} currentLabel={a.title} />
+          <Breadcrumbs trail={trail} />
           <h1 className="editorial-title mt-5">{a.title}</h1>
           <div className="mt-4 grid gap-3 lg:grid-cols-2">
             {hub === "conditions" && (
