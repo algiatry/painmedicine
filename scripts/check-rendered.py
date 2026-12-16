@@ -23,6 +23,7 @@ class Page(HTMLParser):
         self.duplicate_ids = set()
         self.missing_alt = 0
         self.titles = []
+        self.robots = set()
         self.descriptions = []
         self.canonicals = []
         self.schema = []
@@ -57,6 +58,8 @@ class Page(HTMLParser):
             self.review = a["data-review-state"]
         if tag == "a" and "href" in a:
             self.links.append(a["href"])
+        if tag == "meta" and a.get("name") == "robots":
+            self.robots.update(token.strip() for token in a.get("content", "").lower().split(","))
         if tag == "meta" and a.get("name") == "description":
             self.descriptions.append(a.get("content", ""))
         if tag == "link" and a.get("rel") == "canonical":
@@ -97,6 +100,10 @@ def check():
     }
     titles = set()
     errors = []
+    # The 404 intentionally lives outside the sitemap.
+    missing = Page("/_not-found")
+    if missing.titles != ["Page not found | PainMedicine.com"] or "noindex" not in missing.robots:
+        errors.append(f"Incorrect 404 metadata: {missing.titles}, {missing.robots}")
     # The compact index is about 49 KiB gzipped. Flag regressions back to the
     # full 70 KiB payload while allowing room for new guides.
     size = len(gzip.compress(index))
