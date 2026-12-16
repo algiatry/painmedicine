@@ -36,7 +36,7 @@ export default function Header() {
       }`}
     >
       <div className="mx-auto max-w-6xl px-2 sm:px-6">
-        <div className="flex items-center justify-between gap-1 py-3 text-white @min-[70rem]:py-4 @min-[70rem]:gap-6">
+        <div className="flex items-center justify-between gap-1 py-3 text-white @min-[62rem]:gap-4">
           <Link
             href="/"
             className="flex min-h-11 min-w-[44px] items-center gap-2 focus-visible:outline-white"
@@ -44,28 +44,28 @@ export default function Header() {
           >
             <BrandMark
               size={40}
-              className="size-8 shrink-0 rounded-[28%] ring-1 ring-white/35 @min-[70rem]:size-10"
+              className="size-8 max-h-[44px] max-w-[44px] shrink-0 rounded-[28%] ring-1 ring-white/35 @min-[62rem]:size-10"
             />
-            <span className="hidden @min-[23rem]:inline text-base @min-[30rem]:text-xl font-semibold tracking-tight @min-[70rem]:text-[1.4375rem]">
+            <span className="hidden @min-[23rem]:inline text-base @min-[30rem]:text-xl font-semibold tracking-tight @min-[62rem]:text-[1.4375rem]">
               {SITE.shortName}
             </span>
           </Link>
 
-          <div className="ml-auto flex flex-wrap items-center justify-end gap-x-1 font-semibold @min-[70rem]:gap-x-6">
+          <div className="ml-auto flex items-center justify-end gap-1 @min-[18rem]:whitespace-nowrap text-base font-semibold @min-[62rem]:gap-4">
             <button type="button" aria-haspopup="dialog" onClick={() => menu.current?.showModal()}
-              className="order-last inline-flex min-h-11 min-w-11 items-center justify-center rounded-md hover:bg-white/10 focus-visible:outline-white @min-[70rem]:order-first [@media(scripting:none)]:hidden">
-              <span className="hidden @min-[70rem]:inline">Explore guides <span aria-hidden="true">⌄</span></span>
-              <span className="@min-[70rem]:hidden">
+              className="order-last inline-flex min-h-11 min-w-[44px] items-center justify-center rounded-full hover:bg-white/10 focus-visible:outline-white @min-[62rem]:order-first @min-[62rem]:bg-white/10 @min-[62rem]:px-4 [@media(scripting:none)]:hidden">
+              <span className="hidden @min-[62rem]:inline">Explore guides <svg aria-hidden="true" className="ms-1 inline size-4" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="m4 6 4 4 4-4" /></svg></span>
+              <span className="@min-[62rem]:hidden">
                 <span className="sr-only">Open menu</span>
-                <svg aria-hidden="true" viewBox="0 0 24 24" className="size-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                <svg aria-hidden="true" viewBox="0 0 24 24" className="size-6 max-h-[32px] max-w-[32px]" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
                   <path d="M4 7h16M4 12h16M4 17h16" />
                 </svg>
               </span>
             </button>
-            <Link href="/pain-toolkit" prefetch={false} className="hidden py-3 hover:underline @min-[70rem]:block">Pain Toolkit</Link>
-            <Link href="/find-help" className="hidden py-3 hover:underline @min-[70rem]:block">Find help</Link>
+            <Link href="/pain-toolkit" prefetch={false} className="hidden py-3 hover:underline @min-[62rem]:block">Pain Toolkit</Link>
+            <Link href="/find-help" className="hidden py-3 hover:underline @min-[62rem]:block">Find help</Link>
             <Link href="/pain-relief-today" prefetch={false}
-              className="inline-flex min-h-11 items-center rounded-full bg-[#ffda94] px-3 text-sm text-[#103c3b] hover:underline @min-[30rem]:px-5 @min-[30rem]:text-base">
+              className="inline-flex min-h-11 items-center rounded-full bg-[#ffda94] px-2 text-center text-sm leading-tight text-[#103c3b] @min-[18rem]:px-3 hover:underline @min-[30rem]:px-5 @min-[30rem]:text-base">
               Relief today
             </Link>
             <SiteSearch open={searchOpen} onOpen={search} onClose={() => setSearchOpen(false)} />
@@ -74,11 +74,11 @@ export default function Header() {
       </div>
       <dialog ref={menu} aria-labelledby="guide-title" onClick={event => {
         if (event.target === event.currentTarget) close();
-      }} className="m-0 h-dvh max-h-dvh w-full max-w-none scroll-pt-24 overscroll-contain bg-chrome p-0 text-ink shadow-xl backdrop:bg-slate-950/60 lg:mx-auto lg:mt-20 lg:h-auto lg:max-h-[calc(100dvh-6rem)] lg:max-w-5xl lg:rounded-b-3xl">
-        <div className="min-h-full px-4 pb-6 wrap-anywhere sm:px-7 lg:min-h-0">
+      }} className="m-0 h-dvh max-h-dvh w-full max-w-none scroll-pt-24 overscroll-contain bg-chrome p-0 text-ink shadow-xl backdrop:bg-slate-950/60 md:inset-x-0 md:bottom-auto md:top-[min(5rem,11dvh)] md:mx-auto md:h-fit md:max-h-[87dvh] md:w-[94%] md:max-w-5xl md:rounded-3xl md:border md:border-line">
+        <div className="px-4 pb-3 wrap-anywhere sm:px-7">
           <div className="sticky top-0 z-10 flex items-center justify-between gap-3 bg-chrome py-4">
             <h2 id="guide-title" className="text-2xl font-semibold sm:text-3xl">Explore guides</h2>
-            <button type="button" onClick={close} aria-label="Close menu" className="size-[44px] shrink-0 rounded-full border border-edge text-2xl hover:bg-note">×</button>
+            <button type="button" onClick={close} aria-label="Close menu" className="size-[44px] shrink-0 rounded-full border border-edge text-2xl hover:bg-note focus-visible:outline-offset-2">×</button>
           </div>
           <NavLinks close={close} search={search} />
         </div>
@@ -86,6 +86,7 @@ export default function Header() {
       <noscript>
         <details className="px-4 pb-2 text-white">
           <summary>Explore guides</summary>
+          <Link href="/illustrations" className="block py-2 underline">Illustration library</Link>
           {NAV.map(item => <Link key={item.href} href={item.href} className="block py-2 underline">{item.label}</Link>)}
         </details>
       </noscript>
