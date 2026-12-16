@@ -1,0 +1,85 @@
+import Image from "next/image";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import Breadcrumbs, { breadcrumbTrail } from "@/components/Breadcrumbs";
+import JsonLd from "@/components/JsonLd";
+import ReviewByline, { formatDate } from "@/components/ReviewByline";
+import { pageMetadata } from "@/lib/metadata";
+import { candidate, observatory } from "@/lib/observatory";
+import { researchTopics, studySource } from "@/lib/researchTopics";
+import { breadcrumbList, jsonLdGraph, medicalWebPage } from "@/lib/schema";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return researchTopics.map(({ slug }) => ({ topic: slug }));
+}
+
+type Props = { params: Promise<{ topic: string }> };
+
+async function getTopic({ params }: Props) {
+  const { topic } = await params;
+  return researchTopics.find(item => item.slug === topic) ?? notFound();
+}
+
+export async function generateMetadata(props: Props) {
+  return pageMetadata(await getTopic(props));
+}
+
+const link = "inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4";
+
+export default async function ResearchPage(props: Props) {
+  const page = await getTopic(props);
+  const trail = breadcrumbTrail({ segments: [observatory.slug, page.slug], currentLabel: page.topic.name });
+  return (
+    <article className="editorial-shell space-y-7 wrap-anywhere">
+      <JsonLd data={jsonLdGraph(
+        medicalWebPage({ ...page, breadcrumb: true, citations: page.studies.map(studySource) }),
+        breadcrumbList(trail),
+      )} />
+      <Breadcrumbs trail={trail} />
+      <header className="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
+        <Image src={`/atlas/${page.topic.art}.svg`} width={96} height={96} alt="" className="rounded-xl" />
+        <h1 className="editorial-title min-w-0 flex-1">{page.title}</h1>
+      </header>
+      <ReviewByline status={page.status} lastUpdated={page.lastUpdated} />
+      <p className="editorial-reading">{page.context}</p>
+      <div className="rounded-xl bg-note p-5">
+        <h2 className="text-xl font-semibold text-ink">How to read these records</h2>
+        <p className="mt-2">Each status reflects the registry update shown. Enrollment may have changed since then.
+          A completed study alone cannot establish benefit or FDA approval. Each question describes a planned measure.</p>
+        <Link className={link} href="/research-observatory#methods">How we check sources</Link>
+      </div>
+      <div className="grid gap-5 md:grid-cols-2">
+        {page.studies.map(study => {
+          const source = studySource(study);
+          return (
+            <section key={study.id} className="flex flex-col gap-3 rounded-2xl border border-line bg-surface p-5">
+              <p className="font-semibold text-brand-strong">Phase {study.phase} · {study.status} as of {formatDate(study.posted)}</p>
+              <h2 className="text-2xl font-bold text-ink">{study.name}</h2>
+              <p className="text-muted">{candidate(study.name).indication}</p>
+              <p>{study.question}</p>
+              <dl className="mt-auto border-t border-line pt-3 text-sm">
+                {[
+                  ["Study started", study.started],
+                  ["Study completed", study.completed],
+                  ["Registry updated", study.posted],
+                ].map(([label, date]) => date && (
+                  <div key={label} className="flex flex-wrap justify-between gap-x-3 py-1">
+                    <dt>{label}</dt><dd><time dateTime={date}>{formatDate(date)}</time></dd>
+                  </div>
+                ))}
+              </dl>
+              <a className={link} href={source.url} rel="noreferrer">ClinicalTrials.gov · {study.id}</a>
+            </section>
+          );
+        })}
+      </div>
+      <nav aria-label="Continue reading" className="flex flex-col items-start">
+        <Link className={link} href={page.topic.guide}>Read the patient guide for {page.topic.name.toLowerCase()}</Link>
+        <Link className={link} href="/future-of-pain-medicine/pipeline">Compare development stages in the tracker</Link>
+        <Link className={link} href="/research-observatory#archive">Read dated research announcements</Link>
+      </nav>
+    </article>
+  );
+}

@@ -5,6 +5,8 @@ const labels = new Map(
   [...NAV, ...SUPPORT_LINKS].map(({ href, label }) => [href.slice(1), label]),
 );
 
+labels.set("research-observatory", "Pain Research Observatory");
+
 type Props = {
   segments: [string, ...string[]];
   currentLabel: string;

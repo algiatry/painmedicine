@@ -1,3 +1,4 @@
+import { researchTopics, studySource } from "../src/lib/researchTopics";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { candidate, digest, filters, limits, results, topics } from "../src/lib/observatory";
@@ -32,4 +33,22 @@ test("study status stays distinct from development phase", () => {
   const rtx = candidate("Resiniferatoxin");
   assert.match(rtx.source.url, /NCT05449132$/);
   assert.equal(rtx.studyStatus, "Study completed");
+});
+
+test("study comparisons stay within the topic and distinguish actual completion from estimates", () => {
+  const seen = new Set<string>();
+  for (const page of researchTopics) {
+    assert.ok(page.studies.length >= 2);
+    assert.equal(page.status, "sourced");
+    for (const study of page.studies) {
+      assert.ok(page.topic.names.includes(study.name));
+      assert.match(study.id, /^NCT\d{8}$/);
+      assert.ok(!seen.has(study.id));
+      seen.add(study.id);
+      assert.equal(studySource(study).url, "https://clinicaltrials.gov/study/" + study.id);
+      assert.equal(!!study.completed, study.status === "Completed");
+      assert.ok(study.started <= (study.completed ?? study.posted));
+      assert.ok((study.completed ?? study.started) <= study.posted && study.posted <= page.lastUpdated);
+    }
+  }
 });

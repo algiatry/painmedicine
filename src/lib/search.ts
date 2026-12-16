@@ -1,3 +1,4 @@
+import { researchTopics } from "./researchTopics";
 import { observatory } from "./observatory";
 import { verifiedReviewer, type PageMeta } from "./schema";
 import { HUBS } from "./hubs";
@@ -48,7 +49,7 @@ export const ALIASES: Record<string, string> = {
   "/conditions/tension-and-cluster-headache":
     "head hurts headache headaches tension headache stress headache rebound headache medication overuse",
   "/conditions/arthritis-pain": "osteoarthritis rheumatoid joint pain",
-  "/conditions/knee-and-hip-osteoarthritis": "pain in my knees knee pain hip pain knee arthritis hip arthritis knee replacement cortisone shot glucosamine prp",
+  "/conditions/knee-and-hip-osteoarthritis": "pain in my knees knee pain hip pain knee arthritis knee osteoarthritis hip arthritis knee replacement cortisone shot glucosamine prp",
   "/conditions/fibromyalgia": "fibro widespread pain",
   "/conditions/persistent-postsurgical-pain": "pain after surgery operation postoperative",
   "/conditions/diabetic-neuropathy": "diabetes nerve pain feet peripheral neuropathy",
@@ -147,6 +148,14 @@ export function buildSearchIndex(): SearchEntry[] {
   }));
 
   const pages = [
+    ...researchTopics.map(topic => ({
+      title: topic.title,
+      href: topic.path,
+      section: "Page",
+      summary: topic.description,
+      reviewLabel: reviewLabel(topic),
+      body: topic.studies.map(s => s.name + " " + s.id).join(" "),
+    })),
     {
       title: observatory.title,
       href: "/" + observatory.slug,

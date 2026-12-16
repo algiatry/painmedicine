@@ -378,6 +378,11 @@ export const CONDITION_ARTICLES: Article[] = [
         href: "/conditions/central-post-stroke-pain",
         blurb: "How the guide describes nerve pain after a stroke.",
       },
+      {
+        title: "Nerve pain research",
+        href: "/research-observatory/nerve-pain",
+        blurb: "Compare four studies by cause, trial phase and outcome.",
+      },
     ],
   },
 
@@ -2405,6 +2410,11 @@ export const CONDITION_ARTICLES: Article[] = [
         title: "The pain treatment pipeline",
         href: "/future-of-pain-medicine/pipeline",
         blurb: "The knee osteoarthritis treatments now in trials, each with its real status.",
+      },
+      {
+        title: "Knee osteoarthritis research",
+        href: "/research-observatory/knee-osteoarthritis",
+        blurb: "See how two trials measured knee pain at different times.",
       },
     ],
   },
