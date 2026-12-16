@@ -154,7 +154,7 @@ export const HUBS: Hub[] = [
     description:
       "Compare pain medicines, injections, physical therapy and behavioral approaches. See what the evidence says about each option.",
     status: "sourced",
-    lastUpdated: "2026-12-12",
+    lastUpdated: "2026-12-16",
     heading: "Pain treatments today",
     intro: [
       "Pain medicine today offers far more than pills. Treatment spans medication classes with very different mechanisms, image-guided procedures, neuromodulation devices, and physical and psychological therapies with real evidence behind them.",
@@ -286,6 +286,16 @@ export const HUBS: Hub[] = [
         blurb:
           "Acupuncture, TENS, and spinal manipulation: small average effects, sometimes real, never a substitute for the active plan.",
         href: "/treatments/complementary-pain-treatments",
+      },
+      {
+        title: "Pain medicines and kidney disease",
+        href: "/treatments/pain-medicines-and-kidney-disease",
+        blurb: "What eGFR means for a medication review and how to plan for sick days.",
+      },
+      {
+        title: "Pain medicines and liver disease",
+        href: "/treatments/pain-medicines-and-liver-disease",
+        blurb: "How to spot duplicate ingredients and prepare questions about cirrhosis.",
       },
       {
         title: "Pain medications & your organs",
