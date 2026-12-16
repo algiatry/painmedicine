@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { buildIllustrations } from "../scripts/illustrations";
-import { collections, guidePath, matchesFigure } from "../src/lib/illustrations";
+import { regions } from "../src/lib/conditionRegions";
+import { fromRegion, collections, guidePath, matchesFigure } from "../src/lib/illustrations";
 import { ALL_ARTICLES } from "../src/lib/articles";
 
 const figures = buildIllustrations();
@@ -29,4 +30,12 @@ test("collection steps resolve to distinct figures and search uses guide and fig
   const leg = figures.find((item) => item.title === collections[0].titles[0])!;
   assert.ok(matchesFigure(leg, " LEG   sciatica "));
   assert.ok(!matchesFigure(leg, "migraine"));
+});
+
+test("each Atlas area includes the illustrated condition guides and their featured guide", () => {
+  for (const region of regions) {
+    const matches = figures.filter((item) => fromRegion(item, region));
+    assert.deepEqual(new Set(matches.map(guidePath)), new Set(region.slugs.map((slug) => "/conditions/" + slug)));
+    assert.ok(matches.some((item) => item.slug === region.featured));
+  }
 });
