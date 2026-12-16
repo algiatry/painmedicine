@@ -13,6 +13,7 @@ SITE = "https://painmedicine.com"
 class Page(HTMLParser):
     def __init__(self, path: str):
         super().__init__()
+        self.path = path
         self.ids = set()
         self.links = []
         self.lang = ""
@@ -27,6 +28,7 @@ class Page(HTMLParser):
         self.descriptions = []
         self.canonicals = []
         self.schema = []
+        self.documents = 0
         self.review = None
         self.in_head = False
         self.capture = None
@@ -80,7 +82,12 @@ class Page(HTMLParser):
             if tag == "title":
                 self.titles.append(value.strip())
             else:
-                self.schema.append(json.loads(value))
+                document = json.loads(value)
+                graph = document.get("@graph")
+                if not isinstance(graph, list) or not graph or not all(isinstance(node, dict) for node in graph):
+                    raise ValueError(f"{self.path} expected a nonempty JSON-LD @graph")
+                self.documents += 1
+                self.schema.extend(graph)
             self.capture = None
 
 
@@ -150,6 +157,12 @@ def check():
             elif target.fragment and unquote(target.fragment) not in pages[route].ids:
                 errors.append(f"{path} missing anchor {href}")
 
+        if page.documents > 1:
+            errors.append(f"{path} expected at most one JSON-LD document")
+        if path.count("/") > 1:
+            trails = [n for n in page.schema if n.get("@type") == "BreadcrumbList"]
+            if len(trails) != 1 or trails[0].get("@id") != url + "#breadcrumb":
+                errors.append(f"{path} expected one breadcrumb list for the current page")
         nodes = [n for n in page.schema if n.get("@type") == "MedicalWebPage"]
         if page.review or nodes or "related-heading" in page.ids or path.strip("/") + "-coverage" in page.ids:
             if not page.review or len(nodes) != 1:
