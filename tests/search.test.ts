@@ -159,7 +159,7 @@ test("comparison searches find the guide while broad searches find the treatment
   ]) {
     assert.equal(search(index, query)[0]?.href, "/treatments/comparing-your-options", query);
   }
-  for (const query of ["pain treatments", "pain treatment options", "treatment options"]) {
+  for (const query of ["pain treatments", "pain treatment options", "treatment options", "treatment explorer"]) {
     assert.equal(search(index, query)[0]?.href, "/treatments", query);
   }
 });

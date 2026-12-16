@@ -155,7 +155,7 @@ export const HUBS: Hub[] = [
       "Compare pain medicines, injections, physical therapy and behavioral approaches. See what the evidence says about each option.",
     status: "sourced",
     lastUpdated: "2026-12-16",
-    heading: "Pain treatments today",
+    heading: "Know your options",
     intro: [
       "Pain medicine today offers far more than pills. Treatment spans medication classes with very different mechanisms, image-guided procedures, neuromodulation devices, and physical and psychological therapies with real evidence behind them.",
       "This hub maps the whole landscape so you can understand what each option is, what the evidence says, and what questions to bring to your physician. It describes – it does not prescribe. Treatment decisions belong with you and your care team.",
