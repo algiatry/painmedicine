@@ -1,3 +1,4 @@
+import PatientNextSteps from "@/components/PatientNextSteps";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
 import { NAV } from "@/lib/site";
@@ -125,6 +126,10 @@ export default function Home() {
         </div>
       </section>
 
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <PatientNextSteps path="/" />
+      </div>
+
       <section aria-labelledby="explore-heading" className="py-14 sm:py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <p className="text-xs font-semibold uppercase tracking-widest text-brand">
@@ -136,9 +141,6 @@ export default function Home() {
           >
             Start where you are
           </h2>
-          <Link href="/reading-paths" className="mt-2 inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4">
-            Choose a reading path by goal
-          </Link>
           <div className="mt-8 grid gap-8 lg:grid-cols-12 lg:gap-12">
             <Link
               href={START.href}

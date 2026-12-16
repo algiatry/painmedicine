@@ -1,3 +1,4 @@
+import PatientNextSteps from "@/components/PatientNextSteps";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -191,6 +192,8 @@ export default async function ArticlePage({
               </Link>
             </p>
           )}
+
+          <PatientNextSteps path={articlePath} />
 
           {Body && (
             <div className="editorial-reading mt-6 sm:mt-10">

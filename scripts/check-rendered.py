@@ -103,6 +103,13 @@ def check():
     print(f"Search index: {size:,} bytes gzipped")
     if size > 64 * 1024:
         print("::warning::Search index exceeds 64 KiB gzipped. Check for redundant text or content growth.")
+    pilot = {
+        "/", "/future-of-pain-medicine/pipeline", "/conditions/migraine",
+        "/treatments/interventional-procedures", "/treatments/medication-organ-safety",
+    }
+    actual = {path for path, page in pages.items() if "patient-next-steps" in page.ids}
+    if actual != pilot:
+        errors.append(f"Unexpected next-step pilot coverage: {sorted(actual ^ pilot)}")
     for path, page in pages.items():
         if not page.lang or page.mains != 1 or page.headings != 1:
             errors.append(f"{path} expected a document language, one main and one h1")
