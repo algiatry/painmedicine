@@ -1,14 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
+import ClinicalIcon from "@/components/ClinicalIcon";
 import { useRef, useState, type ReactNode } from "react";
 import { situations, type Situation } from "@/lib/situations";
 import styles from "./situation.module.css";
 
 const wrap = "mx-auto max-w-6xl px-5 sm:px-6";
-const primary = "inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-teal-800 px-5 py-2 font-semibold text-white hover:bg-teal-900";
-const secondary = "inline-flex min-h-11 items-center gap-2 rounded-full border border-edge bg-surface px-4 py-2 font-semibold text-brand-strong hover:border-brand";
+const primary = "inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-teal-800 px-5 py-2 font-semibold text-white hover:bg-teal-900";
+const secondary = "inline-flex min-h-11 items-center gap-2 rounded-lg border border-edge bg-surface px-4 py-2 font-semibold text-brand-strong hover:border-brand";
 const text = "min-h-11 font-semibold text-brand-strong underline underline-offset-4";
 const heading = "text-3xl font-semibold tracking-tight text-ink";
 
@@ -18,8 +18,8 @@ function Arrow() {
 
 function Icon({ item }: { item: Situation }) {
   return (
-    <span className={styles.icon} data-icon={item.id}>
-      <Image src={`/situations/${item.id}.svg`} width={42} height={42} alt="" />
+    <span className={styles.icon}>
+      <ClinicalIcon name={item.id === "visit" ? "plan" : item.id} className="size-6" />
     </span>
   );
 }
@@ -30,7 +30,7 @@ function Guides({ item }: { item: Situation }) {
       <h2 className={heading}>{item.id === "care" ? "Where to find help" : "Guides to get started"}</h2>
       {item.guides.map(guide => (
         <Link prefetch={false} key={guide.href} href={guide.href}
-          className="mt-3 flex items-center justify-between gap-3 rounded-2xl border border-line bg-surface p-4 hover:border-brand">
+          className="mt-3 flex items-center justify-between gap-3 rounded-xl border border-line bg-surface p-4 hover:border-brand">
           <span>
             <strong className="mb-1 block text-xl leading-tight text-brand-strong">{guide.title}</strong>
             {guide.summary}
@@ -113,7 +113,7 @@ export default function SituationPicker({ children }: { children: ReactNode }) {
               )}
               <div className="mt-8 grid items-start gap-7 md:grid-cols-[1.15fr_1fr]">
                 <Guides item={active} />
-                <section className="rounded-2xl bg-note p-5 sm:p-6">
+                <section className="rounded-xl bg-note p-5 sm:p-6">
                   <h2 className={heading}>Questions to bring along</h2>
                   <p className="my-3">Pick any that fit. You can add more from other situations.</p>
                   {active.questions.map(question => (
@@ -157,7 +157,7 @@ export default function SituationPicker({ children }: { children: ReactNode }) {
               </div>
             </>
           )}
-          <div className="mt-7 flex flex-wrap items-center justify-between gap-5 rounded-2xl bg-note p-6">
+          <div className="mt-7 flex flex-wrap items-center justify-between gap-5 rounded-xl bg-note p-6">
             <div className="max-w-xl">
               <h2 className={heading}>{active ? "More ways to prepare" : "Looking for something else?"}</h2>
               <p className="mt-1">{active ? "The Pain Toolkit has a journal and visit notes. Your questions here stay separate."

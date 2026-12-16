@@ -1,4 +1,6 @@
 const paths = {
+  medicines: "M4 12l8-8a5.66 5.66 0 0 1 8 8l-8 8a5.66 5.66 0 0 1-8-8ZM8 8l8 8",
+  surgery: "M8 3h8v4H8zM8 5H4v16h16V5h-4M12 10v8m-4-4h8",
   atlas: "M21 10q0 5-9 12Q3 15 3 10a9 9 0 1 1 18 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0",
   compare: "M3 7h17l-4-4m5 14H4l4 4M12 4v16",
   plan: "M8 5H5v16h14V5h-3M8 3h8v4H8zM8 14l3 3 5-6",

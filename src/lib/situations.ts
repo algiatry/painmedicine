@@ -1,5 +1,5 @@
 export type Situation = {
-  id: string;
+  id: "sleep" | "medicines" | "progress" | "visit" | "surgery" | "care";
   title: string;
   label: string;
   intro: string;

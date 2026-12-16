@@ -6,7 +6,7 @@
 
 .card {
   border: 1px solid var(--line);
-  border-radius: 1.125rem;
+  border-radius: .75rem;
   background: var(--surface);
 }
 
@@ -51,27 +51,20 @@
 .icon {
   display: grid;
   place-items: center;
-  border-radius: 50%;
-  width: 3.75rem;
-  height: 3.75rem;
+  width: 3rem;
+  height: 3rem;
   flex: none;
-  forced-color-adjust: none;
+  color: var(--brand-strong);
+  background: var(--note);
+  border-radius: .5rem;
 }
-
-.icon img { width: 70%; height: auto; }
-.icon[data-icon="sleep"] { background: #e1ebf7; }
-.icon[data-icon="medicines"] { background: #f9e9d6; }
-.icon[data-icon="progress"] { background: #d7eee6; }
-.icon[data-icon="visit"] { background: #ebe5f6; }
-.icon[data-icon="surgery"] { background: #e4edd9; }
-.icon[data-icon="care"] { background: #fae1d8; }
 
 .dialog {
   margin: auto;
   width: min(35rem, 93vw);
   max-height: 85dvh;
   padding: clamp(1rem, 4vw, 1.75rem);
-  border-radius: 1.25rem;
+  border-radius: .75rem;
   background: var(--background);
   color: var(--body);
   overscroll-behavior: contain;
@@ -89,7 +82,6 @@
   .card summary { display: flex; padding: .9rem .75rem; gap: .75rem; }
   .card summary strong { font-size: 1.32rem; flex: 1; }
   .card summary > :last-child { width: 1.4rem; background: transparent; }
-  .icon { width: 3rem; height: 3rem; }
 }
 
 @media print {
