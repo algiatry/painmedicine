@@ -753,6 +753,16 @@ export const TREATMENT_ARTICLES: Article[] = [
     ],
     related: [
       {
+        title: "Pain medicines and liver disease",
+        href: "/treatments/pain-medicines-and-liver-disease",
+        blurb: "How to spot duplicate ingredients and prepare questions about cirrhosis.",
+      },
+      {
+        title: "Pain medicines and kidney disease",
+        href: "/treatments/pain-medicines-and-kidney-disease",
+        blurb: "What eGFR means for a medication review and how to plan for sick days.",
+      },
+      {
         title: "Medications for pain",
         href: "/treatments/medications-for-pain",
         blurb:
@@ -2661,6 +2671,16 @@ export const TREATMENT_ARTICLES: Article[] = [
     ],
     related: [
       {
+        title: "Pain medicines and liver disease",
+        href: "/treatments/pain-medicines-and-liver-disease",
+        blurb: "How to spot duplicate ingredients and prepare questions about cirrhosis.",
+      },
+      {
+        title: "Pain medicines and kidney disease",
+        href: "/treatments/pain-medicines-and-kidney-disease",
+        blurb: "What eGFR means for a medication review and how to plan for sick days.",
+      },
+      {
         title: "Medications for pain",
         href: "/treatments/medications-for-pain",
         blurb: "The wider class map these two everyday tools sit inside.",
@@ -2937,6 +2957,122 @@ export const TREATMENT_ARTICLES: Article[] = [
         title: "Cannabis and cannabinoids",
         href: "/treatments/cannabis-and-cannabinoids",
         blurb: "Review the evidence and uncertainties around cannabis for pain.",
+      },
+    ],
+  },
+  {
+    hub: HUB,
+    slug: "pain-medicines-and-kidney-disease",
+    title: "Pain medicines and kidney disease",
+    seoTitle: "Pain Medicines With Kidney Disease and What to Ask",
+    description: "Learn why kidney function matters for pain medicines, how to spot NSAIDs in cold remedies and what to ask your pharmacist about sick days.",
+    status: "sourced",
+    lastUpdated: "2026-12-16",
+    answer: "With chronic kidney disease, some pain medicines can build up in the body. Others can affect blood flow to the kidneys. Your pharmacist and prescriber can review your latest kidney test, your full medicine list and what to do if you become dehydrated during an illness.",
+    faqs: [
+      {
+        question: "What does eGFR mean on my lab report?",
+        answer: "It stands for estimated glomerular filtration rate. It helps your care team estimate how well your kidneys filter blood and review medicines that leave the body through the kidneys.",
+      },
+      {
+        question: "Why does my kidney team ask about cold medicine?",
+        answer: "Some cold medicines contain an NSAID such as ibuprofen. Your pharmacist can check for ingredients that may affect kidney blood flow or overlap with a pain reliever.",
+      },
+      {
+        question: "Does a change in eGFR mean I should stop my pain medicine?",
+        answer: "A test result needs context. Ask the prescriber to review the result alongside your current medicines before making a change.",
+      },
+    ],
+    references: [
+      {
+        source: "National Kidney Foundation",
+        title: "Pain Medicines and Kidney Disease",
+        url: "https://www.kidney.org/kidney-topics/pain-medicines-and-kidney-disease",
+      },
+      {
+        source: "NIDDK",
+        title: "Keeping Kidneys Safe: Smart Choices about Medicines",
+        url: "https://www.niddk.nih.gov/health-information/kidney-disease/keeping-kidneys-safe",
+      },
+      {
+        source: "National Kidney Foundation",
+        title: "Estimated Glomerular Filtration Rate (eGFR)",
+        url: "https://www.kidney.org/kidney-topics/estimated-glomerular-filtration-rate-egfr",
+      },
+    ],
+    related: [
+      {
+        title: "Pain medicines and your organs",
+        href: "/treatments/medication-organ-safety",
+        blurb: "Compare risks involving the kidneys, liver, heart and stomach.",
+      },
+      {
+        title: "Acetaminophen and NSAIDs",
+        href: "/treatments/acetaminophen-and-nsaids",
+        blurb: "Learn how common pain relievers differ.",
+      },
+      {
+        title: "Arthritis pain",
+        href: "/conditions/arthritis-pain",
+        blurb: "Explore questions about joint pain and daily activities.",
+      },
+    ],
+  },
+  {
+    hub: HUB,
+    slug: "pain-medicines-and-liver-disease",
+    title: "Pain medicines and liver disease",
+    seoTitle: "Pain Medicines With Liver Disease and Cirrhosis",
+    description: "Learn how to spot acetaminophen in combination products, what APAP means and what to ask your liver specialist about pain relief with cirrhosis.",
+    status: "sourced",
+    lastUpdated: "2026-12-16",
+    answer: "With liver disease, a medication review starts with the active ingredients in every product you use. Acetaminophen can appear in both pain relievers and cold remedies. A pharmacist can spot overlap, and your liver specialist can explain how your diagnosis affects your options. A possible overdose needs immediate medical help.",
+    faqs: [
+      {
+        question: "Does APAP mean acetaminophen?",
+        answer: "Yes. APAP is one abbreviation used on prescription labels. A pharmacist can help you check whether another product has the same ingredient.",
+      },
+      {
+        question: "Can the package directions answer what is safe with cirrhosis?",
+        answer: "Package directions cannot account for the severity of your liver disease or other medicines. Ask your liver specialist to review the specific product with you.",
+      },
+      {
+        question: "What if I feel fine after a possible acetaminophen overdose?",
+        answer: "Get medical help immediately. In the US, call Poison Help at 1-800-222-1222. Symptoms can be delayed or absent.",
+      },
+    ],
+    references: [
+      {
+        source: "FDA",
+        title: "Don’t Overuse Acetaminophen",
+        url: "https://www.fda.gov/consumers/consumer-updates/dont-overuse-acetaminophen",
+      },
+      {
+        source: "American College of Gastroenterology",
+        title: "Medications & Liver",
+        url: "https://gi.org/topics/medications-and-the-liver/",
+      },
+      {
+        source: "FDA",
+        title: "Acetaminophen",
+        url: "https://www.fda.gov/drugs/information-drug-class/acetaminophen",
+      },
+    ],
+    related: [
+      {
+        title: "Pain medicines and your organs",
+        href: "/treatments/medication-organ-safety",
+        blurb: "Compare risks involving the kidneys, liver, heart and stomach.",
+      },
+      {
+        title: "Acetaminophen and NSAIDs",
+        href: "/treatments/acetaminophen-and-nsaids",
+        blurb: "Learn how common pain relievers differ.",
+      },
+      {
+        title: "Arthritis pain",
+        href: "/conditions/arthritis-pain",
+        blurb: "Explore questions about joint pain and daily activities.",
       },
     ],
   },
