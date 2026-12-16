@@ -1,3 +1,5 @@
+import ArticleEmblem from "@/components/ArticleEmblem";
+import HeroFigure from "@/components/HeroFigure";
 import PatientNextSteps from "@/components/PatientNextSteps";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
@@ -91,27 +93,27 @@ export default function Home() {
           every other page references them by @id. */}
       <JsonLd data={jsonLdGraph(organization(), website())} />
       <section aria-labelledby="home-title">
-        <div className="bg-[#103d3b] text-white">
-          <div className="mx-auto grid max-w-6xl gap-2 px-5 pt-4 pb-2 sm:px-6 lg:grid-cols-2 lg:py-9">
+        <div className="overflow-hidden bg-evergreen text-white">
+          <div className="mx-auto grid max-w-6xl items-center gap-3 px-5 pt-6 sm:px-6 md:grid-cols-[1.1fr_1fr] md:py-9 lg:grid-cols-2 lg:py-11">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#abe2d2]">
+              <p className="text-xs font-bold uppercase tracking-[0.14em] text-seafoam">
                 Independent pain education
               </p>
-              <h1 id="home-title" className="my-2 text-[clamp(2rem,10vw,3rem)] leading-[1.05] font-semibold tracking-[-0.05em] lg:my-4 lg:text-[clamp(3rem,5vw,4rem)]">
-                Pain is real. <em className="block text-[#ffd08b]">So are your options.</em>
+              <h1 id="home-title" className="my-3 text-[clamp(2rem,9.6vw,3rem)] leading-[1.08] font-semibold tracking-[-0.045em] md:my-4 md:text-[clamp(2.25rem,4.65vw,3.95rem)]">
+                Pain is real. <em className="block text-sunlight">So are your options.</em>
               </h1>
               <p className="text-[1.0625rem] lg:text-lg">Find help today, explore options or plan a visit.</p>
               <div className="mt-4 flex flex-wrap items-center gap-4 text-base font-semibold lg:mt-6 lg:text-lg">
                 <Link href="/pain-relief-today" prefetch={false}
-                  className="rounded-xl bg-[#ffd394] px-3 lg:px-5 py-3 text-[#103d3b] hover:underline">
+                  className="rounded-full bg-sunlight px-4 lg:px-6 py-3 text-evergreen hover:underline">
                   Pain relief today <span aria-hidden="true">→</span>
                 </Link>
-                <Link href="/pain-relief-by-situation" prefetch={false} className="py-3 underline underline-offset-4">
+                <Link href="/pain-relief-by-situation" prefetch={false} className="py-3 underline decoration-white/60 underline-offset-4 hover:decoration-white">
                   More situations
                 </Link>
               </div>
             </div>
-            <div aria-hidden="true" className="h-20 bg-contain bg-center bg-no-repeat lg:h-auto bg-[url('/valley.svg')]" />
+            <div aria-hidden="true" className="pointer-events-none -mx-8 aspect-[720/350] max-h-52 bg-[url('/discovery/dawn.svg')] bg-contain bg-bottom bg-no-repeat md:-mx-10 md:max-h-none md:bg-center lg:-mx-16" />
           </div>
         </div>
         <GuideDiscovery />
@@ -142,31 +144,32 @@ export default function Home() {
         <PatientNextSteps path="/" />
       </div>
 
-      <section aria-labelledby="explore-heading" className="py-14 sm:py-16">
+      <section aria-labelledby="explore-heading" className="py-10 sm:py-14">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <p className="text-xs font-semibold uppercase tracking-widest text-brand">
             {NAV.length} sections · {GUIDE_COUNT} guides
           </p>
           <h2
             id="explore-heading"
-            className="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-ink"
+            className="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight text-ink"
           >
             Start where you are
           </h2>
-          <div className="mt-8 grid gap-8 lg:grid-cols-12 lg:gap-12">
+          <div className="mt-8 grid gap-4 lg:grid-cols-12 lg:gap-6">
             <Link
               href={START.href}
-              className="card-lift group relative lg:col-span-5 rounded-md border border-line bg-paper p-7 sm:p-8"
+              className="card-lift group relative flex flex-col justify-center overflow-hidden lg:col-span-5 rounded-2xl bg-evergreen p-6 text-white sm:p-8"
             >
-              <span className="relative inline-flex items-center gap-2 rounded-full bg-brand/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-brand-strong">
+              <div className="mx-auto mb-5 w-36 sm:w-44"><HeroFigure /></div>
+              <span className="relative inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-seafoam">
                 <HubIcon href={START.href} className="size-3.5" />
                 The specialty
               </span>
-              <h3 className="relative mt-5 text-2xl font-semibold tracking-tight text-ink group-hover:text-brand">
+              <h3 className="relative mt-4 text-3xl font-semibold tracking-tight group-hover:underline">
                 {START.label}
               </h3>
-              <p className="relative mt-3 text-muted">{START.description}</p>
-              <span className="relative mt-6 inline-flex items-center gap-1 text-sm font-semibold text-brand">
+              <p className="relative mt-3 text-white/90">{START.description}</p>
+              <span className="relative mt-6 inline-flex items-center gap-1 text-base font-semibold text-sunlight">
                 Explore pain medicine
                 <span
                   aria-hidden="true"
@@ -182,7 +185,7 @@ export default function Home() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="group flex items-start gap-4 rounded-md border border-line bg-surface px-3 py-4 transition-colors hover:border-brand/50 hover:bg-paper/70 sm:px-4"
+                    className="group flex items-start gap-4 rounded-2xl border border-line bg-surface px-3 py-4 transition-colors hover:border-brand/50 hover:bg-paper/70 sm:px-4"
                   >
                     <span className="section-symbol">
                       <HubIcon href={item.href} className="size-5" />
@@ -191,7 +194,7 @@ export default function Home() {
                       <span className="block font-semibold text-ink group-hover:text-brand">
                         {item.label}
                       </span>
-                      <span className="mt-1 block text-sm text-muted">
+                      <span className="mt-1 block text-base text-muted">
                         {item.description}
                       </span>
                     </span>
@@ -218,16 +221,16 @@ export default function Home() {
 
       <section
         aria-labelledby="about-heading"
-        className="border-t border-line/70 bg-paper/70 py-14 sm:py-16"
+        className="border-t border-line/70 bg-paper/70 py-10 sm:py-14"
       >
-        <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <div className="mx-auto grid max-w-6xl gap-8 px-4 sm:px-6 lg:grid-cols-[1.1fr_1fr] lg:items-center lg:gap-14">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-widest text-brand">
               About this site
             </p>
             <h2
               id="about-heading"
-              className="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-ink"
+              className="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight text-ink"
             >
               Why this site exists
             </h2>
@@ -261,11 +264,11 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="mt-12">
+          <div className="rounded-2xl border border-line bg-surface p-5 sm:p-7">
             <h3 className="text-xs font-semibold uppercase tracking-widest text-brand">
               How we work
             </h3>
-            <ol role="list" className="mt-5 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <ol role="list" className="mt-5 grid gap-5 sm:grid-cols-2">
               {PRINCIPLES.map((p, idx) => (
                 <li
                   key={p.title}
@@ -275,7 +278,7 @@ export default function Home() {
                     {String(idx + 1).padStart(2, "0")}
                   </span>
                   <p className="mt-2 font-semibold text-ink">{p.title}</p>
-                  <p className="mt-1 text-sm text-muted">{p.body}</p>
+                  <p className="mt-1 text-base text-muted">{p.body}</p>
                 </li>
               ))}
             </ol>
@@ -285,7 +288,7 @@ export default function Home() {
 
       <section
         aria-labelledby="featured-heading"
-        className="border-t border-line/70 bg-background py-14 sm:py-16"
+        className="border-t border-line/70 bg-background py-10 sm:py-14"
       >
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <p className="text-xs font-semibold uppercase tracking-widest text-brand">
@@ -293,32 +296,34 @@ export default function Home() {
           </p>
           <h2
             id="featured-heading"
-            className="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-ink"
+            className="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight text-ink"
           >
             Good first reads
           </h2>
           <p className="mt-2 max-w-2xl text-sm text-muted">
             Start with the topic that feels most relevant to you today.
           </p>
-          <ol className="mt-8 grid gap-x-10 sm:grid-cols-2">
+          <ol className="mt-6 grid gap-3 md:grid-cols-2">
             {FEATURED.map((item) => (
               <li
                 key={item.href}
-                className="border-t border-line"
+                className="rounded-2xl border border-line bg-surface hover:border-brand"
               >
                 <Link
                   href={item.href}
-                  className="group flex items-start gap-3 py-4 transition-colors"
+                  className="group flex h-full items-start gap-3 p-4 transition-colors sm:p-5"
                 >
-                  <span className="section-symbol"><HubIcon href={`/${item.href.split("/")[1]}`} /></span>
+                  <span className="grid size-12 shrink-0 place-items-center rounded-full bg-plate">
+                    <ArticleEmblem slug={item.href.split("/").pop()!} className="size-8" />
+                  </span>
                   <div className="min-w-0 flex-1">
                     <span className="text-xs font-semibold uppercase tracking-wider text-brand">
                       {item.eyebrow}
                     </span>
-                    <span className="mt-1 block font-semibold text-ink group-hover:text-brand">
+                    <span className="mt-1 block font-serif text-xl leading-tight font-semibold text-ink group-hover:text-brand">
                       {item.title}
                     </span>
-                    <span className="mt-1 block text-sm text-muted">
+                    <span className="mt-1 block text-base text-muted">
                       {item.blurb}
                     </span>
                   </div>

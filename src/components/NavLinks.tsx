@@ -44,7 +44,7 @@ export default function NavLinks({ close, search }: { close: () => void; search:
         {groups.map(({ title, art, links }) => (
           <section key={title} className="min-w-0">
             <div className="flex items-center gap-3 md:block">
-              <div className={`overflow-hidden rounded-xl ${art.includes("garden") ? "bg-[#eaf2e8]" : "bg-[#103d3b]"}`}>
+              <div className={`overflow-hidden rounded-xl ${art.includes("garden") ? "bg-[#eaf2e8]" : "bg-evergreen"}`}>
                 <Image unoptimized src={art} width={300} height={100} alt="" className="h-11 w-20 object-contain md:h-24 md:w-full" />
               </div>
               <h3 className="text-2xl font-semibold tracking-tight md:mt-4">{title}</h3>
@@ -54,7 +54,7 @@ export default function NavLinks({ close, search }: { close: () => void; search:
                 <li key={href}>
                   <Link href={href} prefetch={false} onNavigate={close}
                     aria-current={pathname === href ? "page" : pathname.startsWith(href + "/") ? "location" : undefined}
-                    className="group flex min-h-11 items-center justify-between gap-2 rounded-md py-2 font-semibold text-brand-strong hover:bg-note hover:underline aria-[current]:bg-note aria-[current]:underline">
+                    className="group flex min-h-11 items-center justify-between gap-2 rounded-lg px-1 py-2 font-semibold text-brand-strong hover:bg-note hover:underline aria-[current]:bg-note aria-[current]:underline">
                     {label}<span aria-hidden="true" className="motion-safe:transition-transform group-hover:translate-x-0.5">→</span>
                   </Link>
                 </li>

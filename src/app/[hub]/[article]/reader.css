@@ -53,11 +53,25 @@
   .guide-toolbar progress::-webkit-progress-bar { background: var(--line); }
   .guide-toolbar progress::-webkit-progress-value { background: var(--brand); }
   .guide-toolbar progress::-moz-progress-bar { background: var(--brand); }
-  .guide-hero { background: #103d3b; color: white; }
+  .guide-hero { background: var(--color-evergreen); color: white; }
   .guide-hero :is(nav, nav span, h1) { color: inherit; }
-  .guide-hero a:hover { color: #ffda94; text-decoration: underline; }
-  .guide-estimate { color: #ffda94; }
-  .guide-landscape { height: clamp(5rem, 23vw, 11rem); background: url(/valley.svg) center / contain no-repeat; }
+  .guide-hero a:hover { color: var(--color-sunlight); text-decoration: underline; }
+  .guide-estimate { color: var(--color-sunlight); }
+  .guide-emblem {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 460 / 200;
+    background: url(/discovery/rings.svg) center / contain no-repeat;
+  }
+  .guide-emblem svg { width: 20%; height: auto; }
+  @media (width < 40rem) {
+    .guide-hero > div:has(.guide-emblem) { grid-template-columns: minmax(0, 1fr) auto; }
+    .guide-emblem { width: clamp(4rem, 21vw, 6rem); aspect-ratio: 1; background-size: cover; }
+    .guide-emblem svg { width: 46%; }
+  }
+  @media (width < 22rem) {
+    .guide-emblem { display: none; }
+  }
   .guide-rail { top: var(--sticky-clearance); max-height: calc(100dvh - var(--sticky-clearance) - 1rem); }
   .guide-layout > div > p:first-child { font-size: calc(var(--editorial-reading-size) * 1.15); line-height: 1.55; }
   .guide-copy > h2:is(:nth-of-type(3), :nth-of-type(6))::before {
@@ -66,16 +80,16 @@
     height: 4rem;
     margin-bottom: 1rem;
     border-radius: .8rem;
-    background: #103d3b url(/discovery/signal.svg) center / contain no-repeat;
+    background: var(--color-evergreen) url(/discovery/signal.svg) center / contain no-repeat;
   }
   .guide-copy > h2:nth-of-type(6)::before { background-image: url(/valley.svg); }
   .clinical-guide:has(.guide-toolbar[data-night="true"]) {
     .guide-hero { background: #142f3b; color: white; }
-    .guide-landscape { background-image: url(/today/night.svg); border-radius: 1rem; opacity: .85; }
+    .guide-emblem { opacity: .85; }
   }
   .clinical-guide:has(.guide-toolbar[data-focus="true"]) {
-    .guide-layout { display: block; }
-    .guide-layout > aside, .guide-landscape, nav[aria-label="Quick questions"],
+    .guide-layout, .guide-hero > div:has(.guide-emblem) { display: block; }
+    .guide-layout > aside, .guide-emblem, nav[aria-label="Quick questions"],
     .guide-copy > h2::before { display: none; }
     .guide-hero { color: var(--ink); background: var(--background); }
     .guide-estimate, .guide-hero a:hover { color: var(--brand-strong); }
