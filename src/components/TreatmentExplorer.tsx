@@ -3,11 +3,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useRef, useState, type ReactNode } from "react";
-import { approaches, beyondMedication, filterGuides, procedures, safety, type Topic, type TreatmentGuide } from "@/lib/treatmentTopics";
-import { TREATMENT_COMPARISON } from "@/lib/site";
+import { comparisonDefaults, approaches, beyondMedication, filterGuides, procedures, safety, type Topic, type TreatmentGuide } from "@/lib/treatmentTopics";
+import TreatmentComparison from "./TreatmentComparison";
 
 const pathways: [string, Topic | null][] = [
-  ["I want to see all my options", null],
   ["I’m looking beyond medication", beyondMedication],
   ["I’ve been offered a procedure", procedures],
   ["I’m concerned about side effects", safety],
@@ -16,57 +15,16 @@ const link = "inline-block py-2 font-semibold text-brand-strong underline underl
 const kicker = "text-xs font-bold uppercase tracking-widest text-brand-strong";
 const heading = "text-3xl font-semibold tracking-tight text-ink sm:text-4xl";
 
-function Comparison({ guides }: { guides: TreatmentGuide[] }) {
-  const [choices, setChoices] = useState(["movement-as-medicine", "cbt-and-mindfulness-for-pain"]);
-  return (
-    <section id="compare" className="my-10 grid scroll-mt-24 items-start gap-5 rounded-2xl bg-[#103d3c] p-5 text-white forced-colors:bg-[Canvas] forced-colors:text-[CanvasText] sm:p-8 lg:grid-cols-3">
-      <div className="space-y-4">
-        <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">Two guides, side by side</h2>
-        <p>Choose two topics. Open a guide to explore its evidence, benefits and risks.</p>
-        <Link href={TREATMENT_COMPARISON.href} className="inline-block font-semibold text-teal-100 forced-colors:text-[LinkText] underline underline-offset-4">
-          {TREATMENT_COMPARISON.label}
-        </Link>
-      </div>
-      {choices.map((slug, index) => {
-        const guide = guides.find((item) => item.slug === slug);
-        if (!guide) return null;
-        return (
-          <div key={index} className="min-w-0 self-stretch rounded-xl bg-surface p-4 text-body">
-            <label className="treatment-control block">
-              <span className={kicker}>Guide {index + 1}</span>
-              <select
-                className="my-2 block min-h-11 w-full rounded-lg border border-edge bg-surface p-2 text-base"
-                value={slug}
-                onChange={(event) => setChoices(choices.map((s, i) => i === index ? event.target.value : s))}
-              >
-                {guides.map((g) => (
-                  <option key={g.slug} value={g.slug} disabled={g.slug === choices[1 - index]}>{g.title}</option>
-                ))}
-              </select>
-            </label>
-            <div aria-live="polite" className="wrap-anywhere">
-              <h3 className="font-semibold text-ink">{guide.title}</h3>
-              <p className="my-2">{guide.blurb}</p>
-            </div>
-            {guide.questions.length > 0 && (
-              <details key={slug}>
-                <summary className="min-h-11 cursor-pointer py-2 font-semibold text-brand-strong">Inside this guide</summary>
-                {guide.questions.map((q, i) => (
-                  <Link key={q} href={`${guide.href}#guide-question-${i + 1}`} className="block py-2 text-brand-strong underline">{q}</Link>
-                ))}
-              </details>
-            )}
-            <Link href={guide.href} className={link}>Read guide<span className="sr-only"> {guide.title}</span></Link>
-          </div>
-        );
-      })}
-    </section>
-  );
-}
-
 export default function TreatmentExplorer({ guides, children }: { guides: TreatmentGuide[]; children: ReactNode }) {
   const [topic, setTopic] = useState<Topic | null>(null);
   const [query, setQuery] = useState("");
+  const [choices, setChoices] = useState(comparisonDefaults);
+  const pair = choices.map((slug) => guides.find((guide) => guide.slug === slug)!);
+
+  function choose(index: number, slug: string) {
+    setChoices((current) => current.map((item, i) => i === index ? slug : item));
+  }
+
   const library = useRef<HTMLHeadingElement>(null);
   const matches = filterGuides(guides, topic, query);
 
@@ -79,30 +37,19 @@ export default function TreatmentExplorer({ guides, children }: { guides: Treatm
 
   return (
     <>
-      <header className="grid items-center gap-6 py-8 lg:grid-cols-[1.15fr_1fr] lg:gap-12">
-        <div className="space-y-4">
-          <p className={kicker}>Treatments · Patient guide</p>
-          <h1 className="text-[clamp(2.35rem,5vw,4.25rem)] leading-tight font-semibold tracking-tight text-ink">
-            What are my <span className="block text-brand">options for relief?</span>
+      <header className="mt-4 grid grid-cols-[1fr_auto] items-center gap-x-2 rounded-2xl bg-[#103b39] p-5 text-white sm:grid-cols-[2fr_1fr] sm:p-8">
+        <div>
+          <p className="text-xs font-bold uppercase tracking-widest">Treatment explorer</p>
+          <h1 className="my-3 text-[clamp(2.2rem,5vw,4.25rem)] leading-tight font-semibold tracking-tight">
+            Know your <em className="text-[#ffda90]">options</em>
           </h1>
-          <p>Explore approaches to pain relief, compare what’s involved and find questions to bring to your next visit.</p>
-          <div className="flex flex-wrap gap-3">
-            <a href="#approaches" className="treatment-control rounded-lg bg-teal-700 px-4 py-3 font-semibold text-white hover:bg-teal-800">Explore treatments</a>
-            <a href="#compare" className="rounded-lg border border-brand px-4 py-3 font-semibold text-brand-strong hover:underline">Compare guides</a>
-          </div>
-          {children}
         </div>
-        <aside className="treatment-control rounded-2xl bg-[#e3f1ea] p-6 dark:bg-note">
-          <h2 className="mb-3 text-2xl font-semibold text-ink">Start with what matters to you</h2>
-          {pathways.map(([label, group]) => (
-            <button key={label} type="button" onClick={() => browse(group)} className="flex w-full justify-between gap-2 border-b border-edge py-3 text-left font-semibold text-brand-strong hover:underline">
-              {label}<span aria-hidden="true">→</span>
-            </button>
-          ))}
-          <Link href="/visit-checklist" className={link}>I’m preparing for an appointment</Link>
-        </aside>
+        <Image unoptimized loading="eager" src="/valley.svg" width={800} height={360} alt="" className="hidden w-24 min-[23rem]:block sm:row-span-2 sm:w-full" />
+        <p className="col-span-full sm:col-span-1">Compare two guides, explore the evidence and bring your questions to a visit.</p>
       </header>
-      <section id="approaches" className="treatment-control scroll-mt-24">
+      <div className="my-4 grid items-center gap-3 lg:grid-cols-[1fr_auto]">{children}</div>
+      <TreatmentComparison guides={guides} pair={pair} choose={choose} />
+      <section id="approaches" tabIndex={-1} className="treatment-control scroll-mt-24">
         <div className="mb-5 flex flex-wrap items-center justify-between gap-2">
           <h2 className={heading}>Explore by approach</h2>
           <button type="button" className={link} onClick={() => browse(null)}>All {guides.length} guides</button>
@@ -110,20 +57,24 @@ export default function TreatmentExplorer({ guides, children }: { guides: Treatm
         <div className="grid grid-cols-2 gap-3 lg:grid-cols-3">
           {approaches.map((group) => (
             <button type="button" key={group.art} onClick={() => browse(group)} className="flex flex-col overflow-hidden rounded-xl border border-line bg-surface text-left hover:border-brand">
-              <Image unoptimized src={`/treatments/${group.art}.svg`} alt="" width={340} height={126} className="h-20 w-full object-cover sm:h-28" />
+              <Image unoptimized loading="eager" src={`/treatments/${group.art}.svg`} alt="" width={340} height={126} className="h-20 w-full object-cover sm:h-28" />
               <span className="w-full p-3 font-semibold wrap-anywhere text-ink sm:p-4">{group.label}</span>
             </button>
           ))}
         </div>
+        <div className="my-5 flex flex-wrap gap-x-6">
+          {pathways.map(([label, group]) => (
+            <button key={label} type="button" onClick={() => browse(group)} className={link}>{label}</button>
+          ))}
+        </div>
       </section>
-      <Comparison guides={guides} />
       <section aria-labelledby="treatments-coverage">
         <p className={kicker}>Treatment library</p>
         <div className="my-4 flex flex-wrap items-center justify-between gap-4">
           <h2 className={heading + " scroll-mt-24"} tabIndex={-1} ref={library} id="treatments-coverage">
             {topic?.label ?? (query.trim() ? "Search results" : "All treatments")}
           </h2>
-          <input type="search" aria-label="Search all guides" placeholder="Search all guides" value={query}
+          <input type="search" autoComplete="off" aria-label="Search all guides" placeholder="Search all guides" value={query}
             onChange={(event) => { setTopic(null); setQuery(event.target.value); }}
             className="treatment-control min-h-11 w-full rounded-lg border border-edge bg-surface px-4 py-2 sm:max-w-xs" />
         </div>
@@ -131,12 +82,35 @@ export default function TreatmentExplorer({ guides, children }: { guides: Treatm
           <span role="status">{matches.length ? `${matches.length} ${matches.length === 1 ? "guide" : "guides"}` : "No matches. Try a shorter name."}</span>
           {(query || topic) && <button type="button" className={link} onClick={() => browse(null)}>Show all guides</button>}
         </div>
-        <ul className="my-5 grid gap-x-6 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="my-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {matches.map((g) => (
-            <li key={g.href} className="border-b border-line">
-              <Link href={g.href} className="flex justify-between gap-2 py-4 font-semibold text-brand-strong hover:underline">
+            <li key={g.href} className="flex flex-col rounded-xl border border-line bg-surface p-4">
+              <Link prefetch={false} href={g.href} className="flex justify-between gap-2 py-2 font-semibold text-brand-strong hover:underline">
                 {g.title}<span aria-hidden="true">→</span>
               </Link>
+              <p className="mb-3 text-base text-muted">{g.blurb}</p>
+              <details className="mb-3 text-base">
+                <summary className="min-h-11 cursor-pointer py-2 font-semibold text-brand-strong">Inside this guide</summary>
+                {Object.values(g.reading).map(({ id, title }) => (
+                  <div key={id}><Link prefetch={false} className={link} href={g.href + "#" + id}>{title}</Link></div>
+                ))}
+                <Link prefetch={false} className={link} href={g.href + "#refs-heading"}>Sources</Link>
+              </details>
+              <div className="treatment-control mt-auto flex flex-wrap gap-2 text-base font-semibold text-brand-strong">
+                {choices.includes(g.slug) ? (
+                  <a className={link} href="#compare">Selected as guide {choices.indexOf(g.slug) + 1} →</a>
+                ) : choices.map((_, i) => (
+                  <button type="button" key={i} className="min-h-11 rounded-lg border border-edge px-3 hover:border-brand"
+                    onClick={() => {
+                      choose(i, g.slug);
+                      const comparison = document.getElementById("compare");
+                      comparison?.focus({ preventScroll: true });
+                      comparison?.scrollIntoView();
+                    }}>
+                    Use as guide {i + 1}<span className="sr-only"> · {g.title}</span>
+                  </button>
+                ))}
+              </div>
             </li>
           ))}
         </ul>

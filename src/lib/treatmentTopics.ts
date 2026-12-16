@@ -1,3 +1,7 @@
+import type { readingLinks } from "./treatmentReading";
+
+export const comparisonDefaults = ["movement-as-medicine", "cbt-and-mindfulness-for-pain"];
+
 export type Topic = { label: string; slugs: string[] };
 export type TreatmentGuide = {
   title: string;
@@ -5,6 +9,8 @@ export type TreatmentGuide = {
   href: string;
   blurb: string;
   questions: string[];
+  review: string;
+  reading: ReturnType<typeof readingLinks>;
 };
 
 // Overlapping reading lists, independent of directory order.
@@ -45,8 +51,8 @@ export const safety = {
 
 export function filterGuides(guides: TreatmentGuide[], topic: Topic | null, query: string) {
   const term = query.trim().toLowerCase();
-  return guides.filter(({ title, slug }) =>
+  return guides.filter(({ title, slug, blurb }) =>
     (!topic || topic.slugs.includes(slug)) &&
-    (title.toLowerCase().includes(term) || slug.replaceAll("-", " ").includes(term)),
+    (title.toLowerCase().includes(term) || blurb.toLowerCase().includes(term) || slug.replaceAll("-", " ").includes(term)),
   );
 }

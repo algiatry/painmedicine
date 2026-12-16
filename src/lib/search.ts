@@ -63,7 +63,7 @@ export const ALIASES: Record<string, string> = {
   "/conditions/trigeminal-neuralgia": "facial pain face pain tic douloureux electric shock",
   "/conditions/shingles-pain": "herpes zoster phn nerve pain after shingles rash vaccine shingrix",
   "/conditions/neck-pain": "cervical spine pinched nerve arm",
-  "/treatments": "pain treatment options",
+  "/treatments": "pain treatment options treatment explorer",
   "/treatments/comparing-your-options":
     "compare pain treatments treatment comparison compare my options",
   "/treatments/cannabis-and-cannabinoids": "marijuana weed thc cbd cbd oil medical marijuana hemp",
@@ -112,7 +112,7 @@ export const ALIASES: Record<string, string> = {
   "/future-of-pain-medicine/neuromodulation": "spinal cord stimulator scs brain stimulation",
 };
 
-export function reviewLabel(page: PageMeta): SearchEntry["reviewLabel"] {
+export function reviewLabel(page: PageMeta): NonNullable<SearchEntry["reviewLabel"]> {
   if (verifiedReviewer(page.status, page.review)) {
     return "Medically reviewed";
   }

@@ -686,3 +686,15 @@ html[data-text-size="large"] {
 html:has(body > header dialog[open]) {
   overflow: hidden;
 }
+
+@media print {
+  .treatment-hub:has(#treatment-sheet[data-print]) > :not(#treatment-sheet) {
+    display: none !important;
+  }
+  #treatment-sheet[data-print] {
+    display: block;
+    overflow-wrap: anywhere;
+    color: black;
+    font-size: 12pt;
+  }
+}
