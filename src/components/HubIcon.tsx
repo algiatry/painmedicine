@@ -6,6 +6,15 @@ import type { ReactNode } from "react";
  * lightning bolts; a settling wave, not a flatline.
  */
 const ICONS: Record<string, ReactNode> = {
+  "/glossary": (
+    <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" />
+  ),
+  "/": (
+    <>
+      <circle cx="12" cy="12" r="9" />
+      <path d="m16 8-2.5 5.5L8 16l2.5-5.5Z" />
+    </>
+  ),
   // The specialty: a credential plate, not a clinic plus.
   "/what-is-pain-medicine": (
     <>
