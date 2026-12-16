@@ -1,5 +1,5 @@
 // During client navigation the event and current page may differ.
-const privatePage = /^\/(?:pain-toolkit|pain-relief-by-situation)\/?$/;
+const privatePage = /^\/(?:pain-toolkit|pain-relief-today|pain-relief-by-situation)\/?$/;
 
 export function analyticsUrl(eventUrl: string, currentUrl: string) {
   const current = new URL(currentUrl);

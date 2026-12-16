@@ -1,0 +1,77 @@
+.today {
+  --sky: #103c3b;
+  --art: url("/today/day.svg");
+  --card: white;
+  --border: #bed3cc;
+  background: #faf9f4;
+  color: #123c3a;
+}
+.today[data-night="true"] {
+  --sky: #18384a;
+  --art: url("/today/night.svg");
+  --card: #1b414b;
+  --border: #668788;
+  background: #112f39;
+  color: white;
+}
+.help { background: #fff1dc; color: #623919; }
+.today[data-night="true"] .help { background: #253e48; color: #ffe5bc; }
+.today a { color: inherit; text-decoration: underline; text-underline-offset: 3px; font-weight: 650; }
+.today button {
+  min-height: 44px;
+  padding: 6px 14px;
+  border: 1px solid;
+  border-radius: 2rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.today button[aria-pressed="true"] { background: #ffdfab; color: #123c3a; }
+.today button[aria-pressed="true"]::before { content: "✓ "; }
+.hero {
+  background: linear-gradient(90deg, var(--sky) 44%, transparent 68%),
+    var(--art) center right / 60% auto no-repeat var(--sky);
+  border-radius: 24px;
+  color: white;
+  padding: 4% 4%;
+}
+.hero h1 { font-size: clamp(2rem, 4.5vw, 4rem); }
+.hero em { color: #ffcf8d; }
+.hero p { max-width: min(42%, 24rem); }
+.grid { display: grid; gap: 1rem; align-items: start; }
+.grid details { border: 1px solid var(--border); background: var(--card); border-radius: 18px; }
+.grid summary {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.2rem;
+  border-radius: inherit;
+  cursor: pointer;
+}
+.grid summary::-webkit-details-marker { display: none; }
+.grid summary:hover { text-decoration: underline; }
+.grid details[open] summary > :last-child { transform: rotate(-90deg); }
+.grid img { background: #ffebcf; border-radius: 50%; padding: 9px; }
+.grid details:nth-child(2) img { background: #ddefdf; }
+.grid details:nth-child(3) img { background: #dee6ff; }
+.grid details:nth-child(4) img { background: #ffe3d8; }
+@media (min-width: 52rem) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 51.99rem) {
+  .hero {
+    background: linear-gradient(0deg, transparent 5rem, var(--sky) 9rem),
+      var(--art) center bottom / cover no-repeat var(--sky);
+    background-size: auto, 100% 10rem;
+    padding: 1.25rem 1rem 8rem;
+  }
+  .hero p { max-width: none; }
+  .grid summary { padding: 1rem .75rem; gap: .6rem; }
+  .grid img { width: 44px; }
+}
+.today[data-simple="true"] .hero { background: none; padding: 0; color: inherit; }
+.today[data-simple="true"] em { color: inherit; }
+.today[data-simple="true"] .grid { grid-template-columns: 1fr; }
+.today[data-simple="true"] :is(.hero p, .grid img, summary strong + span) { display: none; }
+@media (scripting: none) {
+  .today button { display: none; }
+}

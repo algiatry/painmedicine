@@ -164,6 +164,7 @@ export default function SituationPicker({ children }: { children: ReactNode }) {
                 : "Browse by condition or find the words to describe your pain."}</p>
             </div>
             <div className="flex flex-wrap gap-3">
+              {!active && <Link prefetch={false} href="/pain-relief-today" className={secondary}>Pain relief today <Arrow /></Link>}
               {!active && <Link prefetch={false} href="/conditions" className={secondary}>Conditions <Arrow /></Link>}
               <Link prefetch={false} href="/pain-toolkit" className={primary}>Pain Toolkit <Arrow /></Link>
             </div>
