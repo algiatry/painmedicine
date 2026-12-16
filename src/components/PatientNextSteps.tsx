@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { TREATMENT_COMPARISON } from "@/lib/site";
 
@@ -48,9 +49,29 @@ const pathways = new Map<string, Pathway>([
   }],
 ]);
 
-export default function PatientNextSteps({ path }: { path: string }) {
+export default function PatientNextSteps({ path, children }: { path: string; children?: React.ReactNode }) {
   const pathway = pathways.get(path);
   if (!pathway) return null;
+
+  if (path === "/") {
+    return (
+      <section aria-labelledby="patient-next-steps" className="mx-auto grid w-[90%] max-w-[74rem] items-center gap-6 py-9 md:grid-cols-2 md:gap-14 md:py-14">
+        <div>
+          <p className="text-sm font-bold uppercase tracking-widest text-brand-strong">Pain Toolkit</p>
+          <h2 id="patient-next-steps" className="my-4 text-3xl font-semibold tracking-tight text-ink lg:text-4xl">Make the most of your visit</h2>
+          <p>Gather your questions, keep track of pain and prepare for a conversation with your clinician.</p>
+          <div className="my-4 flex flex-wrap items-center gap-x-5 gap-y-2">
+            {children}
+            <Link className="py-3 font-semibold text-brand-strong underline underline-offset-4" href="/pain-toolkit" prefetch={false}>Open Pain Toolkit</Link>
+          </div>
+          <div className="flex flex-wrap gap-x-5 text-base">
+            {pathway.steps.map(step => <Link key={step.href} href={step.href} prefetch={false} className="py-3 font-semibold text-brand-strong hover:underline">{step.label} →</Link>)}
+          </div>
+        </div>
+        <Image src={pathway.art} width={760} height={504} alt="" unoptimized className="order-first h-52 w-full rounded-xl object-cover md:order-last md:h-80" />
+      </section>
+    );
+  }
 
   return (
     <nav aria-labelledby="patient-next-steps"

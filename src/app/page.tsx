@@ -5,14 +5,17 @@ import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { jsonLdGraph, organization, website } from "@/lib/schema";
 import { pageMetadata } from "@/lib/metadata";
-import { NAV, SITE } from "@/lib/site";
+import { SITE } from "@/lib/site";
+import GuideDiscovery from "@/components/GuideDiscovery";
+import HomeSearch from "@/components/home/HomeSearch";
+import Pathways, { VisitQuestions } from "@/components/home/Pathways";
+import FeaturedFigures from "@/components/home/FeaturedFigures";
+import { collections, type Illustration } from "@/lib/illustrations";
+import figures from "@/generated/illustrations.json";
 
 // Title and description inherit the root layout defaults; this adds the
 // homepage canonical (/) and og:url, the one route that otherwise had none.
 export const metadata = pageMetadata({ path: "/" });
-import { ALL_ARTICLES } from "@/lib/articles";
-import GuideDiscovery from "@/components/GuideDiscovery";
-import HubIcon from "@/components/HubIcon";
 
 /** Curated flagship reads – keeps the site's strongest pages one click deep. */
 const FEATURED = [
@@ -80,11 +83,9 @@ const PRINCIPLES = [
   },
 ];
 
-const TRUST = ["Primary sources", "No advertising"];
-
-const START = NAV[0];
-const MORE_HUBS = NAV.slice(1);
-const GUIDE_COUNT = ALL_ARTICLES.length;
+// Pass only the three published previews across the server/client boundary.
+const previews = [collections[1].titles[0], collections[0].titles[1], collections[2].titles[0]]
+  .map(title => (figures as Illustration[]).find(item => item.title === title)!);
 
 export default function Home() {
   return (
@@ -93,135 +94,53 @@ export default function Home() {
           every other page references them by @id. */}
       <JsonLd data={jsonLdGraph(organization(), website())} />
       <section aria-labelledby="home-title">
-        <div className="relative isolate bg-paper">
-          <div className="mx-auto max-w-6xl md:px-6">
-            <div className="px-5 py-8 md:w-[54%] md:px-0 md:py-14 lg:py-16">
-              <p className="flex items-center gap-3 text-xs font-bold uppercase tracking-[0.15em] text-brand-strong sm:text-sm">
-                <span aria-hidden="true" className="h-0.5 w-8 bg-brand" />
-                Independent pain education
+        <div className="relative isolate bg-paper bg-linear-to-r from-[#f5fafb] to-[#d3eaf1] dark:from-paper dark:to-surface">
+          <div className="mx-auto w-[90%] max-w-[74rem]">
+            <div className="pt-8 md:w-[55%] md:pt-14 md:pb-20">
+              <p className="flex items-center gap-3 text-xs font-bold uppercase tracking-[0.14em] text-brand-strong before:w-7 before:border-t-2 sm:text-sm">
+                Independent patient education
               </p>
-              <h1 id="home-title" className="mt-7 mb-4 text-[clamp(2rem,10vw,3.5rem)] leading-[1.06] font-medium tracking-[-0.04em] text-ink md:text-[clamp(2rem,5.1vw,4.2rem)]">
+              <h1 id="home-title" className="my-4 text-[clamp(2rem,9.5vw,3.25rem)] leading-[1.12] font-medium tracking-[-0.04em] text-ink md:mt-6 md:text-[clamp(2.25rem,4.95vw,4.5rem)]">
                 Pain is real. <span className="block text-brand">So are your options.</span>
               </h1>
-              <p className="max-w-md text-lg leading-snug text-body lg:text-xl">Understand what may be causing your pain, explore treatments and prepare for your next visit.</p>
-              <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-base font-semibold lg:text-lg">
-                <Link href="/pain-relief-today" prefetch={false}
-                  className="rounded-md bg-brand-strong px-5 py-3 text-background hover:underline">
-                  Relief today <span aria-hidden="true">→</span>
-                </Link>
-                <Link href="/pain-relief-by-situation" prefetch={false} className="py-3 text-brand-strong underline underline-offset-4">
-                  Pain by situation
-                </Link>
-              </div>
+              <p className="max-w-[32rem] text-lg leading-snug text-body lg:text-[1.375rem]">Understand what may be causing your pain, explore treatments and prepare for your next visit.</p>
+              <HomeSearch />
             </div>
-            <Image src="/clinical/pathway.webp" unoptimized fetchPriority="high" loading="eager" width={762} height={506}
-              alt=""
-              className="h-[44vw] max-h-64 w-full object-cover md:absolute md:inset-y-0 md:right-0 md:-z-10 md:h-full md:max-h-none md:w-[55%] md:[mask-image:linear-gradient(90deg,transparent,black_46%)]" />
           </div>
+          <Image src="/clinical/nerve.webp" unoptimized fetchPriority="high" loading="eager" width={762} height={506}
+            alt="" className="relative -z-10 -mt-3 h-52 w-full object-cover [mask-image:linear-gradient(transparent,black_38%)] md:absolute md:inset-y-0 md:right-0 md:mt-0 md:h-full md:w-[53%] md:object-[36%_50%] md:[mask-image:linear-gradient(90deg,transparent,black_38%)] dark:brightness-70" />
         </div>
-        <div className="bg-evergreen text-white">
-          <ul className="mx-auto flex max-w-6xl flex-wrap justify-center gap-x-6 gap-y-2 px-5 py-4 text-sm font-medium sm:px-6 md:gap-x-12 md:text-base">
-            {TRUST.map((item) => (
-              <li key={item} className="flex items-baseline gap-2">
-                <span aria-hidden="true">✓</span>{item}
-              </li>
-            ))}
-            <li className="flex items-baseline gap-2">
-              <span aria-hidden="true">◷</span>
-              <Link href="/reviewers" className="underline underline-offset-4 hover:text-seafoam">
-                Clinician review in progress
-              </Link>
-            </li>
-          </ul>
+        <Pathways />
+      </section>
+      <GuideDiscovery />
+      <FeaturedFigures items={previews} count={figures.length} />
+      <PatientNextSteps path="/"><VisitQuestions /></PatientNextSteps>
+      <section aria-label="Editorial standards" className="mx-auto grid w-[90%] max-w-[74rem] gap-6 border-t border-line py-8 md:grid-cols-2 md:gap-14">
+        <div>
+          <h2 className="text-2xl font-semibold tracking-tight text-ink">Independent by design</h2>
+          <p className="my-2">No ads or sponsored treatment recommendations.</p>
+          <Link href="/about" className="inline-block py-2 font-semibold text-brand-strong hover:underline">About our editorial policy →</Link>
         </div>
-        <GuideDiscovery />
+        <div>
+          <h2 className="text-2xl font-semibold tracking-tight text-ink">How to check a guide</h2>
+          <p className="my-2">Look for sources and review status on each guide.</p>
+          <Link href="/reviewers" className="inline-block py-2 font-semibold text-brand-strong hover:underline">Clinician review in progress →</Link>
+        </div>
       </section>
 
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <p className="mx-auto mt-6 max-w-4xl text-base leading-relaxed text-muted">
-          {SITE.definition}{" "}
-          <Link href="/what-is-pain-medicine/your-first-visit" className="font-semibold text-brand-strong underline underline-offset-4">
-            Prepare for your first visit
-          </Link>
-        </p>
-        <PatientNextSteps path="/" />
+      <div className="mx-auto flex w-[90%] max-w-[74rem] flex-wrap gap-x-6 border-t border-line py-3 text-base font-semibold text-brand-strong">
+        {[
+          ["Pain by situation", "/pain-relief-by-situation"],
+          ["Prepare for your first visit", "/what-is-pain-medicine/your-first-visit"],
+          ["Visit checklist", "/visit-checklist"],
+          ["Future of pain medicine", "/future-of-pain-medicine"],
+          ["When to get urgent care", "/conditions#urgent-care"],
+        ].map(([title, href]) => <Link key={href} href={href} prefetch={false} className="py-3 underline underline-offset-4">{title}</Link>)}
       </div>
 
-      <section aria-labelledby="explore-heading" className="py-10 sm:py-14">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <p className="text-xs font-semibold uppercase tracking-widest text-brand">
-            {NAV.length} sections · {GUIDE_COUNT} guides
-          </p>
-          <h2
-            id="explore-heading"
-            className="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight text-ink"
-          >
-            Start where you are
-          </h2>
-          <div className="mt-8 grid gap-4 lg:grid-cols-12 lg:gap-6">
-            <Link
-              href={START.href}
-              className="card-lift group relative flex flex-col justify-center overflow-hidden lg:col-span-5 rounded-lg bg-evergreen p-6 text-white sm:p-8"
-            >
-              <Image src="/clinical/medicine.webp" width={760} height={504} alt="" unoptimized className="mb-5 h-44 w-full rounded-md object-cover" />
-              <span className="relative inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-seafoam">
-                <HubIcon href={START.href} className="size-3.5" />
-                The specialty
-              </span>
-              <h3 className="relative mt-4 text-3xl font-semibold tracking-tight group-hover:underline">
-                {START.label}
-              </h3>
-              <p className="relative mt-3 text-white/90">{START.description}</p>
-              <span className="relative mt-6 inline-flex items-center gap-1 text-base font-semibold text-sunlight">
-                Explore pain medicine
-                <span
-                  aria-hidden="true"
-                  className="transition-transform group-hover:translate-x-0.5"
-                >
-                  →
-                </span>
-              </span>
-            </Link>
-
-            <ul className="lg:col-span-7 flex flex-col gap-2">
-              {MORE_HUBS.map((item) => (
-                <li key={item.href}>
-                  <Link
-                    href={item.href}
-                    className="group flex items-start gap-4 rounded-lg border border-line bg-surface px-3 py-4 transition-colors hover:border-brand/50 hover:bg-paper/70 sm:px-4"
-                  >
-                    <span className="section-symbol">
-                      <HubIcon href={item.href} className="size-5" />
-                    </span>
-                    <span className="min-w-0 flex-1">
-                      <span className="block font-semibold text-ink group-hover:text-brand">
-                        {item.label}
-                      </span>
-                      <span className="mt-1 block text-base text-muted">
-                        {item.description}
-                      </span>
-                    </span>
-                    <span
-                      aria-hidden="true"
-                      className="mt-0.5 shrink-0 text-faint transition-all group-hover:translate-x-0.5 group-hover:text-brand"
-                    >
-                      →
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <Link href="/illustrations" prefetch={false} className="group mt-5 flex items-center gap-4 rounded-lg border border-line bg-note p-5 text-note-ink hover:border-brand">
-            <span className="flex-1">
-              <strong className="block font-serif text-2xl font-semibold tracking-tight group-hover:underline">Pain, illustrated</strong>
-              Explore the medical illustration library, one diagram at a time.
-            </span>
-            <span aria-hidden="true" className="text-2xl">→</span>
-          </Link>
-        </div>
-      </section>
-
+      <details className="border-t border-line bg-paper">
+        <summary className="mx-auto w-[90%] max-w-[74rem] cursor-pointer py-5 font-semibold text-brand-strong">About this site and how we work</summary>
+        <p className="mx-auto w-[90%] max-w-[74rem]">{SITE.definition}</p>
       <section
         aria-labelledby="about-heading"
         className="border-t border-line/70 bg-paper/70 py-10 sm:py-14"
@@ -289,6 +208,7 @@ export default function Home() {
         </div>
       </section>
 
+      </details>
       <section
         aria-labelledby="featured-heading"
         className="border-t border-line/70 bg-background py-10 sm:py-14"

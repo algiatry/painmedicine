@@ -1,37 +1,48 @@
-"use client";
-
-import { useState } from "react";
+import Link from "next/link";
+import { ALL_ARTICLES } from "@/lib/articles";
 import GuideCard from "./GuideCard";
+import DialogLink from "./home/DialogLink";
 
-const groups = [
-  { label: "Explore", cards: ["pain", "conditions", "treatments"] },
-  { label: "Everyday help", cards: ["today", "situation", "visit"] },
-  { label: "Research", cards: ["observatory", "pipeline", "future"] },
-] as const;
+const directory = [...ALL_ARTICLES].sort((a, b) => a.title.localeCompare(b.title, "en"));
 
 export default function GuideDiscovery() {
-  const [selected, setSelected] = useState(0);
   return (
-    <nav aria-label="Patient pathways" className="mx-auto max-w-6xl px-5 py-6 sm:px-6 lg:py-10">
-      <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
-        <h2 className="text-[1.625rem] leading-tight font-semibold tracking-tight text-ink sm:text-3xl lg:text-4xl">
+    <section aria-labelledby="explore-heading" className="mx-auto w-[90%] max-w-[74rem] py-8 md:pb-14 md:pt-10">
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-x-3 md:mb-6">
+        <h2
+          id="explore-heading"
+          className="text-3xl font-semibold tracking-tight text-ink md:text-4xl lg:text-[2.625rem]"
+        >
           Explore pain medicine
         </h2>
-        <div className="flex flex-wrap gap-1.5 [@media(scripting:none)]:hidden" role="group" aria-label="Guide categories">
-          {groups.map(({ label }, i) => (
-            <button key={label} aria-pressed={i === selected} onClick={() => setSelected(i)}
-              className="min-h-11 border-b-2 border-transparent px-3 text-sm font-semibold text-brand-strong hover:underline aria-pressed:border-brand aria-pressed:text-ink sm:text-base forced-colors:aria-pressed:underline">
-              {label}
-            </button>
-          ))}
-        </div>
+        <DialogLink
+          href="/search"
+          title="All guides A–Z"
+          label={`All ${directory.length} guides →`}
+          className="inline-flex min-h-11 items-center font-semibold text-brand-strong hover:underline"
+        >
+          <ul>
+            {directory.map(({ hub, slug, title }) => (
+              <li key={slug}>
+                <Link
+                  href={`/${hub}/${slug}`}
+                  prefetch={false}
+                  className="block border-b border-line py-3 font-semibold text-brand-strong hover:underline"
+                >
+                  {title} →
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </DialogLink>
       </div>
-      {groups.map(({ label, cards }, i) => (
-        <ul key={label} aria-label={label}
-          className={`grid gap-2.5 md:grid-cols-3 md:gap-5 ${i !== selected ? "hidden [@media(scripting:none)]:grid" : ""} [@media(scripting:none)]:mb-3`}>
-          {cards.map(name => <li key={name}><GuideCard name={name} /></li>)}
-        </ul>
-      ))}
-    </nav>
+      <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
+        {(["conditions", "treatments", "pain", "observatory"] as const).map((name) => (
+          <li key={name}>
+            <GuideCard name={name} />
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }

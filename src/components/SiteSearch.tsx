@@ -16,6 +16,7 @@ export default function SiteSearch({ open, onOpen, onClose }: {
   // ⌘K / Ctrl+K anywhere; "/" when not already typing in a field.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      if (document.querySelector("dialog[open]")) return;
       const target = e.target as HTMLElement | null;
       const typing =
         target?.isContentEditable ||
