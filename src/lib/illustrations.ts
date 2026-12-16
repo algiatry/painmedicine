@@ -1,3 +1,5 @@
+import type { Region } from "./conditionRegions";
+
 export const categories = {
   conditions: "Conditions",
   "understanding-pain": "Pain science",
@@ -23,6 +25,12 @@ export function matchesFigure(item: Illustration, query: string) {
   const text = [item.title, item.description, item.caption, item.legend, item.guide,
     item.slug.replaceAll("-", " ")].join(" ").toLowerCase();
   return query.trim().toLowerCase().split(/\s+/).every((word) => text.includes(word));
+}
+
+// The Atlas associates guides with an area. A particular figure may explain
+// a mechanism or treatment rather than depict the area itself.
+export function fromRegion(item: Illustration, region: Region) {
+  return item.hub === "conditions" && region.slugs.includes(item.slug);
 }
 
 export function guidePath(item: Illustration) {
