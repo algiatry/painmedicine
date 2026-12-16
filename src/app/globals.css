@@ -130,6 +130,10 @@ footer {
 }
 
 @theme inline {
+  /* Fixed brand colors for artwork, navigation and feature banners. */
+  --color-evergreen: #103d3c;
+  --color-sunlight: #ffda94;
+  --color-seafoam: #b4f3e4;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-paper: var(--paper);

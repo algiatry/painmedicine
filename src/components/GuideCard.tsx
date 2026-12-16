@@ -26,16 +26,16 @@ export default function GuideCard({ name, current, onNavigate }: {
   return (
     <Link href={guide.href} prefetch={false} onNavigate={onNavigate} aria-current={active}
       className="@container/card group flex h-full min-w-0 overflow-hidden rounded-2xl border border-line bg-surface text-ink hover:border-brand aria-[current]:border-brand aria-[current]:bg-note md:flex-col">
-      <span className={`relative hidden w-1/4 shrink-0 @min-[15rem]/card:block md:block overflow-hidden md:h-28 md:w-full ${guide.art.includes("garden") ? "bg-[#eaf2e8]" : "bg-[#103d3b]"}`}>
+      <span className={`relative hidden w-[29%] shrink-0 @min-[15rem]/card:block md:block overflow-hidden md:h-32 md:w-full ${guide.art.includes("garden") ? "bg-[#eaf2e8]" : "bg-evergreen"}`}>
         <Image src={guide.art} alt="" fill unoptimized
           className={`motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-105 motion-safe:group-focus-visible:scale-105 ${guide.art.startsWith("/today/") ? "object-cover" : "object-contain"}`} />
       </span>
-      <span className="flex min-h-16 min-w-0 flex-1 items-center justify-between gap-2 p-3 wrap-anywhere md:px-4">
+      <span className="flex min-h-16 min-w-0 flex-1 items-center justify-between gap-2 p-3 wrap-anywhere md:p-5">
         <span>
           <strong className="block font-serif text-xl leading-tight font-semibold tracking-tight group-hover:underline md:text-2xl">{guide.title}</strong>
           {!onNavigate && "hint" in guide && <span className="mt-1 block text-base text-muted">{guide.hint}</span>}
         </span>
-        <span aria-hidden="true" className="hidden text-xl text-brand-strong @min-[15rem]/card:inline">→</span>
+        <span aria-hidden="true" className="hidden text-xl text-brand-strong motion-safe:transition-transform motion-safe:group-hover:translate-x-1 @min-[15rem]/card:inline">→</span>
       </span>
     </Link>
   );

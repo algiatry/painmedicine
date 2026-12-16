@@ -112,13 +112,15 @@ export default async function ArticlePage({
       <GuideReader key={articlePath} engagementArticle={engagementArticle} />
       <header className="border-b border-line">
         <div className="guide-hero">
-          <div className="mx-auto grid max-w-6xl items-center gap-3 px-4 py-5 sm:px-6 lg:grid-cols-[3fr_2fr] lg:py-7">
+          <div className="mx-auto grid max-w-6xl items-center gap-3 px-5 py-6 sm:grid-cols-[3fr_2fr] sm:px-6 lg:py-8">
             <div className="min-w-0">
               <Breadcrumbs trail={trail} />
               <h1 className="editorial-title my-3">{a.title}</h1>
               <span className="guide-estimate block min-h-6 text-base font-medium" />
             </div>
-            <div aria-hidden="true" className="guide-landscape no-print" />
+            <div aria-hidden="true" className="guide-emblem no-print">
+              <ArticleEmblem slug={a.slug} className="size-full" />
+            </div>
           </div>
         </div>
         <div className="mx-auto max-w-6xl px-4 pb-6 sm:px-6">

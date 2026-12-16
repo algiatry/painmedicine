@@ -116,7 +116,7 @@ export default function ArticleToc({
                 });
               }}
               aria-current={active ? "location" : undefined}
-              className={`flex items-center rounded-e border-s-2 ps-3 transition-colors py-2 ${
+              className={`flex items-center rounded-e border-s-2 ps-3 py-2 ${
                 active
                   ? "border-brand bg-note font-semibold text-brand-strong"
                   : "border-line text-subtle hover:border-subtle hover:text-brand"

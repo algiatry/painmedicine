@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 200">
+  <defs>
+    <linearGradient id="line"><stop stop-color="#85dec6" stop-opacity="0"/><stop offset=".5" stop-color="#98e3c7"/><stop offset="1" stop-color="#85dec6" stop-opacity="0"/></linearGradient>
+    <path id="curve" d="M0 91Q67 174 165 101T292 99T460 74"/>
+  </defs>
+  <g fill="none" stroke="url(#line)" opacity=".8">
+    <use href="#curve" y="-21"/><use href="#curve" y="-14"/><use href="#curve" y="-7"/><use href="#curve"/><use href="#curve" y="7"/><use href="#curve" y="14"/><use href="#curve" y="21"/>
+  </g>
+  <g stroke="#aee7d6" fill="none">
+    <circle cx="230" cy="100" r="92" stroke-dasharray="1 6" opacity=".75"/>
+    <circle cx="230" cy="100" r="80" opacity=".35"/>
+    <circle cx="230" cy="100" r="69" fill="#e4f5ee"/>
+  </g>
+  <g fill="#ffda94"><circle cx="173.43" cy="43.43" r="6"/><circle cx="295" cy="53.4" r="3"/><circle cx="298" cy="141.65" r="5"/></g>
+</svg>

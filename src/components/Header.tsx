@@ -29,10 +29,10 @@ export default function Header() {
 
   return (
     <header
-      className={`@container sticky top-0 z-40 border-b bg-[#103d3c] transition-shadow ${
+      className={`@container sticky top-0 z-40 border-b bg-evergreen transition-shadow ${
         scrolled
-          ? "border-line shadow-[0_1px_12px_-4px_rgb(15_23_42/0.12)] dark:shadow-[0_1px_12px_-4px_rgb(0_0_0/0.5)]"
-          : "border-line/70"
+          ? "border-white/15 shadow-[0_1px_12px_-4px_rgb(15_23_42/0.12)] dark:shadow-[0_1px_12px_-4px_rgb(0_0_0/0.5)]"
+          : "border-white/15"
       }`}
     >
       <div className="mx-auto max-w-6xl px-2 sm:px-6">
@@ -65,7 +65,7 @@ export default function Header() {
             <Link href="/pain-toolkit" prefetch={false} className="hidden py-3 hover:underline @min-[62rem]:block">Pain Toolkit</Link>
             <Link href="/find-help" className="hidden py-3 hover:underline @min-[62rem]:block">Find help</Link>
             <Link href="/pain-relief-today" prefetch={false}
-              className="inline-flex min-h-11 items-center rounded-full bg-[#ffda94] px-2 text-center text-sm leading-tight text-[#103c3b] @min-[18rem]:px-3 hover:underline @min-[30rem]:px-5 @min-[30rem]:text-base">
+              className="inline-flex min-h-11 items-center rounded-full bg-sunlight px-2 text-center text-sm leading-tight text-evergreen @min-[18rem]:px-3 hover:underline @min-[30rem]:px-5 @min-[30rem]:text-base">
               Relief today
             </Link>
             <SiteSearch open={searchOpen} onOpen={search} onClose={() => setSearchOpen(false)} />

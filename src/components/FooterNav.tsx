@@ -10,7 +10,7 @@ export default function FooterNav({ title }: { title: keyof typeof FOOTER_NAV })
   const links = FOOTER_NAV[title];
   return (
     <nav aria-label={title} className={tools ? "col-span-full row-start-2 border-y border-[#49706c] py-4 @min-[54rem]:col-auto @min-[54rem]:row-auto @min-[54rem]:border-0 @min-[54rem]:py-0" : undefined}>
-      <p className="mb-2 text-lg font-semibold text-[#b4f3e4]">{title}</p>
+      <p className="mb-2 font-serif text-xl font-semibold text-seafoam">{title}</p>
       <ul className={tools ? "flex flex-wrap gap-x-5 @min-[54rem]:block" : undefined}>
         {links.map(({ href, label }) => (
           <li key={href}>
