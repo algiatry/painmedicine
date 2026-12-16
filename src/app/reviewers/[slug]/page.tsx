@@ -66,7 +66,6 @@ export default async function ReviewerPage({
       <JsonLd
         data={jsonLdGraph(
           personJsonLd(r),
-          breadcrumbList(breadcrumbTrail({ segments: ["reviewers", r.slug], currentLabel: r.name })),
           breadcrumbList(trail),
         )}
       />
