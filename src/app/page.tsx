@@ -1,5 +1,5 @@
 import ArticleEmblem from "@/components/ArticleEmblem";
-import HeroFigure from "@/components/HeroFigure";
+import Image from "next/image";
 import PatientNextSteps from "@/components/PatientNextSteps";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
@@ -80,7 +80,7 @@ const PRINCIPLES = [
   },
 ];
 
-const TRUST = ["Independent education", "Primary sources", "No advertising"];
+const TRUST = ["Primary sources", "No advertising"];
 
 const START = NAV[0];
 const MORE_HUBS = NAV.slice(1);
@@ -93,45 +93,48 @@ export default function Home() {
           every other page references them by @id. */}
       <JsonLd data={jsonLdGraph(organization(), website())} />
       <section aria-labelledby="home-title">
-        <div className="overflow-hidden bg-evergreen text-white">
-          <div className="mx-auto grid max-w-6xl items-center gap-3 px-5 pt-6 sm:px-6 md:grid-cols-[1.1fr_1fr] md:py-9 lg:grid-cols-2 lg:py-11">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-[0.14em] text-seafoam">
+        <div className="relative isolate bg-paper">
+          <div className="mx-auto max-w-6xl md:px-6">
+            <div className="px-5 py-8 md:w-[54%] md:px-0 md:py-14 lg:py-16">
+              <p className="flex items-center gap-3 text-xs font-bold uppercase tracking-[0.15em] text-brand-strong sm:text-sm">
+                <span aria-hidden="true" className="h-0.5 w-8 bg-brand" />
                 Independent pain education
               </p>
-              <h1 id="home-title" className="my-3 text-[clamp(2rem,9.6vw,3rem)] leading-[1.08] font-semibold tracking-[-0.045em] md:my-4 md:text-[clamp(2.25rem,4.65vw,3.95rem)]">
-                Pain is real. <em className="block text-sunlight">So are your options.</em>
+              <h1 id="home-title" className="mt-7 mb-4 text-[clamp(2rem,10vw,3.5rem)] leading-[1.06] font-medium tracking-[-0.04em] text-ink md:text-[clamp(2rem,5.1vw,4.2rem)]">
+                Pain is real. <span className="block text-brand">So are your options.</span>
               </h1>
-              <p className="text-[1.0625rem] lg:text-lg">Find help today, explore options or plan a visit.</p>
-              <div className="mt-4 flex flex-wrap items-center gap-4 text-base font-semibold lg:mt-6 lg:text-lg">
+              <p className="max-w-md text-lg leading-snug text-body lg:text-xl">Understand what may be causing your pain, explore treatments and prepare for your next visit.</p>
+              <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-base font-semibold lg:text-lg">
                 <Link href="/pain-relief-today" prefetch={false}
-                  className="rounded-full bg-sunlight px-4 lg:px-6 py-3 text-evergreen hover:underline">
-                  Pain relief today <span aria-hidden="true">→</span>
+                  className="rounded-md bg-brand-strong px-5 py-3 text-background hover:underline">
+                  Relief today <span aria-hidden="true">→</span>
                 </Link>
-                <Link href="/pain-relief-by-situation" prefetch={false} className="py-3 underline decoration-white/60 underline-offset-4 hover:decoration-white">
-                  More situations
+                <Link href="/pain-relief-by-situation" prefetch={false} className="py-3 text-brand-strong underline underline-offset-4">
+                  Pain by situation
                 </Link>
               </div>
             </div>
-            <div aria-hidden="true" className="pointer-events-none -mx-8 aspect-[720/350] max-h-52 bg-[url('/discovery/dawn.svg')] bg-contain bg-bottom bg-no-repeat md:-mx-10 md:max-h-none md:bg-center lg:-mx-16" />
+            <Image src="/clinical/pathway.webp" unoptimized fetchPriority="high" loading="eager" width={762} height={506}
+              alt=""
+              className="h-[44vw] max-h-64 w-full object-cover md:absolute md:inset-y-0 md:right-0 md:-z-10 md:h-full md:max-h-none md:w-[55%] md:[mask-image:linear-gradient(90deg,transparent,black_46%)]" />
           </div>
         </div>
-        <GuideDiscovery />
-        <div className="bg-[#e6f3ef] text-[#154c49] dark:bg-[#162e33] dark:text-white">
-          <ul className="mx-auto grid max-w-6xl grid-cols-2 gap-3 px-5 py-5 text-sm font-medium sm:px-6 md:flex md:flex-wrap md:justify-between md:text-base">
+        <div className="bg-evergreen text-white">
+          <ul className="mx-auto flex max-w-6xl flex-wrap justify-center gap-x-6 gap-y-2 px-5 py-4 text-sm font-medium sm:px-6 md:gap-x-12 md:text-base">
             {TRUST.map((item) => (
               <li key={item} className="flex items-baseline gap-2">
                 <span aria-hidden="true">✓</span>{item}
               </li>
             ))}
             <li className="flex items-baseline gap-2">
-              <span aria-hidden="true">✓</span>
-              <Link href="/reviewers" className="underline underline-offset-4 hover:text-brand-strong dark:hover:text-white">
-                How our review works
+              <span aria-hidden="true">◷</span>
+              <Link href="/reviewers" className="underline underline-offset-4 hover:text-seafoam">
+                Clinician review in progress
               </Link>
             </li>
           </ul>
         </div>
+        <GuideDiscovery />
       </section>
 
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
@@ -158,9 +161,9 @@ export default function Home() {
           <div className="mt-8 grid gap-4 lg:grid-cols-12 lg:gap-6">
             <Link
               href={START.href}
-              className="card-lift group relative flex flex-col justify-center overflow-hidden lg:col-span-5 rounded-2xl bg-evergreen p-6 text-white sm:p-8"
+              className="card-lift group relative flex flex-col justify-center overflow-hidden lg:col-span-5 rounded-lg bg-evergreen p-6 text-white sm:p-8"
             >
-              <div className="mx-auto mb-5 w-36 sm:w-44"><HeroFigure /></div>
+              <Image src="/clinical/medicine.webp" width={760} height={504} alt="" unoptimized className="mb-5 h-44 w-full rounded-md object-cover" />
               <span className="relative inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-seafoam">
                 <HubIcon href={START.href} className="size-3.5" />
                 The specialty
@@ -185,7 +188,7 @@ export default function Home() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="group flex items-start gap-4 rounded-2xl border border-line bg-surface px-3 py-4 transition-colors hover:border-brand/50 hover:bg-paper/70 sm:px-4"
+                    className="group flex items-start gap-4 rounded-lg border border-line bg-surface px-3 py-4 transition-colors hover:border-brand/50 hover:bg-paper/70 sm:px-4"
                   >
                     <span className="section-symbol">
                       <HubIcon href={item.href} className="size-5" />
@@ -209,7 +212,7 @@ export default function Home() {
               ))}
             </ul>
           </div>
-          <Link href="/illustrations" prefetch={false} className="group mt-5 flex items-center gap-4 rounded-2xl border border-line bg-note p-5 text-note-ink hover:border-brand">
+          <Link href="/illustrations" prefetch={false} className="group mt-5 flex items-center gap-4 rounded-lg border border-line bg-note p-5 text-note-ink hover:border-brand">
             <span className="flex-1">
               <strong className="block font-serif text-2xl font-semibold tracking-tight group-hover:underline">Pain, illustrated</strong>
               Explore the medical illustration library, one diagram at a time.
@@ -264,7 +267,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="rounded-2xl border border-line bg-surface p-5 sm:p-7">
+          <div className="rounded-lg border border-line bg-surface p-5 sm:p-7">
             <h3 className="text-xs font-semibold uppercase tracking-widest text-brand">
               How we work
             </h3>
@@ -307,7 +310,7 @@ export default function Home() {
             {FEATURED.map((item) => (
               <li
                 key={item.href}
-                className="rounded-2xl border border-line bg-surface hover:border-brand"
+                className="rounded-lg border border-line bg-surface hover:border-brand"
               >
                 <Link
                   href={item.href}

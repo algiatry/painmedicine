@@ -37,14 +37,14 @@ export default function TreatmentExplorer({ guides, children }: { guides: Treatm
 
   return (
     <>
-      <header className="mt-4 grid grid-cols-[1fr_auto] items-center gap-x-2 rounded-2xl bg-[#103b39] p-5 text-white sm:grid-cols-[2fr_1fr] sm:p-8">
+      <header className="mt-4 grid grid-cols-[1fr_auto] items-center gap-x-2 rounded-lg bg-evergreen p-5 text-white sm:grid-cols-[2fr_1fr] sm:p-8">
         <div>
           <p className="text-xs font-bold uppercase tracking-widest">Treatment explorer</p>
           <h1 className="my-3 text-[clamp(2.2rem,5vw,4.25rem)] leading-tight font-semibold tracking-tight">
-            Know your <em className="text-[#ffda90]">options</em>
+            Know your <em className="text-sunlight not-italic">options</em>
           </h1>
         </div>
-        <Image unoptimized loading="eager" src="/valley.svg" width={800} height={360} alt="" className="hidden w-24 min-[23rem]:block sm:row-span-2 sm:w-full" />
+        <Image unoptimized loading="eager" src="/clinical/therapy.webp" width={760} height={504} alt="" className="hidden rounded-md sm:block sm:row-span-2 sm:w-full" />
         <p className="col-span-full sm:col-span-1">Compare two guides, explore the evidence and bring your questions to a visit.</p>
       </header>
       <div className="my-4 grid items-center gap-3 lg:grid-cols-[1fr_auto]">{children}</div>
@@ -57,7 +57,6 @@ export default function TreatmentExplorer({ guides, children }: { guides: Treatm
         <div className="grid grid-cols-2 gap-3 lg:grid-cols-3">
           {approaches.map((group) => (
             <button type="button" key={group.art} onClick={() => browse(group)} className="flex flex-col overflow-hidden rounded-xl border border-line bg-surface text-left hover:border-brand">
-              <Image unoptimized loading="eager" src={`/treatments/${group.art}.svg`} alt="" width={340} height={126} className="h-20 w-full object-cover sm:h-28" />
               <span className="w-full p-3 font-semibold wrap-anywhere text-ink sm:p-4">{group.label}</span>
             </button>
           ))}

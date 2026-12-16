@@ -2,9 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 const paths = [
-  { href: "/reading-paths", label: "Guides by goal", art: "/valley.svg" },
-  { href: "/conditions", label: "Conditions A–Z", art: "/discovery/garden.svg" },
-  { href: "/treatments", label: "Treatment options", art: "/situations/path.svg" },
+  { href: "/reading-paths", label: "Guides by goal", art: "/clinical/medicine.webp" },
+  { href: "/conditions", label: "Conditions A–Z", art: "/clinical/spine.webp" },
+  { href: "/treatments", label: "Treatment options", art: "/clinical/therapy.webp" },
   { href: "/what-is-pain-medicine/your-first-visit", label: "Your first visit" },
   { href: "/find-help", label: "Find a pain specialist" },
   { href: "/glossary", label: "Glossary" },
@@ -25,10 +25,10 @@ export default function SearchBrowsePaths({ onNavigate }: { onNavigate?: () => v
         >
           {art ? (
             <>
-              <span className={`relative h-16 w-1/3 shrink-0 sm:h-20 sm:w-full ${art.includes("garden") ? "bg-[#eaf2e8]" : "bg-evergreen"}`}>
-                <Image alt="" src={art} fill unoptimized className="object-contain" />
+              <span className="relative h-16 w-1/3 shrink-0 bg-plate sm:h-20 sm:w-full">
+                <Image alt="" src={art} fill unoptimized className="object-cover" />
               </span>
-              <span className="p-3 font-serif text-lg leading-tight font-semibold text-ink group-hover:underline sm:text-center">{label}</span>
+              <span className="p-3 font-sans text-lg leading-tight font-semibold text-ink group-hover:underline sm:text-center">{label}</span>
             </>
           ) : (
             <>{label} <span aria-hidden="true">→</span></>

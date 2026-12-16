@@ -25,15 +25,15 @@ export default function PainToolkitPage() {
 
   return (
     <article className="wrap-anywhere">
-      <header className="no-print bg-[#103d3c] text-white">
-        <div className="mx-auto grid max-w-6xl grid-cols-[2fr_1fr] items-center px-4 py-8 sm:px-6">
+      <header className="no-print bg-[#173f3a] text-white">
+        <div className="mx-auto grid max-w-6xl sm:grid-cols-[2fr_1fr] items-center gap-x-4 sm:gap-x-8 px-4 py-8 sm:px-6">
           <div>
             <p className="text-sm font-bold tracking-widest uppercase">Your pain toolkit</p>
             <h1 className="mt-3 text-3xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
-              What would make <em className="block text-[#ffd397] forced-colors:text-[CanvasText]">today a little easier?</em>
+              What would make <em className="block text-sunlight not-italic forced-colors:text-[CanvasText]">today a little easier?</em>
             </h1>
           </div>
-          <Image src="/research/horizon.svg" alt="" width={440} height={270} className="sm:row-span-2" />
+          <Image unoptimized src="/clinical/pool.webp" alt="" width={762} height={506} className="order-last mt-4 h-36 w-full rounded-md object-cover sm:order-none sm:row-span-2 sm:mt-0 sm:h-auto" />
           <p className="col-span-full mt-4 sm:col-span-1">Choose one place to start. Switch tools whenever you like.</p>
         </div>
       </header>

@@ -59,7 +59,7 @@ class Page(HTMLParser):
             self.urgent_notices.append(self.headings == 1 and self.review is None)
         if tag == "img" and a.get("src", "").startswith("/"):
             src = urlsplit(a["src"]).path
-            if src.endswith(".svg"):
+            if src.endswith((".svg", ".webp")):
                 self.illustrations.add(src)
         if tag == "img" and "alt" not in a:
             self.missing_alt += 1
@@ -171,7 +171,7 @@ def check():
     print(f"Search index: {size:,} bytes gzipped")
     if size > 64 * 1024:
         print("::warning::Search index exceeds 64 KiB gzipped. Check for redundant text or content growth.")
-    # Next serves local SVGs directly, outside the HTML link graph.
+    # Next serves local SVGs and unoptimized WebPs directly, outside the HTML link graph.
     for src in sorted({src for page in pages.values() for src in page.illustrations}):
         if not (Path("public") / src.lstrip("/")).is_file():
             errors.append(f"Missing illustration: {src}")

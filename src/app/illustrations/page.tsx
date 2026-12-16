@@ -1,5 +1,5 @@
 import ArticleEmblem from "@/components/ArticleEmblem";
-import HeroFigure from "@/components/HeroFigure";
+import Image from "next/image";
 import Link from "next/link";
 import Breadcrumbs, { breadcrumbTrail } from "@/components/Breadcrumbs";
 import { pageMetadata } from "@/lib/metadata";
@@ -28,7 +28,7 @@ export default function IllustrationsPage() {
           </h1>
           <p className="text-lg">Explore {items.length} illustrations from {guides.length} patient guides. Choose a collection or find a diagram by body area.</p>
         </div>
-        <div className="mx-auto hidden w-52 sm:block"><HeroFigure /></div>
+        <Image unoptimized src="/clinical/neuron.webp" alt="" width={762} height={506} className="hidden w-full rounded-md sm:block" />
       </header>
       <div className="flex flex-wrap items-center justify-between gap-x-4 rounded-b-2xl bg-note px-5 py-3 text-base text-note-ink sm:px-8">
         <span>Educational illustrations · See each guide for its review status.</span>

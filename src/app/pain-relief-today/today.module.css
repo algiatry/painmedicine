@@ -1,14 +1,14 @@
 .today {
-  --sky: #103c3b;
-  --art: url("/today/day.svg");
+  --sky: #173f3a;
+  --art: url("/clinical/pool.webp");
   --card: white;
   --border: #bed3cc;
-  background: #faf9f4;
-  color: #123c3a;
+  background: #fff;
+  color: #102942;
 }
 .today[data-night="true"] {
   --sky: #18384a;
-  --art: url("/today/night.svg");
+  --art: none;
   --card: #1b414b;
   --border: #668788;
   background: #112f39;
@@ -21,24 +21,24 @@
   min-height: 44px;
   padding: 6px 14px;
   border: 1px solid;
-  border-radius: 2rem;
+  border-radius: .5rem;
   font-size: 1rem;
   cursor: pointer;
 }
-.today button[aria-pressed="true"] { background: #ffdfab; color: #123c3a; }
+.today button[aria-pressed="true"] { background: #dceefa; color: #102942; }
 .today button[aria-pressed="true"]::before { content: "✓ "; }
 .hero {
   background: linear-gradient(90deg, var(--sky) 44%, transparent 68%),
-    var(--art) center right / 60% auto no-repeat var(--sky);
-  border-radius: 24px;
+    var(--art) center right / 58% auto no-repeat var(--sky);
+  border-radius: 10px;
   color: white;
   padding: 4% 4%;
 }
 .hero h1 { font-size: clamp(2rem, 4.5vw, 4rem); }
-.hero em { color: #ffcf8d; }
+.hero em { color: #c4e4fa; font-style: normal; }
 .hero p { max-width: min(42%, 24rem); }
 .grid { display: grid; gap: 1rem; align-items: start; }
-.grid details { border: 1px solid var(--border); background: var(--card); border-radius: 18px; }
+.grid details { border: 1px solid var(--border); background: var(--card); border-radius: 8px; }
 .grid summary {
   display: flex;
   align-items: center;
@@ -50,19 +50,14 @@
 .grid summary::-webkit-details-marker { display: none; }
 .grid summary:hover { text-decoration: underline; }
 .grid details[open] summary > :last-child { transform: rotate(-90deg); }
-.grid img { background: #ffebcf; border-radius: 50%; padding: 9px; }
-.grid details:nth-child(2) img { background: #ddefdf; }
-.grid details:nth-child(3) img { background: #dee6ff; }
-.grid details:nth-child(4) img { background: #ffe3d8; }
+.grid img { background: #edf4f9; border-radius: .5rem; padding: 9px; }
 @media (min-width: 52rem) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 51.99rem) {
   .hero {
-    background: linear-gradient(0deg, transparent 5rem, var(--sky) 9rem),
-      var(--art) center bottom / cover no-repeat var(--sky);
-    background-size: auto, 100% 10rem;
-    padding: 1.25rem 1rem 8rem;
+    background: var(--sky);
+    padding: 1.25rem;
   }
   .hero p { max-width: none; }
   .grid summary { padding: 1rem .75rem; gap: .6rem; }

@@ -12,15 +12,15 @@ const groups = [
 export default function GuideDiscovery() {
   const [selected, setSelected] = useState(0);
   return (
-    <nav aria-label="Patient pathways" className="mx-auto max-w-6xl px-5 py-6 sm:px-6 lg:py-9">
+    <nav aria-label="Patient pathways" className="mx-auto max-w-6xl px-5 py-6 sm:px-6 lg:py-10">
       <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
         <h2 className="text-[1.625rem] leading-tight font-semibold tracking-tight text-ink sm:text-3xl lg:text-4xl">
-          Where would you like to start?
+          Explore pain medicine
         </h2>
         <div className="flex flex-wrap gap-1.5 [@media(scripting:none)]:hidden" role="group" aria-label="Guide categories">
           {groups.map(({ label }, i) => (
             <button key={label} aria-pressed={i === selected} onClick={() => setSelected(i)}
-              className="min-h-11 rounded-full border border-edge px-3 text-sm font-semibold text-brand-strong hover:underline aria-pressed:bg-evergreen aria-pressed:text-white sm:text-base forced-colors:aria-pressed:underline">
+              className="min-h-11 border-b-2 border-transparent px-3 text-sm font-semibold text-brand-strong hover:underline aria-pressed:border-brand aria-pressed:text-ink sm:text-base forced-colors:aria-pressed:underline">
               {label}
             </button>
           ))}

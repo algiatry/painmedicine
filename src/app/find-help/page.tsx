@@ -1,3 +1,4 @@
+import Image from "next/image";
 import HelpPanels from "./HelpPanels";
 import VisitPlanner from "./VisitPlanner";
 import styles from "./help.module.css";
@@ -48,11 +49,11 @@ const RED_FLAGS = [
 ];
 
 const paths = [
-  { id: "certified", name: "Find a specialist", color: "#d7ebe2", icon: "M15 5a10 10 0 1 0 0 20a10 10 0 1 0 0-20M22 22l8 8M11 15l3 3 6-7" },
-  { id: "questions", name: "Prepare for a visit", color: "#fae3c4", icon: "M7 7h20v24H7zM12 4h10v6H12zM11 17l2 2 3-4M19 17h4M11 25l2 2 3-4M19 25h4" },
-  { id: "red-flags", name: "Check a clinic", color: "#deedf6", icon: "M4 30h26M8 30V5h18v25M14 30v-8h6v8M17 9v9M12 13.5h10" },
-  { id: "crisis", name: "Talk to someone", color: "#f7dfd7", icon: "M5 5h24v19H15l-8 6v-6H5zM11 12h12M11 17h7" },
-  { id: "caregiver", name: "Help a loved one", color: "#eae2f2", icon: "M17 29C-9 11 9 0 17 11C25 0 43 11 17 29Z" },
+  { id: "certified", name: "Find a specialist", icon: "M15 5a10 10 0 1 0 0 20a10 10 0 1 0 0-20M22 22l8 8M11 15l3 3 6-7" },
+  { id: "questions", name: "Prepare for a visit", icon: "M7 7h20v24H7zM12 4h10v6H12zM11 17l2 2 3-4M19 17h4M11 25l2 2 3-4M19 25h4" },
+  { id: "red-flags", name: "Check a clinic", icon: "M4 30h26M8 30V5h18v25M14 30v-8h6v8M17 9v9M12 13.5h10" },
+  { id: "crisis", name: "Talk to someone", icon: "M5 5h24v19H15l-8 6v-6H5zM11 12h12M11 17h7" },
+  { id: "caregiver", name: "Help a loved one", icon: "M17 29C-9 11 9 0 17 11C25 0 43 11 17 29Z" },
 ];
 
 const wrap = "mx-auto max-w-6xl px-4 sm:px-6";
@@ -61,7 +62,7 @@ const link = "inline-flex min-h-11 items-center font-semibold text-brand-strong 
 export default function FindHelpPage() {
   return (
     <article className={styles.page}>
-      <div className={styles.support + " bg-[#fcebcf] text-[#103d3c]"}>
+      <div className={styles.support + " bg-[#fcebcf] text-evergreen"}>
         <div className={wrap + " flex flex-wrap items-center gap-x-4 text-sm"}>
           <strong className="mr-auto max-sm:w-full">U.S. emergency? <a className="inline-flex min-h-11 items-center underline" href="tel:911">Call 911</a></strong>
           <span>Crisis support</span>
@@ -71,16 +72,15 @@ export default function FindHelpPage() {
           <a className="inline-flex min-h-11 items-center font-bold underline" href="https://988lifeline.org/chat/">Chat</a>
         </div>
       </div>
-      <header className="bg-[#103d3c] text-white">
-        <div className={wrap + " grid grid-cols-[3fr_2fr] items-center py-7 sm:py-10"}>
+      <header className="bg-evergreen text-white">
+        <div className={wrap + " grid grid-cols-[3fr_2fr] items-center gap-x-4 sm:gap-x-8 py-7 sm:py-10"}>
           <div>
             <Link href="/" className="text-sm underline">Home</Link> / Find help
             <h1 className="mt-4 text-3xl font-bold tracking-tight sm:text-5xl lg:text-7xl">
-              What would<br /><em className="text-[#ffd399] forced-colors:text-[CanvasText]">help today?</em>
+              What would<br /><em className="text-sunlight not-italic forced-colors:text-[CanvasText]">help today?</em>
             </h1>
           </div>
-          {/* eslint-disable-next-line @next/next/no-img-element -- Local SVG needs no image optimizer. */}
-          <img src="/find-help.svg" alt="" width={440} height={270} className="sm:row-span-2" />
+          <Image unoptimized src="/clinical/visit.webp" alt="" width={760} height={504} className="w-full rounded-md sm:row-span-2" />
           <p className="col-span-full mt-4 sm:col-span-1">Start wherever you are. You can take this one step at a time.</p>
         </div>
       </header>
@@ -89,10 +89,9 @@ export default function FindHelpPage() {
           {paths.map(path => (
             <a key={path.id} href={"#" + path.id}
               className={styles.tile + " overflow-hidden rounded-xl border border-line bg-surface pb-3 text-center font-semibold text-ink hover:underline max-md:last:col-span-2 max-md:last:pt-3"}>
-              <svg aria-hidden="true" viewBox="0 0 80 44" style={{ background: path.color }}
-                className="mb-3 h-16 w-full p-2 md:h-24 max-md:in-[a:last-child]:hidden">
-                <circle cx="49" cy="17" r="15" fill="#ffbd68" />
-                <path transform="translate(19 4)" stroke="#104d49" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" fill="none" d={path.icon} />
+              <svg aria-hidden="true" viewBox="0 0 80 44"
+                className="mb-3 h-16 w-full bg-paper p-2 text-brand-strong md:h-20 max-md:in-[a:last-child]:hidden">
+                <path transform="translate(19 4)" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" fill="none" d={path.icon} />
               </svg>
               {path.name}
             </a>

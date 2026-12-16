@@ -80,7 +80,7 @@
     display: grid;
     place-items: center;
     aspect-ratio: 460 / 200;
-    background: url(/discovery/rings.svg) center / contain no-repeat;
+    background: radial-gradient(circle closest-side, var(--plate) 94%, transparent 95%);
   }
   .guide-emblem svg { width: 20%; height: auto; }
   @media (width < 40rem) {
@@ -120,12 +120,6 @@
     margin-block-end: 1.25rem;
     background: linear-gradient(to right, var(--brand) 3rem, var(--line) 3rem);
   }
-  .guide-copy > div > h2:is(:nth-of-type(3), :nth-of-type(6))::before {
-    height: clamp(3rem, 6vw, 4rem);
-    background: url(/discovery/horizon.svg) center / cover no-repeat;
-  }
-  .guide-copy > div > h2:nth-of-type(6)::before { transform: scaleX(-1); }
-
   .guide-copy figure { scroll-margin-block-start: var(--sticky-clearance); }
   .guide-copy .journal-figure {
     margin-block: var(--section-gap);
@@ -156,6 +150,10 @@
 /* Some legacy diagrams extend past the text measure on wide displays. */
 @media (width < 80rem) {
   .guide-copy figure { margin-inline: 0; }
+}
+.clinical-guide:has(.guide-toolbar[data-tall="true"]) {
+  --sticky-clearance: 1rem;
+  .guide-toolbar { position: static; }
 }
 @media (max-height: 27rem), (max-width: 18rem) {
   .guide-toolbar { position: static; }

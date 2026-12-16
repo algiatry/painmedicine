@@ -5,7 +5,7 @@ import SearchIcon from "./SearchIcon";
 
 const groups = [
   {
-    title: "Understand pain", art: "/discovery/signal.svg",
+    title: "Understand pain", art: "/clinical/neuron.webp",
     links: [
       ["Conditions · Pain Atlas", "/conditions"],
       ["How pain works", "/understanding-pain"],
@@ -15,7 +15,7 @@ const groups = [
     ],
   },
   {
-    title: "Explore relief", art: "/valley.svg",
+    title: "Explore relief", art: "/clinical/pool.webp",
     links: [
       ["Pain relief today", "/pain-relief-today"],
       ["Treatments · Compare options", "/treatments"],
@@ -25,7 +25,7 @@ const groups = [
     ],
   },
   {
-    title: "Plan your care", art: "/discovery/garden.svg",
+    title: "Plan your care", art: "/clinical/visit.webp",
     links: [
       ["Find help", "/find-help"],
       ["Pain Toolkit", "/pain-toolkit"],
@@ -44,8 +44,8 @@ export default function NavLinks({ close, search }: { close: () => void; search:
         {groups.map(({ title, art, links }) => (
           <section key={title} className="min-w-0">
             <div className="flex items-center gap-3 md:block">
-              <div className={`overflow-hidden rounded-xl ${art.includes("garden") ? "bg-[#eaf2e8]" : "bg-evergreen"}`}>
-                <Image unoptimized src={art} width={300} height={100} alt="" className="h-11 w-20 object-contain md:h-24 md:w-full" />
+              <div className="overflow-hidden rounded-md bg-plate">
+                <Image unoptimized src={art} width={300} height={100} alt="" className="h-11 w-20 object-cover object-[center_34%] md:h-32 md:w-full" />
               </div>
               <h3 className="text-2xl font-semibold tracking-tight md:mt-4">{title}</h3>
             </div>

@@ -17,15 +17,15 @@ export default function ObservatoryPage() {
   return (
     <article className="wrap-anywhere text-body">
       <JsonLd data={jsonLdGraph(medicalWebPage({ ...meta, about: aboutFor("future-of-pain-medicine", "", true) }))} />
-      <header className="bg-[#103d3c] text-white">
-        <div className="mx-auto grid max-w-6xl grid-cols-[3fr_2fr] items-center gap-y-4 px-4 py-8 sm:px-6">
+      <header className="bg-evergreen text-white">
+        <div className="mx-auto grid max-w-6xl grid-cols-[3fr_2fr] items-center gap-x-4 sm:gap-x-8 gap-y-4 px-4 py-8 sm:px-6">
           <div>
             <Link href="/future-of-pain-medicine" className="text-sm underline">Research hub</Link>
             <h1 className="mt-4 text-[clamp(1.65rem,5.4vw,4.5rem)] leading-tight font-bold tracking-tight">
-              Pain Research <em className="block text-[#ffd093] forced-colors:text-[CanvasText]">Observatory</em>
+              Pain Research <em className="block text-sunlight not-italic forced-colors:text-[CanvasText]">Observatory</em>
             </h1>
           </div>
-          <Image src="/research/observatory.svg" alt="" width={480} height={310} loading="eager" className="sm:row-span-2" />
+          <Image unoptimized src="/clinical/research.webp" alt="" width={760} height={504} loading="eager" className="w-full rounded-md sm:row-span-2" />
           <p className="col-span-full text-lg sm:col-span-1">
             Explore what researchers are studying, how far along it is and what the evidence can tell you.
           </p>

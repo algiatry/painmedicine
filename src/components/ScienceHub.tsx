@@ -23,6 +23,7 @@ export default function ScienceHub({ hub }: { hub: Hub }) {
       </nav>
       <header className="grid gap-5 py-8 lg:grid-cols-2 lg:gap-x-10">
         <div>
+          <Image unoptimized src="/clinical/neuron.webp" alt="" width={762} height={506} className="mb-5 hidden h-36 w-full rounded-lg object-cover sm:block" />
           <p className={kicker}>Understanding pain · Pain science</p>
           <h1 className="text-[clamp(2.3rem,5vw,4.25rem)] leading-tight font-semibold tracking-tight text-ink">Why does it <span className="text-brand">hurt?</span></h1>
           <p className="signal-tools mt-3">Choose a step to follow a signal through the nervous system.</p>
@@ -41,10 +42,9 @@ export default function ScienceHub({ hub }: { hub: Hub }) {
           <a className={link} href="#understanding-pain-coverage">All {hub.planned.length} guides</a>
         </div>
         <div className="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {paths.map(({ question, art, guides }) => (
+          {paths.map(({ question, guides }) => (
             <details key={question} className="group rounded-xl border border-line bg-surface open:border-brand">
               <summary className="cursor-pointer list-none font-semibold text-ink hover:underline">
-                <Image unoptimized src={`/${art}.svg`} width={340} height={126} alt="" className="h-24 w-full rounded-t-xl object-cover" />
                 <span className="flex justify-between gap-3 p-4">{question}<span aria-hidden="true" className="group-open:rotate-180">⌄</span></span>
               </summary>
               <ol className="mx-4 list-decimal border-t border-line py-2 ps-5">
