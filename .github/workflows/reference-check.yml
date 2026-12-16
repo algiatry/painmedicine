@@ -52,3 +52,7 @@ jobs:
       - name: Fail the run if anything needs fixing
         if: steps.check.outcome == 'failure'
         run: exit 1
+
+      - name: Flag changes to Observatory study registrations for editorial review
+        if: "!cancelled() && steps.check.outcome != 'skipped'"
+        run: npm run check:studies

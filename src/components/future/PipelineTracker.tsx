@@ -1,3 +1,4 @@
+import ResearchReading from "@/components/ResearchReading";
 import Link from "next/link";
 import GuideCallout from "@/components/GuideCallout";
 import { ORGANIZATION_ID, type JsonLdNode } from "@/lib/schema";
@@ -429,6 +430,7 @@ export default function PipelineTracker() {
       </P>
 
       <Link href="/research-observatory" className="no-print inline-flex min-h-11 items-center text-brand-strong underline">Explore research by condition in the Pain Research Observatory</Link>
+      <ResearchReading />
       <H2 id="compare-candidates">Compare candidates</H2>
       <PipelineMatrix />
 

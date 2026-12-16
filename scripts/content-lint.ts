@@ -14,6 +14,7 @@
  * src/components/science/*.tsx is scanned too, matched by article slug.
  */
 
+import { researchTopics } from "../src/lib/researchTopics";
 import * as fs from "node:fs";
 import * as path from "node:path";
 import { HUBS } from "../src/lib/hubs";
@@ -330,6 +331,7 @@ for (const a of ALL_ARTICLES) {
 const STATIC_ROUTES = ["/", "/about", "/reading-paths", "/pain-toolkit", "/research-observatory", "/visit-checklist", "/find-help", "/glossary", "/medical-disclaimer", "/privacy", "/reviewers", "/search", "/terms", "/llms.txt"];
 const routes = new Set<string>([
   ...STATIC_ROUTES,
+  ...researchTopics.map(topic => topic.path),
   ...HUBS.map((h) => `/${h.slug}`),
   ...ALL_ARTICLES.map((a) => `/${a.hub}/${a.slug}`),
 ]);

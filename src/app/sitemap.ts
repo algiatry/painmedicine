@@ -1,3 +1,4 @@
+import { researchTopics } from "@/lib/researchTopics";
 import { observatory } from "@/lib/observatory";
 import type { MetadataRoute } from "next";
 import { SITE } from "@/lib/site";
@@ -15,6 +16,7 @@ const STATIC_PAGES: { path: string; lastModified: string }[] = [
   { path: "/find-help", lastModified: "2026-11-15" },
   { path: "/reading-paths", lastModified: "2026-12-13" },
   { path: "/pain-toolkit", lastModified: "2026-12-13" },
+  ...researchTopics.map(({ path, lastUpdated }) => ({ path, lastModified: lastUpdated })),
   { path: "/" + observatory.slug, lastModified: observatory.lastUpdated },
   { path: "/visit-checklist", lastModified: "2026-12-13" },
   { path: "/glossary", lastModified: "2026-12-13" },

@@ -37,6 +37,7 @@
 import * as fs from "node:fs";
 import { fileURLToPath } from "node:url";
 import { ALL_ARTICLES } from "../src/lib/articles";
+import { researchTopics, studySource } from "../src/lib/researchTopics";
 import { CANDIDATES } from "../src/lib/pipeline";
 
 export type Cite = { url: string; label: string; pages: Set<string> };
@@ -61,6 +62,13 @@ function add(url: string, label: string, page: string) {
   else cites.set(url, { url, label, pages: new Set([page]) });
 }
 
+for (const topic of researchTopics) {
+  if (only && topic.path !== "/" + only.replace(/^\//, "")) continue;
+  for (const study of topic.studies) {
+    const source = studySource(study);
+    add(source.url, source.title, topic.path);
+  }
+}
 for (const a of ALL_ARTICLES) {
   const page = `/${a.hub}/${a.slug}`;
   if (only && page !== `/${only.replace(/^\//, "")}`) continue;
