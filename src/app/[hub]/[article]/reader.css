@@ -27,8 +27,8 @@
   }
   .reader-buttons :is(button, select) {
     min-height: 44px;
-    border: 1px solid var(--edge);
-    border-radius: 2rem;
+    border: 1px solid transparent;
+    border-radius: .375rem;
     padding: 4px clamp(6px, 1vw, 16px);
     background: var(--surface);
     color: var(--brand-strong);
@@ -51,11 +51,12 @@
   .reader-progress span { min-width: 5ch; text-align: end; }
   @media (width < 44rem) {
     .reader-progress {
-      order: 1;
-      flex-basis: 100%;
-      margin-inline: .5rem;
-      font-size: .8125rem;
+      position: absolute;
+      inset: auto 0 0;
+      margin: 0;
     }
+    .reader-progress span { display: none; }
+    .guide-toolbar .reader-progress progress { height: 3px; }
   }
   .guide-toolbar progress {
     display: block;
@@ -72,32 +73,60 @@
   .guide-toolbar progress::-webkit-progress-bar { background: var(--line); }
   .guide-toolbar progress::-webkit-progress-value { background: var(--brand); }
   .guide-toolbar progress::-moz-progress-bar { background: var(--brand); }
-  .guide-hero { background: var(--color-evergreen); color: white; }
-  .guide-hero :is(nav, nav span, h1) { color: inherit; }
-  .guide-hero a:hover { color: var(--color-sunlight); text-decoration: underline; }
-  .guide-estimate { color: var(--color-sunlight); }
-  .guide-emblem {
-    display: grid;
-    place-items: center;
-    aspect-ratio: 460 / 200;
-    background: radial-gradient(circle closest-side, var(--plate) 94%, transparent 95%);
+  .guide-hero {
+    background: var(--paper);
+    position: relative;
+    isolation: isolate;
   }
-  .guide-emblem svg { width: 20%; height: auto; }
-  @media (width < 40rem) {
-    .guide-hero > div:has(.guide-emblem) { grid-template-columns: minmax(0, 1fr) auto; }
-    .guide-emblem { width: clamp(4rem, 21vw, 6rem); aspect-ratio: 1; background-size: cover; }
-    .guide-emblem svg { width: 46%; }
+  .guide-intro { padding-block: 1.25rem .75rem; }
+  .guide-intro h1 {
+    font-size: clamp(2rem, 9vw, 3rem);
+    font-weight: 550;
+    letter-spacing: -.04em;
+    line-height: 1.06;
+    margin-block: 1.25rem .6rem;
   }
-  @media (width < 22rem) {
-    .guide-emblem { display: none; }
+  .guide-cover {
+    position: relative;
+    height: clamp(8rem, 42vw, 13rem);
+    mask-image: linear-gradient(transparent, black 18%);
   }
+  @media (width >= 48rem) {
+    .guide-intro { width: 51%; padding-block: clamp(2rem, 3.6vw, 3.5rem); }
+    .guide-intro h1 {
+      font-size: clamp(2.4rem, 4.65vw, 4.3rem);
+      margin-block: 2rem 1rem;
+    }
+    .guide-cover {
+      position: absolute;
+      inset: 0 0 0 auto;
+      width: 51%;
+      height: auto;
+      z-index: -1;
+      mask-image: linear-gradient(90deg, transparent 4%, black 32%);
+    }
+  }
+  .guide-label {
+    color: var(--brand-strong);
+    font-size: .825rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .13em;
+  }
+  .clinical-guide:not(:has(#guide-illustrations nav)) .illustration-jump { display: none; }
+  #guide-illustrations { scroll-margin-block-start: var(--sticky-clearance); }
+  .guide-notices :is(aside, .review-panel) {
+    font-size: max(.9375rem, var(--editorial-reading-size) - .2rem);
+    border-radius: .375rem;
+  }
+  .guide-notices .review-panel { height: 100%; }
+  .guide-notices .review-panel[data-review-state="sourced"] { border-color: var(--brand); }
+  .guide-notices aside p { line-height: 1.45; }
   .guide-rail { top: var(--sticky-clearance); max-height: calc(100dvh - var(--sticky-clearance) - 1rem); }
-  .guide-layout > div > p:first-child {
+  .guide-answer.editorial-reading {
     font-size: calc(var(--editorial-reading-size) * 1.15);
     line-height: 1.55;
     text-wrap: pretty;
-    border-inline-start: .2rem solid var(--brand);
-    padding-inline-start: 1em;
   }
 
   .guide-copy {
@@ -132,20 +161,19 @@
     .guide-copy .journal-plate { padding-inline: .25rem; }
   }
   .clinical-guide:has(.guide-toolbar[data-night="true"]) {
-    .guide-hero { background: #142f3b; color: white; }
-    .guide-emblem { opacity: .85; }
+    .guide-cover { opacity: .65; }
   }
   .clinical-guide:has(.guide-toolbar[data-focus="true"]) {
-    .guide-layout, .guide-hero > div:has(.guide-emblem) { display: block; }
-    .guide-layout > aside, .guide-emblem, nav[aria-label="Quick questions"],
+    .guide-layout { display: block; }
+    .guide-intro { width: 100%; }
+    .guide-layout > aside, .guide-cover, nav[aria-label="Quick questions"],
     .guide-copy > div > h2::before { display: none; }
     .guide-hero { color: var(--ink); background: var(--background); }
-    .guide-estimate, .guide-hero a:hover { color: var(--brand-strong); }
   }
 
 }
 @media (scripting: none) {
-  .guide-toolbar, .guide-estimate { display: none; }
+  .guide-toolbar, .guide-estimate, .illustration-jump { display: none; }
 }
 /* Some legacy diagrams extend past the text measure on wide displays. */
 @media (width < 80rem) {
@@ -153,10 +181,10 @@
 }
 .clinical-guide:has(.guide-toolbar[data-tall="true"]) {
   --sticky-clearance: 1rem;
-  .guide-toolbar { position: static; }
+  .guide-toolbar { position: relative; }
 }
 @media (max-height: 27rem), (max-width: 18rem) {
-  .guide-toolbar { position: static; }
+  .guide-toolbar { position: relative; }
   .clinical-guide { --sticky-clearance: 1rem; }
 }
 

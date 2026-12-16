@@ -30,6 +30,7 @@ function SensitizationFigure() {
 
   return (
     <Figure
+      figureTitle="Central sensitization"
       caption="Central sensitization: the same small input, amplified. The nervous system can turn up its own gain, and leave it up."
       source={{ label: "Source: central sensitisation explainer", href: "#refs-heading" }}
     >

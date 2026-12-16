@@ -55,7 +55,7 @@ export function GeneratorsFigure() {
  */
 function CausesBarFigure() {
   return (
-    <Figure caption="What's behind low back pain in primary care, to the nearest honest number: ~90% non-specific, ~5–10% nerve-root (radicular) pain, and roughly 1% serious underlying disease (Hartvigsen 2018).">
+    <Figure figureTitle="Causes of low back pain in primary care" caption="What's behind low back pain in primary care, to the nearest honest number: ~90% non-specific, ~5–10% nerve-root (radicular) pain, and roughly 1% serious underlying disease (Hartvigsen 2018).">
       <svg aria-hidden="true" viewBox="0 0 100 6" className="block h-auto w-full">
         <path d="M0 0H90V6H0Z" fill={FIG.nerve} />
         <path d="M90 0H99V6H90Z" fill={FIG.signal} />

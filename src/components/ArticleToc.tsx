@@ -24,7 +24,7 @@ export default function ArticleToc({
   onJump,
 }: {
   variant?: "rail" | "inline";
-  onJump?: () => void;
+  onJump?: (id: string) => void;
   engagementArticle?: "interventional-procedures" | "pipeline";
 }) {
   const [headings, setHeadings] = useState<Heading[]>([]);
@@ -39,7 +39,7 @@ export default function ArticleToc({
       if (!desktop.matches) return;
       const threshold = parseFloat(getComputedStyle(nodes[0]).scrollMarginTop) + 8;
       const current = nodes.findLast((node) => node.getBoundingClientRect().top <= threshold);
-      setActiveId((current ?? nodes[0]).id);
+      setActiveId(current?.id ?? "");
     };
     const schedule = () => {
       if (desktop.matches && !frame) frame = requestAnimationFrame(update);
@@ -84,7 +84,7 @@ export default function ArticleToc({
           const id = event.target.value;
           const target = document.getElementById(id);
           if (!target) return;
-          onJump?.();
+          onJump?.(id);
           if (engagementArticle) track("article_section_jump", { article: engagementArticle, section: id, variant });
           target.tabIndex = -1;
           target.focus({ preventScroll: true });
@@ -101,7 +101,7 @@ export default function ArticleToc({
 
   const list = (
     <ol className="text-base leading-snug">
-      {headings.map((h, index) => {
+      {headings.map(h => {
         const active = h.id === activeId;
         return (
           <li key={h.id}>
@@ -116,15 +116,12 @@ export default function ArticleToc({
                 });
               }}
               aria-current={active ? "location" : undefined}
-              className={`flex min-h-11 items-baseline gap-3 rounded-xl border px-3 py-2.5 ${
+              className={`flex min-h-11 items-center border-s-2 px-3 py-2 ${
                 active
                   ? "border-brand bg-note font-semibold text-brand-strong"
-                  : "border-transparent text-muted hover:bg-paper hover:text-brand-strong"
+                  : "border-line text-muted hover:bg-paper hover:text-brand-strong"
               }`}
             >
-              <span aria-hidden="true" className="shrink-0 whitespace-nowrap text-sm font-semibold tabular-nums text-brand-strong">
-                {String(index + 1).padStart(2, "0")}
-              </span>
               {h.text}
             </a>
           </li>
@@ -136,7 +133,7 @@ export default function ArticleToc({
   return (
     <nav aria-label="On this page" className="guide-rail sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto overscroll-contain p-1">
       <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-brand-strong">
-        On this page
+        In this guide
       </p>
       {list}
     </nav>

@@ -22,6 +22,7 @@ export function FigureSourceLink({ source }: { source: FigureSource }) {
  */
 export function Figure({
   caption,
+  figureTitle,
   children,
   animate = false,
   label,
@@ -29,6 +30,7 @@ export function Figure({
   source,
 }: {
   caption: string;
+  figureTitle?: string;
   children: ReactNode;
   /** Play this figure's choreography (fig-* classes) when scrolled into view. */
   animate?: boolean;
@@ -39,7 +41,7 @@ export function Figure({
   source?: FigureSource;
 }) {
   return (
-    <figure className="my-8 lg:-mx-12">
+    <figure data-figure-title={figureTitle} className="my-8 lg:-mx-12">
       <DiagramFrame className="figure-plate overflow-x-auto rounded-xl border p-4 sm:p-6" scrollLabel={scrollLabel}>
         {animate ? <AnimateOnView>{children}</AnimateOnView> : children}
       </DiagramFrame>
