@@ -9,7 +9,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import ReviewByline from "@/components/ReviewByline";
-import { breadcrumbJsonLd, faqJsonLd, medicalWebPageJsonLd } from "@/lib/schema";
+import { aboutFor, breadcrumbList, faqPage, jsonLdGraph, medicalWebPage } from "@/lib/schema";
 import { HUBS, getHub } from "@/lib/hubs";
 import { pageMetadata } from "@/lib/metadata";
 import ArticleEmblem from "@/components/ArticleEmblem";
@@ -50,10 +50,12 @@ export default async function HubPage({
 
   const questions = [...(hub.faqs ?? []), ...(isFutureHub ? accessQuestions : [])];
 
+  // Only FAQ blocks this hub actually renders: hub.faqs (CareHub and the
+  // fallback template) and the future hub's visible TreatmentAccess list.
   const metadata = (
-    <>
-      <JsonLd
-        data={medicalWebPageJsonLd({
+    <JsonLd
+      data={jsonLdGraph(
+        medicalWebPage({
           title: hub.heading,
           description: hub.description,
           path: `/${hub.slug}`,
@@ -61,12 +63,13 @@ export default async function HubPage({
           publishedAt: hub.publishedAt,
           review: hub.review,
           status: hub.status,
-        })}
-      />
-      {questions.length > 0 && <JsonLd data={faqJsonLd(questions)} />}
-
-      <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: hub.title, path: `/${hub.slug}` }])} />
-    </>
+          about: aboutFor(hub.slug, hub.heading, true),
+          breadcrumb: true,
+        }),
+        breadcrumbList([{ name: "Home", path: "/" }, { name: hub.title, path: `/${hub.slug}` }]),
+        questions.length > 0 && faqPage(`/${hub.slug}`, questions.map(({ question, answer }) => ({ question, answer }))),
+      )}
+    />
   );
 
   if (hub.slug === "treatments") {

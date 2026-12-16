@@ -1,5 +1,7 @@
 import PatientNextSteps from "@/components/PatientNextSteps";
 import Link from "next/link";
+import JsonLd from "@/components/JsonLd";
+import { jsonLdGraph, organization, website } from "@/lib/schema";
 import { pageMetadata } from "@/lib/metadata";
 import { NAV } from "@/lib/site";
 
@@ -86,6 +88,9 @@ const GUIDE_COUNT = ALL_ARTICLES.length;
 export default function Home() {
   return (
     <div>
+      {/* The site's single declaration of the Organization and WebSite nodes;
+          every other page references them by @id. */}
+      <JsonLd data={jsonLdGraph(organization(), website())} />
       <section aria-labelledby="home-title">
         <div className="mx-auto grid max-w-6xl items-center gap-4 px-5 py-10 sm:px-6 lg:min-h-[31.5rem] lg:grid-cols-[1.2fr_1fr] lg:gap-8 lg:py-12">
           <div>

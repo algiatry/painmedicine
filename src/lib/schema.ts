@@ -61,24 +61,62 @@ export type PageMeta = {
   publishedAt?: string;
 };
 
-/**
- * WebSite node. Declares the canonical site name (and a shorter
- * alternateName) so search engines have an explicit name to show for the
- * site, links the site to its publishing Organization, and advertises the
- * on-site search via a SearchAction (the Google sitelinks search box). The
- * target is the server-rendered /search?q= results page.
- */
-export function websiteJsonLd() {
+/* ------------------------------------------------------------------ */
+/* Structured data (JSON-LD)                                           */
+/*                                                                    */
+/* Every page emits ONE <JsonLd> holding a single @graph (see         */
+/* jsonLdGraph). The Organization and WebSite nodes are declared only */
+/* on the homepage; every other node points at them by @id.           */
+/* ------------------------------------------------------------------ */
+
+export const ORGANIZATION_ID = `${SITE.url}/#organization`;
+export const WEBSITE_ID = `${SITE.url}/#website`;
+const ORG_REF = { "@id": ORGANIZATION_ID } as const;
+const SITE_REF = { "@id": WEBSITE_ID } as const;
+
+/** A JSON-LD node without @context; jsonLdGraph() adds it once. */
+export type JsonLdNode = { "@type": string; "@id"?: string } & Record<string, unknown>;
+
+const abs = (path: string) => `${SITE.url}${path === "/" ? "/" : path}`;
+
+/** Wrap nodes in a single @graph document. Falsy entries are dropped. */
+export function jsonLdGraph(...nodes: (JsonLdNode | false | null | undefined)[]) {
   return {
     "@context": "https://schema.org",
+    "@graph": nodes.filter((n): n is JsonLdNode => Boolean(n)),
+  };
+}
+
+/** The site's publisher. Declared once, on the homepage. */
+export function organization(): JsonLdNode {
+  return {
+    "@type": "Organization",
+    "@id": ORGANIZATION_ID,
+    name: SITE.name,
+    url: SITE.url,
+    description: SITE.description,
+    logo: `${SITE.url}/icon-512.png`,
+    image: `${SITE.url}/opengraph-image`,
+    publishingPrinciples: `${SITE.url}/about`,
+  };
+}
+
+/**
+ * WebSite node. Declares the canonical site name (and a shorter
+ * alternateName), links the site to its publishing Organization, and
+ * advertises the server-rendered /search?q= page via a SearchAction.
+ * Declared once, on the homepage.
+ */
+export function website(): JsonLdNode {
+  return {
     "@type": "WebSite",
-    "@id": `${SITE.url}/#website`,
+    "@id": WEBSITE_ID,
     name: SITE.name,
     alternateName: SITE.shortName,
     url: SITE.url,
     description: SITE.description,
     inLanguage: "en-US",
-    publisher: { "@id": `${SITE.url}/#organization` },
+    publisher: ORG_REF,
     about: { "@type": "Thing", name: "Pain medicine" },
     potentialAction: {
       "@type": "SearchAction",
@@ -91,21 +129,45 @@ export function websiteJsonLd() {
   };
 }
 
-export function organizationJsonLd() {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": `${SITE.url}/#organization`,
-    name: SITE.name,
-    url: SITE.url,
-    description: SITE.description,
-    logo: `${SITE.url}/icon-512.png`,
-    image: `${SITE.url}/opengraph-image`,
-    publishingPrinciples: `${SITE.url}/about`,
-  };
+/**
+ * "PainMedicine" is not a member of schema.org's MedicalSpecialty
+ * enumeration, so it is expressed as a typed MedicalSpecialty node rather
+ * than an (invalid) https://schema.org/PainMedicine enumeration IRI.
+ */
+export const PAIN_MEDICINE_SPECIALTY = {
+  "@type": "MedicalSpecialty",
+  name: "Pain Medicine",
+  alternateName: "PainMedicine",
+} as const;
+
+/** Hubs whose pages carry the MedicalWebPage graph, and what they are about. */
+const HUB_SUBJECT: Record<string, "MedicalCondition" | "MedicalTherapy"> = {
+  conditions: "MedicalCondition",
+  "understanding-pain": "MedicalCondition",
+  "what-is-pain-medicine": "MedicalCondition",
+  treatments: "MedicalTherapy",
+  "future-of-pain-medicine": "MedicalTherapy",
+};
+
+/**
+ * The `about` entity for a page in a medical hub. Condition and treatment
+ * guides are about the thing they are named for; hub landing pages and the
+ * science/specialty guides are about pain itself (a MedicalCondition).
+ */
+export function aboutFor(hub: string, name: string, isHubPage = false) {
+  const type = HUB_SUBJECT[hub];
+  if (!type) return undefined;
+  if (isHubPage || hub === "understanding-pain" || hub === "what-is-pain-medicine") {
+    return type === "MedicalTherapy"
+      ? { "@type": "MedicalTherapy", name: "Pain management" }
+      : { "@type": "MedicalCondition", name: "Pain" };
+  }
+  return { "@type": type, name };
 }
 
-export function medicalWebPageJsonLd(meta: {
+export type CitationSource = { title: string; url: string; source?: string };
+
+export function medicalWebPage(meta: {
   title: string;
   description: string;
   path: string;
@@ -114,39 +176,74 @@ export function medicalWebPageJsonLd(meta: {
   publishedAt?: string;
   review?: PageReview;
   status: ReviewStatus;
-  citations?: string[];
+  about?: JsonLdNode | { "@type": string; name: string };
+  citations?: CitationSource[];
+  /** Emit `breadcrumb` → `${url}#breadcrumb` (pair with breadcrumbList). */
+  breadcrumb?: boolean;
 }) {
+  const url = abs(meta.path);
+  // lastReviewed / reviewedBy are emitted ONLY for a verified medical review
+  // (see verifiedReviewer). "sourced" pages are not medically reviewed and
+  // must not claim a review date in structured data either.
   const profile = verifiedReviewer(meta.status, meta.review);
   return {
-    "@context": "https://schema.org",
     "@type": "MedicalWebPage",
-    "@id": `${SITE.url}${meta.path}#webpage`,
+    "@id": `${url}#webpage`,
+    url,
     name: meta.title,
     headline: meta.title,
-    mainEntityOfPage: `${SITE.url}${meta.path}`,
     description: meta.description,
-    url: `${SITE.url}${meta.path}`,
-    ...(meta.publishedAt ? { datePublished: meta.publishedAt } : {}),
+    mainEntityOfPage: url,
     inLanguage: "en-US",
+    ...(meta.publishedAt ? { datePublished: meta.publishedAt } : {}),
     dateModified: meta.lastUpdated,
-    ...(meta.citations?.length ? { citation: meta.citations } : {}),
-    // Link into the site's entity graph. The Organization and WebSite nodes
-    // (with these @ids) are emitted site-wide from the root layout, so these
-    // references resolve without re-declaring them here.
-    isPartOf: { "@id": `${SITE.url}/#website` },
-    author: { "@id": `${SITE.url}/#organization` },
-    publisher: { "@id": `${SITE.url}/#organization` },
-    ...(meta.review && profile
+    isPartOf: SITE_REF,
+    author: ORG_REF,
+    publisher: ORG_REF,
+    specialty: PAIN_MEDICINE_SPECIALTY,
+    ...(meta.about ? { about: meta.about } : {}),
+    ...(meta.breadcrumb ? { breadcrumb: { "@id": `${url}#breadcrumb` } } : {}),
+    ...(meta.citations?.length
       ? {
-          reviewedBy: personJsonLd(profile),
-          lastReviewed: meta.review.reviewedAt,
+          citation: meta.citations.map((c) => ({
+            "@type": "CreativeWork",
+            name: c.title,
+            url: c.url,
+          })),
         }
+      : {}),
+    ...(meta.review && profile
+      ? { reviewedBy: personJsonLd(profile), lastReviewed: meta.review.reviewedAt }
       : {}),
   };
 }
 
+export function article(meta: {
+  title: string;
+  description: string;
+  path: string;
+  lastUpdated: string;
+  publishedAt?: string;
+}): JsonLdNode {
+  const url = abs(meta.path);
+  return {
+    "@type": "Article",
+    "@id": `${url}#article`,
+    headline: meta.title,
+    description: meta.description,
+    url,
+    mainEntityOfPage: { "@id": `${url}#webpage` },
+    inLanguage: "en-US",
+    ...(meta.publishedAt ? { datePublished: meta.publishedAt } : {}),
+    dateModified: meta.lastUpdated,
+    isPartOf: SITE_REF,
+    author: ORG_REF,
+    publisher: ORG_REF,
+  };
+}
+
 /** schema.org Person for a reviewer profile (reviewedBy + /reviewers/[slug]). */
-export function personJsonLd(r: Reviewer) {
+export function personJsonLd(r: Reviewer): JsonLdNode {
   return {
     "@type": "Person",
     "@id": `${SITE.url}/reviewers/${r.slug}#person`,
@@ -160,39 +257,68 @@ export function personJsonLd(r: Reviewer) {
       ? { affiliation: r.affiliations.map((name) => ({ "@type": "Organization", name })) }
       : {}),
     ...(r.npi
-      ? {
-          identifier: {
-            "@type": "PropertyValue",
-            propertyID: "NPI",
-            value: r.npi,
-          },
-        }
+      ? { identifier: { "@type": "PropertyValue", propertyID: "NPI", value: r.npi } }
       : {}),
     sameAs: r.sameAs,
   };
 }
 
-export function breadcrumbJsonLd(items: { name: string; path: string }[]) {
+/** BreadcrumbList; @id is `${last item url}#breadcrumb`. */
+export function breadcrumbList(items: { name: string; path: string }[]): JsonLdNode {
+  const last = items[items.length - 1];
   return {
-    "@context": "https://schema.org",
     "@type": "BreadcrumbList",
+    "@id": `${abs(last.path)}#breadcrumb`,
     itemListElement: items.map((it, i) => ({
       "@type": "ListItem",
       position: i + 1,
       name: it.name,
-      item: `${SITE.url}${it.path}`,
+      item: abs(it.path),
     })),
   };
 }
 
-export function faqJsonLd(faqs: { question: string; answer: string }[]) {
+/**
+ * FAQPage built from the Q&A text the page actually renders. Pass the same
+ * array the template maps over – never questions that are not visible.
+ */
+export function faqPage(path: string, faqs: { question: string; answer: string }[]): JsonLdNode {
+  const url = abs(path);
   return {
-    "@context": "https://schema.org",
     "@type": "FAQPage",
+    "@id": `${url}#faq`,
+    url,
+    isPartOf: { "@id": `${url}#webpage` },
     mainEntity: faqs.map((f) => ({
       "@type": "Question",
       name: f.question,
       acceptedAnswer: { "@type": "Answer", text: f.answer },
+    })),
+  };
+}
+
+/** DefinedTermSet; each term's @id is `${url}#${anchor}` (its on-page anchor). */
+export function definedTermSet(
+  path: string,
+  name: string,
+  terms: { name: string; description: string; anchor: string }[],
+): JsonLdNode {
+  const url = abs(path);
+  const setId = `${url}#termset`;
+  return {
+    "@type": "DefinedTermSet",
+    "@id": setId,
+    name,
+    url,
+    isPartOf: SITE_REF,
+    publisher: ORG_REF,
+    hasDefinedTerm: terms.map((t) => ({
+      "@type": "DefinedTerm",
+      "@id": `${url}#${t.anchor}`,
+      name: t.name,
+      description: t.description,
+      url: `${url}#${t.anchor}`,
+      inDefinedTermSet: { "@id": setId },
     })),
   };
 }
