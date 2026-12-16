@@ -17,7 +17,7 @@ export type TreatmentGuide = {
 const movement = ["physical-and-behavioral-therapies", "movement-as-medicine", "pacing-for-pain"];
 export const procedures = {
   label: "Procedures & injections",
-  art: "procedures",
+  art: "lumbar",
   slugs: [
     "interventional-procedures", "nerve-blocks-and-rfa", "epidural-steroid-injections",
     "joint-steroid-injections", "vertebroplasty-and-kyphoplasty", "intrathecal-pumps",
@@ -25,9 +25,9 @@ export const procedures = {
   ],
 };
 export const approaches = [
-  { label: "Movement & rehabilitation", art: "movement", slugs: [...movement, "piriformis-syndrome"] },
+  { label: "Movement & rehabilitation", art: "therapy", slugs: [...movement, "piriformis-syndrome"] },
   {
-    label: "Medications", art: "medicines",
+    label: "Medications", art: "medication",
     slugs: [
       "medications-for-pain", "cgrp-and-headache-treatments", "antidepressants-and-anticonvulsants",
       "topicals-for-pain", "muscle-relaxants-for-pain", "suzetrigine", "acetaminophen-and-nsaids",
@@ -36,9 +36,9 @@ export const approaches = [
     ],
   },
   procedures,
-  { label: "Mind & body", art: "mind", slugs: ["physical-and-behavioral-therapies", "cbt-and-mindfulness-for-pain"] },
-  { label: "Neuromodulation", art: "stimulation", slugs: ["spinal-cord-stimulation"] },
-  { label: "Complementary approaches", art: "complementary", slugs: ["complementary-pain-treatments", "kratom", "cannabis-and-cannabinoids"] },
+  { label: "Mind & body", art: "pool", slugs: ["physical-and-behavioral-therapies", "cbt-and-mindfulness-for-pain"] },
+  { label: "Neuromodulation", art: "neuron", slugs: ["spinal-cord-stimulation"] },
+  { label: "Complementary approaches", art: "walk", slugs: ["complementary-pain-treatments", "kratom", "cannabis-and-cannabinoids"] },
 ];
 export const beyondMedication = {
   label: "Beyond medication",

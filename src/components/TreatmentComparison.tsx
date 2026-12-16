@@ -1,3 +1,4 @@
+import { GuideImage } from "./LibraryTools";
 import Link from "next/link";
 import { useState } from "react";
 import type { TreatmentGuide } from "@/lib/treatmentTopics";
@@ -13,6 +14,7 @@ const prompts = {
   alternatives: "What are my alternatives, including waiting?",
 };
 type Prompt = keyof typeof prompts;
+const lenses = { overview: "Overview", ...focuses };
 type Lens = Focus | "overview";
 const primary = "inline-block rounded-md bg-evergreen px-5 py-2.5 font-semibold text-white hover:underline";
 const link = "inline-block py-2 font-semibold text-brand-strong underline underline-offset-4";
@@ -31,6 +33,7 @@ function GuideCard({ guides, guide, index, other, lens, choose }: {
   return (
     <div className="flex min-w-0 flex-col overflow-hidden rounded-lg border border-line border-t-4 border-t-brand bg-surface">
       <div className="flex flex-1 flex-col gap-3 p-4 wrap-anywhere sm:p-5">
+        <GuideImage hub="treatments" slug={guide.slug} />
         <label className="treatment-control">
           <span className={kicker}>Guide 0{index + 1}</span>
           <select autoComplete="off" className={field + " mt-2"} value={guide.slug} onChange={(e) => choose(index, e.target.value)}>
@@ -92,16 +95,18 @@ export default function TreatmentComparison({ guides, pair, choose }: {
             <a href="#visit-list" className={primary}>Visit list · {saved.length}</a>
           </div>
         </div>
-        <p className="mt-2">Guides can cover different conditions. Comparing them doesn’t mean both options fit your situation.</p>
+        <p className="mt-2">The starting pair is an example. Guides can cover different conditions. Comparing them doesn’t mean both options fit your situation.</p>
         <Link prefetch={false} href={TREATMENT_COMPARISON.href} className={link}>How to weigh the evidence →</Link>
         <Link prefetch={false} href="/illustrations" className={link + " ms-4"}>Illustration library →</Link>
-        <label className="treatment-control my-4 flex flex-wrap items-center justify-between gap-2">
-          What would you like to compare?
-          <select autoComplete="off" className={field + " sm:max-w-sm"} value={lens} onChange={(e) => setLens(e.target.value as Lens)}>
-            <option value="overview">Overview</option>
-            {Object.entries(focuses).map(([key, title]) => <option key={key} value={key}>{title}</option>)}
-          </select>
-        </label>
+        <fieldset className="treatment-control my-4 flex min-w-0 flex-wrap gap-2 text-base">
+          <legend className="mb-2 font-semibold">What would you like to compare?</legend>
+          {(Object.keys(lenses) as Lens[]).map((key) => (
+            <button type="button" key={key} aria-pressed={lens === key} onClick={() => setLens(key)}
+              className="min-h-11 rounded-lg border border-edge bg-surface px-3 font-semibold text-brand-strong hover:underline aria-pressed:bg-evergreen aria-pressed:text-white">
+              {lenses[key]}
+            </button>
+          ))}
+        </fieldset>
         {lens !== "overview" && (
           <div className="treatment-control mb-4 flex flex-wrap items-center justify-between gap-2 rounded-xl bg-note p-4">
             <p className="font-semibold">{prompts[lens]}</p>
@@ -111,7 +116,7 @@ export default function TreatmentComparison({ guides, pair, choose }: {
             </button>
           </div>
         )}
-        <div className="grid gap-4 md:grid-cols-2">
+        <div className="grid gap-4 sm:grid-cols-2">
           {pair.map((guide, i) => (
             <GuideCard key={i} guide={guide} index={i} guides={guides} lens={lens} other={pair[1 - i].slug} choose={choose} />
           ))}
