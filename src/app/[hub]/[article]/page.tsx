@@ -1,3 +1,4 @@
+import Breadcrumbs from "@/components/Breadcrumbs";
 import PatientNextSteps from "@/components/PatientNextSteps";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -5,6 +6,8 @@ import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import ReviewByline from "@/components/ReviewByline";
 import {
+  faqJsonLd,
+  medicalWebPageJsonLd,
   aboutFor,
   breadcrumbList,
   faqPage,
@@ -83,6 +86,18 @@ export default async function ArticlePage({
   return (
     <article data-toc-root className="clinical-guide pb-14">
       <JsonLd
+        data={medicalWebPageJsonLd({
+          title: a.title,
+          description: a.description,
+          path: articlePath,
+          lastUpdated: a.lastUpdated,
+          publishedAt: a.publishedAt,
+          review: a.review,
+          status: a.status,
+          citations: a.references.map((ref) => ref.url),
+        })}
+      />
+      {a.faqs.length > 0 && <JsonLd data={faqJsonLd(a.faqs)} />}
         data={jsonLdGraph(
           medicalWebPage({
             title: a.title,
@@ -109,27 +124,7 @@ export default async function ArticlePage({
 
       <header className="border-b border-line bg-[#e4f3ed] dark:bg-note">
         <div className="mx-auto max-w-6xl px-4 pt-5 pb-6 sm:px-6 sm:pt-7">
-          <nav aria-label="Breadcrumb" className="text-sm text-subtle">
-            <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">
-              <li>
-                <Link href="/" className="hover:text-brand">
-                  Home
-                </Link>
-              </li>
-              <li aria-hidden="true" className="text-faint">
-                /
-              </li>
-              <li>
-                <Link href={`/${a.hub}`} className="hover:text-brand">
-                  {parentTitle}
-                </Link>
-              </li>
-              <li aria-hidden="true" className="text-faint">
-                /
-              </li>
-              <li className="text-body">{a.title}</li>
-            </ol>
-          </nav>
+          <Breadcrumbs segments={[a.hub, a.slug]} currentLabel={a.title} />
           <h1 className="editorial-title mt-5">{a.title}</h1>
           <div className="mt-4 grid gap-3 lg:grid-cols-2">
             {hub === "conditions" && (

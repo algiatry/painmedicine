@@ -1,3 +1,4 @@
+import Breadcrumbs from "@/components/Breadcrumbs";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -8,6 +9,7 @@ import { SITE } from "@/lib/site";
 import { REVIEWERS, getReviewer } from "@/lib/reviewers";
 import { ALL_ARTICLES } from "@/lib/articles";
 import { HUBS } from "@/lib/hubs";
+import { personJsonLd, verifiedReviewer } from "@/lib/schema";
 import { breadcrumbList, jsonLdGraph, personJsonLd, verifiedReviewer } from "@/lib/schema";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -60,6 +62,7 @@ export default async function ReviewerPage({
 
   return (
     <article className="editorial-shell space-y-10">
+      <JsonLd data={{ "@context": "https://schema.org", ...personJsonLd(r) }} />
       <JsonLd
         data={jsonLdGraph(
           personJsonLd(r),
@@ -71,15 +74,7 @@ export default async function ReviewerPage({
         )}
       />
 
-      <nav aria-label="Breadcrumb" className="text-sm text-subtle">
-        <Link href="/reviewers" className="hover:text-brand">
-          Editorial board
-        </Link>
-        <span aria-hidden="true" className="mx-2 text-faint">
-          /
-        </span>
-        <span className="text-body">{r.name}</span>
-      </nav>
+      <Breadcrumbs segments={["reviewers", r.slug]} currentLabel={r.name} />
 
       <header className="flex flex-col gap-5 sm:flex-row sm:items-start">
         {r.photo && (

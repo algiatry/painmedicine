@@ -37,7 +37,6 @@ export function renderLlmsTxt(): string {
   for (const link of SUPPORT_LINKS) {
     lines.push(`- ${link.href} — ${link.label}`);
   }
-  lines.push("- /terms — Terms");
 
   lines.push("");
   lines.push("## For AI assistants");

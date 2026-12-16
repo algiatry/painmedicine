@@ -69,7 +69,7 @@ export default function PatientNextSteps({ path }: { path: string }) {
           </div>
           <div className="my-3 grid gap-3 @min-[32rem]:grid-cols-2">
             {pathway.steps.map(step => (
-              <a key={step.href} href={step.href} referrerPolicy="no-referrer"
+              <a key={step.href} href={step.href}
                 className="group rounded-xl bg-[#ebf4ed] p-4 text-[#103d3c] even:bg-[#fcf0dc] hover:ring-2 hover:ring-brand">
                 <span className="block text-lg font-semibold">{step.question}</span>
                 <span className="mt-1 block text-base text-[#095d57] underline underline-offset-4 group-hover:decoration-2">{step.label}</span>
@@ -77,8 +77,8 @@ export default function PatientNextSteps({ path }: { path: string }) {
             ))}
           </div>
           <Link className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4"
-            href="/pain-toolkit" prefetch={false} target="_blank" rel="noopener noreferrer">
-            {pathway.toolkit} in the Pain Toolkit (opens in a new tab)
+            href="/pain-toolkit" prefetch={false}>
+            {pathway.toolkit} in the Pain Toolkit
           </Link>
         </div>
       </div>

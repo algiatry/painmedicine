@@ -71,6 +71,7 @@ export const SUPPORT_LINKS = [
   { label: "About & editorial policy", href: "/about" },
   { label: "Editorial board", href: "/reviewers" },
   { label: "Medical disclaimer", href: "/medical-disclaimer" },
+  { label: "Terms of use", href: "/terms" },
   { label: "Privacy policy", href: "/privacy" },
 ] as const;
 

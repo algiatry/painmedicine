@@ -24,7 +24,7 @@ const title = "mb-4 text-3xl font-bold text-ink";
 const field = "mt-2 block w-full rounded-xl border border-edge bg-surface p-3 text-ink";
 
 function GuideLink({ href, label }: { href: string; label: string }) {
-  return <a className={link} href={href} target="_blank" rel="noopener noreferrer">{label}<span className="sr-only"> (opens in a new tab)</span></a>;
+  return <a className={link} href={href}>{label}</a>;
 }
 
 function toggle(items: string[], value: string) {
@@ -186,7 +186,7 @@ export default function Toolkit({ options }: { options: Guide[] }) {
               <strong className="rounded-full bg-surface px-3">{count}</strong>
             </button>
           ))}
-          <p className="mt-5 text-sm">Selections and notes stay on this page. Reloading clears them. Guides open in a new tab.</p>
+          <p className="mt-5 text-sm">Selections and notes stay on this page. Leaving or reloading may clear them.</p>
           <button className="mt-3 min-h-11 underline" onClick={() => dialog.current?.showModal()}>Clear this session</button>
         </aside>
       </div>
