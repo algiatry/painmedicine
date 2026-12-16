@@ -85,11 +85,11 @@ export default function PrivacyPage() {
         <p>
           When you open the search box in the header, your browser downloads
           the same index of guides and glossary terms as everyone else.
-          Matching happens on your device as you type. Choosing a suggested
+          Matching happens on your device, including when you expand all results in the header. Choosing a suggested
           guide opens that page directly.
         </p>
         <p>
-          Submitting either search form sends your words to this site in the
+          Submitting the form on the separate search page sends your words to this site in the
           page address. That address can appear in browser history and server
           logs. We may cache results for short searches, including the search
           words. You can also{" "}

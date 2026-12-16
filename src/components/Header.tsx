@@ -2,24 +2,22 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import HubIcon from "@/components/HubIcon";
-import { usePathname } from "next/navigation";
-import { SITE, NAV, SUPPORT_LINKS } from "@/lib/site";
+import { SITE, NAV } from "@/lib/site";
 import BrandMark from "@/components/BrandMark";
 import NavLinks from "@/components/NavLinks";
 import SiteSearch from "@/components/SiteSearch";
 
-/** Quick links surfaced in the mobile menu footer. */
-const MOBILE_UTILITY = [
-  { label: "What to ask your clinician", href: "/what-is-pain-medicine/your-first-visit" },
-  ...SUPPORT_LINKS.filter((link) => ["/find-help", "/glossary", "/about"].includes(link.href)),
-];
-
 export default function Header() {
-  const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
-  const [open, setOpen] = useState(false);
-  const menuButton = useRef<HTMLButtonElement>(null);
+  const menu = useRef<HTMLDialogElement>(null);
+  const [searchOpen, setSearchOpen] = useState(false);
+  function close() {
+    menu.current?.close();
+  }
+  function search() {
+    close();
+    setSearchOpen(true);
+  }
 
   // Deepen the header's edge once the page has scrolled past the hero top.
   useEffect(() => {
@@ -31,20 +29,14 @@ export default function Header() {
 
   return (
     <header
-      onKeyDown={(event) => {
-        if (!open || event.key !== "Escape" || event.defaultPrevented) return;
-        if (event.target instanceof Element && event.target.closest("dialog")) return;
-        setOpen(false);
-        menuButton.current?.focus();
-      }}
       className={`@container sticky top-0 z-40 border-b bg-[#103d3c] transition-shadow ${
         scrolled
           ? "border-line shadow-[0_1px_12px_-4px_rgb(15_23_42/0.12)] dark:shadow-[0_1px_12px_-4px_rgb(0_0_0/0.5)]"
           : "border-line/70"
       }`}
     >
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="flex items-center justify-between gap-2 py-3 text-white @min-[70rem]:py-4 @min-[70rem]:gap-6">
+      <div className="mx-auto max-w-6xl px-2 sm:px-6">
+        <div className="flex items-center justify-between gap-1 py-3 text-white @min-[70rem]:py-4 @min-[70rem]:gap-6">
           <Link
             href="/"
             className="flex min-h-11 min-w-[44px] items-center gap-2 focus-visible:outline-white"
@@ -54,104 +46,49 @@ export default function Header() {
               size={40}
               className="size-8 shrink-0 rounded-[28%] ring-1 ring-white/35 @min-[70rem]:size-10"
             />
-            <span className="hidden @min-[20rem]:inline text-xl font-semibold tracking-tight @min-[70rem]:text-[1.4375rem]">
+            <span className="hidden @min-[23rem]:inline text-base @min-[30rem]:text-xl font-semibold tracking-tight @min-[70rem]:text-[1.4375rem]">
               {SITE.shortName}
             </span>
           </Link>
 
-          <nav aria-label="Primary" className="ml-auto hidden @min-[70rem]:block">
-            <ul className="flex items-center gap-3 @min-[80rem]:gap-5">
-              <NavLinks />
-            </ul>
-          </nav>
-
-          <div className="ml-auto flex items-center @min-[70rem]:ml-0">
-          <SiteSearch />
-          <button
-            ref={menuButton}
-            type="button"
-            onClick={() => setOpen((v) => !v)}
-            aria-expanded={open}
-            aria-controls="mobile-menu"
-            aria-label={open ? "Close menu" : "Open menu"}
-            className="-mr-1 inline-flex size-11 items-center justify-center rounded-md transition-colors hover:bg-white/10 focus-visible:outline-white @min-[70rem]:hidden"
-          >
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              className="size-6"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-            >
-              {open ? (
-                <path d="M6 6l12 12M18 6L6 18" />
-              ) : (
-                <>
-                  <path d="M4 7h16" />
-                  <path d="M4 12h16" />
-                  <path d="M4 17h16" />
-                </>
-              )}
-            </svg>
-          </button>
+          <div className="ml-auto flex flex-wrap items-center justify-end gap-x-1 font-semibold @min-[70rem]:gap-x-6">
+            <button type="button" aria-haspopup="dialog" onClick={() => menu.current?.showModal()}
+              className="order-last inline-flex min-h-11 min-w-11 items-center justify-center rounded-md hover:bg-white/10 focus-visible:outline-white @min-[70rem]:order-first [@media(scripting:none)]:hidden">
+              <span className="hidden @min-[70rem]:inline">Explore guides <span aria-hidden="true">⌄</span></span>
+              <span className="@min-[70rem]:hidden">
+                <span className="sr-only">Open menu</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24" className="size-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                  <path d="M4 7h16M4 12h16M4 17h16" />
+                </svg>
+              </span>
+            </button>
+            <Link href="/pain-toolkit" prefetch={false} className="hidden py-3 hover:underline @min-[70rem]:block">Pain Toolkit</Link>
+            <Link href="/find-help" className="hidden py-3 hover:underline @min-[70rem]:block">Find help</Link>
+            <Link href="/pain-relief-today" prefetch={false}
+              className="inline-flex min-h-11 items-center rounded-full bg-[#ffda94] px-3 text-sm text-[#103c3b] hover:underline @min-[30rem]:px-5 @min-[30rem]:text-base">
+              Relief today
+            </Link>
+            <SiteSearch open={searchOpen} onOpen={search} onClose={() => setSearchOpen(false)} />
           </div>
         </div>
       </div>
-
-      {/* Mobile menu panel */}
-      <div
-          id="mobile-menu"
-          hidden={!open}
-          className="max-h-[calc(100dvh-4.5rem)] overflow-y-auto overscroll-contain border-t border-line bg-chrome @min-[70rem]:hidden"
-        >
-          <nav
-            aria-label="Primary mobile"
-            className="mx-auto max-w-6xl px-4 sm:px-6 py-3"
-          >
-            <ul className="flex flex-col">
-              {NAV.map((item) => {
-                const active =
-                  pathname === item.href ||
-                  pathname.startsWith(`${item.href}/`);
-                return (
-                  <li key={item.href}>
-                    <Link
-                      href={item.href}
-                      onClick={() => setOpen(false)}
-                      aria-current={active ? "page" : undefined}
-                      className={`flex items-center gap-3 rounded-lg px-1 py-3 @min-[20rem]:px-3 wrap-anywhere text-[0.9375rem] transition-colors ${
-                        active
-                          ? "bg-note font-semibold text-brand-strong"
-                          : "font-medium text-body hover:bg-sunken hover:text-brand"
-                      }`}
-                    >
-                      <HubIcon href={item.href} className="hidden size-4 shrink-0 @min-[20rem]:block" />
-                      {item.label}
-                      <span aria-hidden="true" className="ml-auto hidden text-faint @min-[20rem]:inline">
-                        →
-                      </span>
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
-            <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-2 border-t border-line px-1 pt-3 @min-[20rem]:px-3">
-              {MOBILE_UTILITY.map((item) => (
-                <li key={item.href}>
-                  <Link
-                    href={item.href}
-                    onClick={() => setOpen(false)}
-                    className="inline-flex min-h-11 items-center wrap-anywhere text-sm font-medium text-subtle underline underline-offset-2 hover:text-brand"
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
+      <dialog ref={menu} aria-labelledby="guide-title" onClick={event => {
+        if (event.target === event.currentTarget) close();
+      }} className="m-0 h-dvh max-h-dvh w-full max-w-none scroll-pt-24 overscroll-contain bg-chrome p-0 text-ink shadow-xl backdrop:bg-slate-950/60 lg:mx-auto lg:mt-20 lg:h-auto lg:max-h-[calc(100dvh-6rem)] lg:max-w-5xl lg:rounded-b-3xl">
+        <div className="min-h-full px-4 pb-6 wrap-anywhere sm:px-7 lg:min-h-0">
+          <div className="sticky top-0 z-10 flex items-center justify-between gap-3 bg-chrome py-4">
+            <h2 id="guide-title" className="text-2xl font-semibold sm:text-3xl">Explore guides</h2>
+            <button type="button" onClick={close} aria-label="Close menu" className="size-[44px] shrink-0 rounded-full border border-edge text-2xl hover:bg-note">×</button>
+          </div>
+          <NavLinks close={close} search={search} />
         </div>
+      </dialog>
+      <noscript>
+        <details className="px-4 pb-2 text-white">
+          <summary>Explore guides</summary>
+          {NAV.map(item => <Link key={item.href} href={item.href} className="block py-2 underline">{item.label}</Link>)}
+        </details>
+      </noscript>
     </header>
   );
 }

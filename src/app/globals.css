@@ -688,3 +688,8 @@ html[data-text-size="large"] {
 @media (scripting: none), print {
   .glossary-controls { display: none; }
 }
+
+/* Keep the underlying article still while the header menu or search is open. */
+html:has(body > header dialog[open]) {
+  overflow: hidden;
+}

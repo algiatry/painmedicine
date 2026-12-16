@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
+import HubIcon from "./HubIcon";
 import SearchIcon from "./SearchIcon";
 import SearchBrowsePaths from "@/components/SearchBrowsePaths";
 import { prepare, search, suggestSpelling, type PreparedEntry, type SearchEntry } from "@/lib/search";
@@ -29,7 +30,9 @@ export default function SearchDialog({ onClose }: { onClose: () => void }) {
   const [query, setQuery] = useState("");
   const [active, setActive] = useState(-1);
 
-  const results = useMemo(() => (index ? search(index, query) : []), [index, query]);
+  const [expanded, setExpanded] = useState(false);
+  const matches = useMemo(() => index ? search(index, query, index.length) : [], [index, query]);
+  const results = expanded ? matches : matches.slice(0, 8);
 
   const suggestion = useMemo(
     () => index && !results.length && query.trim() ? suggestSpelling(index, query) : undefined,
@@ -39,6 +42,7 @@ export default function SearchDialog({ onClose }: { onClose: () => void }) {
   function chooseQuery(value: string) {
     scrollRef.current?.scrollTo(0, 0);
     setQuery(value);
+    setExpanded(false);
     setActive(-1);
     inputRef.current?.focus();
   }
@@ -89,15 +93,20 @@ export default function SearchDialog({ onClose }: { onClose: () => void }) {
       onClose={onClose}
       // A click on the backdrop lands on the dialog element itself.
       onClick={(e) => e.target === e.currentTarget && close()}
-      className="m-0 mx-auto mt-[8vh] w-[calc(100%-1.5rem)] max-w-xl rounded-2xl border border-edge bg-surface p-0 text-ink shadow-2xl backdrop:bg-slate-900/50 backdrop:backdrop-blur-sm"
+      className="m-0 mx-auto h-dvh max-h-dvh w-full max-w-none sm:mt-[8vh] sm:h-auto sm:max-h-[87dvh] sm:max-w-2xl sm:rounded-2xl border border-edge bg-surface p-0 text-ink shadow-2xl backdrop:bg-slate-900/50 backdrop:backdrop-blur-sm"
     >
-      <form action="/search" method="get" role="search">
-        <div className="flex items-center gap-3 border-b border-edge px-4 focus-within:shadow-[inset_0_-2px_0_var(--brand)]">
-          <SearchIcon className="size-5 shrink-0 text-subtle" />
+      <form className="min-h-full wrap-anywhere sm:min-h-0" role="search" onSubmit={event => {
+        event.preventDefault();
+        setExpanded(true);
+        scrollRef.current?.scrollTo(0, 0);
+        inputRef.current?.focus();
+      }}>
+        <h2 className="px-4 pt-5 font-serif text-2xl font-semibold">Search guides and terms</h2>
+        <div className="flex items-center gap-2 border-b border-edge px-2 sm:px-4 focus-within:shadow-[inset_0_-2px_0_var(--brand)]">
+          <SearchIcon className="hidden size-5 shrink-0 text-subtle sm:block" />
           <input
             ref={inputRef}
             type="search"
-            name="q"
             role="combobox"
             aria-expanded={results.length > 0}
             aria-controls="site-search-results"
@@ -112,6 +121,7 @@ export default function SearchDialog({ onClose }: { onClose: () => void }) {
             onChange={(e) => {
               scrollRef.current?.scrollTo(0, 0);
               setQuery(e.target.value);
+              setExpanded(false);
               setActive(-1);
             }}
             onKeyDown={onInputKey}
@@ -126,7 +136,9 @@ export default function SearchDialog({ onClose }: { onClose: () => void }) {
           </button>
         </div>
 
-        <div ref={scrollRef} className="max-h-[min(60vh,28rem)] overflow-y-auto overscroll-contain p-2">
+        <div ref={scrollRef} role="region" aria-label="Search suggestions" tabIndex={0}
+          className="max-h-[calc(100dvh-9rem)] overflow-y-auto overscroll-contain p-2 focus-visible:-outline-offset-4 sm:max-h-[min(57dvh,31rem)]">
+          <p className="px-3 py-2 text-sm text-muted">Search terms stay on this device.</p>
           <ul id="site-search-results" role="listbox" aria-label="Results">
             {results.map((r, i) => (
               <li
@@ -140,6 +152,7 @@ export default function SearchDialog({ onClose }: { onClose: () => void }) {
                   i === active ? "bg-note" : ""
                 }`}
               >
+                <HubIcon href={r.section === "Page" ? "/" : r.href.split("#")[0].split("/").slice(0, 2).join("/")} className="float-left mr-3 size-9 rounded-full bg-sunken p-2 text-brand-strong" />
                 <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
                   <span
                     className={`font-semibold ${
@@ -150,7 +163,7 @@ export default function SearchDialog({ onClose }: { onClose: () => void }) {
                   >
                     {r.title}
                   </span>
-                  <span className="shrink-0 text-xs font-medium uppercase tracking-wide text-subtle">
+                  <span className="text-xs font-medium uppercase tracking-wide text-subtle">
                     {r.section}
                   </span>
                 </div>
@@ -162,16 +175,9 @@ export default function SearchDialog({ onClose }: { onClose: () => void }) {
             ))}
           </ul>
 
-          {trimmed && (
-            <button
-              type="submit"
-              className="mt-1 flex w-full items-center justify-between gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-brand hover:bg-note"
-            >
-              <span className="text-start wrap-anywhere">
-                See all results for &ldquo;{trimmed}&rdquo;
-                <span className="block text-xs font-normal text-muted">Opens a page with your search in the address.</span>
-              </span>
-              <span aria-hidden="true">&rarr;</span>
+          {matches.length > results.length && (
+            <button type="submit" className="mt-1 min-h-11 w-full rounded-xl px-3 text-left font-semibold text-brand-strong hover:bg-note">
+              Show all {matches.length} results
             </button>
           )}
 

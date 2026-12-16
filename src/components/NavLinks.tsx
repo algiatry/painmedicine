@@ -1,37 +1,36 @@
-"use client";
-
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { NAV } from "@/lib/site";
+import GuideCard, { type GuideKey } from "./GuideCard";
+import { SUPPORT_LINKS } from "@/lib/site";
 
-/**
- * Primary nav links with active-section highlighting. A hub link counts as
- * active on the hub page and on every article beneath it.
- */
-export default function NavLinks({ className }: { className?: string }) {
+const menu: GuideKey[] = ["specialty", "pain", "conditions", "treatments", "situation", "observatory"];
+const utilities = [
+  { label: "Relief today", href: "/pain-relief-today" },
+  { label: "Pain Toolkit", href: "/pain-toolkit" },
+  { label: "Your first visit", href: "/what-is-pain-medicine/your-first-visit" },
+  { label: "Future of pain medicine", href: "/future-of-pain-medicine" },
+  ...SUPPORT_LINKS.filter(link => ["/find-help", "/glossary", "/about"].includes(link.href)),
+];
+
+export default function NavLinks({ close, search }: { close: () => void; search: () => void }) {
   const pathname = usePathname();
-
   return (
-    <>
-      {NAV.map((item) => {
-        const active =
-          pathname === item.href || pathname.startsWith(`${item.href}/`);
-        return (
-          <li key={item.href}>
-            <Link
-              href={item.href}
-              aria-current={active ? "true" : undefined}
-              className={`${className ?? ""} inline-flex items-center min-h-11 border-b-2 text-[0.9375rem] focus-visible:outline-white transition-colors ${
-                active
-                  ? "border-[#acfae5] font-semibold text-[#acfae5]"
-                  : "border-transparent hover:border-white/70 hover:text-[#acfae5]"
-              }`}
-            >
-              {item.label}
-            </Link>
-          </li>
-        );
-      })}
-    </>
+    <nav aria-label="Primary">
+      <ul className="grid gap-3 md:grid-cols-3">
+        {menu.map(name => (
+          <li key={name}><GuideCard name={name} current={pathname} onNavigate={close} /></li>
+        ))}
+      </ul>
+      <div className="mt-4 flex flex-wrap items-center gap-x-5 text-base font-semibold text-brand-strong underline-offset-4">
+        {utilities.map(({ label, href }) => (
+          <Link key={href} href={href} prefetch={false} onNavigate={close}
+            aria-current={pathname === href ? "page" : undefined}
+            className="inline-flex min-h-11 items-center underline hover:text-brand">
+            {label}
+          </Link>
+        ))}
+        <button onClick={search} className="min-h-11 hover:underline">Search →</button>
+      </div>
+    </nav>
   );
 }
