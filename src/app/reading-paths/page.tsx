@@ -18,6 +18,9 @@ export default function ReadingPathsPage() {
           Choose a goal to find three suggested guides. Read them in order or
           skip straight to the one you need.
         </p>
+        <Link href="/pain-relief-by-situation" prefetch={false} className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline">
+          Start with your situation and choose questions for a visit
+        </Link>
       </header>
       <nav aria-label="Reading goals" className="mt-6 rounded-md border border-line bg-paper px-4 py-2">
         {paths.map(({ id, goal }) => (

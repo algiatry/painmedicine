@@ -1,0 +1,99 @@
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: 1.125rem;
+  background: var(--surface);
+}
+
+.card:hover, .card[open] {
+  border-color: var(--brand);
+  background: var(--note);
+}
+
+.card summary {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.35rem;
+  cursor: pointer;
+  border-radius: inherit;
+  list-style: none;
+  scroll-margin-top: 6rem;
+}
+
+.card summary::-webkit-details-marker { display: none; }
+.card summary strong {
+  grid-column: 1 / -1;
+  font: 650 1.65rem/1.15 var(--font-serif), Georgia, serif;
+  letter-spacing: -.02em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.card summary > :last-child {
+  grid-column: 2;
+  grid-row: 1;
+  display: grid;
+  place-items: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  background: var(--note);
+  border-radius: 50%;
+  color: var(--brand-strong);
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 3.75rem;
+  height: 3.75rem;
+  flex: none;
+  forced-color-adjust: none;
+}
+
+.icon img { width: 70%; height: auto; }
+.icon[data-icon="sleep"] { background: #e1ebf7; }
+.icon[data-icon="medicines"] { background: #f9e9d6; }
+.icon[data-icon="progress"] { background: #d7eee6; }
+.icon[data-icon="visit"] { background: #ebe5f6; }
+.icon[data-icon="surgery"] { background: #e4edd9; }
+.icon[data-icon="care"] { background: #fae1d8; }
+
+.dialog {
+  margin: auto;
+  width: min(35rem, 93vw);
+  max-height: 85dvh;
+  padding: clamp(1rem, 4vw, 1.75rem);
+  border-radius: 1.25rem;
+  background: var(--background);
+  color: var(--body);
+  overscroll-behavior: contain;
+}
+
+.dialog::backdrop { background: #082e2ecc; }
+.print { display: none; }
+
+@media (max-width: 64rem) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 46rem), (scripting: none) {
+  .grid { grid-template-columns: minmax(0, 1fr); gap: .7rem; }
+  .card summary { display: flex; padding: .9rem .75rem; gap: .75rem; }
+  .card summary strong { font-size: 1.32rem; flex: 1; }
+  .card summary > :last-child { width: 1.4rem; background: transparent; }
+  .icon { width: 3rem; height: 3rem; }
+}
+
+@media print {
+  .screen, .dialog, .dialog::backdrop { display: none !important; }
+  .print { display: block; color: black; background: white; }
+  .print li { break-inside: avoid; padding-bottom: 2rem; }
+}

@@ -105,7 +105,15 @@ export default function Home() {
               Understand what you’re feeling, explore treatment options, or
               prepare for a visit. Start with what matters to you.
             </p>
-            <div className="mt-6 flex flex-wrap gap-2 text-[0.9375rem] font-semibold sm:gap-3 sm:text-[1.0625rem]">
+            <Link href="/pain-relief-by-situation" prefetch={false}
+              className="mt-5 flex max-w-[31rem] items-center gap-3 rounded-xl border border-line bg-note p-3 text-brand-strong hover:border-brand hover:underline">
+              <span className="min-w-0 flex-1">
+                <strong className="block text-xl">Pain relief by situation</strong>
+                <span className="block text-base text-body">Start with sleep, medicines, a visit or another concern.</span>
+              </span>
+              <span aria-hidden="true" className="pr-1 text-2xl">→</span>
+            </Link>
+            <div className="mt-4 flex flex-wrap gap-2 text-[0.9375rem] font-semibold sm:gap-3 sm:text-[1.0625rem]">
               <Link href="/conditions" className="rounded-md border border-transparent bg-teal-700 px-3 py-3 text-white hover:bg-teal-800 sm:px-5">
                 Browse conditions
               </Link>

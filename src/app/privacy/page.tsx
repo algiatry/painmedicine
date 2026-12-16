@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   path: "/privacy",
 });
 
-const LAST_UPDATED = "December 13, 2026";
+const LAST_UPDATED = "December 16, 2026";
 
 export default function PrivacyPage() {
   return (
@@ -33,6 +33,12 @@ export default function PrivacyPage() {
           on this page. They are never submitted to the site or included in analytics.
           Reloading clears them. On a shared device, clear the session before
           leaving. Printed or downloaded copies remain outside the toolkit.
+        </p>
+        <p>
+          Pain relief by situation keeps choices and visit questions in page memory.
+          They are never added to the URL or sent to analytics. Clear your questions
+          before leaving a shared device. Reloading clears them. Printed copies
+          and PDFs are outside this page’s control.
         </p>
         <p>
           That is a deliberate design choice, not an oversight. Health reading

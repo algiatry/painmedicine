@@ -1,9 +1,10 @@
-// Ignore toolkit events even during client navigation, when the two paths may differ.
+// During client navigation the event and current page may differ.
+const privatePage = /^\/(?:pain-toolkit|pain-relief-by-situation)\/?$/;
+
 export function analyticsUrl(eventUrl: string, currentUrl: string) {
   const current = new URL(currentUrl);
   const url = new URL(eventUrl, current.origin);
-  const toolkit = /^\/pain-toolkit\/?$/;
-  if (toolkit.test(url.pathname) || toolkit.test(current.pathname)) return null;
+  if (privatePage.test(url.pathname) || privatePage.test(current.pathname)) return null;
   // Strip query strings and any internal search rewrite path.
   return /^\/search(?:\/|$)/.test(url.pathname) ? url.origin + "/search" : eventUrl;
 }
