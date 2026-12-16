@@ -166,8 +166,8 @@ export const situations: Situation[] = [
     guides: [
       {
         title: "When to get urgent care",
-        summary: "Go directly to the warning signs in Find Help.",
-        href: "/find-help#red-flags",
+        summary: "Check the warning signs in the Pain Atlas.",
+        href: "/conditions#urgent-care",
       },
       {
         title: "Finding a clinician",

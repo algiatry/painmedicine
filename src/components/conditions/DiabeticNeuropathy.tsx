@@ -5,7 +5,7 @@ import { FIG } from "@/lib/fig";
 const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
 
-function LengthFigure() {
+export function LengthFigure() {
   return (
     <Figure caption="Length-dependent neuropathy starts at the farthest ends of the longest nerves. Symptoms typically begin in both toes, rise in a stocking pattern, and reach the hands later if the process advances.">
       <svg

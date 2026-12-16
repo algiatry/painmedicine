@@ -90,7 +90,7 @@ export default function SituationPicker({ children }: { children: ReactNode }) {
         <div className="border-b border-line bg-caution text-caution-ink">
           <div className={wrap + " flex flex-wrap items-center justify-between gap-x-4 py-2 text-base md:py-1"}>
             <p>Medical emergency in the US? <a className={text} href="tel:911">Call 911</a>.</p>
-            <Link prefetch={false} className={text + " inline-flex items-center"} href="/find-help#red-flags">When to get urgent care</Link>
+            <Link prefetch={false} className={text + " inline-flex items-center"} href="/conditions#urgent-care">When to get urgent care</Link>
           </div>
         </div>
         <div className={wrap + " py-7 md:py-10"}>

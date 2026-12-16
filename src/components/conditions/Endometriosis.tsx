@@ -5,7 +5,7 @@ import { FIG } from "@/lib/fig";
 const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
 
-function PainLayersFigure() {
+export function PainLayersFigure() {
   const layers = [
     { y: 50, label: "Lesions & inflammation", note: "cycle-linked tissue signals", color: FIG.signal },
     { y: 112, label: "Organs & adhesions", note: "ovary · bowel · bladder · movement", color: FIG.caution },

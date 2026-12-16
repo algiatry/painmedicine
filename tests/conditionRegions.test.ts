@@ -58,3 +58,18 @@ test("atlas topics link to live guides with explicit regional context", () => {
     }
   }
 });
+
+test("featured figures belong to the selected area and map targets stay separate", () => {
+  for (const region of regions) assert.ok(region.slugs.includes(region.featured));
+  for (const side of ["front", "back"] as const) {
+    const pins = regions.flatMap((region) => region[side] ? [region[side]] : []);
+    // A 320px viewport leaves at least 236px for the 330-unit map.
+    const target = 44 * 330 / 236;
+    pins.forEach(([x, y], index) => {
+      assert.ok(Math.min(x, y, 330 - x, 470 - y) >= target / 2);
+      for (const [otherX, otherY] of pins.slice(index + 1)) {
+        assert.ok(Math.hypot(otherX - x, otherY - y) >= target);
+      }
+    });
+  }
+});

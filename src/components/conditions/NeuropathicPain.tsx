@@ -11,7 +11,7 @@ const link =
  * Figure 1 – the broken alarm wiring: a healthy nerve that signals only when
  * something happens vs. a damaged nerve firing on its own.
  */
-function WiringFigure() {
+export function WiringFigure() {
   const myelin = (x0: number, gaps: number[] = []) =>
     [0, 1, 2, 3, 4, 5].filter((i) => !gaps.includes(i)).map((i) => (
       <rect

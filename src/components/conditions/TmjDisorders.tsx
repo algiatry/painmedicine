@@ -12,7 +12,7 @@ const link =
  * chewing muscles that account for most of the pain. HeadProfile's jaw
  * and temple anchors, plus a masseter/temporalis overlay via children.
  */
-function JawMapFigure() {
+export function JawMapFigure() {
   const ox = 40;
   const oy = 20;
   return (

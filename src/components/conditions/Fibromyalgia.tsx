@@ -10,7 +10,7 @@ const link =
  * Figure 1 – pain without a postcode: the widespread pattern, both sides,
  * above and below the waist. BodyFront's intended fibromyalgia use.
  */
-function WidespreadFigure() {
+export function WidespreadFigure() {
   return (
     <Figure caption="The fibromyalgia map: pain on both sides of the body, above and below the waist, and the sites shift over weeks. The distribution itself is the diagnostic clue: no injury produces this pattern, but a sensitized pain system does.">
       <svg

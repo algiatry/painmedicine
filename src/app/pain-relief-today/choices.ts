@@ -7,7 +7,7 @@ export const choices = [
     "guides": [
       {
         "title": "When to get urgent care",
-        "href": "/find-help#red-flags"
+        "href": "/conditions#urgent-care"
       },
       {
         "title": "Pacing everyday activities",
@@ -27,7 +27,7 @@ export const choices = [
     "guides": [
       {
         "title": "When to get urgent care",
-        "href": "/find-help#red-flags"
+        "href": "/conditions#urgent-care"
       },
       {
         "title": "Pacing for pain",
@@ -63,7 +63,7 @@ export const choices = [
     "guides": [
       {
         "title": "When to get urgent care",
-        "href": "/find-help#red-flags"
+        "href": "/conditions#urgent-care"
       },
       {
         "title": "Find a pain specialist",

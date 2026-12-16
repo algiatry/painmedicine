@@ -12,7 +12,7 @@ const link =
  * the ball, the acromion roofing the joint, and the narrow subacromial space
  * between them. Amber site markers show where the common sources of pain sit.
  */
-function ShoulderFigure() {
+export function ShoulderFigure() {
   return (
     <Figure caption="A shallow socket, a roof, and a narrow gap. The rotator cuff tendons (teal) wrap the ball of the upper arm bone and pass under the bony acromion through the subacromial space. Most non-traumatic shoulder pain comes from that space, from the joint capsule, or from the joint surfaces, and some arrives from the neck.">
       <svg

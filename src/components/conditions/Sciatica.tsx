@@ -10,7 +10,7 @@ const link =
  * Figure 1 – starts here, felt there: the back view with the sciatic path,
  * the pinch marked at the spine, and the pain radiating down the leg.
  */
-function PathFigure() {
+export function PathFigure() {
   return (
     <Figure caption="Sciatica's defining trick: the problem sits at the spine, where a nerve root is pinched and inflamed, but the pain is felt along the nerve's territory, down the buttock and leg, often past the knee.">
       <svg

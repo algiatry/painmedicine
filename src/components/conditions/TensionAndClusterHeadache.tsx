@@ -6,7 +6,7 @@ import { HeadProfile } from "../anatomy/HeadProfile";
 const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
 
-function TwoHeadachesFigure() {
+export function TwoHeadachesFigure() {
   return (
     <Figure caption="Two headaches at opposite ends of the scale. Tension-type headache is a mild-to-moderate pressure on both sides that can last hours to days. Cluster headache is an excruciating pain around one eye that lasts 15 minutes to three hours and returns in daily runs.">
       <svg

@@ -11,7 +11,7 @@ const link =
  * to cortex; a stroke anywhere along it can produce central pain. The
  * thalamus is the classic site.
  */
-function PathwayLesionFigure() {
+export function PathwayLesionFigure() {
   return (
     <Figure
       animate

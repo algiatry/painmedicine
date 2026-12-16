@@ -12,7 +12,7 @@ test("all six situations provide distinct printable questions and internal route
     assert.ok(item.guides.length >= 3);
     for (const guide of item.guides) assert.match(guide.href, /^\/[a-z-]+[a-z/#-]*$/);
   }
-  assert.equal(situations.find(item => item.id === "care")?.guides[0].href, "/find-help#red-flags");
+  assert.equal(situations.find(item => item.id === "care")?.guides[0].href, "/conditions#urgent-care");
 });
 
 test("patient search can find the situation picker", () => {
