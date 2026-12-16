@@ -275,6 +275,11 @@ export const SPECIALTY_ARTICLES: Article[] = [
         href: "/find-help",
         blurb: "Questions worth asking, and how to verify credentials first.",
       },
+      {
+        title: "Choosing a pain clinic",
+        href: "/what-is-pain-medicine/pain-clinics-vs-pain-medicine",
+        blurb: "What to look for when comparing clinics before a visit.",
+      },
     ],
   },
 

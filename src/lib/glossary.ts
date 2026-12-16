@@ -350,7 +350,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     term: "Suzetrigine (Journavx)",
     definition:
       "The first non-opioid painkiller of a new class in decades – a NaV1.8 blocker approved in 2025 for moderate-to-severe acute pain.",
-    href: "/future-of-pain-medicine/pipeline",
+    href: "/treatments/suzetrigine",
   },
   {
     term: "TENS (transcutaneous electrical nerve stimulation)",

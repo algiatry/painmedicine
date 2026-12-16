@@ -63,7 +63,7 @@ export default function ComplementaryPainTreatments() {
       <P>
         Vickers pooled individual-patient data from 29 trials and about
         18,000 people with back or neck pain, osteoarthritis, headache,
-        or shoulder pain. True acupuncture beat sham and beat no
+        or <Link href="/conditions/shoulder-pain" className={link}>shoulder pain</Link>. True acupuncture beat sham and beat no
         acupuncture. The gap versus sham was modest, which is why the
         authors said needling is more than placebo and also not most of
         the effect. As an adjunct for someone who wants it, that is a

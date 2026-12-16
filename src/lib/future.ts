@@ -106,6 +106,11 @@ export const FUTURE_ARTICLES: Article[] = [
         blurb:
           "The nerve pain VX-993 and pilavapadin are being studied for, and what is available now.",
       },
+      {
+        title: "Suzetrigine (Journavx)",
+        href: "/treatments/suzetrigine",
+        blurb: "What the approval covers and where evidence is limited.",
+      },
     ],
   },
 
@@ -179,6 +184,11 @@ export const FUTURE_ARTICLES: Article[] = [
         href: "/understanding-pain/how-pain-works",
         blurb: "The spinal “gate” these devices act on.",
       },
+      {
+        title: "Pain Research Observatory",
+        href: "/research-observatory",
+        blurb: "Browse dated research updates, trial stages and original sources.",
+      },
     ],
   },
 
@@ -250,6 +260,11 @@ export const FUTURE_ARTICLES: Article[] = [
         href: "/understanding-pain/types-of-pain",
         blurb: "Why matching the target to the mechanism matters.",
       },
+      {
+        title: "Pain Research Observatory",
+        href: "/research-observatory",
+        blurb: "Browse dated research updates, trial stages and original sources.",
+      },
     ],
   },
 
@@ -310,6 +325,11 @@ export const FUTURE_ARTICLES: Article[] = [
         title: "The pain treatment pipeline",
         href: "/future-of-pain-medicine/pipeline",
         blurb: "Many new drugs are built for specific patient groups.",
+      },
+      {
+        title: "Pain Research Observatory",
+        href: "/research-observatory",
+        blurb: "Browse dated research updates, trial stages and original sources.",
       },
     ],
   },
@@ -389,6 +409,11 @@ export const FUTURE_ARTICLES: Article[] = [
         title: "Acute vs. chronic pain",
         href: "/understanding-pain/acute-vs-chronic-pain",
         blurb: "The sensitized alarm these treatments aim to calm.",
+      },
+      {
+        title: "Attention and distraction",
+        href: "/understanding-pain/attention-and-distraction",
+        blurb: "Explore the role of attention in the experience of pain.",
       },
     ],
   },

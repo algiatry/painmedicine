@@ -65,7 +65,7 @@ export default async function ArticlePage({
   const relatedGroups = [
     { labels: ["understanding-pain"], title: "How pain works" },
     { labels: ["treatments"], title: "Treatment options" },
-    { labels: ["future-of-pain-medicine"], title: "Research in progress" },
+    { labels: ["future-of-pain-medicine", "research-observatory"], title: "Research in progress" },
     { labels: ["conditions"], title: "Related conditions" },
     { labels: ["what-is-pain-medicine", "glossary", "find-help"], title: "More guides" },
   ];

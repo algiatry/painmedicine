@@ -107,6 +107,16 @@ export const ARTICLES: Article[] = [
         href: "/understanding-pain/acute-vs-chronic-pain",
         blurb: "What happens when the alarm system won't switch off.",
       },
+      {
+        title: "Central post-stroke pain",
+        href: "/conditions/central-post-stroke-pain",
+        blurb: "How the guide describes nerve pain after a stroke.",
+      },
+      {
+        title: "Attention and distraction",
+        href: "/understanding-pain/attention-and-distraction",
+        blurb: "Explore the role of attention in the experience of pain.",
+      },
     ],
   },
 
@@ -177,6 +187,11 @@ export const ARTICLES: Article[] = [
         href: "/conditions/fibromyalgia",
         blurb: "The signature nociplastic condition – the third type, lived.",
       },
+      {
+        title: "Central post-stroke pain",
+        href: "/conditions/central-post-stroke-pain",
+        blurb: "How the guide describes nerve pain after a stroke.",
+      },
     ],
   },
 
@@ -246,6 +261,16 @@ export const ARTICLES: Article[] = [
         title: "Low back pain",
         href: "/conditions/low-back-pain",
         blurb: "The three-month line in practice, in the world's most common pain.",
+      },
+      {
+        title: "Suzetrigine (Journavx)",
+        href: "/treatments/suzetrigine",
+        blurb: "What the approval covers and where evidence is limited.",
+      },
+      {
+        title: "Endometriosis",
+        href: "/conditions/endometriosis",
+        blurb: "A guide to recurring pelvic pain and symptoms around periods.",
       },
     ],
   },
@@ -533,6 +558,11 @@ export const ARTICLES: Article[] = [
         title: "Physical & behavioral therapies",
         href: "/treatments/physical-and-behavioral-therapies",
         blurb: "The treatments that work this circuitry today.",
+      },
+      {
+        title: "Attention and distraction",
+        href: "/understanding-pain/attention-and-distraction",
+        blurb: "Explore the role of attention in the experience of pain.",
       },
     ],
   },
