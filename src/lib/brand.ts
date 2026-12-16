@@ -1,5 +1,5 @@
 export const BRAND = {
-  teal: "#0f766e",
+  teal: "#006762",
   tealDark: "#115e59",
   ink: "#0f172a",
   muted: "#475569",
@@ -7,12 +7,12 @@ export const BRAND = {
   white: "#ffffff",
 } as const;
 
-// The open pages also form a person with raised arms. Keep the 32-unit
+// Two pathways and a point of light. Keep the 32-unit
 // geometry aligned with scripts/render-brand-assets.py.
 export const MARK = {
-  tile: "#103d3c",
-  pages: "#acfae5",
-  sun: "#ffcb88",
-  path: "M5 13Q16 14 16 26Q16 14 27 13",
-  stroke: 4.4,
+  tile: "#006762",
+  lines: "#ffffff",
+  point: "#b8eadc",
+  path: "M6 24C6 10 25 21 25 7M12 26C12 17 27 24 27 14",
+  stroke: 2.9,
 } as const;

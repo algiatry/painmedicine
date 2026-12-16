@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 40">
-  <rect width="32" height="32" x="0" y="4" rx="9" fill="#103d3c"/>
-  <circle cx="16" cy="12" r="3.8" fill="#ffcb88"/>
-  <path d="M5 13Q16 14 16 26Q16 14 27 13" transform="translate(0,4)" fill="none" stroke="#acfae5"
-        stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect width="32" height="32" x="0" y="4" rx="7" fill="#006762"/>
+  <circle cx="9.5" cy="13" r="3.6" fill="#b8eadc"/>
+  <path d="M6 24C6 10 25 21 25 7M12 26C12 17 27 24 27 14" transform="translate(0,4)" fill="none" stroke="#ffffff"
+        stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="44" y="28" font-family="ui-sans-serif, system-ui, sans-serif"
         font-size="22" font-weight="600" fill="#0f172a">PainMedicine.com</text>
 </svg>

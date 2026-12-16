@@ -33,7 +33,7 @@ async function loadFonts() {
   ];
 }
 
-const MARK_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="${MARK.tile}"/><circle cx="16" cy="8" r="3.8" fill="${MARK.sun}"/><path d="${MARK.path}" fill="none" stroke="${MARK.pages}" stroke-width="${MARK.stroke}" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const MARK_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="${MARK.tile}"/><circle cx="9.5" cy="9" r="3.6" fill="${MARK.point}"/><path d="${MARK.path}" fill="none" stroke="${MARK.lines}" stroke-width="${MARK.stroke}" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 export const MARK_URI = `data:image/svg+xml,${encodeURIComponent(MARK_SVG)}`;
 
 export async function brandCard({
