@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { regions } from "../src/lib/conditionRegions";
@@ -71,5 +72,27 @@ test("featured figures belong to the selected area and map targets stay separate
         assert.ok(Math.hypot(otherX - x, otherY - y) >= target);
       }
     });
+  }
+});
+
+test("atlas callouts have distinct labels, artwork and a position for every mapped area", () => {
+  const labels = new Set<string>();
+  for (const region of regions) {
+    assert.ok(existsSync(`public/clinical/${region.art}.webp`), region.art);
+    assert.equal(Boolean(region.marker), Boolean(region.front || region.back));
+    if (!region.marker) continue;
+    assert.ok(!labels.has(region.marker.label));
+    labels.add(region.marker.label);
+  }
+  // At minimum width, callouts from the same edge must not cover each other's markers.
+  for (const side of ["front", "back"] as const) {
+    for (const edge of ["left", "right"] as const) {
+      const heights = regions.flatMap(region =>
+        region.marker?.edge === edge && region[side] ? [region[side][1]] : [],
+      ).sort((a, b) => a - b);
+      for (let i = 1; i < heights.length; i++) {
+        assert.ok((heights[i] - heights[i - 1]) * 236 / 330 > 22, side + " " + edge);
+      }
+    }
   }
 });
