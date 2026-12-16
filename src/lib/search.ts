@@ -1,3 +1,4 @@
+import { observatory } from "./observatory";
 import { verifiedReviewer, type PageMeta } from "./schema";
 import { HUBS } from "./hubs";
 import { ALL_ARTICLES } from "./articles";
@@ -144,6 +145,14 @@ export function buildSearchIndex(): SearchEntry[] {
   }));
 
   const pages = [
+    {
+      title: observatory.title,
+      href: "/" + observatory.slug,
+      section: "Page",
+      summary: observatory.description,
+      reviewLabel: reviewLabel(observatory),
+      body: "research digest clinical trial stages by condition",
+    },
     {
       title: "Your pain toolkit",
       href: "/pain-toolkit",

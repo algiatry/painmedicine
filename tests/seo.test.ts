@@ -7,7 +7,7 @@ import sitemap from "../src/app/sitemap";
 import { ALL_ARTICLES } from "../src/lib/articles";
 import { HUBS } from "../src/lib/hubs";
 import { pageMetadata } from "../src/lib/metadata";
-import { medicalWebPageJsonLd } from "../src/lib/schema";
+import { medicalWebPage } from "../src/lib/schema";
 import { SITE } from "../src/lib/site";
 
 test("schema distinguishes publication, updates and verified reviews", () => {
@@ -18,7 +18,7 @@ test("schema distinguishes publication, updates and verified reviews", () => {
     lastUpdated: "2026-10-01",
     status: "sourced" as const,
   };
-  const schema = medicalWebPageJsonLd(page);
+  const schema = medicalWebPage(page);
   assert.equal(schema.headline, page.title);
   assert.equal(schema.mainEntityOfPage, SITE.url + page.path);
   assert.equal(schema.dateModified, page.lastUpdated);
@@ -26,7 +26,7 @@ test("schema distinguishes publication, updates and verified reviews", () => {
   assert.ok(!("datePublished" in schema));
 
   const publishedAt = "2026-09-01";
-  const unresolved = medicalWebPageJsonLd({
+  const unresolved = medicalWebPage({
     ...page, publishedAt, status: "reviewed",
     review: { reviewer: "missing", reviewedAt: "2026-09-30" },
   });

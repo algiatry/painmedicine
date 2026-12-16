@@ -1,0 +1,3 @@
+@media (scripting: none), print {
+  .controls { display: none; }
+}

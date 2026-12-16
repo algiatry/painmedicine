@@ -8,7 +8,13 @@ import ReviewByline from "@/components/ReviewByline";
 import {
   faqJsonLd,
   medicalWebPageJsonLd,
+  aboutFor,
+  breadcrumbList,
+  faqPage,
+  jsonLdGraph,
+  medicalWebPage,
 } from "@/lib/schema";
+import { pipelineDataset } from "@/components/future/PipelineTracker";
 import { getHub } from "@/lib/hubs";
 import { ALL_ARTICLES, getArticle } from "@/lib/articles";
 import { ARTICLE_BODIES } from "@/components/bodies";
@@ -92,6 +98,29 @@ export default async function ArticlePage({
         })}
       />
       {a.faqs.length > 0 && <JsonLd data={faqJsonLd(a.faqs)} />}
+        data={jsonLdGraph(
+          medicalWebPage({
+            title: a.title,
+            description: a.description,
+            path: articlePath,
+            lastUpdated: a.lastUpdated,
+            publishedAt: a.publishedAt,
+            review: a.review,
+            status: a.status,
+            about: aboutFor(a.hub, a.title),
+            citations: a.references,
+            breadcrumb: true,
+          }),
+          breadcrumbList([
+            { name: "Home", path: "/" },
+            { name: parentTitle, path: `/${a.hub}` },
+            { name: a.title, path: articlePath },
+          ]),
+          // Same array the visible FAQ section below maps over.
+          a.faqs.length > 0 && faqPage(articlePath, a.faqs),
+          a.hub === "future-of-pain-medicine" && a.slug === "pipeline" && pipelineDataset(),
+        )}
+      />
 
       <header className="border-b border-line bg-[#e4f3ed] dark:bg-note">
         <div className="mx-auto max-w-6xl px-4 pt-5 pb-6 sm:px-6 sm:pt-7">

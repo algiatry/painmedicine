@@ -1,5 +1,6 @@
+import Link from "next/link";
 import GuideCallout from "@/components/GuideCallout";
-import JsonLd from "@/components/JsonLd";
+import { ORGANIZATION_ID, type JsonLdNode } from "@/lib/schema";
 import { Figure, H2, KeyTakeaways, P, anim } from "@/components/science/Figure";
 import { NonOpioidPipelineFigure } from "@/components/science/MedicalDiagrams";
 import PipelineMatrix from "./PipelineMatrix";
@@ -35,7 +36,7 @@ const PHASE_GROUP_LABEL: Record<Phase, string> = {
   Approved: "Approved & available",
   "Phase 3": "In Phase 3 (pivotal trials)",
   "Phase 2": "In Phase 2",
-  "Phase 1": "In Phase 1 (first-in-human)",
+  "Phase 1": "Phase 1 and combined Phase 1/2 studies",
   Discontinued: "Halted",
 };
 
@@ -56,7 +57,7 @@ function BoardChip({
   c: Candidate;
   halted?: boolean;
 }) {
-  const label = chipLabel(c.name);
+  const label = [chipLabel(c.name), c.studyStatus].filter(Boolean).join(" · ");
   const ink = MODALITY_TINT[c.modality].text;
   const rule = MODALITY_COLOR[c.modality];
 
@@ -301,6 +302,7 @@ function CandidateCard({ c }: { c: Candidate }) {
         </div>
       </dl>
 
+      {c.registry && <a href={c.registry.url} className="mt-3 inline-block text-brand-strong underline">{c.registry.label}</a>}
       <p className="mt-3 text-body">{c.why}</p>
       {c.note && <p className="mt-2 text-sm text-subtle">{c.note}</p>}
 
@@ -342,10 +344,11 @@ function CandidateCard({ c }: { c: Candidate }) {
   );
 }
 
-function datasetJsonLd() {
+/** Dataset node; emitted in the pipeline article's page-level @graph. */
+export function pipelineDataset(): JsonLdNode {
   return {
-    "@context": "https://schema.org",
     "@type": "Dataset",
+    "@id": `${SITE.url}/future-of-pain-medicine/pipeline#dataset`,
     name: "Pain Treatment Pipeline Tracker",
     description:
       "A source-cited tracker of drugs and devices in development to treat pain, with mechanism, development phase, sponsor, and lead indication for each candidate.",
@@ -353,7 +356,7 @@ function datasetJsonLd() {
     dateModified: LAST_REVIEWED,
     isAccessibleForFree: true,
     license: `${SITE.url}/terms`,
-    creator: { "@type": "Organization", name: SITE.name, url: SITE.url },
+    creator: { "@id": ORGANIZATION_ID },
     keywords: [
       "VX-993",
       "cebranopadol",
@@ -374,8 +377,6 @@ export default function PipelineTracker() {
 
   return (
     <div>
-      <JsonLd data={datasetJsonLd()} />
-
       <KeyTakeaways
         items={[
           <>
@@ -427,6 +428,7 @@ export default function PipelineTracker() {
         at <strong>1-800-662-HELP (4357)</strong>.
       </P>
 
+      <Link href="/research-observatory" className="no-print inline-flex min-h-11 items-center text-brand-strong underline">Explore research by condition in the Pain Research Observatory</Link>
       <H2 id="compare-candidates">Compare candidates</H2>
       <PipelineMatrix />
 

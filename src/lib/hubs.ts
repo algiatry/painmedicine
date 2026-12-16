@@ -485,7 +485,7 @@ export const HUBS: Hub[] = [
     description:
       "See which new pain treatments are available, which are still in trials, and what to ask about study evidence, coverage, and access.",
     status: "sourced",
-    lastUpdated: "2026-11-26",
+    lastUpdated: "2026-12-16",
     heading: "The future of pain medicine",
     intro: [
       "Explore how pain treatment is changing, from new non-opioid medicines and advances in nerve stimulation to research on how to match treatments to individual patients.",
