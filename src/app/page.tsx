@@ -9,7 +9,7 @@ import { NAV, SITE } from "@/lib/site";
 // homepage canonical (/) and og:url, the one route that otherwise had none.
 export const metadata = pageMetadata({ path: "/" });
 import { ALL_ARTICLES } from "@/lib/articles";
-import HeroFigure from "@/components/HeroFigure";
+import Image from "next/image";
 import HubIcon from "@/components/HubIcon";
 
 /** Curated flagship reads – keeps the site's strongest pages one click deep. */
@@ -78,6 +78,14 @@ const PRINCIPLES = [
   },
 ];
 
+const PATHWAYS = [
+  { href: "/pain-relief-today", title: "Pain relief today", summary: "Help for a flare or a difficult night", icon: "sleep", tint: "bg-[#fff7e6]" },
+  { href: "/conditions", title: "Understand my pain", summary: "Browse conditions by body area", icon: "care", tint: "bg-[#ffebd2]" },
+  { href: "/treatments", title: "Explore treatments", summary: "Compare benefits and risks", icon: "medicines", tint: "bg-[#ddf2eb]" },
+  { href: "/visit-checklist", title: "Prepare for a visit", summary: "Choose questions to bring", icon: "visit", tint: "bg-[#f0e5fc]" },
+  { href: "/research-observatory", title: "Follow the research", summary: "See what’s being studied", icon: "progress", tint: "bg-[#ffecd3]" },
+];
+
 const TRUST = ["Independent education", "Primary sources", "No advertising"];
 
 const START = NAV[0];
@@ -91,48 +99,57 @@ export default function Home() {
           every other page references them by @id. */}
       <JsonLd data={jsonLdGraph(organization(), website())} />
       <section aria-labelledby="home-title">
-        <div className="mx-auto grid max-w-6xl items-center gap-4 px-5 py-10 sm:px-6 lg:min-h-[31.5rem] lg:grid-cols-[1.2fr_1fr] lg:gap-8 lg:py-12">
-          <div>
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-brand-strong">
-              Independent pain education
-            </p>
-            <h1 id="home-title" className="mt-6 text-[clamp(2.125rem,10.8vw,4.5rem)] leading-[1.04] font-semibold tracking-[-0.045em] text-ink lg:text-[clamp(3rem,5.5vw,4.5rem)]">
-              <span className="sr-only">Pain medicine, explained. </span>
-              Pain is real. <br />
-              <span className="text-brand">So are your options.</span>
-            </h1>
-            <p className="mt-4 max-w-[31rem] text-[1.0625rem] leading-relaxed text-body sm:text-xl">
-              Understand what you’re feeling, explore treatment options, or
-              prepare for a visit. Start with what matters to you.
-            </p>
-            <Link href="/pain-relief-today" prefetch={false} className="mt-4 inline-flex min-h-11 items-center font-semibold text-brand-strong underline">
-              Pain relief today — help with a flare or sleep
-            </Link>
-            <Link href="/pain-relief-by-situation" prefetch={false}
-              className="mt-5 flex max-w-[31rem] items-center gap-3 rounded-xl border border-line bg-note p-3 text-brand-strong hover:border-brand hover:underline">
-              <span className="min-w-0 flex-1">
-                <strong className="block text-xl">Pain relief by situation</strong>
-                <span className="block text-base text-body">Start with sleep, medicines, a visit or another concern.</span>
-              </span>
-              <span aria-hidden="true" className="pr-1 text-2xl">→</span>
-            </Link>
-            <div className="mt-4 flex flex-wrap gap-2 text-[0.9375rem] font-semibold sm:gap-3 sm:text-[1.0625rem]">
-              <Link href="/conditions" className="rounded-md border border-transparent bg-teal-700 px-3 py-3 text-white hover:bg-teal-800 sm:px-5">
-                Browse conditions
-              </Link>
-              <Link href="/treatments" className="rounded-md border border-brand px-3 py-3 text-brand-strong hover:bg-note sm:px-5">
-                See treatment options
-              </Link>
+        <div className="bg-[#103d3b] text-white">
+          <div className="mx-auto grid max-w-6xl gap-4 px-5 py-5 sm:px-6 lg:grid-cols-2 lg:py-9">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#abe2d2]">
+                Independent pain education
+              </p>
+              <h1 id="home-title" className="my-2 text-[clamp(2rem,10vw,3rem)] leading-[1.05] font-semibold tracking-[-0.05em] lg:my-4 lg:text-[clamp(3rem,5vw,4rem)]">
+                Pain is real. <em className="block text-[#ffd08b]">So are your options.</em>
+              </h1>
+              <p className="text-[1.0625rem] lg:text-lg">Find help today, explore options or plan a visit.</p>
+              <div className="mt-6 hidden flex-wrap items-center gap-5 font-semibold lg:flex">
+                <Link href="/pain-relief-today" prefetch={false}
+                  className="rounded-xl bg-[#ffd394] px-5 py-3 text-[#103d3b] hover:underline">
+                  Pain relief today <span aria-hidden="true">→</span>
+                </Link>
+                <Link href="/pain-relief-by-situation" prefetch={false} className="py-3 underline underline-offset-4">
+                  More situations
+                </Link>
+              </div>
             </div>
-            <Link href="/what-is-pain-medicine/your-first-visit" className="mt-2 inline-flex min-h-11 items-center gap-2 font-semibold text-brand-strong underline underline-offset-4">
-              Prepare for your first visit <span aria-hidden="true">→</span>
-            </Link>
+            <div aria-hidden="true" className="hidden bg-contain bg-center bg-no-repeat lg:block lg:bg-[url('/valley.svg')]" />
           </div>
-          <HeroFigure />
-          <p className="max-w-3xl text-base leading-relaxed text-muted lg:col-span-2">
-            {SITE.definition}
-          </p>
         </div>
+        <nav aria-label="Patient pathways" className="@container mx-auto max-w-6xl px-5 py-4 sm:px-6 lg:py-6">
+          <ul className="grid gap-2.5 lg:grid-cols-2 lg:gap-4">
+            {PATHWAYS.map(({ href, title, summary, icon, tint }) => (
+              <li key={href} className={href === "/pain-relief-today" ? "lg:hidden" : undefined}>
+                <Link href={href} prefetch={false}
+                  className={`group flex h-full items-center gap-3 rounded-2xl border p-3 hover:border-brand lg:p-4 ${
+                    href === "/pain-relief-today"
+                      ? "border-[#efc07e] bg-[#ffe1ab] text-[#103d3b]"
+                      : "border-line bg-surface text-brand-strong"
+                  }`}>
+                  <Image src={`/situations/${icon}.svg`} width={44} height={44} alt=""
+                    className={`hidden size-10 shrink-0 rounded-full p-2 @min-[17rem]:block lg:size-11 ${tint}`} />
+                  <span>
+                    <strong className="block font-serif text-xl leading-tight font-semibold tracking-tight group-hover:underline">
+                      {title}
+                    </strong>
+                    <span className="block text-[0.9375rem] lg:text-base">{summary}</span>
+                  </span>
+                  <span aria-hidden="true" className="ml-auto hidden text-xl @min-[17rem]:block">→</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <Link href="/pain-relief-by-situation" prefetch={false}
+            className="mt-2 flex min-h-11 items-center justify-center font-semibold text-brand-strong underline underline-offset-4 lg:hidden">
+            Browse more situations
+          </Link>
+        </nav>
         <div className="bg-[#e6f3ef] text-[#154c49] dark:bg-[#162e33] dark:text-white">
           <ul className="mx-auto grid max-w-6xl grid-cols-2 gap-3 px-5 py-5 text-sm font-medium sm:px-6 md:flex md:flex-wrap md:justify-between md:text-base">
             {TRUST.map((item) => (
@@ -151,6 +168,12 @@ export default function Home() {
       </section>
 
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <p className="mx-auto mt-6 max-w-4xl text-base leading-relaxed text-muted">
+          {SITE.definition}{" "}
+          <Link href="/what-is-pain-medicine/your-first-visit" className="font-semibold text-brand-strong underline underline-offset-4">
+            Prepare for your first visit
+          </Link>
+        </p>
         <PatientNextSteps path="/" />
       </div>
 
