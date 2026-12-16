@@ -107,7 +107,10 @@ export default function GuideReader({ engagementArticle }: {
     <div ref={bar} className="guide-toolbar no-print" data-night={night} data-focus={focus}>
       <div role="group" aria-label="Reading tools" className="reader-buttons">
         <ArticleToc variant="inline" engagementArticle={engagementArticle} onJump={() => setBookmark(null)} />
-        <span ref={percent} className="ml-auto hidden text-muted tabular-nums sm:inline" aria-hidden="true">0%</span>
+        <div className="reader-progress">
+          <progress ref={progress} aria-label="Reading progress" max={100} value={0} />
+          <span ref={percent} className="text-brand-strong tabular-nums" aria-hidden="true">0%</span>
+        </div>
         <button popoverTarget="reader-settings" aria-label="Text size and low glare">Aa</button>
         <button aria-pressed={night ?? false} onClick={() => setNight(!night)}>Night</button>
         <button aria-pressed={focus} onClick={() => setFocus(!focus)}>Focus</button>
@@ -117,7 +120,6 @@ export default function GuideReader({ engagementArticle }: {
         <ReadingControls reader />
         <button popoverTarget="reader-settings" popoverTargetAction="hide" className="mt-3 min-h-11 font-semibold text-brand-strong underline">Done</button>
       </div>
-      <progress ref={progress} aria-label="Reading progress" max={100} value={0} />
     </div>
   );
 }
