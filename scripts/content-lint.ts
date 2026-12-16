@@ -327,7 +327,7 @@ for (const a of ALL_ARTICLES) {
 
 // -- internal links: every site-relative href in content and components must
 // resolve to a page that exists, so a renamed slug cannot leave a dead link.
-const STATIC_ROUTES = ["/", "/about", "/reading-paths", "/pain-toolkit", "/visit-checklist", "/find-help", "/glossary", "/medical-disclaimer", "/privacy", "/reviewers", "/search", "/terms", "/llms.txt"];
+const STATIC_ROUTES = ["/", "/about", "/reading-paths", "/pain-toolkit", "/research-observatory", "/visit-checklist", "/find-help", "/glossary", "/medical-disclaimer", "/privacy", "/reviewers", "/search", "/terms", "/llms.txt"];
 const routes = new Set<string>([
   ...STATIC_ROUTES,
   ...HUBS.map((h) => `/${h.slug}`),

@@ -77,6 +77,7 @@ export default function ResearchHub({ hub }: { hub: Hub }) {
             <div className="flex flex-wrap gap-3 font-semibold">
               <a href="#research-snapshot" className="rounded-lg bg-[#ffcf8b] px-4 py-3 text-[#103d3c] hover:underline">Explore the pipeline</a>
               <a href="#stages" className="rounded-lg border px-4 py-3 hover:underline">How trials work</a>
+              <Link href="/research-observatory" className="rounded-lg border px-4 py-3 hover:underline">Pain Research Observatory</Link>
             </div>
             <ReviewByline status={hub.status} review={hub.review} lastUpdated={hub.lastUpdated} hub={hub.slug} />
           </div>

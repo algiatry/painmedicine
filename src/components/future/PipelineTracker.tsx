@@ -1,3 +1,4 @@
+import Link from "next/link";
 import GuideCallout from "@/components/GuideCallout";
 import JsonLd from "@/components/JsonLd";
 import { Figure, H2, KeyTakeaways, P, anim } from "@/components/science/Figure";
@@ -35,7 +36,7 @@ const PHASE_GROUP_LABEL: Record<Phase, string> = {
   Approved: "Approved & available",
   "Phase 3": "In Phase 3 (pivotal trials)",
   "Phase 2": "In Phase 2",
-  "Phase 1": "In Phase 1 (first-in-human)",
+  "Phase 1": "Phase 1 and combined Phase 1/2 studies",
   Discontinued: "Halted",
 };
 
@@ -428,6 +429,7 @@ export default function PipelineTracker() {
         at <strong>1-800-662-HELP (4357)</strong>.
       </P>
 
+      <Link href="/research-observatory" className="no-print inline-flex min-h-11 items-center text-brand-strong underline">Explore research by condition in the Pain Research Observatory</Link>
       <H2 id="compare-candidates">Compare candidates</H2>
       <PipelineMatrix />
 
