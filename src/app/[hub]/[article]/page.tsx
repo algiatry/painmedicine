@@ -1,4 +1,4 @@
-import Breadcrumbs from "@/components/Breadcrumbs";
+import Breadcrumbs, { breadcrumbTrail } from "@/components/Breadcrumbs";
 import PatientNextSteps from "@/components/PatientNextSteps";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -6,8 +6,6 @@ import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import ReviewByline from "@/components/ReviewByline";
 import {
-  faqJsonLd,
-  medicalWebPageJsonLd,
   aboutFor,
   breadcrumbList,
   faqPage,
@@ -86,18 +84,6 @@ export default async function ArticlePage({
   return (
     <article data-toc-root className="clinical-guide pb-14">
       <JsonLd
-        data={medicalWebPageJsonLd({
-          title: a.title,
-          description: a.description,
-          path: articlePath,
-          lastUpdated: a.lastUpdated,
-          publishedAt: a.publishedAt,
-          review: a.review,
-          status: a.status,
-          citations: a.references.map((ref) => ref.url),
-        })}
-      />
-      {a.faqs.length > 0 && <JsonLd data={faqJsonLd(a.faqs)} />}
         data={jsonLdGraph(
           medicalWebPage({
             title: a.title,
@@ -111,11 +97,7 @@ export default async function ArticlePage({
             citations: a.references,
             breadcrumb: true,
           }),
-          breadcrumbList([
-            { name: "Home", path: "/" },
-            { name: parentTitle, path: `/${a.hub}` },
-            { name: a.title, path: articlePath },
-          ]),
+          breadcrumbList(breadcrumbTrail({ segments: [a.hub, a.slug], currentLabel: a.title })),
           // Same array the visible FAQ section below maps over.
           a.faqs.length > 0 && faqPage(articlePath, a.faqs),
           a.hub === "future-of-pain-medicine" && a.slug === "pipeline" && pipelineDataset(),
