@@ -11,7 +11,7 @@ const tracker = "/future-of-pain-medicine/pipeline";
 const link = "inline-block py-2 font-semibold text-brand-strong underline underline-offset-4";
 const heading = "mb-4 text-3xl font-semibold tracking-tight text-ink sm:text-4xl";
 const kicker = "mb-3 text-xs font-bold uppercase tracking-widest text-brand-strong";
-const dark = "bg-[#103d3c] text-white forced-colors:bg-[Canvas] forced-colors:text-[CanvasText]";
+const dark = "bg-evergreen text-white forced-colors:bg-[Canvas] forced-colors:text-[CanvasText]";
 
 const headlines = [
   ["Was it tested in people?", "Check whether the finding comes from a laboratory, an animal study or a human trial. Who took part, and how similar was their condition to yours?"],
@@ -71,17 +71,17 @@ export default function ResearchHub({ hub }: { hub: Hub }) {
               <Link href="/" className="underline">Home</Link> / <span aria-current="page">Future of pain medicine</span>
             </nav>
             <h1 className="text-[clamp(2.8rem,6vw,5rem)] leading-none font-semibold tracking-tight">
-              What’s on <span className="block text-[#ffcf8b] forced-colors:text-[CanvasText]">the horizon?</span>
+              What’s on <span className="block text-sunlight forced-colors:text-[CanvasText]">the horizon?</span>
             </h1>
             {hub.intro.map((text) => <p key={text}>{text}</p>)}
             <div className="flex flex-wrap gap-3 font-semibold">
-              <a href="#research-snapshot" className="rounded-lg bg-[#ffcf8b] px-4 py-3 text-[#103d3c] hover:underline">Explore the pipeline</a>
+              <a href="#research-snapshot" className="rounded-lg bg-[#ffcf8b] px-4 py-3 text-evergreen hover:underline">Explore the pipeline</a>
               <a href="#stages" className="rounded-lg border px-4 py-3 hover:underline">How trials work</a>
               <Link href="/research-observatory" className="rounded-lg border px-4 py-3 hover:underline">Pain Research Observatory</Link>
             </div>
             <ReviewByline status={hub.status} review={hub.review} lastUpdated={hub.lastUpdated} hub={hub.slug} />
           </div>
-          <Image unoptimized loading="eager" src="/research/horizon.svg" alt="" width={560} height={390} className="mx-auto w-full max-w-lg" />
+          <Image unoptimized loading="eager" src="/clinical/research.webp" alt="" width={760} height={504} className="mx-auto w-full max-w-lg rounded-lg" />
         </div>
       </header>
       <p className="bg-note px-4 py-3 text-center">Looking for care today? <Link href="/treatments" className={link}>Compare treatment options</Link></p>
@@ -107,7 +107,6 @@ export default function ResearchHub({ hub }: { hub: Hub }) {
           <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-6">
             {hub.planned.map(({ title, href, blurb }) => href && (
               <Link key={href} href={href} className="group flex flex-col overflow-hidden rounded-xl border border-line bg-surface hover:border-brand lg:col-span-2 lg:nth-last-[-n+2]:col-span-3">
-                <Image src={`/research/${href.split("/").pop()}.svg`} unoptimized alt="" width={360} height={112} className="h-28 w-full object-cover" />
                 <h3 className="px-5 pt-5 text-2xl font-semibold text-ink group-hover:underline">{title}</h3>
                 <p className="flex-1 px-5 py-3">{blurb}</p>
                 <span className="px-5 pb-5 font-semibold text-brand-strong">Read guide →</span>

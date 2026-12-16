@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useRef, useState } from "react";
 import { digest, filters, limits, results, stageNotes, topics, views } from "@/lib/observatory";
@@ -35,11 +34,9 @@ export default function Explorer() {
     <>
       <div ref={controls} role="group" aria-label="Research views"
         className={styles.controls + " grid scroll-mt-28 grid-cols-3 gap-2 sm:gap-4"}>
-        {views.map(({ name, art }, index) => (
+        {views.map(({ name }, index) => (
           <button key={name} aria-pressed={view === index} onClick={() => select(index)}
-            className={button + " overflow-hidden text-sm sm:text-lg lg:flex lg:items-center"}>
-            <Image src={`/research/${art}.svg`} alt="" width={360} height={112}
-              className="h-12 w-full object-cover sm:h-20 lg:w-1/3" />
+            className={button + " overflow-hidden text-sm sm:text-lg"}>
             <span className="block p-2 sm:px-4">{name}</span>
           </button>
         ))}
@@ -53,9 +50,8 @@ export default function Explorer() {
         ][view]}>
           {filters[view].map((label, index) => (
             <button key={label} aria-pressed={selected === index} onClick={() => select(view, index)}
-              className={button + (view === 2 ? " flex flex-wrap items-center gap-2 p-2 text-left" : " px-2 py-3 sm:px-4")}>
+              className={button + " px-2 py-3 sm:px-4"}>
               {view === 1 && <span className="block text-2xl">{results(1, index).length}</span>}
-              {view === 2 && <Image alt="" src={`/atlas/${topics[index].art}.svg`} width={60} height={60} className="size-10 rounded-md object-cover sm:size-14" />}
               {label}
             </button>
           ))}

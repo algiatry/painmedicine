@@ -31,7 +31,7 @@ export default function CareHub({ hub }: { hub: Hub }) {
           <ReadingControls />
           <ReviewByline status={hub.status} review={hub.review} lastUpdated={hub.lastUpdated} hub={hub.slug} />
         </div>
-        <Image src="/atlas/finding-care.svg" unoptimized loading="eager" alt="" width={480} height={348} className="mx-auto w-full max-w-lg" />
+        <Image unoptimized src="/clinical/visit.webp" loading="eager" alt="" width={760} height={504} className="mx-auto w-full max-w-lg rounded-lg" />
       </header>
       <section>
         <h2 id="what-is-pain-medicine-coverage" className={heading}>Start where you are</h2>

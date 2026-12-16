@@ -7,7 +7,7 @@ import BrandMark from "@/components/BrandMark";
 export default function Footer() {
   return (
     <footer className="@container mt-auto border-t border-line bg-evergreen text-[#e0efec] forced-colors:text-[CanvasText] forced-colors:[&_p]:text-[CanvasText] forced-colors:[&_h2]:text-[CanvasText] forced-colors:[&_a]:text-[LinkText] forced-colors:[&_svg]:text-[CanvasText]">
-      <section aria-labelledby="footer-help" className="bg-[#e6f3ef] text-[#20282a] dark:bg-[#162e33] dark:text-white">
+      <section aria-labelledby="footer-help" className="bg-paper text-ink dark:bg-[#162e33] dark:text-white">
         <div className="mx-auto grid max-w-6xl gap-5 px-5 py-6 @min-[54rem]:grid-cols-[1fr_1.2fr_1.2fr] @min-[54rem]:gap-7 @min-[54rem]:px-6 @min-[54rem]:py-8">
           <div>
             <p className="mb-2 text-xs font-bold uppercase tracking-widest text-brand-strong">U.S. support</p>
@@ -22,7 +22,7 @@ export default function Footer() {
               <p className="mt-1 text-[0.9375rem]">{line.summary}</p>
               <div className="mt-3 flex flex-wrap gap-2">
                 {line.actions.map(({ label, href }) => (
-                  <a key={href} href={href} className="inline-flex min-h-11 items-center rounded-full border border-brand-strong px-3 py-2 font-semibold text-brand-strong first:bg-brand-strong first:text-white hover:underline dark:first:text-evergreen">
+                  <a key={href} href={href} className="inline-flex min-h-11 items-center rounded-md border border-brand-strong px-3 py-2 font-semibold text-brand-strong first:bg-brand-strong first:text-white hover:underline dark:first:text-evergreen">
                     {label}
                   </a>
                 ))}
@@ -39,7 +39,7 @@ export default function Footer() {
               <BrandMark size={36} className="shrink-0" />
               {SITE.shortName}
             </p>
-            <p className="mt-3 font-serif text-xl leading-snug text-balance text-sunlight @min-[54rem]:text-2xl">
+            <p className="mt-3 font-semibold text-xl leading-snug text-balance text-sunlight @min-[54rem]:text-2xl">
               {SITE.tagline}
             </p>
           </div>
@@ -62,6 +62,7 @@ export default function Footer() {
             </Link>
             .
           </p>
+          <p className="mt-3">Decorative imagery includes AI-generated artwork.</p>
           <div className="mt-3 flex flex-wrap items-center justify-between gap-x-4">
             <p>© {new Date().getFullYear()} {SITE.name}</p>
             <a href="#main-content" className="inline-flex min-h-11 items-center text-seafoam underline underline-offset-4">

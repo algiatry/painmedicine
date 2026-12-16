@@ -10,11 +10,11 @@ export const observatory = {
 } satisfies PageMeta;
 
 export const views = [
-  { name: "Research digest", art: "pipeline", title: "What changed in pain research?",
+  { name: "Research digest", title: "What changed in pain research?",
     intro: "Read dated announcements alongside the tracker’s latest source check. Company reports can change as trials progress." },
-  { name: "Development stages", art: "precision-pain-medicine", title: "From early studies to approval",
+  { name: "Development stages", title: "From early studies to approval",
     intro: "A program can stop at any stage. The phase describes the research design. Check the study status separately." },
-  { name: "Browse by condition", art: "biologics-and-gene-therapy", title: "Research by condition",
+  { name: "Browse by condition", title: "Research by condition",
     intro: "Choose a topic to see the uses covered in this tracker and related patient guides." },
 ] as const;
 
@@ -30,17 +30,17 @@ export const digest = [
 ];
 
 export const topics = [
-  { name: "Nerve pain", art: "signal", guide: "/conditions/neuropathic-pain",
+  { name: "Nerve pain", guide: "/conditions/neuropathic-pain",
     names: ["Pilavapadin", "VX-993", "Halneuron", "ST-503"] },
-  { name: "Knee arthritis", art: "finding-care", guide: "/conditions/knee-and-hip-osteoarthritis",
+  { name: "Knee arthritis", guide: "/conditions/knee-and-hip-osteoarthritis",
     names: ["Resiniferatoxin", "LEVI-04", "Tanezumab"] },
-  { name: "Back pain", art: "body", guide: "/conditions/low-back-pain",
+  { name: "Back pain", guide: "/conditions/low-back-pain",
     names: ["Evoke closed-loop SCS", "Tanezumab"] },
-  { name: "Acute pain", art: "pain-signal", guide: "/understanding-pain/acute-vs-chronic-pain",
+  { name: "Acute pain", guide: "/understanding-pain/acute-vs-chronic-pain",
     names: ["Suzetrigine", "Cebranopadol"] },
-  { name: "Trunk & limb pain", art: "options", guide: "/treatments/spinal-cord-stimulation",
+  { name: "Trunk & limb pain", guide: "/treatments/spinal-cord-stimulation",
     names: ["Evoke closed-loop SCS"] },
-  { name: "Migraine", art: "sleep", guide: "/conditions/migraine", names: [] as string[] },
+  { name: "Migraine", guide: "/conditions/migraine", names: [] as string[] },
 ];
 
 export const limits: Record<string, string> = {

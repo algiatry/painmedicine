@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Breadcrumbs, { breadcrumbTrail } from "@/components/Breadcrumbs";
@@ -39,7 +38,6 @@ export default async function ResearchPage(props: Props) {
       )} />
       <Breadcrumbs trail={trail} />
       <header className="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
-        <Image src={`/atlas/${page.topic.art}.svg`} width={96} height={96} alt="" className="rounded-xl" />
         <h1 className="editorial-title min-w-0 flex-1">{page.title}</h1>
       </header>
       <ReviewByline status={page.status} lastUpdated={page.lastUpdated} />

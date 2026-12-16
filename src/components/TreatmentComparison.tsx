@@ -1,7 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { approaches, type TreatmentGuide } from "@/lib/treatmentTopics";
+import type { TreatmentGuide } from "@/lib/treatmentTopics";
 import { focuses, type Focus } from "@/lib/treatmentReading";
 import { SITE, TREATMENT_COMPARISON } from "@/lib/site";
 
@@ -15,17 +14,10 @@ const prompts = {
 };
 type Prompt = keyof typeof prompts;
 type Lens = Focus | "overview";
-const primary = "inline-block rounded-full bg-teal-700 px-5 py-2.5 font-semibold text-white hover:underline";
+const primary = "inline-block rounded-md bg-evergreen px-5 py-2.5 font-semibold text-white hover:underline";
 const link = "inline-block py-2 font-semibold text-brand-strong underline underline-offset-4";
 const field = "block min-h-11 w-full min-w-0 rounded-lg border border-edge bg-surface px-2 py-2 text-base font-semibold text-ink";
 const kicker = "text-xs font-bold uppercase tracking-widest text-brand-strong";
-
-// The hub loads every approach illustration up front, independent of selections.
-function guideArt(slug: string) {
-  if (slug === "spinal-cord-stimulation") return "/treatments/stimulation.svg";
-  const group = approaches.find((item) => item.slugs.includes(slug));
-  return group ? `/treatments/${group.art}.svg` : "/valley.svg";
-}
 
 function GuideCard({ guides, guide, index, other, lens, choose }: {
   guides: TreatmentGuide[];
@@ -37,8 +29,7 @@ function GuideCard({ guides, guide, index, other, lens, choose }: {
 }) {
   const target = lens === "overview" ? null : guide.reading[lens];
   return (
-    <div className="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-line bg-surface">
-      <Image unoptimized loading="eager" src={guideArt(guide.slug)} alt="" width={340} height={126} className="h-24 w-full object-cover sm:h-28" />
+    <div className="flex min-w-0 flex-col overflow-hidden rounded-lg border border-line border-t-4 border-t-brand bg-surface">
       <div className="flex flex-1 flex-col gap-3 p-4 wrap-anywhere sm:p-5">
         <label className="treatment-control">
           <span className={kicker}>Guide 0{index + 1}</span>

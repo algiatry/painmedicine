@@ -1,17 +1,19 @@
 # PainMedicine.com brand kit
 
-The open book doubles as a person with raised arms. The mint pages and amber circle sit on a deep teal tile.
+Two white pathways and a mint point of light sit on a teal tile.
+
+Decorative WebP images in `public/clinical` are AI-generated editorial artwork. Keep them separate from medical figures and give them empty alternative text.
 
 ## Tokens
 
 | Token | Value | Use |
 |---|---|---|
-| Teal | `#0f766e` | links and buttons |
-| Deep teal | `#103d3c` | tile, header and theme color |
+| Teal | `#006762` | links and buttons |
+| Navy | `#092e45` | footer and trust bar |
 | Ink | `#0f172a` | headlines |
 | Muted | `#475569` | secondary type |
 | Paper | `#f4f8f7` | share cards |
-| Type | Source Sans 3 | site + wordmark |
+| Type | Source Sans 3 | body + wordmark |
 
 On the site these are semantic tokens in `src/app/globals.css` (`ink`, `body`, `muted`, `subtle`, `faint`, `line`, `surface`, `sunken`, `paper`, `brand`, `brand-strong`, plus `note-*` and `caution-*` for callouts). Components use `text-ink`, `border-line`, `bg-surface` and so on; dark mode is a remap of the tokens, so new markup should not need `dark:` variants. Figures keep their own light palette on `.figure-plate`.
 
@@ -35,4 +37,4 @@ Canonical path lives in `src/lib/brand.ts`. Raster pipeline: `npm run brand` (`s
 
 ## Rules
 
-Keep the amber circle and two mirrored mint curves together on the deep teal tile. Use at least 16px for digital icons. Regenerate the raster assets with `npm run brand`.
+Keep the mint point and both white pathways together on the teal tile. Use at least 16px for digital icons. Regenerate the raster assets with `npm run brand`.

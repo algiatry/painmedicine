@@ -17,9 +17,9 @@ const steps = [
 ];
 
 const learning = [
-  ["signal", "/understanding-pain/how-pain-works", "How pain works", "Follow a pain signal from the body to the brain."],
-  ["sleep", "/understanding-pain/pain-and-sleep", "Pain and sleep", "Explore the connection between rest and pain."],
-  ["options", "/treatments", "Treatment options", "Read about therapies, medicines and procedures."],
+  ["neuron", "/understanding-pain/how-pain-works", "How pain works", "Follow a pain signal from the body to the brain."],
+  ["pathway", "/understanding-pain/pain-and-sleep", "Pain and sleep", "Explore the connection between rest and pain."],
+  ["therapy", "/treatments", "Treatment options", "Read about therapies, medicines and procedures."],
 ];
 
 export default function ConditionsHub({ hub }: { hub: Hub }) {
@@ -76,7 +76,7 @@ export default function ConditionsHub({ hub }: { hub: Hub }) {
         <div className="mt-6 grid gap-4 md:grid-cols-3">
           {learning.map(([art, href, title, description]) => (
             <Link prefetch={false} key={href} href={href} className="group flex overflow-hidden rounded-xl border border-line bg-surface hover:border-brand md:block">
-              <Image unoptimized src={`/atlas/${art}.svg`} alt="" width={360} height={132} className="w-1/4 object-cover md:w-full" />
+              <Image unoptimized src={`/clinical/${art}.webp`} alt="" width={360} height={132} className="w-1/4 object-cover md:h-32 md:w-full" />
               <div className="p-4">
                 <h3 className="text-2xl font-semibold text-ink group-hover:underline">{title}</h3>
                 <p className="mt-2 text-muted">{description}</p>

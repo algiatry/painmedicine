@@ -1,20 +1,13 @@
 "use client";
 
-import Image from "next/image";
 import { useRef, useState } from "react";
 import { paths } from "@/lib/readingPaths";
 import { TREATMENT_COMPARISON } from "@/lib/site";
 import { VISIT_QUESTIONS } from "@/lib/visit-questions";
 import styles from "./toolkit.module.css";
 
-const tools = [
-  ["Reading paths", "pipeline"],
-  ["Compare options", "neuromodulation"],
-  ["Plan a visit", "biologics-and-gene-therapy"],
-  ["Pain journal", "mind-and-brain"],
-  ["Saved guides", "precision-pain-medicine"],
-] as const;
-type Tool = typeof tools[number][0];
+const tools = ["Reading paths", "Compare options", "Plan a visit", "Pain journal", "Saved guides"] as const;
+type Tool = typeof tools[number];
 type Guide = { title: string; blurb: string; href: string };
 type Entry = { pain: string; activity: string; time: string; id: number };
 const readings: readonly { id: string; goal: string; steps: readonly { href: string; label: string }[] }[] = paths.filter(path => ["understand", "daily-life"].includes(path.id));
@@ -86,12 +79,11 @@ export default function Toolkit({ options }: { options: Guide[] }) {
   ] as const;
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
-      <div ref={nav} role="group" aria-label="Toolkit" className={styles.interactive + " mb-6 grid scroll-mt-28 grid-cols-2 gap-3 md:grid-cols-5"}>
-        {tools.map(([name, art]) => (
+    <div className="@container mx-auto max-w-6xl px-4 py-8 sm:px-6">
+      <div ref={nav} role="group" aria-label="Toolkit" className={styles.interactive + " mb-6 grid scroll-mt-28 gap-2 @min-[19rem]:grid-cols-2 @min-[48rem]:grid-cols-5"}>
+        {tools.map((name) => (
           <button key={name} aria-pressed={active === name} onClick={() => openTool(name)}
-            className="overflow-hidden rounded-xl border border-edge bg-surface pb-3 font-semibold text-ink hover:underline aria-pressed:bg-teal-800 aria-pressed:text-white aria-pressed:underline max-md:last:col-span-2">
-            <Image src={`/research/${art}.svg`} alt="" width={360} height={112} className="mb-3 h-14 w-full object-cover md:h-20" />
+            className="min-h-12 rounded-md border border-edge bg-surface px-2 py-2 font-semibold text-ink hover:underline aria-pressed:bg-evergreen aria-pressed:text-white aria-pressed:underline @min-[19rem]:@max-[48rem]:last:col-span-2">
             {name}{name === "Saved guides" && ` (${saved.length})`}
           </button>
         ))}

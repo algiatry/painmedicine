@@ -52,14 +52,16 @@ export default function GuideReader({ engagementArticle }: {
     function schedule() {
       if (!frame) frame = requestAnimationFrame(refresh);
     }
-    const observer = new ResizeObserver(() => {
+    function measureToolbar() {
+      toolbar.dataset.tall = String(toolbar.offsetHeight > innerHeight / 4);
       article.style.setProperty("--reader-height", toolbar.offsetHeight + "px");
       schedule();
-    });
+    }
+    const observer = new ResizeObserver(measureToolbar);
     observer.observe(article);
     observer.observe(toolbar);
     window.addEventListener("scroll", schedule, { passive: true });
-    window.addEventListener("resize", schedule);
+    window.addEventListener("resize", measureToolbar);
 
     // Include source links in bylines and diagrams, preserving native anchors.
     function remember(event: MouseEvent) {
@@ -78,7 +80,7 @@ export default function GuideReader({ engagementArticle }: {
     return () => {
       observer.disconnect();
       window.removeEventListener("scroll", schedule);
-      window.removeEventListener("resize", schedule);
+      window.removeEventListener("resize", measureToolbar);
       article.removeEventListener("click", remember);
       cancelAnimationFrame(frame);
     };
