@@ -3,6 +3,8 @@ name: CI
 # Run the same safety checks on every push and pull request so problems are
 # caught in review, not in production.
 on:
+  schedule:
+    - cron: "17 9 7 * *"
   push:
     branches: [main]
   pull_request:
@@ -10,7 +12,7 @@ on:
 
 # A newer push to the same branch/PR cancels the older, still-running job.
 concurrency:
-  group: ci-${{ github.ref }}
+  group: ci-${{ github.event_name }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -45,3 +47,7 @@ jobs:
 
       - name: Check rendered metadata, review signals and internal links
         run: python3 scripts/check-rendered.py
+
+      - name: Summarize public link and review coverage
+        if: always() && hashFiles('reports/discovery.md') != ''
+        run: cat reports/discovery.md >> "$GITHUB_STEP_SUMMARY"

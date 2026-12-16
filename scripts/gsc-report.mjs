@@ -30,6 +30,7 @@
 //       npm run gsc
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
+import { monthlyReport, monthWindow } from './monthly-seo.mjs'
 import { createSign } from 'node:crypto'
 import { resolve, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -199,6 +200,17 @@ async function main() {
         '  GSC_SA_KEY_FILE to the path of the JSON key.\n' +
         '  See the setup notes at the top of this file.',
     )
+  }
+
+  if (flags.monthly) {
+    const refs = JSON.parse(await readFile('reports/referrers.json', 'utf8'))
+    const now = new Date()
+    const { token } = await getAccessToken({ keyJson: KEY_JSON, keyFile: KEY_FILE })
+    const report = await monthlyReport(body => queryGSC(token, body), refs, now)
+    const path = `reports/search-${monthWindow(now, 1).startDate.slice(0, 7)}.md`
+    await writeFile(path, report, { mode: 0o600 })
+    console.log(`Private search summary written to ${path}`)
+    return
   }
 
   console.log(`\nGSC query report for ${SITE_URL} (last ${DAYS} days)\n`)
@@ -372,6 +384,7 @@ function fail(msg) {
 }
 
 main().catch((e) => {
-  console.error(`\n✗ ${e instanceof GscError ? e.message : e.stack || e.message}\n`)
+  if (flags.monthly) console.error("Monthly report failed. Check build output, read-only GSC credentials and property access.")
+  else console.error(`\n✗ ${e instanceof GscError ? e.message : e.stack || e.message}\n`)
   process.exitCode = 1 // let open sockets close on their own, then exit — no abrupt teardown
 })

@@ -137,6 +137,11 @@ export const CONDITION_ARTICLES: Article[] = [
         href: "/treatments/muscle-relaxants-for-pain",
         blurb: "A short course for spasm, not a stronger painkiller, and not a maintenance plan.",
       },
+      {
+        title: "Piriformis syndrome",
+        href: "/treatments/piriformis-syndrome",
+        blurb: "How clinicians investigate buttock pain that travels down the leg.",
+      },
     ],
   },
 
@@ -368,6 +373,11 @@ export const CONDITION_ARTICLES: Article[] = [
         href: "/conditions/shingles-pain",
         blurb: "The nerve pain that can follow shingles, and how well the vaccine prevents it.",
       },
+      {
+        title: "Central post-stroke pain",
+        href: "/conditions/central-post-stroke-pain",
+        blurb: "How the guide describes nerve pain after a stroke.",
+      },
     ],
   },
 
@@ -592,6 +602,11 @@ export const CONDITION_ARTICLES: Article[] = [
         title: "Knee and hip osteoarthritis",
         href: "/conditions/knee-and-hip-osteoarthritis",
         blurb: "The treatment ladder for the two joints that limit daily life most.",
+      },
+      {
+        title: "Shoulder pain",
+        href: "/conditions/shoulder-pain",
+        blurb: "A closer look at shoulder symptoms and evaluation.",
       },
     ],
   },
@@ -1346,6 +1361,11 @@ export const CONDITION_ARTICLES: Article[] = [
         href: "/future-of-pain-medicine/neuromodulation",
         blurb:
           "The more adaptive stimulation devices being studied for carefully selected nerve-related pain.",
+      },
+      {
+        title: "Shoulder pain",
+        href: "/conditions/shoulder-pain",
+        blurb: "A closer look at shoulder symptoms and evaluation.",
       },
     ],
   },

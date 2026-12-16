@@ -295,6 +295,11 @@ export const TREATMENT_ARTICLES: Article[] = [
         href: "/treatments/acetaminophen-and-nsaids",
         blurb: "The everyday two: central versus tissue, and the stacking trap.",
       },
+      {
+        title: "Ketamine for pain",
+        href: "/treatments/ketamine",
+        blurb: "Questions about evidence, monitoring and infusion risks.",
+      },
     ],
   },
 
@@ -424,6 +429,11 @@ export const TREATMENT_ARTICLES: Article[] = [
         blurb:
           "The condition where stimulation earned its randomized-trial reputation.",
       },
+      {
+        title: "Ketamine for pain",
+        href: "/treatments/ketamine",
+        blurb: "Questions about evidence, monitoring and infusion risks.",
+      },
     ],
   },
 
@@ -538,6 +548,11 @@ export const TREATMENT_ARTICLES: Article[] = [
         blurb:
           "Closed-loop and non-invasive stimulation, and where the device frontier goes next.",
       },
+      {
+        title: "Pain Research Observatory",
+        href: "/research-observatory",
+        blurb: "Browse dated research updates, trial stages and original sources.",
+      },
     ],
   },
 
@@ -650,6 +665,16 @@ export const TREATMENT_ARTICLES: Article[] = [
         href: "/treatments/cbt-and-mindfulness-for-pain",
         blurb: "The brain-side lever, in depth.",
       },
+      {
+        title: "Chronic pelvic pain",
+        href: "/conditions/chronic-pelvic-pain",
+        blurb: "Explore the role of pelvic floor therapy in pelvic pain care.",
+      },
+      {
+        title: "Complementary pain treatments",
+        href: "/treatments/complementary-pain-treatments",
+        blurb: "Explore the evidence for acupuncture, TENS and spinal manipulation.",
+      },
     ],
   },
 
@@ -750,6 +775,16 @@ export const TREATMENT_ARTICLES: Article[] = [
         href: "/conditions/arthritis-pain",
         blurb:
           "Where months of daily anti-inflammatories most often begin, and the options beyond them.",
+      },
+      {
+        title: "Ketamine for pain",
+        href: "/treatments/ketamine",
+        blurb: "Questions about evidence, monitoring and infusion risks.",
+      },
+      {
+        title: "Acetaminophen and NSAIDs",
+        href: "/treatments/acetaminophen-and-nsaids",
+        blurb: "Compare common over-the-counter pain medicines and safety concerns.",
       },
     ],
   },
@@ -972,6 +1007,11 @@ export const TREATMENT_ARTICLES: Article[] = [
         blurb:
           "The world's most common pain condition, and the one where this evidence map gets used most.",
       },
+      {
+        title: "Ketamine for pain",
+        href: "/treatments/ketamine",
+        blurb: "Questions about evidence, monitoring and infusion risks.",
+      },
     ],
   },
   {
@@ -1180,6 +1220,11 @@ export const TREATMENT_ARTICLES: Article[] = [
         href: "/conditions/persistent-postsurgical-pain",
         blurb:
           "Why pain can outlast an operation, and how a planned multimodal approach prevents a short prescription from becoming a long one.",
+      },
+      {
+        title: "Suzetrigine (Journavx)",
+        href: "/treatments/suzetrigine",
+        blurb: "What the approval covers and where evidence is limited.",
       },
     ],
   },
@@ -2130,6 +2175,11 @@ export const TREATMENT_ARTICLES: Article[] = [
         href: "/treatments/nerve-blocks-and-rfa",
         blurb: "The other needle: a diagnostic question, then heat, not a steroid bath.",
       },
+      {
+        title: "Vertebroplasty and kyphoplasty",
+        href: "/treatments/vertebroplasty-and-kyphoplasty",
+        blurb: "A separate guide to procedures for spinal compression fractures.",
+      },
     ],
   },
 
@@ -2297,6 +2347,11 @@ export const TREATMENT_ARTICLES: Article[] = [
         href: "/treatments/topicals-for-pain",
         blurb: "Gel for a reachable knee, before a needle.",
       },
+      {
+        title: "Shoulder pain",
+        href: "/conditions/shoulder-pain",
+        blurb: "A closer look at shoulder symptoms and evaluation.",
+      },
     ],
   },
 
@@ -2375,6 +2430,11 @@ export const TREATMENT_ARTICLES: Article[] = [
         title: "Comparing your options",
         href: "/treatments/comparing-your-options",
         blurb: "How to read a modest trial win, which is what most pain drugs deliver.",
+      },
+      {
+        title: "Pain Research Observatory",
+        href: "/research-observatory",
+        blurb: "Browse dated research updates, trial stages and original sources.",
       },
     ],
   },
@@ -2805,6 +2865,11 @@ export const TREATMENT_ARTICLES: Article[] = [
       { title: "Pain and emotion", href: "/understanding-pain/pain-and-emotion", blurb: "Shared circuitry." },
       { title: "Physical & behavioral therapies", href: "/treatments/physical-and-behavioral-therapies", blurb: "The parent map." },
       { title: "Mind, brain, and new frontiers", href: "/future-of-pain-medicine/mind-and-brain", blurb: "Specialized imagery and newer retraining." },
+      {
+        title: "Attention and distraction",
+        href: "/understanding-pain/attention-and-distraction",
+        blurb: "Explore the role of attention in the experience of pain.",
+      },
     ],
   },
 
@@ -2868,6 +2933,11 @@ export const TREATMENT_ARTICLES: Article[] = [
       { title: "Movement as medicine", href: "/treatments/movement-as-medicine", blurb: "The active plan these adjuncts should not replace." },
       { title: "Low back pain", href: "/conditions/low-back-pain", blurb: "Where most of this evidence was gathered." },
       { title: "Physical & behavioral therapies", href: "/treatments/physical-and-behavioral-therapies", blurb: "The two-lever parent map." },
+      {
+        title: "Cannabis and cannabinoids",
+        href: "/treatments/cannabis-and-cannabinoids",
+        blurb: "Review the evidence and uncertainties around cannabis for pain.",
+      },
     ],
   },
 ];
