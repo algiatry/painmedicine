@@ -155,6 +155,7 @@ export default function PipelineMatrix() {
                 <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
                   <span className="font-semibold text-ink">{c.name}</span>
                   <PhaseBadge phase={c.phase} />
+                  {c.studyStatus && <span className="block text-sm font-semibold">{c.studyStatus}</span>}
                 </span>
                 <span className="mt-1 block text-sm text-body">{c.indication}</span>
               </span>
@@ -241,6 +242,7 @@ export default function PipelineMatrix() {
                 <td className="py-3 pr-4 text-body">{c.sponsor}</td>
                 <td className="py-3 pr-4">
                   <PhaseBadge phase={c.phase} />
+                  {c.studyStatus && <span className="block text-sm font-semibold">{c.studyStatus}</span>}
                 </td>
                 <td className="py-3 pr-4 text-body">{c.indication}</td>
                 <td className="py-3 pr-4 font-mono text-xs text-subtle">{c.updated}</td>

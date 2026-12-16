@@ -13,7 +13,7 @@
  * and each affected entry's `updated` when you re-check.
  */
 
-export const LAST_REVIEWED = "2026-11-25";
+export const LAST_REVIEWED = "2026-12-16";
 
 export type Phase =
   | "Approved"
@@ -37,6 +37,9 @@ export type Candidate = {
   modality: Modality;
   indication: string;
   phase: Phase;
+  /** Study status when the development stage alone could be misleading. */
+  studyStatus?: string;
+  registry?: { label: string; url: string };
   /** One plain-language line on why this candidate is worth watching. */
   why: string;
   /** Status nuance – a caveat, a caution, or what happens next. */
@@ -86,7 +89,7 @@ export const CANDIDATES: Candidate[] = [
         url: "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-journavx",
       },
     },
-    updated: "2026-11",
+    updated: "2026-12",
     source: {
       label: "Vertex – third-quarter 2026 results (2 Nov 2026)",
       url: "https://news.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results",
@@ -111,7 +114,7 @@ export const CANDIDATES: Candidate[] = [
         url: "https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190002B.pdf#page=28",
       },
     },
-    updated: "2026-08",
+    updated: "2026-12",
     source: {
       label: "Saluda Medical – FDA approval of Evoke",
       url: "https://www.saludamedical.com/press-releases/saluda-medical-receives-fda-approval-for-the-evoke-spinal-cord-stimulation-system-to-treat-chronic-intractable/",
@@ -134,7 +137,7 @@ export const CANDIDATES: Candidate[] = [
         url: "https://epostersonline-2.s3.amazonaws.com/asraspring2026/asraspring2026.12001ca.NORMAL.pdf",
       },
     },
-    updated: "2026-11",
+    updated: "2026-12",
     source: {
       label: "Adneuris – NDA submission for cebranopadol (9 Nov 2026)",
       url: "https://www.biospace.com/press-releases/adneuris-therapeutics-reaches-key-regulatory-milestone-with-fda-submission-of-new-drug-application-for-cebranopadol-in-moderate-to-severe-acute-pain",
@@ -143,17 +146,18 @@ export const CANDIDATES: Candidate[] = [
   {
     name: "Resiniferatoxin",
     code: "RTX",
+    studyStatus: "Study completed",
     sponsor: "Grünenthal",
     mechanism: "Ultra-potent TRPV1 agonist that quiets pain-sensing nerve endings",
     modality: "Small molecule",
     indication: "Knee osteoarthritis pain",
     phase: "Phase 3",
     why: "A single injection into the joint “defunctionalizes” the local pain nerves for long-lasting, non-opioid relief. It holds FDA Breakthrough Therapy designation.",
-    note: "In a global Phase 3 program of more than 1,800 patients.",
-    updated: "2026-08",
+    note: "Grünenthal’s Phase 3 knee osteoarthritis study NCT05449132 is listed as completed. Study completion does not establish efficacy or approval.",
+    updated: "2026-12",
     source: {
-      label: "ClinicalTrials.gov – RTX knee OA Phase 3 (NCT04044742)",
-      url: "https://clinicaltrials.gov/study/NCT04044742",
+      label: "ClinicalTrials.gov – RTX knee OA Phase 3 (NCT05449132)",
+      url: "https://clinicaltrials.gov/study/NCT05449132",
     },
   },
   {
@@ -166,7 +170,7 @@ export const CANDIDATES: Candidate[] = [
     phase: "Phase 2",
     why: "A once-daily pill hitting a brand-new, non-opioid target for nerve pain. Its Phase 2b study met its goals at the 10 mg dose, which is moving toward Phase 3.",
     note: "Holds FDA Fast Track designation. On 5 November 2026 Lexicon said the FDA has raised no objections to Phase 3 (two 12-week studies of 10 mg versus placebo) and described those studies as the plan, not as started.",
-    updated: "2026-11",
+    updated: "2026-12",
     source: {
       label: "Lexicon – third-quarter 2026 results (5 Nov 2026)",
       url: "https://investors.lexpharma.com/news-releases/news-release-details/lexicon-pharmaceuticals-reports-third-quarter-2026-financial/",
@@ -181,7 +185,7 @@ export const CANDIDATES: Candidate[] = [
     phase: "Phase 2",
     why: "Targets the same neurotrophin pain pathway as earlier anti-NGF drugs but appears to spare the joint – its Phase 2 trial improved pain and function without the joint-damage signal that sank tanezumab.",
     note: "Phase 2 results were published in The Lancet in March 2026. In early 2026 the FDA accepted Levicept's IND. The company says it is preparing further clinical development and has no studies open to new patients.",
-    updated: "2026-11",
+    updated: "2026-12",
     source: {
       label: "Levicept – LEVI-04 trials and IND status",
       url: "https://levicept.com/trials/",
@@ -196,7 +200,7 @@ export const CANDIDATES: Candidate[] = [
     phase: "Phase 2",
     why: "A reminder that even a hot new class stumbles: its acute-pain Phase 2 missed the primary endpoint in 2025, so Vertex dropped that use, but the chronic nerve-pain program continues.",
     note: "Not advancing as an acute-pain monotherapy after the August 2025 Phase 2 miss. The diabetic-neuropathy program continues: on 2 November 2026 Vertex said the Phase 2 study is on track to finish enrollment by the end of 2026, with results in mid-2027.",
-    updated: "2026-11",
+    updated: "2026-12",
     source: {
       label: "Vertex – third-quarter 2026 results (2 Nov 2026)",
       url: "https://news.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results",
@@ -212,7 +216,7 @@ export const CANDIDATES: Candidate[] = [
     phase: "Phase 2",
     why: "A non-opioid injection aimed at a nerve-pain problem with no approved drug at all: the burning, numb feet and hands left behind by chemotherapy.",
     note: "Not approved. On 23 November 2026 Dogwood said its Phase 2b study met the primary endpoint: 23.3% of patients reached at least a 50% cut in pain versus 9.2% on placebo (p=0.003), with a 4.2% discontinuation rate matching placebo. There is no FDA-approved therapy for chemotherapy-induced neuropathic pain, so a positive mid-stage result is notable; it still needs a pivotal Phase 3 trial.",
-    updated: "2026-11",
+    updated: "2026-12",
     source: {
       label: "Dogwood Therapeutics – Halneuron Phase 2b CINP topline (23 Nov 2026)",
       url: "https://www.globenewswire.com/news-release/2026/11/23/3408242/0/en/dogwood-therapeutics-announces-halneuron-meets-primary-endpoint-with-statistically-significant-pain-reduction-vs-placebo-in-phase-2b-study-of-chemotherapy-induced-neuropathic-pain.html",
@@ -220,6 +224,11 @@ export const CANDIDATES: Candidate[] = [
   },
   {
     name: "ST-503",
+    studyStatus: "Phase 1/2 study suspended",
+    registry: {
+      label: "ClinicalTrials.gov – STAND (NCT06980948)",
+      url: "https://clinicaltrials.gov/study/NCT06980948",
+    },
     sponsor: "Sangamo Therapeutics",
     mechanism:
       "Zinc-finger repressor that epigenetically dials down the SCN9A / NaV1.7 pain gene",
@@ -227,8 +236,8 @@ export const CANDIDATES: Candidate[] = [
     indication: "Idiopathic small fiber neuropathy",
     phase: "Phase 1",
     why: "The frontier's edge: a one-time gene therapy that turns down the body's master pain gene at its source in the sensory nerves, aiming for durable relief. First-in-human.",
-    note: "Not approved. Seven sites are activated in the Phase 1/2 STAND study (NCT06980948). On 13 October 2026 Sangamo said the sale of this program is expected to finish in the fourth quarter of 2026; the company is in Chapter 11. Fast Track designation. Primate data were published in 2026; still unproven in people.",
-    updated: "2026-11",
+    note: "The November 3, 2026 registry update lists the Phase 1/2 STAND study as suspended while Sangamo seeks a new sponsor. The earlier auction announcement does not establish a completed sale.",
+    updated: "2026-12",
     source: {
       label: "Sangamo – ST-503 sale-process update (13 Oct 2026)",
       url: "https://investor.sangamo.com/news-releases/news-release-details/sangamo-therapeutics-launches-auction-process-clinical-stage",
@@ -243,7 +252,7 @@ export const CANDIDATES: Candidate[] = [
     phase: "Discontinued",
     why: "The cautionary tale of the field: it clearly relieved pain, but an FDA advisory panel voted 19–1 against it over a risk of rapidly progressive joint destruction. Development was halted in 2021.",
     note: "Discontinued. Its failure reframed the whole anti-NGF class, and is the backdrop against which newer neurotrophin drugs like LEVI-04 are measured.",
-    updated: "2021-12",
+    updated: "2026-12",
     source: {
       label: "FierceBiotech – Lilly & Pfizer halt tanezumab",
       url: "https://www.fiercebiotech.com/biotech/lilly-pfizer-stop-development-osteoarthritis-drug-after-fda-rejection-extending-bleak-run",
