@@ -5,7 +5,7 @@ import { FIG } from "@/lib/fig";
 const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
 
-function TimelineFigure() {
+export function TimelineFigure() {
   return (
     <Figure caption="Shingles follows one nerve, so the rash and the pain stay in one band on one side of the body. The rash usually clears within three to five weeks. Pain that is still there about three months after the rash began is called postherpetic neuralgia.">
       <svg

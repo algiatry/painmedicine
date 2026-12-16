@@ -42,6 +42,7 @@ export const ALIASES: Record<string, string> = {
   "/what-is-pain-medicine/your-first-visit": "first appointment what to bring questions to ask my doctor",
   "/understanding-pain/pain-and-sleep": "trouble sleeping sleep problems insomnia",
   "/understanding-pain/central-sensitization": "sensitisation nociplastic amplified pain hypersensitivity pain with normal scan",
+  "/conditions": "pain atlas body map body areas",
   "/conditions/low-back-pain": "lower back pain my back hurts backache back ache lumbar spine",
   "/conditions/sciatica": "pain down my leg shooting pain down leg pinched nerve leg pain herniated disc slipped disc radiculopathy",
   "/conditions/neuropathic-pain": "nerve pain burning feet pins and needles neuropathy burning tingling numbness",
@@ -111,7 +112,7 @@ export const ALIASES: Record<string, string> = {
   "/future-of-pain-medicine/neuromodulation": "spinal cord stimulator scs brain stimulation",
 };
 
-function reviewLabel(page: PageMeta): SearchEntry["reviewLabel"] {
+export function reviewLabel(page: PageMeta): SearchEntry["reviewLabel"] {
   if (verifiedReviewer(page.status, page.review)) {
     return "Medically reviewed";
   }

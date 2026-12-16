@@ -8,7 +8,7 @@ const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
 
 /** A schematic, with candidate structures identified by leader lines. */
-function GeneratorsFigure() {
+export function GeneratorsFigure() {
   return (
     <JournalFigure
       title="What can hurt in the lower back"

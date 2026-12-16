@@ -5,7 +5,7 @@ import { FIG } from "@/lib/fig";
 const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
 
-function TransitionFigure() {
+export function TransitionFigure() {
   const points = [
     { x: 74, y: 80, label: "operation" },
     { x: 220, y: 132, label: "acute pain" },

@@ -5,7 +5,7 @@ import { FIG } from "@/lib/fig";
 const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
 
-function PatternFigure() {
+export function PatternFigure() {
   const rows = [
     {
       y: 54,

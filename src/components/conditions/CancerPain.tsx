@@ -9,7 +9,7 @@ const link =
  * Figure 1 – the three sources of cancer pain: the disease, the treatment,
  * and the years after.
  */
-function SourcesFigure() {
+export function SourcesFigure() {
   return (
     <Figure caption="Cancer pain has three sources, and they call for different tools: the disease itself, the treatments that fight it, and, for a growing population of survivors, the marks treatment leaves behind.">
       <svg

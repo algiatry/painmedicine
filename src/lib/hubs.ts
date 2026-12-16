@@ -353,8 +353,8 @@ export const HUBS: Hub[] = [
     description:
       "Find your condition by name and learn about possible causes, treatment options and when to ask for specialist care.",
     status: "sourced",
-    lastUpdated: "2026-11-15",
-    heading: "Pain conditions",
+    lastUpdated: "2026-12-16",
+    heading: "Pain Atlas",
     intro: [
       "Every pain condition has its own mechanism, its own treatment ladder, and its own research pipeline. These guides connect all three – what it is, what helps today, and what science is working on next.",
       "Guides are written from cited primary sources (WHO, NIH, guideline bodies, peer-reviewed literature) and publish with a byline while independent physician review is arranged.",

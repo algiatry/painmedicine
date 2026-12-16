@@ -9,7 +9,7 @@ const link =
 /**
  * Figure 1 – the four Budapest sign categories: what makes CRPS visible.
  */
-function SignsFigure() {
+export function SignsFigure() {
   const cards = [
     {
       x: 14,

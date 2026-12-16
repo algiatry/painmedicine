@@ -5,7 +5,7 @@ import { FIG } from "@/lib/fig";
 const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
 
-function PostureFigure() {
+export function PostureFigure() {
   return (
     <Figure caption="The shopping-cart sign: standing upright or walking commonly builds leg symptoms; sitting or bending forward opens space around the lumbar nerves and often settles them.">
       <svg

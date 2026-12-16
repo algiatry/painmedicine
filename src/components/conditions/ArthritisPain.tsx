@@ -10,7 +10,7 @@ const link =
  * Figure 1 – one word, three joints: healthy, osteoarthritis, inflammatory.
  * First page use of the SynovialJoint anatomy component, side by side.
  */
-function JointsFigure() {
+export function JointsFigure() {
   const panels = [
     {
       x: 12,

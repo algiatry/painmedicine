@@ -24,7 +24,7 @@ export default function Today() {
       <div className={styles.help}>
         <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-x-5 px-5 py-3 text-base">
           <span>Medical emergency in the US? <a href="tel:911">Call 911</a>.</span>
-          <Link href="/find-help#red-flags" prefetch={false}>When to get urgent care →</Link>
+          <Link href="/conditions#urgent-care" prefetch={false}>When to get urgent care →</Link>
         </div>
       </div>
       <div className="mx-auto max-w-6xl px-5 pb-10">

@@ -6,7 +6,7 @@ const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
 
 /** The treatment ladder as four stacked steps, widest (everyone) at the bottom. */
-function LadderFigure() {
+export function LadderFigure() {
   const steps = [
     { y: 216, x: 40, w: 600, fill: FIG.nerveTint, name: "For everyone", detail: "Exercise · weight loss if needed · education and self-management" },
     { y: 156, x: 100, w: 480, fill: FIG.nerveGround, name: "Add as needed", detail: "Anti-inflammatory gels or tablets · cane or knee brace" },

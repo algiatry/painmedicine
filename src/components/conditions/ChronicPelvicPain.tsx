@@ -18,7 +18,7 @@ const TENANTS = [
   { label: "Pelvic floor muscles", sub: "myofascial pain, found in 50–90%", x: 210, y: 150 },
 ];
 
-function NeighborhoodFigure() {
+export function NeighborhoodFigure() {
   return (
     <Figure caption="The pelvis is one small neighborhood with many tenants, and they share nerve lines. Bladder, bowel, reproductive organs, and the pelvic floor muscles all report to overlapping segments of the spinal cord, so pain from one is routinely felt as pain from another, and over time, several sources tend to hurt at once.">
       <svg
