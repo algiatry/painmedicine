@@ -1,3 +1,6 @@
+import Image from "next/image";
+import { guideCover } from "@/lib/guideCover";
+import GuideIllustrations from "@/components/GuideIllustrations";
 import GuideNextSteps from "@/components/GuideNextSteps";
 import UrgentNotice from "@/components/UrgentNotice";
 import "./reader.css";
@@ -110,22 +113,31 @@ export default async function ArticlePage({
         )}
       />
 
-      <GuideReader key={articlePath} engagementArticle={engagementArticle} />
-      <header className="border-b border-line">
-        <div className="guide-hero">
-          <div className="mx-auto grid max-w-6xl items-center gap-3 px-5 py-6 sm:grid-cols-[3fr_2fr] sm:px-6 lg:py-8">
-            <div className="min-w-0">
-              <Breadcrumbs trail={trail} />
-              <h1 className="editorial-title my-3">{a.title}</h1>
-              <span className="guide-estimate block min-h-6 text-base font-medium" />
-            </div>
-            <div aria-hidden="true" className="guide-emblem no-print">
-              <ArticleEmblem slug={a.slug} className="size-full" />
+      <header className="guide-hero">
+        <div className="mx-auto max-w-6xl px-5 sm:px-6">
+          <div className="guide-intro">
+            <Breadcrumbs trail={trail} />
+            <h1 className="editorial-title">{a.title}</h1>
+            <div className="no-print flex flex-wrap items-center gap-x-5 text-base font-semibold text-brand-strong">
+              <a className="illustration-jump hover:underline" href="#guide-illustrations">
+                Illustrations <span aria-hidden="true">↓</span>
+              </a>
+              {a.references.length > 0 && (
+                <a className="hover:underline" href="#refs-heading">
+                  {a.references.length} {a.references.length === 1 ? "reference" : "references"}
+                </a>
+              )}
             </div>
           </div>
         </div>
+        <div className="guide-cover no-print">
+          <Image src={guideCover(a)} alt="" fill unoptimized loading="eager" fetchPriority="high" className="object-cover" />
+        </div>
+      </header>
+      <GuideReader key={articlePath} engagementArticle={engagementArticle} />
+      <div className="border-b border-line">
         <div className="mx-auto max-w-6xl px-4 pb-6 sm:px-6">
-          <div className="mt-4 grid gap-3 lg:grid-cols-2">
+          <div className="guide-notices mt-5 grid gap-3 lg:grid-cols-2 lg:gap-6">
             {hub === "conditions" && (
               <UrgentNotice />
             )}
@@ -137,11 +149,6 @@ export default async function ArticlePage({
                 hub={a.hub}
                 referencesHref="#refs-heading"
               />
-              {a.references.length > 0 && (
-                <a href="#refs-heading" className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4">
-                  {a.references.length} {a.references.length === 1 ? "reference" : "references"}
-                </a>
-              )}
             </div>
           </div>
           {a.slug === "your-first-visit" && (
@@ -149,29 +156,35 @@ export default async function ArticlePage({
               Printable first visit checklist
             </Link>
           )}
-          {shortcuts.length > 0 && (
-            <nav aria-label="Quick questions" className="no-print mt-3 grid gap-2 md:grid-cols-3 md:gap-4">
-              {shortcuts.map(({ question, id }) => (
-                <a
-                  key={id}
-                  href={`#${id}`}
-                  className="flex min-h-11 items-center justify-between gap-3 rounded-xl border border-edge bg-surface px-4 py-3 font-semibold text-brand-strong shadow-sm hover:border-brand hover:underline sm:text-lg"
-                >
-                  {question}
-                  <span aria-hidden="true" className="grid size-7 shrink-0 place-items-center rounded-full bg-note">↓</span>
-                </a>
-              ))}
-            </nav>
-          )}
         </div>
-      </header>
+      </div>
 
       <div className="guide-layout mx-auto grid max-w-6xl gap-5 px-4 pt-5 sm:px-6 lg:grid-cols-[17rem_minmax(0,1fr)] lg:gap-12 lg:pt-10">
         <aside className="no-print hidden lg:block">
           <ArticleToc variant="rail" engagementArticle={engagementArticle} />
         </aside>
         <div className="mx-auto min-w-0 w-full max-w-[var(--editorial-measure)]">
-          <p className="editorial-reading text-body">{a.answer}</p>
+          <div className="mb-3 flex flex-wrap items-center gap-x-4">
+            <span className="guide-label">At a glance</span>
+            <span className="guide-estimate text-sm text-subtle" />
+          </div>
+          <p className="guide-answer editorial-reading text-body">{a.answer}</p>
+          {shortcuts.length > 0 && (
+            <nav aria-label="Quick questions" className="no-print mt-7">
+              <h2 className="mb-2 text-2xl font-semibold tracking-tight text-ink">Common questions</h2>
+              {shortcuts.map(({ question, id }) => (
+                <a
+                  key={id}
+                  href={`#${id}`}
+                  className="flex min-h-11 items-center justify-between gap-3 border-b border-line py-3 font-semibold text-brand-strong hover:underline sm:text-lg"
+                >
+                  {question}
+                  <span aria-hidden="true" className="shrink-0">↓</span>
+                </a>
+              ))}
+            </nav>
+          )}
+          <GuideIllustrations key={articlePath} />
           {(hub === "conditions" || hub === "treatments") && (
             <p className="mt-6">
               <Link href="/what-is-pain-medicine/your-first-visit" className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4">

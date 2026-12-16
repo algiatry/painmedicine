@@ -6,7 +6,10 @@ import ReadingControls from "./ReadingControls";
 
 type Bookmark = { node: HTMLElement; top: number };
 
-function readingPosition(article: HTMLElement, edge: number): Bookmark {
+function readingPosition(article: HTMLElement, toolbar: HTMLElement): Bookmark {
+  // Above the sticky threshold the toolbar is still below the cover.
+  const { top, bottom } = toolbar.getBoundingClientRect();
+  const edge = top > 0 ? 0 : bottom;
   const node = Array.from(article.querySelectorAll<HTMLElement>("h1,h2,p,figure,li,dt,dd"))
     .find(item => !item.closest("nav") && item.getBoundingClientRect().bottom > edge) ?? article;
   return { node, top: node.getBoundingClientRect().top };
@@ -69,7 +72,7 @@ export default function GuideReader({ engagementArticle }: {
       const anchor = event.target instanceof Element && event.target.closest('a[href^="#"]');
       if (!anchor) return;
       if (anchor.getAttribute("href") === "#refs-heading") {
-        const position = readingPosition(article, toolbar.getBoundingClientRect().bottom);
+        const position = readingPosition(article, toolbar);
         setBookmark(previous => previous ?? position);
         article.querySelector<HTMLDetailsElement>('[aria-labelledby="refs-heading"] details')!.open = true;
       } else {
@@ -86,10 +89,10 @@ export default function GuideReader({ engagementArticle }: {
     };
   }, []);
 
-  function sources() {
+  function sources(returnIfBookmarked = true) {
     const toolbar = bar.current!;
     const article = toolbar.closest("article")!;
-    if (bookmark) {
+    if (returnIfBookmarked && bookmark) {
       const { node, top } = bookmark;
       setBookmark(null);
       node.setAttribute("tabindex", "-1");
@@ -98,7 +101,7 @@ export default function GuideReader({ engagementArticle }: {
       return;
     }
     const heading = article.querySelector<HTMLElement>("#refs-heading")!;
-    setBookmark(readingPosition(article, toolbar.getBoundingClientRect().bottom));
+    if (!bookmark) setBookmark(readingPosition(article, toolbar));
     article.querySelector<HTMLDetailsElement>('[aria-labelledby="refs-heading"] details')!.open = true;
     heading.tabIndex = -1;
     heading.focus({ preventScroll: true });
@@ -108,7 +111,7 @@ export default function GuideReader({ engagementArticle }: {
   return (
     <div ref={bar} className="guide-toolbar no-print" data-night={night} data-focus={focus}>
       <div role="group" aria-label="Reading tools" className="reader-buttons">
-        <ArticleToc variant="inline" engagementArticle={engagementArticle} onJump={() => setBookmark(null)} />
+        <ArticleToc variant="inline" engagementArticle={engagementArticle} onJump={id => id === "refs-heading" ? sources(false) : setBookmark(null)} />
         <div className="reader-progress">
           <progress ref={progress} aria-label="Reading progress" max={100} value={0} />
           <span ref={percent} className="text-brand-strong tabular-nums" aria-hidden="true">0%</span>
@@ -116,7 +119,7 @@ export default function GuideReader({ engagementArticle }: {
         <button popoverTarget="reader-settings" aria-label="Text size and low glare">Aa</button>
         <button aria-pressed={night ?? false} onClick={() => setNight(!night)}>Night</button>
         <button aria-pressed={focus} onClick={() => setFocus(!focus)}>Focus</button>
-        <button onClick={sources}>{bookmark ? "Return" : "Sources"}</button>
+        <button onClick={() => sources()}>{bookmark ? "Return" : "Sources"}</button>
       </div>
       <div popover="auto" id="reader-settings" className="m-auto max-w-[92vw] rounded-xl border border-edge bg-surface p-5 text-body shadow-xl">
         <ReadingControls reader />
