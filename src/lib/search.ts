@@ -73,6 +73,8 @@ export const ALIASES: Record<string, string> = {
     "gabapentin lyrica cymbalta pregabalin neurontin duloxetine amitriptyline elavil anticonvulsant nerve pain meds gabapentinoids snri",
   "/treatments/topicals-for-pain":
     "voltaren diclofenac gel lidocaine patch capsaicin qutenza aspercreme salonpas topical nsaid icy hot",
+  "/treatments/pain-medicines-and-kidney-disease": "kidney disease ckd egfr renal function medication safety",
+  "/treatments/pain-medicines-and-liver-disease": "liver disease cirrhosis apap acetaminophen tylenol",
   "/treatments/medication-organ-safety": "side effects liver kidney stomach tylenol ibuprofen nsaids",
   "/treatments/interventional-procedures":
     "injections epidural steroid nerve block radiofrequency ablation spinal cord stimulator",

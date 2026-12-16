@@ -25,7 +25,7 @@ export const approaches = [
     slugs: [
       "medications-for-pain", "cgrp-and-headache-treatments", "antidepressants-and-anticonvulsants",
       "topicals-for-pain", "muscle-relaxants-for-pain", "suzetrigine", "acetaminophen-and-nsaids",
-      "medication-organ-safety", "opioid-stewardship", "opioids-for-acute-pain", "ketamine",
+      "medication-organ-safety", "pain-medicines-and-kidney-disease", "pain-medicines-and-liver-disease", "opioid-stewardship", "opioids-for-acute-pain", "ketamine",
       "buprenorphine-for-pain", "tapering-opioids",
     ],
   },
@@ -40,7 +40,7 @@ export const beyondMedication = {
 };
 export const safety = {
   label: "Safety & side effects",
-  slugs: ["medications-for-pain", "acetaminophen-and-nsaids", "medication-organ-safety", "opioid-stewardship", "tapering-opioids", "comparing-your-options"],
+  slugs: ["medications-for-pain", "acetaminophen-and-nsaids", "medication-organ-safety", "pain-medicines-and-kidney-disease", "pain-medicines-and-liver-disease", "opioid-stewardship", "tapering-opioids", "comparing-your-options"],
 };
 
 export function filterGuides(guides: TreatmentGuide[], topic: Topic | null, query: string) {

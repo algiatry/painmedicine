@@ -23,6 +23,8 @@ import MedicationsForPain from "./treatments/MedicationsForPain";
 import InterventionalProcedures from "./treatments/InterventionalProcedures";
 import PhysicalBehavioralTherapies from "./treatments/PhysicalBehavioralTherapies";
 import ComparingYourOptions from "./treatments/ComparingYourOptions";
+import PainMedicinesAndKidneyDisease from "./treatments/PainMedicinesAndKidneyDisease";
+import PainMedicinesAndLiverDisease from "./treatments/PainMedicinesAndLiverDisease";
 import MedicationOrganSafety from "./treatments/MedicationOrganSafety";
 import OpioidStewardship from "./treatments/OpioidStewardship";
 import PiriformisSyndrome from "./treatments/PiriformisSyndrome";
@@ -99,6 +101,8 @@ export const ARTICLE_BODIES: Record<string, ComponentType> = {
   "interventional-procedures": InterventionalProcedures,
   "physical-and-behavioral-therapies": PhysicalBehavioralTherapies,
   "comparing-your-options": ComparingYourOptions,
+  "pain-medicines-and-kidney-disease": PainMedicinesAndKidneyDisease,
+  "pain-medicines-and-liver-disease": PainMedicinesAndLiverDisease,
   "medication-organ-safety": MedicationOrganSafety,
   "opioid-stewardship": OpioidStewardship,
   "piriformis-syndrome": PiriformisSyndrome,

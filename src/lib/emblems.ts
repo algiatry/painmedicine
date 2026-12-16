@@ -406,6 +406,18 @@ export const EMBLEMS: Record<string, string> = {
       `<path stroke="${A}" d="M5 38c3.5-6 7-6 10.5 0s7 6 10.5 0 7-6 10.5 0" stroke-width="2.4"/>`,
   ),
 
+  "pain-medicines-and-kidney-disease": g(
+    `<path stroke="${T}" d="M17 8C5 5 2 26 9 31c5 4 12-2 8-8-4-5 9-10 0-15Zm14 0c12-3 15 18 8 23-5 4-12-2-8-8 4-5-9-10 0-15Z"/>` +
+      `<path stroke="${S}" d="M17 21q5 1 5 10v9m9-19q-5 1-5 10v9"/>` +
+      `<circle fill="${A}" stroke="none" cx="24" cy="15" r="2.5"/>`,
+  ),
+
+  "pain-medicines-and-liver-disease": g(
+    `<path stroke="${T}" d="M5 22Q6 9 21 10l20 4c5 1-1 10-9 12-11 2-13 13-24 11Q4 36 5 22Z"/>` +
+      `<path stroke="${S}" d="M24 11q-3 10 5 15"/>` +
+      `<path stroke="${A}" d="M12 21h7m-3.5-3.5v7"/>`,
+  ),
+
   // A torso with the four organs each medication class touches.
   "medication-organ-safety": g(
     `<circle stroke="${S}" cx="24" cy="9" r="4.5"/>` +
