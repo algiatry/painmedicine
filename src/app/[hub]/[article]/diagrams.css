@@ -1,0 +1,61 @@
+.diagram-tools { display: none; }
+
+@media screen and (scripting: enabled) {
+  /* Leave text-only figures and decorative charts in their original layout. */
+  .diagram-frame:has(.diagram-viewport :is(svg[role="img"], img)) > .diagram-tools {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .5rem;
+    padding: .5rem .75rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-bottom: 0;
+    border-radius: .75rem .75rem 0 0;
+    font-size: 1rem;
+    color: var(--brand-strong);
+  }
+  .diagram-frame:has(.diagram-viewport :is(svg[role="img"], img)) > .diagram-viewport {
+    border-start-start-radius: 0;
+    border-start-end-radius: 0;
+  }
+  .diagram-tools :is(button, select) {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    min-height: 44px;
+    border-radius: 2rem;
+    padding-inline: .875rem;
+    font-weight: 600;
+    background: var(--note);
+    color: var(--note-ink);
+    border: 1px solid var(--note-line);
+    cursor: pointer;
+  }
+  .diagram-tools button:hover { text-decoration: underline; }
+  .diagram-frame[data-enlarged="true"] > .diagram-viewport {
+    overflow: auto;
+    max-height: 60dvh;
+    outline-offset: -3px;
+  }
+  .diagram-frame[data-enlarged="true"] > .diagram-viewport :is(svg, img) {
+    width: calc(min(100%, var(--diagram-limit, 48rem)) * var(--diagram-scale));
+    max-inline-size: none;
+    height: auto;
+  }
+  .diagram-frame > .journal-plate { --diagram-limit: 26rem; }
+  .medical-figure .diagram-frame > .journal-plate { --diagram-limit: 22rem; }
+  /* Give an enlarged image its own row above a side-by-side legend. */
+  .diagram-frame[data-enlarged="true"] .diagram-viewport > .grid:has(> svg + dl) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .diagram-frame .max-w-52 { --diagram-limit: 13rem; }
+  .diagram-frame .max-w-2xl { --diagram-limit: 42rem; }
+}
+
+@media screen {
+  .guide-copy figure dl > div { line-height: 1.6; }
+  .guide-copy figure dt { font-size: var(--editorial-reading-size); }
+  .guide-copy figure dd { margin-block-start: .25rem; font-size: max(1rem, var(--editorial-reading-size) * .92); }
+}

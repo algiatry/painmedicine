@@ -1,6 +1,7 @@
 import illustratedGuides from "@/generated/illustratedGuides.json";
 import UrgentNotice from "@/components/UrgentNotice";
 import "./reader.css";
+import "./diagrams.css";
 import Breadcrumbs, { breadcrumbTrail } from "@/components/Breadcrumbs";
 import PatientNextSteps from "@/components/PatientNextSteps";
 import type { Metadata } from "next";

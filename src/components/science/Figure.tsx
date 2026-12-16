@@ -1,3 +1,4 @@
+import DiagramFrame from "./DiagramFrame";
 import type { CSSProperties, ReactNode } from "react";
 import AnimateOnView from "./AnimateOnView";
 
@@ -39,14 +40,9 @@ export function Figure({
 }) {
   return (
     <figure className="my-8 lg:-mx-12">
-      <div
-        className="figure-plate overflow-x-auto rounded-xl border p-4 sm:p-6"
-        role={scrollLabel ? "region" : undefined}
-        aria-label={scrollLabel}
-        tabIndex={scrollLabel ? 0 : undefined}
-      >
+      <DiagramFrame className="figure-plate overflow-x-auto rounded-xl border p-4 sm:p-6" scrollLabel={scrollLabel}>
         {animate ? <AnimateOnView>{children}</AnimateOnView> : children}
-      </div>
+      </DiagramFrame>
       <figcaption className="mt-3 flex gap-2.5 text-sm leading-relaxed text-subtle">
         <span
           aria-hidden="true"
