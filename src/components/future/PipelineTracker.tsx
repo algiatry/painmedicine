@@ -56,7 +56,7 @@ function BoardChip({
   c: Candidate;
   halted?: boolean;
 }) {
-  const label = chipLabel(c.name);
+  const label = [chipLabel(c.name), c.studyStatus].filter(Boolean).join(" · ");
   const ink = MODALITY_TINT[c.modality].text;
   const rule = MODALITY_COLOR[c.modality];
 
@@ -301,6 +301,7 @@ function CandidateCard({ c }: { c: Candidate }) {
         </div>
       </dl>
 
+      {c.registry && <a href={c.registry.url} className="mt-3 inline-block text-brand-strong underline">{c.registry.label}</a>}
       <p className="mt-3 text-body">{c.why}</p>
       {c.note && <p className="mt-2 text-sm text-subtle">{c.note}</p>}
 

@@ -28,11 +28,12 @@ function ResearchEntry({ entry }: { entry: Candidate }) {
     <details className="group border-b border-line">
       <summary className="grid cursor-pointer list-none grid-cols-[1fr_auto] items-center gap-2 py-4 hover:underline md:grid-cols-[9rem_1fr_1.5fr_auto]">
         <span className={`w-fit rounded-full px-3 py-1 text-base font-semibold ${color}`}>{phase}</span>
-        <strong className="col-start-1 text-ink md:col-auto">{name}</strong>
+        <strong className="col-start-1 text-ink md:col-auto">{name}{entry.studyStatus && <span className="block text-sm">{entry.studyStatus}</span>}</strong>
         <span className="col-start-1 md:col-auto">{indication}</span>
         <span aria-hidden="true" className="col-start-2 row-start-1 text-2xl text-brand-strong group-open:rotate-45 md:col-start-4">+</span>
       </summary>
       <div className="space-y-2 rounded-xl bg-note p-5 wrap-anywhere">
+        {entry.registry && <a className={link} href={entry.registry.url}>{entry.registry.label}</a>}
         <p>{modality} · {mechanism}</p>
         {access && (
           <>
