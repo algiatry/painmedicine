@@ -91,6 +91,42 @@ class Page(HTMLParser):
             self.capture = None
 
 
+def discovery(pages, errors):
+    # Count a source once, even if its menu and body both link to the destination.
+    inbound = {path: set() for path in pages}
+    origin = urlsplit(SITE).netloc
+    for source, page in pages.items():
+        for href in page.links:
+            target = urlsplit(urljoin(SITE + source, href))
+            path = target.path.rstrip("/") or "/"
+            if target.netloc == origin and path in inbound and path != source:
+                inbound[path].add(source)
+
+    medical = [page for page in pages.values() if page.review]
+    reviewed = sum(page.review == "reviewed" for page in medical)
+    counts = {path: len(refs) for path, refs in inbound.items()}
+    rows = sorted(counts, key=lambda path: (counts[path], path))
+    report = [
+        "## Search discovery in the rendered build",
+        f"{len(rows)} sitemap pages. {reviewed} of {len(medical)} medical pages reviewed.",
+        f"{sum(n == 0 for n in counts.values())} orphans. "
+        f"{sum(n < 3 for n in counts.values())} pages with fewer than three distinct referring pages.",
+        "", "| Page | Referring pages |", "| --- | ---: |",
+    ]
+    for path in rows:
+        if not counts[path]:
+            errors.append(f"{path} has no internal referring page")
+        elif counts[path] == 1 and pages[path].review:
+            errors.append(f"{path} has only one referring page — add a relevant second path")
+        report.append(f"| `{path}` | {counts[path]} |")
+    output = Path("reports")
+    output.mkdir(exist_ok=True)
+    (output / "discovery.md").write_text("\n".join(report) + "\n")
+    (output / "referrers.json").write_text(json.dumps(
+        {path: sorted(inbound[path]) for path in rows}, indent=2) + "\n")
+    print(*report[1:3], "See reports/discovery.md")
+
+
 def check():
     sitemap = ElementTree.parse(APP / "sitemap.xml.body")
     dates = {}
@@ -190,6 +226,7 @@ def check():
                 for q in faq["mainEntity"]
             ):
                 errors.append(f"{path} incomplete FAQ")
+    discovery(pages, errors)
     if errors:
         raise SystemExit("\n".join(errors))
     print(f"Checked {len(pages)} rendered pages and {sum(len(p.links) for p in pages.values())} links.")
