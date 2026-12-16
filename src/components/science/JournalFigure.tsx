@@ -1,3 +1,4 @@
+import DiagramFrame from "./DiagramFrame";
 import { useId, type ReactNode } from "react";
 import { FigureSourceLink, type FigureSource } from "./Figure";
 
@@ -26,13 +27,13 @@ export function JournalFigure({
 
   return (
     <figure className="journal-figure">
-      <div className="journal-plate">
+      <DiagramFrame className="journal-plate">
         <svg role="img" aria-labelledby={id} aria-describedby={`${id}-desc`} viewBox={`0 0 320 ${height}`}>
           <title id={id}>{title}</title>
           <desc id={`${id}-desc`}>{description}{transcript ? ` ${transcript}` : ""}</desc>
           {children}
         </svg>
-      </div>
+      </DiagramFrame>
       <details className="journal-transcript group">
         <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 py-2 font-semibold text-brand-strong [&::-webkit-details-marker]:hidden">
           Read figure as text

@@ -1,3 +1,4 @@
+import DiagramFrame from "./DiagramFrame";
 import Image, { type ImageProps } from "next/image";
 import { useId, type ReactNode } from "react";
 import { FigureSourceLink, type FigureSource } from "./Figure";
@@ -28,7 +29,7 @@ export function MedicalFigure({
 
   return (
     <figure className="journal-figure medical-figure">
-      <div className="journal-plate">
+      <DiagramFrame className="journal-plate">
         {media.kind === "svg" ? (
           <svg role="img" aria-labelledby={id} aria-describedby={`${id}-desc`} viewBox={media.viewBox}>
             <title id={id}>{title}</title>
@@ -46,7 +47,7 @@ export function MedicalFigure({
             alt={description}
           />
         )}
-      </div>
+      </DiagramFrame>
       {transcript && (
         <details className="journal-transcript">
           <summary className="min-h-11 cursor-pointer py-2 font-semibold text-brand-strong">
