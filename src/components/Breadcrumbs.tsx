@@ -10,6 +10,10 @@ type Props = {
   currentLabel: string;
 };
 
+/**
+ * The visible trail. Pages pass the same trail to breadcrumbList() in their
+ * single JSON-LD @graph, so markup and structured data cannot drift.
+ */
 export function breadcrumbTrail({ segments, currentLabel }: Props) {
   const trail = [{ name: "Home", path: "/" }];
   for (const [index, segment] of segments.entries()) {
@@ -17,6 +21,11 @@ export function breadcrumbTrail({ segments, currentLabel }: Props) {
     if (!name) throw new Error(`Missing breadcrumb label for ${segment}`);
     trail.push({ name, path: "/" + segments.slice(0, index + 1).join("/") });
   }
+  return trail;
+}
+
+export default function Breadcrumbs(props: Props) {
+  const trail = breadcrumbTrail(props);
 
   return trail;
 }

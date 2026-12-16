@@ -99,6 +99,7 @@ export default async function ArticlePage({
             citations: a.references,
             breadcrumb: true,
           }),
+          breadcrumbList(breadcrumbTrail({ segments: [a.hub, a.slug], currentLabel: a.title })),
           breadcrumbList(trail),
           // Same array the visible FAQ section below maps over.
           a.faqs.length > 0 && faqPage(articlePath, a.faqs),

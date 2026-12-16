@@ -94,7 +94,7 @@ export function organization(): JsonLdNode {
     "@id": ORGANIZATION_ID,
     name: SITE.name,
     url: SITE.url,
-    description: SITE.description,
+    description: SITE.definition,
     logo: `${SITE.url}/icon-512.png`,
     image: `${SITE.url}/opengraph-image`,
     publishingPrinciples: `${SITE.url}/about`,
