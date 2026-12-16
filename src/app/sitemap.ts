@@ -9,6 +9,7 @@ import { REVIEWERS } from "@/lib/reviewers";
 // Metadata and shared layout changes alone do not reset these dates.
 const STATIC_PAGES: { path: string; lastModified: string }[] = [
   { path: "", lastModified: "2026-12-13" },
+  { path: "/search", lastModified: "2026-12-15" },
   { path: "/about", lastModified: "2026-12-13" },
   { path: "/medical-disclaimer", lastModified: "2026-11-15" },
   { path: "/find-help", lastModified: "2026-11-15" },

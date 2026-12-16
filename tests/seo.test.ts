@@ -76,7 +76,8 @@ test("every guide is discoverable and sitemap dates match editorial records", ()
   const dates = new Map(entries.map(({ url, lastModified }) => [url, lastModified]));
   assert.equal(entries.length, dates.size);
   assert.equal(robots().sitemap, SITE.url + "/sitemap.xml");
-  assert.ok(!dates.has(SITE.url + "/search"));
+  assert.ok(dates.has(SITE.url + "/search"));
+  assert.ok(!entries.some(({ url }) => url.startsWith(SITE.url + "/search?")));
   for (const hub of HUBS) {
     assert.deepEqual(dates.get(`${SITE.url}/${hub.slug}`), new Date(hub.lastUpdated));
   }
