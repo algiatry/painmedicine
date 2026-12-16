@@ -49,6 +49,25 @@ const nextConfig: NextConfig = {
     remotePatterns: [],
     dangerouslyAllowSVG: false,
   },
+  async rewrites() {
+    return {
+      beforeFiles: [
+        // ISR keys are paths. Give short, unfiltered terms a distinct cache
+        // entry while keeping the public URL and GET form at /search?q=…
+        {
+          source: "/search",
+          has: [{ type: "query", key: "q", value: "(?<term>[A-Za-z0-9][A-Za-z0-9 -]{0,63})" }],
+          missing: [{ type: "query", key: "section" }, { type: "query", key: "page" }],
+          destination: "/search/results/:term",
+        },
+        {
+          source: "/search",
+          has: [{ type: "query", key: "q" }],
+          destination: "/search/results",
+        },
+      ],
+    };
+  },
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }];
   },

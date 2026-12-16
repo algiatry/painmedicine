@@ -83,7 +83,7 @@ export default function PrivacyPage() {
           guide opens that page directly.
         </p>
         <p>
-          Choosing “See all results” or submitting the search page sends your
+          Submitting either search form sends your
           words to this site in the page address. That address can appear in
           browser history and server logs. You can also{" "}
           <Link href="/conditions" className="underline hover:text-brand">browse conditions</Link>{" "}

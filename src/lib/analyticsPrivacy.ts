@@ -4,5 +4,6 @@ export function analyticsUrl(eventUrl: string, currentUrl: string) {
   const url = new URL(eventUrl, current.origin);
   const toolkit = /^\/pain-toolkit\/?$/;
   if (toolkit.test(url.pathname) || toolkit.test(current.pathname)) return null;
-  return url.pathname === "/search" ? url.origin + url.pathname : eventUrl;
+  // Strip query strings and any internal search rewrite path.
+  return /^\/search(?:\/|$)/.test(url.pathname) ? url.origin + "/search" : eventUrl;
 }

@@ -1,34 +1,8 @@
 import Link from "next/link";
-import { SITE, NAV, SUPPORT_LINKS, HELP_LINES, TREATMENT_COMPARISON } from "@/lib/site";
+import { SITE, HELP_LINES } from "@/lib/site";
+import { FOOTER_NAV } from "@/lib/footerNav";
+import FooterNav from "@/components/FooterNav";
 import BrandMark from "@/components/BrandMark";
-
-const patientTools = [
-  { label: "Pain toolkit", href: "/pain-toolkit" },
-  { label: "Reading paths", href: "/reading-paths" },
-  { label: "Visit checklist", href: "/visit-checklist" },
-  { label: "Compare treatments", href: TREATMENT_COMPARISON.href },
-];
-
-function FooterNav({ title, links, tools = false }: {
-  title: string;
-  links: readonly { label: string; href: string }[];
-  tools?: boolean;
-}) {
-  return (
-    <nav aria-label={title} className={tools ? "col-span-full row-start-2 border-y border-[#49706c] py-4 @min-[54rem]:col-auto @min-[54rem]:row-auto @min-[54rem]:border-0 @min-[54rem]:py-0" : undefined}>
-      <p className="mb-2 text-lg font-semibold text-[#b4f3e4]">{title}</p>
-      <ul className={tools ? "flex flex-wrap gap-x-5 @min-[54rem]:block" : undefined}>
-        {links.map(({ href, label }) => (
-          <li key={href}>
-            <Link href={href} prefetch={false} className="inline-flex min-h-11 items-center py-1 underline-offset-4 hover:underline @min-[54rem]:min-h-8">
-              {label}
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </nav>
-  );
-}
 
 export default function Footer() {
   return (
@@ -69,9 +43,9 @@ export default function Footer() {
               {SITE.tagline}
             </p>
           </div>
-          <FooterNav title="Explore" links={NAV} />
-          <FooterNav title="Patient tools" links={patientTools} tools />
-          <FooterNav title="Site" links={SUPPORT_LINKS} />
+          {(Object.keys(FOOTER_NAV) as (keyof typeof FOOTER_NAV)[]).map((title) => (
+            <FooterNav key={title} title={title} />
+          ))}
         </div>
 
         {/* Medical disclaimer – required on every page */}

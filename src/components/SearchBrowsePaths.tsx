@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const paths = [
   { href: "/reading-paths", label: "Guides by goal" },
-  { href: "/conditions#conditions-coverage", label: "Conditions A–Z" },
+  { href: "/conditions", label: "Conditions A–Z" },
   { href: "/treatments", label: "Treatment options" },
   { href: "/what-is-pain-medicine/your-first-visit", label: "Your first visit" },
   { href: "/find-help", label: "Find a pain specialist" },
