@@ -416,6 +416,8 @@ body {
   text-wrap: pretty;
 }
 
+html[data-text-size="extra"] { --editorial-reading-size: 1.5rem; }
+
 html[data-text-size="large"] {
   --editorial-reading-size: 1.3125rem;
 }
@@ -624,15 +626,6 @@ html[data-text-size="large"] {
 
 .clinical-guide [id^="guide-question-"] {
   scroll-margin-block-start: var(--sticky-clearance);
-}
-
-@media screen and (width < 64rem) and (height >= 36rem) {
-  .clinical-guide { --sticky-clearance: 9rem; }
-  .guide-menu {
-    position: sticky;
-    top: 4.3rem;
-    z-index: 10;
-  }
 }
 
 @media screen {

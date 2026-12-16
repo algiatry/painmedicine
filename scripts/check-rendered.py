@@ -20,6 +20,9 @@ class Page(HTMLParser):
         self.mains = 0
         self.headings = 0
         self.urgent_notices = []
+        self.is_guide = False
+        self.in_guide = False
+        self.chapters = []
         self.label_ids = set()
         self.duplicate_ids = set()
         self.missing_alt = 0
@@ -45,6 +48,11 @@ class Page(HTMLParser):
             self.lang = a.get("lang", "")
         if tag == "main":
             self.mains += 1
+        if tag == "article" and "data-toc-root" in a:
+            self.is_guide = True
+            self.in_guide = True
+        if tag == "h2" and self.in_guide and a.get("id"):
+            self.chapters.append(a["id"])
         if tag == "h1":
             self.headings += 1
         if tag == "aside" and a.get("aria-label") == "Red flags: when to seek urgent care":
@@ -55,7 +63,7 @@ class Page(HTMLParser):
                 self.illustrations.add(src)
         if tag == "img" and "alt" not in a:
             self.missing_alt += 1
-        for key in ("aria-labelledby", "aria-describedby"):
+        for key in ("aria-labelledby", "aria-describedby", "popovertarget"):
             self.label_ids.update(a.get(key, "").split())
         if "id" in a:
             if a["id"] in self.ids:
@@ -80,6 +88,8 @@ class Page(HTMLParser):
             self.text.append(data)
 
     def handle_endtag(self, tag):
+        if tag == "article":
+            self.in_guide = False
         if tag == "head":
             self.in_head = False
         if tag == self.capture:
@@ -176,6 +186,9 @@ def check():
     for path, page in pages.items():
         if not page.lang or page.mains != 1 or page.headings != 1:
             errors.append(f"{path} expected a document language, one main and one h1")
+        if page.is_guide and ("refs-heading" not in page.chapters or
+                              len(page.chapters) < 2 or "reader-settings" not in page.ids):
+            errors.append(f"{path} missing reader settings, reference target or chapter navigation")
         if path.startswith("/conditions/") and page.urgent_notices != [True]:
             errors.append(f"{path} expected one urgent care notice between the title and review panel")
         if "/search" not in page.links or "site-search-results" in page.ids:
