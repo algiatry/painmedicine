@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="MARKICON" />
+    <title>Illustration library · PainMedicine.com</title>
+    <!-- styles -->
+  </head>
+  <body>
+    <div class="review">
+      <strong>Clinician validation only</strong> · AI-generated illustrations
+      and draft annotations. Not for patient use.
+    </div>
+    <noscript
+      >Enable JavaScript in a local browser to review this pilot. The published
+      guides remain available at PainMedicine.com.</noscript
+    >
+    <header>
+      <div class="wrap mast">
+        <a class="logo" href="https://painmedicine.com/"
+          ><img src="MARKICON" alt="" /><span
+            >PainMedicine<span>.com</span></span
+          ></a
+        >
+        <nav aria-label="Choose a prototype">
+          <button>Spinal anatomy</button><button>Migraine mechanisms</button
+          ><button>Nerve signaling</button>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="heading">
+        <div>
+          <div class="eyebrow" id="eyebrow"></div>
+          <h1></h1>
+        </div>
+        <a class="ref" id="guide"></a>
+      </div>
+      <div class="board">
+        <section class="left" aria-label="Interactive illustration">
+          <div class="row">
+            <div class="mini" id="kind"></div>
+            <div class="tools">
+              <button
+                class="labels"
+                aria-pressed="true"
+                title="Show or hide numbered labels"
+              >
+                Labels
+              </button>
+              <div class="divider"></div>
+              <button id="minus" aria-label="Zoom out">−</button
+              ><button class="scale" title="Reset zoom" aria-label="Reset zoom">
+                100%</button
+              ><button id="plus" aria-label="Zoom in">+</button>
+            </div>
+          </div>
+          <div
+            class="viewport"
+            tabindex="0"
+            role="group"
+            aria-label="Zoomable image. Scroll when enlarged."
+          >
+            <div class="art"></div>
+          </div>
+          <div class="foot"></div>
+        </section>
+        <section class="side" aria-labelledby="panel">
+          <div class="tag" id="tag"></div>
+          <h2 id="panel"></h2>
+          <p class="help"></p>
+          <div class="list"></div>
+          <button class="play" hidden></button>
+          <div class="peptide" hidden>
+            <strong>What is CGRP?</strong>
+            <p>
+              It’s a peptide released by the trigeminal nerve. It acts on the
+              brain’s pain-sensitive coverings and contributes to migraine pain.
+            </p>
+          </div>
+          <div class="slide">
+            <button class="control prev"></button><span></span
+            ><button class="control next"></button>
+          </div>
+        </section>
+      </div>
+      <div class="sr" aria-live="polite" id="live"></div>
+      <p class="caption"></p>
+      <details id="transcript">
+        <summary>Read the illustration as text</summary>
+        <div></div>
+      </details>
+      <details id="original">
+        <summary>Compare with the source diagram</summary>
+        <div></div>
+      </details>
+      <div class="bottom">
+        <span>D39 · Pending clinician validation</span
+        ><a class="ref" id="sources"></a>
+      </div>
+    </main>
+
+    <!-- logic -->
+  </body>
+</html>
