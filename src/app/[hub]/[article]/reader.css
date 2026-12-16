@@ -1,0 +1,187 @@
+/* Keep the article controls in view without stacking two sticky headers. */
+@media screen {
+  body:has(.clinical-guide) > header { position: static; }
+  .clinical-guide {
+    --sticky-clearance: calc(var(--reader-height, 4rem) + 1rem);
+    background: var(--background);
+    color: var(--body);
+  }
+  .guide-toolbar {
+    position: sticky;
+    z-index: 20;
+    top: 0;
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+  }
+  .reader-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: clamp(3px, 1vw, 12px);
+    max-width: 72rem;
+    margin: auto;
+    padding: 6px clamp(6px, 2vw, 24px);
+    font-size: clamp(.875rem, 1.5vw, 1rem);
+    font-weight: 600;
+  }
+  .reader-buttons :is(button, select) {
+    min-height: 44px;
+    border: 1px solid var(--edge);
+    border-radius: 2rem;
+    padding: 4px clamp(6px, 1vw, 16px);
+    background: var(--surface);
+    color: var(--brand-strong);
+    cursor: pointer;
+  }
+  .reader-buttons select { width: 7.5em; max-width: 100%; border-color: transparent; }
+  .reader-buttons :is(button:hover, [aria-pressed="true"]) {
+    border-color: var(--brand);
+    background: var(--note);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .guide-toolbar progress {
+    display: block;
+    width: 100%;
+    height: 4px;
+    border: 0;
+    appearance: none;
+    background: var(--line);
+    accent-color: var(--brand);
+  }
+  .guide-toolbar progress::-webkit-progress-bar { background: var(--line); }
+  .guide-toolbar progress::-webkit-progress-value { background: var(--brand); }
+  .guide-toolbar progress::-moz-progress-bar { background: var(--brand); }
+  .guide-hero { background: #103d3b; color: white; }
+  .guide-hero :is(nav, nav span, h1) { color: inherit; }
+  .guide-hero a:hover { color: #ffda94; text-decoration: underline; }
+  .guide-estimate { color: #ffda94; }
+  .guide-landscape { height: clamp(5rem, 23vw, 11rem); background: url(/valley.svg) center / contain no-repeat; }
+  .guide-rail { top: var(--sticky-clearance); max-height: calc(100dvh - var(--sticky-clearance) - 1rem); }
+  .guide-layout > div > p:first-child { font-size: calc(var(--editorial-reading-size) * 1.15); line-height: 1.55; }
+  .guide-copy > h2:is(:nth-of-type(3), :nth-of-type(6))::before {
+    content: "";
+    display: block;
+    height: 4rem;
+    margin-bottom: 1rem;
+    border-radius: .8rem;
+    background: #103d3b url(/discovery/signal.svg) center / contain no-repeat;
+  }
+  .guide-copy > h2:nth-of-type(6)::before { background-image: url(/valley.svg); }
+  .clinical-guide:has(.guide-toolbar[data-night="true"]) {
+    .guide-hero { background: #142f3b; color: white; }
+    .guide-landscape { background-image: url(/today/night.svg); border-radius: 1rem; opacity: .85; }
+  }
+  .clinical-guide:has(.guide-toolbar[data-focus="true"]) {
+    .guide-layout { display: block; }
+    .guide-layout > aside, .guide-landscape, nav[aria-label="Quick questions"],
+    .guide-copy > h2::before { display: none; }
+    .guide-hero { color: var(--ink); background: var(--background); }
+    .guide-estimate, .guide-hero a:hover { color: var(--brand-strong); }
+  }
+
+}
+@media (scripting: none) {
+  .guide-toolbar, .guide-estimate { display: none; }
+}
+/* Some legacy diagrams extend past the text measure on wide displays. */
+@media (width < 80rem) {
+  .guide-copy figure { margin-inline: 0; }
+}
+@media (max-height: 27rem), (max-width: 18rem) {
+  .guide-toolbar { position: static; }
+  .clinical-guide { --sticky-clearance: 1rem; }
+}
+
+/* Override only when the reader chooses a palette different from the device. */
+@media screen and (prefers-color-scheme: light) {
+  .clinical-guide:has(.guide-toolbar[data-night="true"]) {
+    color-scheme: dark;
+    --background: #0b1120;
+    --foreground: #cbd5e1;
+    --paper: #111a2e;
+    --surface: #0f172a;
+    --sunken: #1e293b;
+    --ink: #f1f5f9;
+    --body: #cbd5e1;
+    --muted: #94a3b8;
+    --subtle: #94a3b8;
+    --faint: #475569;
+    --line: #1e293b;
+    --edge: #334155;
+    --well: #0f172a;
+    --chrome: #020617;
+    --plate: #e2e8f0;
+    --note: #0b2b2c;
+    --note-line: #134e4a;
+    --note-ink: #99f6e4;
+    --caution: #2a1a0b;
+    --caution-line: #5c3310;
+    --caution-ink: #fde68a;
+    --brand: #5eead4;
+    --brand-strong: #99f6e4;
+    --brand-dark: #99f6e4;
+    --plate-from: #dfe6ec;
+    --plate-to: #d3dbe3;
+    --graphic-tissue: #e4bc91;
+    --graphic-nerve: #b8ceef;
+    --graphic-processing: #d8bde5;
+    --graphic-procedure: #a0d9ce;
+    --graphic-study: #c9d2df;
+    --graphic-approval: #a0d9ce;
+  }
+}
+@media screen and (prefers-color-scheme: dark) {
+  .clinical-guide:has(.guide-toolbar[data-night="false"]) {
+    color-scheme: light;
+    --background: #faf9f6;
+    --foreground: #2d3136;
+    --paper: #f4f6f3;
+    --surface: #fdfcfa;
+    --sunken: #f1f3ef;
+    --ink: #1c1e21;
+    --body: #2d3136;
+    --muted: #4b525a;
+    --subtle: #586169;
+    --faint: #cbd5e1;
+    --line: #e5e4df;
+    --edge: #e5e4df;
+    --well: #f4f4f0;
+    --chrome: #faf9f6;
+    --plate: #f4f8f7;
+    --note: #f0fdfa;
+    --note-line: #99f6e4;
+    --note-ink: #134e4a;
+    --caution: #fffbeb;
+    --caution-line: #fde68a;
+    --caution-ink: #78350f;
+    --brand: #0f766e;
+    --brand-strong: #115e59;
+    --brand-dark: #115e59;
+    --plate-from: #fbfdfc;
+    --plate-to: #f1f6f5;
+    --graphic-tissue: #744422;
+    --graphic-nerve: #344d75;
+    --graphic-processing: #574168;
+    --graphic-procedure: #155450;
+    --graphic-study: #414e60;
+    --graphic-approval: #155450;
+  }
+}
+@media screen {
+  html[data-low-glare] .clinical-guide:has(.guide-toolbar[data-night="false"]) {
+    --background: #f2efe9;
+    --surface: #f5f2ec;
+    --paper: #eae6de;
+    --body: #363a40;
+    --brand: #115e59;
+  }
+  html[data-low-glare] .clinical-guide:has(.guide-toolbar[data-night="true"]) {
+    --background: #10151a;
+    --surface: #131b22;
+    --paper: #192128;
+    --body: #bfccd5;
+    --brand: #82d5c7;
+  }
+}

@@ -23,13 +23,14 @@ function subscribe(listener: () => void) {
   };
 }
 
-export default function ReadingControls() {
+export default function ReadingControls({ reader = false }: { reader?: boolean }) {
   const preferences = useSyncExternalStore(subscribe, readPreferences, () => "");
-  const largeText = preferences[0] === "1";
+  const size = preferences[0] === "2" ? 2 : preferences[0] === "1" ? 1 : 0;
+  const largeText = size > 0;
   const lowGlare = preferences[1] === "1";
 
-  function update(text: boolean, glare: boolean) {
-    fallback = `${Number(text)}${Number(glare)}`;
+  function update(text: number, glare: boolean) {
+    fallback = `${text}${Number(glare)}`;
     try {
       localStorage.setItem(KEY, fallback);
     } catch {
@@ -40,9 +41,9 @@ export default function ReadingControls() {
 
   useEffect(() => {
     const root = document.documentElement;
-    if (largeText) root.dataset.textSize = "large";
+    if (size) root.dataset.textSize = size === 2 ? "extra" : "large";
     else delete root.dataset.textSize;
-  }, [largeText]);
+  }, [size]);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -56,21 +57,33 @@ export default function ReadingControls() {
       role="group"
       aria-label="Reading preferences"
     >
+      {reader ? (
+        <label className="flex flex-wrap items-center gap-2 font-semibold">
+          Text size
+          <select className="min-h-11 rounded-lg border border-edge bg-surface px-2" value={size}
+            onChange={event => update(Number(event.target.value), lowGlare)}>
+            <option value={0}>Standard</option>
+            <option value={1}>Large</option>
+            <option value={2}>Extra large</option>
+          </select>
+        </label>
+      ) : (
+        <button
+          type="button"
+          onClick={() => update(largeText ? 0 : 1, lowGlare)}
+          aria-pressed={largeText}
+          className={`min-h-11 rounded-md border px-3 py-2 font-medium transition-colors ${
+            largeText
+              ? "border-brand bg-note text-note-ink"
+              : "border-line bg-background text-muted hover:border-brand/50 hover:text-ink"
+          }`}
+        >
+          <span aria-hidden="true">{largeText ? "✓ " : "A+ "}</span>Larger text
+        </button>
+      )}
       <button
         type="button"
-        onClick={() => update(!largeText, lowGlare)}
-        aria-pressed={largeText}
-        className={`min-h-11 rounded-md border px-3 py-2 font-medium transition-colors ${
-          largeText
-            ? "border-brand bg-note text-note-ink"
-            : "border-line bg-background text-muted hover:border-brand/50 hover:text-ink"
-        }`}
-      >
-        <span aria-hidden="true">{largeText ? "✓ " : "A+ "}</span>Larger text
-      </button>
-      <button
-        type="button"
-        onClick={() => update(largeText, !lowGlare)}
+        onClick={() => update(size, !lowGlare)}
         aria-pressed={lowGlare}
         className={`min-h-11 rounded-md border px-3 py-2 font-medium transition-colors ${
           lowGlare

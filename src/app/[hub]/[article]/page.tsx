@@ -1,3 +1,4 @@
+import "./reader.css";
 import Breadcrumbs, { breadcrumbTrail } from "@/components/Breadcrumbs";
 import PatientNextSteps from "@/components/PatientNextSteps";
 import type { Metadata } from "next";
@@ -20,7 +21,7 @@ import { SITE, TREATMENT_COMPARISON, correctionHref } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
 import ArticleEmblem from "@/components/ArticleEmblem";
 import ArticleToc from "@/components/ArticleToc";
-import ReadingControls from "@/components/ReadingControls";
+import GuideReader from "@/components/GuideReader";
 
 export const dynamicParams = false;
 
@@ -106,10 +107,19 @@ export default async function ArticlePage({
         )}
       />
 
-      <header className="border-b border-line bg-[#e4f3ed] dark:bg-note">
-        <div className="mx-auto max-w-6xl px-4 pt-5 pb-6 sm:px-6 sm:pt-7">
-          <Breadcrumbs trail={trail} />
-          <h1 className="editorial-title mt-5">{a.title}</h1>
+      <GuideReader key={articlePath} engagementArticle={engagementArticle} />
+      <header className="border-b border-line">
+        <div className="guide-hero">
+          <div className="mx-auto grid max-w-6xl items-center gap-3 px-4 py-5 sm:px-6 lg:grid-cols-[3fr_2fr] lg:py-7">
+            <div className="min-w-0">
+              <Breadcrumbs trail={trail} />
+              <h1 className="editorial-title my-3">{a.title}</h1>
+              <span className="guide-estimate block min-h-6 text-base font-medium" />
+            </div>
+            <div aria-hidden="true" className="guide-landscape no-print" />
+          </div>
+        </div>
+        <div className="mx-auto max-w-6xl px-4 pb-6 sm:px-6">
           <div className="mt-4 grid gap-3 lg:grid-cols-2">
             {hub === "conditions" && (
               <aside
@@ -161,16 +171,12 @@ export default async function ArticlePage({
         </div>
       </header>
 
-      <div className="mx-auto grid max-w-6xl gap-5 px-4 pt-5 sm:px-6 lg:grid-cols-[17rem_minmax(0,1fr)] lg:gap-12 lg:pt-10">
+      <div className="guide-layout mx-auto grid max-w-6xl gap-5 px-4 pt-5 sm:px-6 lg:grid-cols-[17rem_minmax(0,1fr)] lg:gap-12 lg:pt-10">
         <aside className="no-print hidden lg:block">
           <ArticleToc variant="rail" engagementArticle={engagementArticle} />
         </aside>
         <div className="mx-auto min-w-0 w-full max-w-[var(--editorial-measure)]">
-          <ArticleToc variant="inline" engagementArticle={engagementArticle} />
           <p className="editorial-reading text-body">{a.answer}</p>
-          <div className="mt-4">
-            <ReadingControls />
-          </div>
           {(hub === "conditions" || hub === "treatments") && (
             <p className="mt-6">
               <Link href="/what-is-pain-medicine/your-first-visit" className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4">
@@ -182,7 +188,7 @@ export default async function ArticlePage({
           <PatientNextSteps path={articlePath} />
 
           {Body && (
-            <div className="editorial-reading mt-6 sm:mt-10">
+            <div className="guide-copy editorial-reading mt-6 sm:mt-10">
               <Body />
             </div>
           )}
@@ -232,7 +238,7 @@ export default async function ArticlePage({
             </dl>
           </section>
 
-          <section aria-labelledby="refs-heading" className="mt-12">
+          <section aria-labelledby="refs-heading" className="mt-12 rounded-2xl border border-note-line bg-note p-4 sm:p-6">
             <h2
               id="refs-heading"
               className="text-2xl sm:text-[1.75rem] font-bold tracking-tight text-ink"
@@ -331,6 +337,11 @@ export default async function ArticlePage({
             </nav>
           )}
 
+          <nav aria-label="After reading" className="mt-10 flex flex-wrap items-center justify-between gap-x-4 rounded-2xl bg-paper p-4 font-semibold text-brand-strong underline underline-offset-4">
+            <a href="#main-content" className="py-2">Back to top ↑</a>
+            <Link href="/visit-checklist" prefetch={false} className="py-2">Prepare for a visit</Link>
+            <Link href="/pain-toolkit" prefetch={false} className="py-2">Pain Toolkit</Link>
+          </nav>
           <p className="mt-12 border-t border-line pt-6 text-sm text-subtle">
             This page is educational and is not a substitute for professional
             medical advice. Talk with a qualified clinician about your own

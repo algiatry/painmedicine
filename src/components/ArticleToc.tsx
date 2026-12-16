@@ -12,8 +12,7 @@ type Heading = { id: string; text: string };
  *
  * Rendered in two places, each gated by CSS:
  *   - variant="rail"   → the sticky desktop side rail (hidden below lg)
- *   - variant="inline" → a collapsible <details> at the top of the article
- *                        for narrow screens (hidden at lg and up)
+ *   - variant="inline" → a section selector in the reading toolbar
  *
  * The active section is tracked with an animation frame and highlighted
  * in the rail. With no JS (or before hydration) nothing renders, and the
@@ -22,8 +21,10 @@ type Heading = { id: string; text: string };
 export default function ArticleToc({
   variant = "rail",
   engagementArticle,
+  onJump,
 }: {
   variant?: "rail" | "inline";
+  onJump?: () => void;
   engagementArticle?: "interventional-procedures" | "pipeline";
 }) {
   const [headings, setHeadings] = useState<Heading[]>([]);
@@ -74,6 +75,28 @@ export default function ArticleToc({
     };
   }, [variant]);
 
+  if (variant === "inline") {
+    return (
+      <select
+        aria-label="Jump to section"
+        value=""
+        onChange={(event) => {
+          const id = event.target.value;
+          const target = document.getElementById(id);
+          if (!target) return;
+          onJump?.();
+          if (engagementArticle) track("article_section_jump", { article: engagementArticle, section: id, variant });
+          target.tabIndex = -1;
+          target.focus({ preventScroll: true });
+          target.scrollIntoView();
+        }}
+      >
+        <option value="" disabled>Sections</option>
+        {headings.map(h => <option key={h.id} value={h.id}>{h.text}</option>)}
+      </select>
+    );
+  }
+
   if (headings.length < 2) return null;
 
   const list = (
@@ -84,10 +107,7 @@ export default function ArticleToc({
           <li key={h.id}>
             <a
               href={`#${h.id}`}
-              onClick={(event) => {
-                if (variant === "inline") {
-                  event.currentTarget.closest("details")?.removeAttribute("open");
-                }
+              onClick={() => {
                 if (!engagementArticle) return;
                 track("article_section_jump", {
                   article: engagementArticle,
@@ -96,9 +116,7 @@ export default function ArticleToc({
                 });
               }}
               aria-current={active ? "location" : undefined}
-              className={`flex items-center rounded-e border-s-2 ps-3 transition-colors ${
-                variant === "inline" ? "min-h-11 py-2" : "py-2"
-              } ${
+              className={`flex items-center rounded-e border-s-2 ps-3 transition-colors py-2 ${
                 active
                   ? "border-brand bg-note font-semibold text-brand-strong"
                   : "border-line text-subtle hover:border-subtle hover:text-brand"
@@ -112,39 +130,8 @@ export default function ArticleToc({
     </ol>
   );
 
-  if (variant === "inline") {
-    return (
-      <details
-        className="guide-menu group no-print mb-5 max-h-[60dvh] overflow-y-auto border-y border-line bg-chrome lg:hidden"
-        onKeyDown={(event) => {
-          if (event.key === "Escape" && event.currentTarget.open) {
-            event.currentTarget.open = false;
-            event.currentTarget.querySelector("summary")?.focus();
-          }
-        }}
-      >
-        <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 py-3 font-semibold text-brand-strong marker:content-none [&::-webkit-details-marker]:hidden">
-          On this page
-          <svg
-            aria-hidden="true"
-            viewBox="0 0 20 20"
-            className="size-4 text-subtle transition-transform group-open:rotate-180"
-            fill="currentColor"
-          >
-            <path
-              fillRule="evenodd"
-              d="M5.3 7.3a1 1 0 0 1 1.4 0L10 10.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 0-1.4Z"
-              clipRule="evenodd"
-            />
-          </svg>
-        </summary>
-        <nav aria-label="On this page" className="border-t border-line px-4 py-2">{list}</nav>
-      </details>
-    );
-  }
-
   return (
-    <nav aria-label="On this page" className="sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto overscroll-contain p-1">
+    <nav aria-label="On this page" className="guide-rail sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto overscroll-contain p-1">
       <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-brand-strong">
         On this page
       </p>
