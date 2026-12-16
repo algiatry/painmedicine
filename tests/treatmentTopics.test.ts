@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import { readingLinks, readingMap } from "../src/lib/treatmentReading";
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -53,4 +54,11 @@ test("comparison follows reordered FAQs and never substitutes a missing question
   assert.equal(readingLinks(slug, questions.reverse()).benefits?.id, "guide-question-4");
   assert.equal(readingLinks(slug, []).benefits, undefined);
   assert.equal(readingLinks(slug, questions).safety, undefined);
+});
+
+test("each explorer approach has distinct clinical artwork", () => {
+  assert.equal(new Set(approaches.map(({ art }) => art)).size, approaches.length);
+  for (const { art } of approaches) {
+    assert.ok(existsSync(`public/clinical/${art}.webp`), art);
+  }
 });

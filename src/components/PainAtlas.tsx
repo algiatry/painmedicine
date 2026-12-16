@@ -162,6 +162,7 @@ function Results({ guides, area }: { guides: AtlasGuide[]; area: Region | null }
                     {title} →
                   </Link>
                 ))}
+                <Link href="/treatments" prefetch={false}>Open Treatment Explorer →</Link>
               </details>
             )}
             {!area && <a href="#atlas-results">↑ Back to conditions</a>}

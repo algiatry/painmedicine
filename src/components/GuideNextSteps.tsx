@@ -62,6 +62,9 @@ export default function GuideNextSteps({ article }: { article: Article }) {
         })}
       </ul>
       <div className="mt-2 flex flex-wrap justify-between gap-x-3 text-sm font-semibold text-brand-strong underline underline-offset-4">
+        {article.hub === "conditions" && (
+          <Link href="/treatments#compare" prefetch={false} className="py-3">Compare treatment guides</Link>
+        )}
         <Link href="/pain-toolkit" prefetch={false} className="py-3">Pain Toolkit</Link>
         {illustrated && <Link href="/illustrations" prefetch={false} className="py-3">Illustration library</Link>}
         <a href="#main-content" className="py-3">Back to top ↑</a>
