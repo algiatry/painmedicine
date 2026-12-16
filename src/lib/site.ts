@@ -5,6 +5,12 @@ export const SITE = {
   tagline: "Understand pain. Understand your options.",
   description:
     "Patient-first education on pain medicine, covering what the specialty is, how pain works, current treatments, and pain research in development.",
+  /**
+   * Entity definition: shown under the homepage hero AND used as the
+   * Organization node's JSON-LD description, so the two never drift.
+   */
+  definition:
+    "Pain medicine is a board-certified medical specialty that diagnoses and treats acute, chronic and cancer-related pain. PainMedicine.com offers independent, patient-first education on the specialty, how pain works, current treatments and pain research in development, built entirely from cited primary sources.",
   /** Public inbox for reviewer applications and corrections. Empty = not shown. */
   editorialEmail: process.env.EDITORIAL_EMAIL?.trim() ?? "",
 } as const;

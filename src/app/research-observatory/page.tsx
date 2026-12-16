@@ -4,6 +4,7 @@ import JsonLd from "@/components/JsonLd";
 import ReviewByline from "@/components/ReviewByline";
 import { pageMetadata } from "@/lib/metadata";
 import { observatory } from "@/lib/observatory";
+import { aboutFor, jsonLdGraph, medicalWebPage } from "@/lib/schema";
 import { jsonLdGraph, medicalWebPage } from "@/lib/schema";
 import Explorer from "./Explorer";
 
@@ -13,6 +14,7 @@ export const metadata = pageMetadata(meta);
 export default function ObservatoryPage() {
   return (
     <article className="wrap-anywhere text-body">
+      <JsonLd data={jsonLdGraph(medicalWebPage({ ...meta, about: aboutFor("future-of-pain-medicine", "", true) }))} />
       <JsonLd data={jsonLdGraph(medicalWebPage(meta))} />
       <header className="bg-[#103d3c] text-white">
         <div className="mx-auto grid max-w-6xl grid-cols-[3fr_2fr] items-center gap-y-4 px-4 py-8 sm:px-6">

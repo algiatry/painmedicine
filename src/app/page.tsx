@@ -3,14 +3,13 @@ import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { jsonLdGraph, organization, website } from "@/lib/schema";
 import { pageMetadata } from "@/lib/metadata";
-import { NAV } from "@/lib/site";
+import { NAV, SITE } from "@/lib/site";
 
 // Title and description inherit the root layout defaults; this adds the
 // homepage canonical (/) and og:url, the one route that otherwise had none.
 export const metadata = pageMetadata({ path: "/" });
 import { ALL_ARTICLES } from "@/lib/articles";
 import HeroFigure from "@/components/HeroFigure";
-import TrustBadge from "@/components/TrustBadge";
 import HubIcon from "@/components/HubIcon";
 
 /** Curated flagship reads – keeps the site's strongest pages one click deep. */
@@ -98,6 +97,7 @@ export default function Home() {
               Independent pain education
             </p>
             <h1 id="home-title" className="mt-6 text-[clamp(2.125rem,10.8vw,4.5rem)] leading-[1.04] font-semibold tracking-[-0.045em] text-ink lg:text-[clamp(3rem,5.5vw,4.5rem)]">
+              <span className="sr-only">Pain medicine, explained. </span>
               Pain is real. <br />
               <span className="text-brand">So are your options.</span>
             </h1>
@@ -118,6 +118,9 @@ export default function Home() {
             </Link>
           </div>
           <HeroFigure />
+          <p className="max-w-3xl text-base leading-relaxed text-muted lg:col-span-2">
+            {SITE.definition}
+          </p>
         </div>
         <div className="bg-[#e6f3ef] text-[#154c49] dark:bg-[#162e33] dark:text-white">
           <ul className="mx-auto grid max-w-6xl grid-cols-2 gap-3 px-5 py-5 text-sm font-medium sm:px-6 md:flex md:flex-wrap md:justify-between md:text-base">
@@ -126,7 +129,12 @@ export default function Home() {
                 <span aria-hidden="true">✓</span>{item}
               </li>
             ))}
-            <li><TrustBadge>Clinician review in progress</TrustBadge></li>
+            <li className="flex items-baseline gap-2">
+              <span aria-hidden="true">✓</span>
+              <Link href="/reviewers" className="underline underline-offset-4 hover:text-brand-strong dark:hover:text-white">
+                How our review works
+              </Link>
+            </li>
           </ul>
         </div>
       </section>
