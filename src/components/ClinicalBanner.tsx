@@ -7,7 +7,7 @@ export default function ClinicalBanner({
   children,
   night = false,
 }: {
-  art: "neuron" | "spine" | "therapy" | "pool";
+  art: "neuron" | "spine" | "therapy" | "pool" | "walk";
   label: string;
   title: string;
   children: React.ReactNode;
