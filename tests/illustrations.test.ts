@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { buildIllustrations } from "../scripts/illustrations";
 import { regions } from "../src/lib/conditionRegions";
-import { fromRegion, collections, guidePath, matchesFigure } from "../src/lib/illustrations";
+import { guideAnchor, guideFromHash, fromRegion, collections, guidePath, matchesFigure } from "../src/lib/illustrations";
 import { ALL_ARTICLES } from "../src/lib/articles";
 
 const figures = buildIllustrations();
@@ -37,5 +37,16 @@ test("each Atlas area includes the illustrated condition guides and their featur
     const matches = figures.filter((item) => fromRegion(item, region));
     assert.deepEqual(new Set(matches.map(guidePath)), new Set(region.slugs.map((slug) => "/conditions/" + slug)));
     assert.ok(matches.some((item) => item.slug === region.featured));
+  }
+});
+
+test("illustration shortcuts resolve only exact guide fragments", () => {
+  for (const item of figures) {
+    const match = guideFromHash(figures, "#" + guideAnchor(item.slug));
+    assert.ok(match);
+    assert.equal(guidePath(match), guidePath(item));
+  }
+  for (const unknown of ["", "#guide-", "#guide-pain", "#migraine", "#guide-migraine-extra"]) {
+    assert.equal(guideFromHash(figures, unknown), undefined);
   }
 });

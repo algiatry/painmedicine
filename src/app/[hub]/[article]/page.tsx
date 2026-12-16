@@ -1,4 +1,4 @@
-import illustratedGuides from "@/generated/illustratedGuides.json";
+import GuideNextSteps from "@/components/GuideNextSteps";
 import UrgentNotice from "@/components/UrgentNotice";
 import "./reader.css";
 import "./diagrams.css";
@@ -265,6 +265,7 @@ export default async function ArticlePage({
             </details>
           </section>
 
+          {a.related.length === 0 && <GuideNextSteps article={a} />}
           {a.related.length > 0 && (
             <section aria-labelledby="related-heading" className="mt-12">
               <h2
@@ -281,6 +282,7 @@ export default async function ArticlePage({
                   Back to {parentTitle}
                 </Link>
               )}
+              <GuideNextSteps article={a} />
               {relatedGroups.map(({ labels, title }) => {
                 const items = a.related.filter(({ href }) => {
                   const section = href.split("/")[1];
@@ -289,7 +291,7 @@ export default async function ArticlePage({
                 if (!items.length) return null;
                 return (
                   <div key={title} className="mt-6">
-                    <h3 className="mb-1 text-xl font-semibold text-ink">{title}</h3>
+                    <h3 id={`related-${labels[0]}`} tabIndex={-1} className="mb-1 scroll-mt-[var(--sticky-clearance)] text-xl font-semibold text-ink">{title}</h3>
                     <ul role="list">
                       {items.map((r) => (
                         <li key={r.href}>
@@ -332,14 +334,6 @@ export default async function ArticlePage({
             </nav>
           )}
 
-          <nav aria-label="After reading" className="mt-10 flex flex-wrap items-center justify-between gap-x-4 rounded-2xl bg-paper p-4 font-semibold text-brand-strong underline underline-offset-4">
-            <a href="#main-content" className="py-2">Back to top ↑</a>
-            <Link href="/visit-checklist" prefetch={false} className="py-2">Prepare for a visit</Link>
-            {illustratedGuides.includes(a.slug) && (
-              <Link href="/illustrations" prefetch={false} className="py-2">Illustration library</Link>
-            )}
-            <Link href="/pain-toolkit" prefetch={false} className="py-2">Pain Toolkit</Link>
-          </nav>
           <p className="mt-12 border-t border-line pt-6 text-sm text-subtle">
             This page is educational and is not a substitute for professional
             medical advice. Talk with a qualified clinician about your own

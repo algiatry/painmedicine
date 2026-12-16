@@ -76,3 +76,11 @@ export const collections = [
     ],
   },
 ];
+
+export function guideAnchor(slug: string) {
+  return `guide-${slug}`;
+}
+
+export function guideFromHash(items: Illustration[], hash: string) {
+  return items.find((item) => hash === "#" + guideAnchor(item.slug));
+}
