@@ -683,7 +683,7 @@ html[data-text-size="large"] {
 }
 
 /* Keep the underlying article still while the header menu or search is open. */
-html:has(body > header dialog[open]) {
+html:has(dialog[open]) {
   overflow: hidden;
 }
 

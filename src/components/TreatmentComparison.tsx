@@ -103,6 +103,7 @@ export default function TreatmentComparison({ guides, pair, choose }: {
         </div>
         <p className="mt-2">Guides can cover different conditions. Comparing them doesn’t mean both options fit your situation.</p>
         <Link prefetch={false} href={TREATMENT_COMPARISON.href} className={link}>How to weigh the evidence →</Link>
+        <Link prefetch={false} href="/illustrations" className={link + " ms-4"}>Illustration library →</Link>
         <label className="treatment-control my-4 flex flex-wrap items-center justify-between gap-2">
           What would you like to compare?
           <select autoComplete="off" className={field + " sm:max-w-sm"} value={lens} onChange={(e) => setLens(e.target.value as Lens)}>

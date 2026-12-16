@@ -1,3 +1,4 @@
+import illustratedGuides from "@/generated/illustratedGuides.json";
 import UrgentNotice from "@/components/UrgentNotice";
 import "./reader.css";
 import Breadcrumbs, { breadcrumbTrail } from "@/components/Breadcrumbs";
@@ -331,6 +332,9 @@ export default async function ArticlePage({
           <nav aria-label="After reading" className="mt-10 flex flex-wrap items-center justify-between gap-x-4 rounded-2xl bg-paper p-4 font-semibold text-brand-strong underline underline-offset-4">
             <a href="#main-content" className="py-2">Back to top ↑</a>
             <Link href="/visit-checklist" prefetch={false} className="py-2">Prepare for a visit</Link>
+            {illustratedGuides.includes(a.slug) && (
+              <Link href="/illustrations" prefetch={false} className="py-2">Illustration library</Link>
+            )}
             <Link href="/pain-toolkit" prefetch={false} className="py-2">Pain Toolkit</Link>
           </nav>
           <p className="mt-12 border-t border-line pt-6 text-sm text-subtle">
