@@ -1,13 +1,16 @@
+export const urgentHref = "/conditions#urgent-care";
+
 export const choices = [
   {
     "title": "I need relief now",
     "subtitle": "Explore self-care options",
+    "shortTitle": "Relief now",
     "icon": "progress" as const,
     "intro": "Start with one topic that feels manageable. For new or worsening pain, check when to seek care first.",
     "guides": [
       {
         "title": "When to get urgent care",
-        "href": "/conditions#urgent-care"
+        "href": urgentHref
       },
       {
         "title": "Pacing everyday activities",
@@ -22,12 +25,13 @@ export const choices = [
   {
     "title": "I’m having a flare",
     "subtitle": "Plan around a difficult day",
+    "shortTitle": "A flare",
     "icon": "visit" as const,
     "intro": "If this feels different from your usual pain, start with the urgent care guide. For a familiar flare, explore pacing or put what’s changed into words.",
     "guides": [
       {
         "title": "When to get urgent care",
-        "href": "/conditions#urgent-care"
+        "href": urgentHref
       },
       {
         "title": "Pacing for pain",
@@ -42,6 +46,7 @@ export const choices = [
   {
     "title": "I need sleep",
     "subtitle": "Find support for tonight",
+    "shortTitle": "Sleep",
     "icon": "sleep" as const,
     "intro": "Read about the connection between sleep and pain, or choose questions for your next appointment.",
     "guides": [
@@ -58,12 +63,13 @@ export const choices = [
   {
     "title": "Do I need care?",
     "subtitle": "Know when to get help",
+    "shortTitle": "Seeking care",
     "icon": "care" as const,
     "intro": "If this is a medical emergency in the US, call 911 now. This page cannot assess symptoms.",
     "guides": [
       {
         "title": "When to get urgent care",
-        "href": "/conditions#urgent-care"
+        "href": urgentHref
       },
       {
         "title": "Find a pain specialist",
