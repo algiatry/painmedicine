@@ -1,3 +1,4 @@
+import { guidePreviews } from "./previews";
 import { pageMetadata } from "@/lib/metadata";
 import Today from "./Today";
 
@@ -8,5 +9,5 @@ export const metadata = pageMetadata({
 });
 
 export default function TodayPage() {
-  return <Today />;
+  return <Today previews={guidePreviews()} />;
 }
