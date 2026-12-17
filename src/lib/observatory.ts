@@ -84,3 +84,17 @@ export function results(view: number, filter: number) {
     .flatMap(stage => CANDIDATES.filter(item => item.phase === stage));
   return topics[filter].names.map(candidate);
 }
+
+// Search only the published tracker and its curated topic associations.
+export function searchResearch(query: string) {
+  const normalize = (text: string) => text.toLowerCase().replace(/[-\s]+/g, "");
+  const term = normalize(query);
+  const matches = (text: string) => !!term && normalize(text).includes(term);
+  const groups = topics.filter(topic => matches(topic.name));
+  const items = CANDIDATES.filter(item =>
+    groups.some(group => group.names.includes(item.name)) ||
+    [item.name, item.code ?? "", item.sponsor, item.mechanism, item.indication, item.phase, item.modality].some(matches) ||
+    digest.some(event => event.name === item.name && matches(event.headline))
+  );
+  return { groups, items };
+}

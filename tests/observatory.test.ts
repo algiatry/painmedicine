@@ -1,7 +1,7 @@
 import { researchTopics, studySource } from "../src/lib/researchTopics";
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { candidate, digest, filters, limits, results, topics } from "../src/lib/observatory";
+import { candidate, digest, filters, limits, results, searchResearch, topics } from "../src/lib/observatory";
 import { CANDIDATES, LAST_REVIEWED } from "../src/lib/pipeline";
 
 test("stage and condition views cover each sourced entry and allow empty topics", () => {
@@ -50,5 +50,16 @@ test("study comparisons stay within the topic and distinguish actual completion 
       assert.ok(study.started <= (study.completed ?? study.posted));
       assert.ok((study.completed ?? study.started) <= study.posted && study.posted <= page.lastUpdated);
     }
+  }
+});
+
+test("research search uses curated topics, codes and dated headlines without duplicating programs", () => {
+  assert.deepEqual(searchResearch(" VX 993 ").items, [candidate("VX-993")]);
+  assert.deepEqual(new Set(searchResearch("NERVE pain").items), new Set(results(2, 0)));
+  assert.deepEqual(searchResearch("Dogwood").items, [candidate("Halneuron")]);
+  assert.equal(searchResearch("migraine").groups[0].name, "Migraine");
+  assert.deepEqual(searchResearch("migraine").items, []);
+  for (const term of ["  ", "---", "unknown program"]) {
+    assert.deepEqual(searchResearch(term), { groups: [], items: [] });
   }
 });
