@@ -105,14 +105,14 @@ export default function SearchDialog({ onClose, initialQuery = "" }: { onClose: 
         scrollRef.current?.scrollTo(0, 0);
         inputRef.current?.focus();
       }}>
-        <div className="bg-evergreen p-4 text-white sm:px-6">
+        <div className="[background:var(--signature-banner)] p-4 text-white sm:px-6">
           <div className="mb-2 flex items-center justify-between gap-2">
-            <h2 className="font-serif text-2xl font-semibold">Search guides and terms</h2>
+            <h2 className="font-serif text-2xl font-semibold sm:text-3xl">Search guides and terms</h2>
             <button type="button" onClick={close} className="min-h-11 shrink-0 px-1 text-sm font-semibold hover:underline focus-visible:outline-white">
               Close <span aria-hidden="true">×</span>
             </button>
           </div>
-          <div className="flex items-center gap-2 rounded-xl bg-surface px-3 focus-within:ring-2 focus-within:ring-sunlight">
+          <div className="flex items-center gap-2 rounded-full bg-surface px-4 focus-within:ring-2 focus-within:ring-sunlight">
             <SearchIcon className="size-5 shrink-0 text-subtle" />
             <input
               ref={inputRef}

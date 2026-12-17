@@ -74,9 +74,18 @@
   .guide-toolbar progress::-webkit-progress-value { background: var(--brand); }
   .guide-toolbar progress::-moz-progress-bar { background: var(--brand); }
   .guide-hero {
-    background: var(--paper);
     position: relative;
     isolation: isolate;
+  }
+  /* Keep focus mode on the reader's selected light or dark palette. */
+  .clinical-guide:not(:has(.guide-toolbar[data-focus="true"])) .guide-hero {
+    background: var(--signature-banner);
+    --ink: white;
+    --body: #e7f0ed;
+    --subtle: #d3e6e5;
+    --faint: #a4c5c7;
+    --brand: #ffce92;
+    --brand-strong: #ffce92;
   }
   .guide-intro { padding-block: 1.25rem .75rem; }
   .guide-intro h1 {
@@ -103,7 +112,7 @@
       width: 51%;
       height: auto;
       z-index: -1;
-      mask-image: linear-gradient(90deg, transparent 4%, black 32%);
+      mask-image: linear-gradient(90deg, transparent 6%, black 54%);
     }
   }
   .guide-label {
@@ -117,7 +126,7 @@
   #guide-illustrations { scroll-margin-block-start: var(--sticky-clearance); }
   .guide-notices :is(aside, .review-panel) {
     font-size: max(.9375rem, var(--editorial-reading-size) - .2rem);
-    border-radius: .375rem;
+    border-radius: var(--editorial-radius);
   }
   .guide-notices .review-panel { height: 100%; }
   .guide-notices .review-panel[data-review-state="sourced"] { border-color: var(--brand); }

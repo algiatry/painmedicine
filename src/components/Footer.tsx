@@ -39,7 +39,7 @@ export default function Footer() {
               <BrandMark size={36} className="shrink-0" />
               {SITE.shortName}
             </p>
-            <p className="mt-3 font-semibold text-xl leading-snug text-balance text-sunlight @min-[54rem]:text-2xl">
+            <p className="mt-3 font-serif font-semibold text-xl leading-snug text-balance text-sunlight @min-[54rem]:text-2xl">
               {SITE.tagline}
             </p>
           </div>
@@ -49,7 +49,7 @@ export default function Footer() {
         </div>
 
         {/* Medical disclaimer – required on every page */}
-        <div className="border-t border-[#49706c] py-5 text-[0.9375rem]">
+        <div className="border-t border-[#49706c] py-7 text-[0.9375rem]">
           <p className="leading-relaxed">
             <strong>Medical disclaimer:</strong> The content on {SITE.name} is for
             educational purposes only. It is not medical advice, and it is not a

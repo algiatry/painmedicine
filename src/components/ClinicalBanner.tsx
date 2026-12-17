@@ -6,19 +6,16 @@ export default function ClinicalBanner({
   title,
   children,
   actions,
-  night = false,
 }: {
-  art: "neuron" | "spine" | "therapy" | "pool" | "walk";
+  art: "brain" | "neuron" | "spine" | "therapy" | "pool" | "walk";
   label: string;
   title: string;
   children: React.ReactNode;
   actions?: React.ReactNode;
-  night?: boolean;
 }) {
-  const dark = night || art === "neuron";
   return (
     <header
-      className={`relative isolate overflow-hidden rounded-t-lg px-5 py-7 sm:px-9 sm:py-10 ${dark ? "bg-[#08263c] text-white" : "bg-[#e6f2f6] text-[#092e45]"}`}
+      className="relative isolate overflow-hidden rounded-t-2xl [background:var(--signature-banner)] px-5 py-7 text-white sm:px-9 sm:py-10"
     >
       <Image
         unoptimized
@@ -27,13 +24,13 @@ export default function ClinicalBanner({
         alt=""
         width={760}
         height={504}
-        className={`absolute right-0 -z-10 object-cover md:inset-y-0 md:h-full md:w-[52%] md:opacity-100 md:[mask-image:linear-gradient(90deg,transparent,black_55%)] ${actions
+        className={`absolute right-0 -z-10 object-cover md:inset-y-0 md:h-full md:w-[52%] md:opacity-85 md:[mask-image:linear-gradient(90deg,transparent,black_55%)] ${actions
           ? "bottom-0 h-36 w-full [mask-image:linear-gradient(transparent,black_35%)]"
           : "inset-y-0 h-full w-[52%] opacity-15 [mask-image:linear-gradient(90deg,transparent,black_55%)]"}`}
       />
-      <div className={actions ? "max-md:pb-32 md:w-[54%]" : "md:w-[54%]"}>
+      <div className={actions ? "max-md:pb-32 md:w-1/2" : "md:w-1/2"}>
         <p
-          className={`flex items-center gap-3 text-xs font-bold uppercase tracking-widest before:w-7 before:border-t-2 ${dark ? "text-[#afe7dd]" : "text-[#005d59]"}`}
+          className="flex items-center gap-3 text-xs font-bold uppercase tracking-widest text-sunlight before:w-7 before:border-t-2"
         >
           {label}
         </p>
