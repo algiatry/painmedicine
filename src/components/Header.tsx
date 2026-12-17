@@ -41,14 +41,14 @@ export default function Header() {
 
   return (
     <header ref={header}
-      className={`@container sticky data-[tall=true]:static top-0 z-40 border-b bg-surface transition-shadow ${
+      className={`@container sticky data-[tall=true]:static top-0 z-40 border-b bg-chrome transition-shadow ${
         scrolled
           ? "border-line shadow-[0_1px_12px_-4px_rgb(15_23_42/0.12)] dark:shadow-[0_1px_12px_-4px_rgb(0_0_0/0.5)]"
           : "border-line"
       }`}
     >
       <div className="mx-auto max-w-6xl px-2 sm:px-6">
-        <div className="flex items-center justify-between gap-1 py-3 text-ink @min-[62rem]:gap-4">
+        <div className="flex items-center justify-between gap-1 py-3 @min-[62rem]:py-4 text-ink @min-[62rem]:gap-4">
           <Link
             href="/"
             className="flex min-h-11 min-w-[44px] items-center gap-2 focus-visible:outline-brand"
@@ -92,7 +92,7 @@ export default function Header() {
       </div>
       <dialog ref={menu} aria-labelledby="guide-title" onClick={event => {
         if (event.target === event.currentTarget) close();
-      }} className="m-0 h-dvh max-h-dvh w-full max-w-none scroll-pt-24 overscroll-contain bg-chrome p-0 text-ink shadow-xl backdrop:bg-slate-950/60 md:inset-x-0 md:bottom-auto md:top-[min(5rem,11dvh)] md:mx-auto md:h-fit md:max-h-[87dvh] md:w-[94%] md:max-w-5xl md:rounded-lg md:border md:border-line">
+      }} className="m-0 h-dvh max-h-dvh w-full max-w-none scroll-pt-24 overscroll-contain bg-chrome p-0 text-ink shadow-xl backdrop:bg-slate-950/60 md:inset-x-0 md:bottom-auto md:top-[min(5rem,11dvh)] md:mx-auto md:h-fit md:max-h-[87dvh] md:w-[94%] md:max-w-5xl md:rounded-2xl md:border md:border-line">
         <div className="px-4 pb-3 wrap-anywhere sm:px-7">
           <div className="sticky top-0 z-10 flex items-center justify-between gap-3 bg-chrome py-4">
             <h2 id="guide-title" className="text-2xl font-semibold sm:text-3xl">Explore guides</h2>

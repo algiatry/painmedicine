@@ -1,11 +1,11 @@
-import ClinicalIcon from "./ClinicalIcon";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import SearchIcon from "./SearchIcon";
 
 const groups = [
   {
-    title: "Understand pain", icon: "book",
+    title: "Understand pain", art: "lumbar",
     links: [
       ["Conditions · Pain Atlas", "/conditions"],
       ["How pain works", "/understanding-pain"],
@@ -15,7 +15,7 @@ const groups = [
     ],
   },
   {
-    title: "Explore relief", icon: "visit",
+    title: "Explore relief", art: "pathway",
     links: [
       ["Pain relief today", "/pain-relief-today"],
       ["Treatments · Compare options", "/treatments"],
@@ -25,7 +25,7 @@ const groups = [
     ],
   },
   {
-    title: "Plan your care", icon: "care",
+    title: "Plan your care", art: "research",
     links: [
       ["Find help", "/find-help"],
       ["Pain Toolkit", "/pain-toolkit"],
@@ -41,10 +41,11 @@ export default function NavLinks({ close, search }: { close: () => void; search:
   return (
     <nav aria-label="Primary">
       <div className="grid gap-5 md:grid-cols-3">
-        {groups.map(({ title, icon, links }) => (
+        {groups.map(({ title, art, links }) => (
           <section key={title} className="min-w-0">
-            <div className="flex items-center gap-3">
-              <span className="grid size-11 shrink-0 place-items-center rounded-md bg-note text-brand-strong"><ClinicalIcon name={icon} /></span>
+            <div className="flex items-center gap-3 md:block">
+              <Image alt="" src={`/clinical/${art}.webp`} unoptimized width={320} height={96}
+                className="size-12 rounded-xl object-cover md:mb-3 md:h-24 md:w-full" />
               <h3 className="text-2xl font-semibold tracking-tight">{title}</h3>
             </div>
             <ul className="mt-3 grid gap-2">
@@ -52,7 +53,7 @@ export default function NavLinks({ close, search }: { close: () => void; search:
                 <li key={href}>
                   <Link href={href} prefetch={false} onNavigate={close}
                     aria-current={pathname === href ? "page" : pathname.startsWith(href + "/") ? "location" : undefined}
-                    className="group flex min-h-11 items-center justify-between gap-2 rounded-md border border-line px-3 py-2 font-semibold text-brand-strong hover:bg-note hover:underline aria-[current]:bg-note aria-[current]:underline">
+                    className="group flex min-h-11 items-center justify-between gap-2 rounded-xl border border-line bg-surface px-3 py-2 font-semibold text-brand-strong hover:bg-note hover:underline aria-[current]:bg-note aria-[current]:underline">
                     {label}<span aria-hidden="true" className="motion-safe:transition-transform group-hover:translate-x-0.5">→</span>
                   </Link>
                 </li>

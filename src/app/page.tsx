@@ -1,4 +1,5 @@
-import ArticleEmblem from "@/components/ArticleEmblem";
+import Image from "next/image";
+import { guideCover } from "@/lib/guideCover";
 import PatientNextSteps from "@/components/PatientNextSteps";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
@@ -214,16 +215,16 @@ export default function Home() {
             {FEATURED.map((item) => (
               <li
                 key={item.href}
-                className="rounded-lg border border-line bg-surface hover:border-brand"
+                className="rounded-2xl border border-line bg-surface hover:border-brand"
               >
                 <Link
                   href={item.href}
-                  className="group flex h-full items-start gap-3 p-4 transition-colors sm:p-5"
+                  className="group block h-full"
                 >
-                  <span className="grid size-12 shrink-0 place-items-center rounded-full bg-plate">
-                    <ArticleEmblem slug={item.href.split("/").pop()!} className="size-8" />
-                  </span>
-                  <div className="min-w-0 flex-1">
+                  <Image alt="" unoptimized width={380} height={160}
+                    src={guideCover({ hub: item.href.split("/")[1], slug: item.href.split("/")[2] })}
+                    className="h-32 w-full rounded-t-2xl object-cover sm:h-40" />
+                  <div className="p-4 sm:p-5">
                     <span className="text-xs font-semibold uppercase tracking-wider text-brand">
                       {item.eyebrow}
                     </span>

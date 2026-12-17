@@ -1,12 +1,12 @@
 .atlas {
   --paper-atlas: #fff;
   --wash: #e6f4f3;
-  --strong: #092c43;
+  --strong: #0c3240;
   --accent: #00655f;
   --rule: #cddfe5;
   color: var(--strong);
   color-scheme: light;
-  background: #f5f9fb;
+  background: #fdfbf6;
   border-radius: .75rem;
   margin-top: 1rem;
   overflow-wrap: anywhere;
@@ -29,8 +29,6 @@
 .atlas button[aria-pressed=true], .atlas .cta { background: var(--accent); color: var(--paper-atlas); }
 .atlas :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .kicker { font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
-.intro { padding: 1.5rem; }
-.intro h1 { font-weight: 550; font-size: clamp(2.2rem, 4.4vw, 4rem); line-height: 1.1; letter-spacing: -.04em; margin: .6rem 0 .3rem; }
 .notice, .tools, .controls, .dialogBar {
   display: flex;
   flex-wrap: wrap;
@@ -178,7 +176,6 @@
   .tools div { margin-inline: auto; }
   .stage { width: min(100%, 18rem); }
   .map { padding-block: .5rem; }
-  .intro { padding: 1rem; }
 }
 @media (40rem <= width < 64rem) {
   .grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
@@ -192,7 +189,6 @@
 @media (width < 40rem) {
   .tools { gap: 0 .7rem; font-size: .9375rem; }
   .tools div { display: flex; justify-content: center; }
-  .intro { padding: 1rem .75rem .75rem; font-size: 1rem; }
   .notice { padding: .5rem .75rem 0; font-size: .9375rem; }
   .atlas .stage span { font-size: .8125rem; padding-inline: .3rem; }
   .map .modal { padding-inline: .5rem; }

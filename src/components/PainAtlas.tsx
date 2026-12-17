@@ -1,5 +1,6 @@
 "use client";
 
+import ClinicalBanner from "./ClinicalBanner";
 import ClinicalIcon from "./ClinicalIcon";
 import { guideCover } from "@/lib/guideCover";
 import { guideAnchor } from "@/lib/illustrations";
@@ -329,11 +330,9 @@ export default function PainAtlas({ guides }: { guides: AtlasGuide[] }) {
 
   return (
     <div className={styles.atlas} data-night={night} id="atlas" tabIndex={-1}>
-      <header className={styles.intro}>
-        <p className={styles.kicker}>Conditions · Interactive guide</p>
-        <h1>Pain Atlas</h1>
-        <p>Where do you feel pain? Choose a body area to explore conditions, illustrations and treatments.</p>
-      </header>
+      <ClinicalBanner art="brain" title="Pain Atlas" label="Conditions · Interactive guide">
+        Where do you feel pain? Choose a body area to explore conditions, illustrations and treatments.
+      </ClinicalBanner>
       <div className={styles.notice}>
         <span>This map can’t assess symptoms or diagnose pain.</span>
         <a href="#urgent-care">When to get urgent care →</a>

@@ -41,7 +41,7 @@ export default function SiteSearch({ open, onOpen, onClose }: {
           onOpen();
         }}
         aria-label="Search the site"
-        className="inline-flex min-h-11 min-w-[44px] items-center justify-center gap-2 rounded-md font-semibold text-ink hover:bg-note focus-visible:outline-brand @min-[40rem]:border @min-[40rem]:border-edge @min-[40rem]:px-4"
+        className="inline-flex min-h-11 min-w-[44px] items-center justify-center gap-2 rounded-full @min-[40rem]:bg-paper font-semibold text-ink hover:bg-note focus-visible:outline-brand @min-[40rem]:border @min-[40rem]:border-edge @min-[40rem]:px-4"
       >
         <SearchIcon className="size-5 max-h-[32px] max-w-[32px]" />
         <span className="hidden @min-[40rem]:inline">Search</span>
