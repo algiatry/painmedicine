@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   path: "/privacy",
 });
 
-const LAST_UPDATED = "December 16, 2026";
+const LAST_UPDATED = "December 17, 2026";
 
 export default function PrivacyPage() {
   return (
@@ -59,6 +59,15 @@ export default function PrivacyPage() {
             referrer) without cookies, without cross-site tracking, and without
             building a profile of you. Visitors are not identifiable, and the
             data cannot be traced back to any individual.
+          </li>
+          <li>
+            <strong>Homepage artwork pilot.</strong> For 45 days starting December 17, 2026,
+            we randomly show one of two graphics. Your tab’s session storage
+            holds only the artwork name (Signal or Synapse) to keep it consistent.
+            If storage is unavailable, the choice lasts only on the current page.
+            We group homepage views by artwork in Vercel Analytics to compare
+            bounce rates. The pilot adds no click tracking and sends no search
+            terms or patient choices. New visits after the pilot use Signal.
           </li>
           <li>
             <strong>Standard server logs.</strong> The site is hosted on

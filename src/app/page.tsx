@@ -1,5 +1,4 @@
 import ArticleEmblem from "@/components/ArticleEmblem";
-import Image from "next/image";
 import PatientNextSteps from "@/components/PatientNextSteps";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
@@ -7,7 +6,7 @@ import { jsonLdGraph, organization, website } from "@/lib/schema";
 import { pageMetadata } from "@/lib/metadata";
 import { SITE } from "@/lib/site";
 import GuideDiscovery from "@/components/GuideDiscovery";
-import HomeSearch from "@/components/home/HomeSearch";
+import HomeHero from "@/components/home/HomeHero";
 import Pathways, { VisitQuestions } from "@/components/home/Pathways";
 import FeaturedFigures from "@/components/home/FeaturedFigures";
 import { collections, type Illustration } from "@/lib/illustrations";
@@ -94,22 +93,7 @@ export default function Home() {
           every other page references them by @id. */}
       <JsonLd data={jsonLdGraph(organization(), website())} />
       <section aria-labelledby="home-title">
-        <div className="relative isolate bg-paper bg-linear-to-r from-[#f5fafb] to-[#d3eaf1] dark:from-paper dark:to-surface">
-          <div className="mx-auto w-[90%] max-w-[74rem]">
-            <div className="pt-8 md:w-[55%] md:pt-14 md:pb-20">
-              <p className="flex items-center gap-3 text-xs font-bold uppercase tracking-[0.14em] text-brand-strong before:w-7 before:border-t-2 sm:text-sm">
-                Independent patient education
-              </p>
-              <h1 id="home-title" className="my-4 text-[clamp(2rem,9.5vw,3.25rem)] leading-[1.12] font-medium tracking-[-0.04em] text-ink md:mt-6 md:text-[clamp(2.25rem,4.95vw,4.5rem)]">
-                Pain is real. <span className="block text-brand">So are your options.</span>
-              </h1>
-              <p className="max-w-[32rem] text-lg leading-snug text-body lg:text-[1.375rem]">Understand what may be causing your pain, explore treatments and prepare for your next visit.</p>
-              <HomeSearch />
-            </div>
-          </div>
-          <Image src="/clinical/nerve.webp" unoptimized fetchPriority="high" loading="eager" width={762} height={506}
-            alt="" className="relative -z-10 -mt-3 h-52 w-full object-cover [mask-image:linear-gradient(transparent,black_38%)] md:absolute md:inset-y-0 md:right-0 md:mt-0 md:h-full md:w-[53%] md:object-[36%_50%] md:[mask-image:linear-gradient(90deg,transparent,black_38%)] dark:brightness-70" />
-        </div>
+        <HomeHero />
         <Pathways />
       </section>
       <GuideDiscovery />
