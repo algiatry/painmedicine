@@ -89,6 +89,7 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
   ],
   "/understanding-pain/measuring-pain": [
     { id: "pain-scale", question: "How do I choose a number from 0 to 10?" },
+    { id: "rating-examples", question: "How do I rate pain that changes during the day?" },
     { id: "describe-better", question: "What should I tell my clinician besides the number?" },
     { id: "tools", question: "What other scales do clinicians use?" },
   ],

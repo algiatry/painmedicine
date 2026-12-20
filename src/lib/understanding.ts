@@ -279,14 +279,19 @@ export const ARTICLES: Article[] = [
     hub: HUB,
     slug: "measuring-pain",
     title: "How to use the 0–10 pain scale",
-    seoTitle: "0–10 Pain Scale Chart and Examples for Your Next Visit",
+    seoTitle: "0–10 Pain Scale Chart and How to Rate Your Pain",
     description:
-      "See a 0–10 pain scale chart, choose a number and use everyday examples to describe pain. Print a weekly diary to track activity and sleep.",
+      "Use a 0–10 pain chart to rate pain now, on average and at its worst. See examples for a clinic visit and print a seven-day pain diary.",
     status: "sourced",
     lastUpdated: "2026-12-20",
     answer:
       "On a 0–10 pain scale, 0 means no pain and 10 means the worst pain you can imagine. Choose the number that fits your experience. A score is most useful when you compare it with your own earlier ratings and describe what changed in your day, such as how far you could walk.",
     faqs: [
+      {
+        question: "What does a 5 out of 10 mean on the pain scale?",
+        answer:
+          "Five is halfway between the two ends of the scale. People who choose 5 may have very different experiences. Describe what that score means for you, such as whether you could finish a walk or sleep through the night.",
+      },
       {
         question: "Is a higher pain number always worse?",
         answer:
