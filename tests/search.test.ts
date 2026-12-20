@@ -159,6 +159,8 @@ test("everyday questions lead to relevant guides and care navigation", () => {
     ["duplicate ingredients", "/treatments/medication-organ-safety"],
     ["placebo effect example", "/understanding-pain/the-placebo-effect"],
     ["placebo effect psychology", "/understanding-pain/the-placebo-effect"],
+    ["placebo conditioning", "/understanding-pain/the-placebo-effect"],
+    ["placebo analgesia", "/understanding-pain/the-placebo-effect"],
     ["classes of pain relievers", "/treatments/medications-for-pain"],
     ["common painkillers", "/treatments/medications-for-pain"],
     ["pain journal", "/pain-toolkit"],

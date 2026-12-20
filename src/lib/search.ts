@@ -41,7 +41,7 @@ export const ALIASES: Record<string, string> = {
   "/what-is-pain-medicine": "pain management pain specialist pain clinic",
   "/what-is-pain-medicine/your-first-visit": "first appointment what to bring questions to ask my doctor",
   "/understanding-pain": "understanding pain definition meaning",
-  "/understanding-pain/the-placebo-effect": "placebo effect psychology example placebo response sugar pill expectation conditioning",
+  "/understanding-pain/the-placebo-effect": "placebo effect psychology example placebo response sugar pill expectation conditioning pain cream placebo analgesia",
   "/understanding-pain/pain-and-sleep": "trouble sleeping sleep problems insomnia",
   "/understanding-pain/central-sensitization": "sensitisation nociplastic amplified pain hypersensitivity pain with normal scan",
   "/conditions": "pain atlas body map body areas",

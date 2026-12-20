@@ -255,7 +255,14 @@ export default function PainAndEmotion() {
         either enhance or diminish the pain experience.&rdquo; The effect is
         measurable: in controlled experiments, changing only what people{" "}
         <em>expected</em> changed how painful an identical heat stimulus felt
-        by roughly 15 to 30%, depending on the study.
+        by roughly 15 to 30%, depending on the study. See how researchers can
+        use heat to study{" "}
+        <Link
+          href="/understanding-pain/the-placebo-effect#psychology"
+          className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
+        >
+          expectation and conditioning in the placebo effect
+        </Link>.
       </P>
       <P>
         This is the answer to why stress makes pain worse. It is not
