@@ -120,7 +120,7 @@ export default function Toolkit({ options }: { options: Guide[] }) {
       </div>
       <noscript>
         <p>Enable JavaScript for interactive tools. You can also use these guides directly.</p>
-        <GuideLink {...TREATMENT_COMPARISON} /> · <GuideLink href="/visit-checklist" label="Visit checklist" /> · <GuideLink href="/pain-diary" label="Printable weekly pain diary" />
+        <GuideLink {...TREATMENT_COMPARISON} />
       </noscript>
       <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1fr)_18rem] print:block">
         <section ref={panel} aria-label={active} tabIndex={-1}

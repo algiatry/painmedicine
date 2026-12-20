@@ -136,6 +136,17 @@ def discovery(pages, errors):
     for page in medical:
         if "/reviewers#review-status" not in page.links:
             errors.append(f"{page.path} missing review label explanation")
+    # Keep printable tools and drug profiles reachable in the initial HTML.
+    resources = [
+        (("/search", "/pain-toolkit"), ("/pain-diary", "/headache-diary", "/visit-checklist")),
+        (("/research-observatory", "/future-of-pain-medicine/reading-clinical-trials"),
+         ("/future-of-pain-medicine/vx-993", "/future-of-pain-medicine/cebranopadol")),
+    ]
+    for sources, targets in resources:
+        for source in sources:
+            for target in targets:
+                if source not in pages or target not in pages[source].links:
+                    errors.append(f"{source} missing resource link to {target}")
     # A universal directory must not mask the loss of other referring pages.
     outside_directory = {page.path: len(inbound[page.path] - {"/search"}) for page in medical}
     for path, count in outside_directory.items():
