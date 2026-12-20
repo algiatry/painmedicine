@@ -10,18 +10,23 @@ export default function DirectoryLinks({ children }: { children: ReactNode }) {
   const followed = useRef(false);
 
   useEffect(() => {
-    function visible() {
+    // The analytics boundary can hydrate after this component. Its SDK sets
+    // up the event queue before inserting its script into the document head.
+    const observer = new MutationObserver(countView);
+    function countView() {
+      if (!window.va) return;
+      observer.disconnect();
       if (!document.hidden && !viewed.current) {
         viewed.current = true;
         track("directory_viewed");
       }
     }
-    // Let the layout mount Vercel Analytics before the first event.
-    const frame = requestAnimationFrame(visible);
-    document.addEventListener("visibilitychange", visible);
+    if (!window.va) observer.observe(document.head, { childList: true });
+    countView();
+    document.addEventListener("visibilitychange", countView);
     return () => {
-      cancelAnimationFrame(frame);
-      document.removeEventListener("visibilitychange", visible);
+      observer.disconnect();
+      document.removeEventListener("visibilitychange", countView);
     };
   }, []);
 
