@@ -57,6 +57,7 @@ export default function GuideReader({ engagementArticle }: {
       if (event.target.closest("[data-study-example] summary")) metrics.action("study_example_used");
       const anchor = event.target.closest("a");
       if (!anchor) return;
+      if (anchor.origin === location.origin) metrics.resource(anchor.pathname);
       if (anchor.closest("[data-quick-questions]")) metrics.action("guide_shortcut_used");
       if (anchor.closest('[aria-labelledby="refs-heading"]')) metrics.action("reference_click");
       if (anchor.closest('[aria-labelledby="related-heading"] ul')) metrics.action("related_guide_click");

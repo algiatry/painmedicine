@@ -8,14 +8,30 @@ export function guideMetrics(send: (name: string) => void) {
     sent.add(name);
     send(name);
   }
+  function checkReading() {
+    if (sent.has("article_engaged") && sent.has("article_50_percent")) {
+      once("article_engaged_halfway");
+    }
+  }
   return {
     tick(active: boolean) {
-      if (active && ++seconds === 45) once("article_engaged");
+      if (active && ++seconds === 45) {
+        once("article_engaged");
+        checkReading();
+      }
       return seconds >= 45;
     },
     depth(percent: number) {
-      if (percent >= 50) once("article_50_percent");
+      if (percent >= 50 && !sent.has("article_50_percent")) {
+        once("article_50_percent");
+        checkReading();
+      }
       if (percent >= 95) once("article_end_reached");
+    },
+    resource(path: string) {
+      if (path === "/pain-diary" || path === "/headache-diary" || path === "/visit-checklist") {
+        once("guide_printable_click");
+      }
     },
     action(name: "reference_click" | "related_guide_click" | "guide_print_requested" | "comparison_used"
       | "comparison_filtered" | "guide_shortcut_used" | "study_example_used") {
