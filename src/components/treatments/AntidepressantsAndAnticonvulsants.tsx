@@ -257,7 +257,7 @@ export default function AntidepressantsAndAnticonvulsants() {
       </P>
 
       <H2 id="gabapentin-vs-pregabalin">Gabapentin vs. pregabalin for nerve pain</H2>
-      <P>These two medicines act on the same target in the nervous system. Both can cause sleepiness and dizziness. Kidney function and other medicines, especially opioids, matter when a clinician weighs the risks. Ask what improvement in sleep or daily activities would make treatment worthwhile, and when to reassess it.</P>
+      <P>These two medicines act on the same target in the nervous system. Both can cause sleepiness and dizziness. <Link className={link} href="/treatments/pain-medicines-and-kidney-disease#kidney-test">Kidney function</Link> and other medicines, especially opioids, matter when a clinician weighs the risks. Ask what improvement in sleep or daily activities would make treatment worthwhile, and when to reassess it.</P>
       <P>For a specific example, explore <Link className={link} href="/conditions/diabetic-neuropathy">diabetic nerve pain</Link> and <Link className={link} href="/research-observatory/nerve-pain">how researchers measure relief in nerve pain trials</Link>.</P>
 
       <H2 id="names">Why the names throw people</H2>
@@ -344,7 +344,8 @@ export default function AntidepressantsAndAnticonvulsants() {
         The review pooled different trials, some measuring a 30% or 50%
         drop in pain and others measuring at least moderate relief.
         These rounded group estimates cannot tell you which individual
-        medicine will work better for you.
+        medicine will work better for you. See how to{" "}
+        <Link className={link} href="/future-of-pain-medicine/reading-clinical-trials#outcome">check what a trial counted as improvement</Link>.
       </P>
 
       <H2 id="risks">Which side effects need urgent help?</H2>
