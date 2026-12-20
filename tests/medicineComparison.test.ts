@@ -24,3 +24,15 @@ test("medicine lookup matches examples and classes and resets to the entire tabl
 test("every comparison row links to a published treatment guide", () => {
   for (const row of medicines) assert.ok(TREATMENT_ARTICLES.some(article => article.slug === row.slug), row.slug);
 });
+
+test("everyday searches keep anti-inflammatory claims specific to the ingredient", () => {
+  const groups = (query: string) => filterMedicines(query).map(row => row.group);
+  for (const query of ["anti inflammatory pain killers", "anti-inflammatories", "antiinflammatory pain relievers"]) {
+    assert.deepEqual(groups(query), ["NSAIDs", "Topical treatments"]);
+  }
+  assert.deepEqual(groups("muscle pain"), ["Muscle relaxants"]);
+  assert.deepEqual(groups("diclofenac NSAID"), ["Topical treatments"]);
+  assert.deepEqual(groups("lidocaine NSAID"), []);
+  assert.deepEqual(groups("acetaminophen anti-inflammatory"), []);
+  assert.deepEqual(filterMedicines("painkillers"), medicines);
+});

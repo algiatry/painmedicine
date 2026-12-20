@@ -27,7 +27,7 @@ export const medicines = [
   },
   {
     group: "Muscle relaxants", examples: "Cyclobenzaprine",
-    use: "Short-term muscle spasms", caution: "Drowsiness and driving safety",
+    use: "Short-term relief of painful muscle spasms", caution: "Drowsiness and driving safety",
     slug: "muscle-relaxants-for-pain",
   },
   {
@@ -48,13 +48,21 @@ function normalize(text: string) {
 
 export function filterMedicines(query: string) {
   if (!query.trim()) return medicines;
-  const normalized = normalize(query).replace(/\bnsaids\b/g, "nsaid");
+  const normalized = normalize(query)
+    .replace(/\bnsaids\b/g, "nsaid")
+    .replace(/\banti ?inflammator(?:y|ies)\b/g, "nsaid")
+    .replace(/\bpain (?:killers?|relievers?)\b/g, "painkillers");
   if (!normalized) return [];
-  const terms = normalized.split(" ").filter(term => !/^(for|medicines?|medications?|meds)$/.test(term));
-  if (!terms.length) return [];
+  const terms = normalized.split(" ").filter(term =>
+    !/^(for|medicines?|medications?|meds|painkillers?|analgesics?)$/.test(term));
+  if (!terms.length) return /\b(painkillers?|analgesics?)\b/.test(normalized) ? medicines : [];
+
   return medicines.filter(({ group, examples, use }) => {
-    const aliases = (group === "NSAIDs" || examples.includes("NSAID")) ? "anti inflammatory antiinflammatory" : "";
-    const text = normalize([group, examples, use, aliases].join(" "));
-    return terms.every(term => text.includes(term));
+    // Match one example at a time so diclofenac's NSAID label cannot
+    // make a search for "lidocaine NSAID" match the topical group.
+    return examples.split(", ").some(example => {
+      const text = normalize([group, example, use].join(" "));
+      return terms.every(term => text.includes(term));
+    });
   });
 }

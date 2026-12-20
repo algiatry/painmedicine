@@ -124,10 +124,16 @@ export default function MedicationsForPain() {
         pathway.
       </P>
 
-      <H2 id="everyday">How do acetaminophen and NSAIDs differ?</H2>
+      <H2 id="everyday">Which pain relievers reduce inflammation?</H2>
       <P>
-        Both can relieve pain and lower fever. NSAIDs such as ibuprofen
-        also reduce inflammation. Too much acetaminophen can damage the liver.
+        Ibuprofen and naproxen are nonsteroidal anti-inflammatory drugs
+        (NSAIDs). They can relieve pain and reduce inflammation. Diclofenac
+        gel is also an NSAID. Other topical medicines, such as lidocaine
+        and capsaicin, work differently.
+      </P>
+      <P>
+        Acetaminophen (paracetamol) relieves pain and lowers fever but has
+        little effect on inflammation. Too much can damage the liver.
         NSAIDs can cause stomach bleeding and can affect the kidneys and heart.
         Compare <Link href="/treatments/acetaminophen-and-nsaids" className={link}>
           acetaminophen and NSAIDs
@@ -137,7 +143,7 @@ export default function MedicationsForPain() {
         </Link> with a pharmacist.
       </P>
 
-      <H2 id="topicals">Topicals: relief without the body-wide dose</H2>
+      <H2 id="topicals">How do topical pain medicines work?</H2>
       <P>
         Some of the most quietly useful pain medications never have to
         travel through the stomach. The{" "}
@@ -165,9 +171,11 @@ export default function MedicationsForPain() {
         with other medicines.
       </P>
 
-      <H2 id="muscle-relaxants">Do muscle relaxants help muscle pain?</H2>
+      <H2 id="muscle-relaxants">Is there a best pain reliever for muscle pain?</H2>
       <P>
-        It depends on what is causing the pain. Clinicians sometimes consider
+        Muscle soreness and a painful spasm can feel different. Ask what
+        might be causing your symptoms before choosing a medicine.
+        Clinicians sometimes consider
         a short course for painful muscle spasms. Some medicines in this
         group cause drowsiness that can affect driving.
       </P>

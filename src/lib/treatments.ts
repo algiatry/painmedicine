@@ -153,9 +153,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "medications-for-pain",
     title: "Types of pain medication",
-    seoTitle: "Types of Pain Medication, Examples, Uses and Risks",
+    seoTitle: "Types of Pain Relievers and Common Medication Examples",
     description:
-      "Compare common pain relievers, including acetaminophen, ibuprofen, nerve pain medicines and opioids. Find examples, risks and questions for your clinician.",
+      "Look up pain medicines by name or use. Compare eight groups, see which reduce inflammation and check common risks before talking with a pharmacist.",
     status: "sourced",
     lastUpdated: "2026-12-20",
     answer:
