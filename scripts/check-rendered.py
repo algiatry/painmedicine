@@ -17,6 +17,7 @@ class Page(HTMLParser):
         self.ids = set()
         self.links = []
         self.directory_guides = []
+        self.coverage = None
         self.lang = ""
         self.mains = 0
         self.headings = 0
@@ -73,6 +74,9 @@ class Page(HTMLParser):
             if a["id"] in self.ids:
                 self.duplicate_ids.add(a["id"])
             self.ids.add(a["id"])
+        if tag == "strong" and a.get("id") == "review-coverage":
+            self.capture = tag
+            self.text = []
         if "data-review-state" in a:
             self.review = a["data-review-state"]
         if tag == "a" and "href" in a:
@@ -102,6 +106,8 @@ class Page(HTMLParser):
             value = "".join(self.text)
             if tag == "title":
                 self.titles.append(value.strip())
+            elif tag == "strong":
+                self.coverage = value.strip()
             else:
                 document = json.loads(value)
                 graph = document.get("@graph")
@@ -125,6 +131,11 @@ def discovery(pages, errors):
 
     medical = [page for page in pages.values() if page.review]
     reviewed = sum(page.review == "reviewed" for page in medical)
+    if "/reviewers" not in pages or pages["/reviewers"].coverage != f"{reviewed} of {len(medical)}":
+        errors.append("/reviewers coverage disagrees with published medical bylines")
+    for page in medical:
+        if "/reviewers#review-status" not in page.links:
+            errors.append(f"{page.path} missing review label explanation")
     # A universal directory must not mask the loss of other referring pages.
     outside_directory = {page.path: len(inbound[page.path] - {"/search"}) for page in medical}
     for path, count in outside_directory.items():

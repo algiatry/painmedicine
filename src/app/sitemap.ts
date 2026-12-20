@@ -14,7 +14,7 @@ const STATIC_PAGES: { path: string; lastModified: string }[] = [
   { path: "/pain-relief-by-situation", lastModified: "2026-12-16" },
   { path: "/illustrations", lastModified: "2026-12-16" },
   { path: "/search", lastModified: "2026-12-20" },
-  { path: "/about", lastModified: "2026-12-13" },
+  { path: "/about", lastModified: "2026-12-20" },
   { path: "/medical-disclaimer", lastModified: "2026-11-15" },
   { path: "/find-help", lastModified: "2026-11-15" },
   { path: "/reading-paths", lastModified: "2026-12-20" },
@@ -23,7 +23,7 @@ const STATIC_PAGES: { path: string; lastModified: string }[] = [
   { path: "/" + observatory.slug, lastModified: observatory.lastUpdated },
   { path: "/visit-checklist", lastModified: "2026-12-13" },
   { path: "/glossary", lastModified: "2026-12-13" },
-  { path: "/reviewers", lastModified: "2026-11-15" },
+  { path: "/reviewers", lastModified: "2026-12-20" },
   { path: "/privacy", lastModified: "2026-12-20" },
   { path: "/terms", lastModified: "2026-08-30" },
 ];

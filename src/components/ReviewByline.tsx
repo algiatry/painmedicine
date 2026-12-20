@@ -38,6 +38,14 @@ export default function ReviewByline({
     </TrustBadge>
   );
 
+  const details = (
+    <p>
+      {updated} · <Link href="/reviewers#review-status" className="font-medium text-brand-strong underline underline-offset-2">
+        What the review labels mean
+      </Link>
+    </p>
+  );
+
   if (review && profile && status === "reviewed") {
     const due = review.reviewDue ?? defaultReviewDue(hub ?? "", review.reviewedAt);
     return (
@@ -54,8 +62,9 @@ export default function ReviewByline({
           </TrustBadge>
         </p>
         {review.note && <p className="text-muted">In review: {review.note}</p>}
+        {details}
         <p>
-          {updated} · Next review by <time dateTime={due}>{formatDate(due)}</time>
+          Next review by <time dateTime={due}>{formatDate(due)}</time>
         </p>
       </div>
     );
@@ -66,15 +75,14 @@ export default function ReviewByline({
       <div data-review-state="sourced" className="review-panel space-y-1 text-sm text-muted">
         <p>
           <TrustBadge><strong>Not yet medically reviewed.</strong></TrustBadge>{" "}
-          Written from the{" "}
-          {referencesHref ? (
+          Educational information, not medical advice.{" "}
+          {referencesHref && (
             <a href={referencesHref} className="font-medium text-brand-strong underline underline-offset-2">
-              primary sources cited below
+              View sources
             </a>
-          ) : "primary sources cited below"}; independent clinician
-          review is pending. Educational information, not medical advice.
+          )}
         </p>
-        <p>{updated}</p>
+        {details}
       </div>
     );
   }
@@ -82,11 +90,9 @@ export default function ReviewByline({
   return (
     <div data-review-state="in-review" className="review-panel space-y-1 text-sm text-caution-ink">
       <p className="text-sm text-caution-ink">
-        <TrustBadge><strong>In editorial review.</strong></TrustBadge> This page is being prepared with
-        our medical review board and currently provides general orientation
-        only. Detailed clinical content publishes after physician review.
+        <TrustBadge><strong>In editorial review.</strong></TrustBadge> This page provides general orientation only. Detailed clinical content publishes after physician review.
       </p>
-      <p>{updated}</p>
+      {details}
     </div>
   );
 }

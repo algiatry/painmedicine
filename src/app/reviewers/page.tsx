@@ -4,7 +4,10 @@ import { SITE } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
 import { REVIEWERS } from "@/lib/reviewers";
 import { ALL_ARTICLES } from "@/lib/articles";
-import { breadcrumbList, jsonLdGraph, verifiedReviewer } from "@/lib/schema";
+import { HUBS } from "@/lib/hubs";
+import { observatory } from "@/lib/observatory";
+import { researchTopics } from "@/lib/researchTopics";
+import { type PageMeta, breadcrumbList, jsonLdGraph, verifiedReviewer } from "@/lib/schema";
 
 export const metadata = pageMetadata({
   title: "Medical Review Process and Editorial Board",
@@ -26,7 +29,8 @@ const CHECKLIST = [
 ];
 
 export default function ReviewersPage() {
-  const reviewedCount = ALL_ARTICLES.filter((a) => verifiedReviewer(a.status, a.review)).length;
+  const pages: PageMeta[] = [...ALL_ARTICLES, ...HUBS, observatory, ...researchTopics];
+  const reviewedCount = pages.filter((a) => verifiedReviewer(a.status, a.review)).length;
 
   return (
     <article className="editorial-shell space-y-10">
@@ -55,16 +59,44 @@ export default function ReviewersPage() {
           Editorial board
         </p>
         <h1 className="editorial-title">
-          The people who check the pages
+          How medical review works
         </h1>
         <p className="text-lg text-body">
-          Every clinical page on {SITE.name} is written from primary sources.
-          A credentialed physician then reviews it against the checklist below
-          before it can carry a &ldquo;medically reviewed&rdquo; line. The
-          reviewer&rsquo;s name, credentials, review date, and disclosures are
-          public, and the page is re-reviewed on a set cadence.
+          Look below a guide&rsquo;s title to see whether a clinician has signed off.
+          You can check the evidence yourself by following the references in a guide
+          or opening the study records in the research observatory.
         </p>
       </header>
+
+      <section id="review-status" aria-labelledby="status-heading" className="scroll-mt-28 space-y-4 text-body">
+        <h2 id="status-heading" className="text-2xl font-bold tracking-tight text-ink">
+          What the review labels mean
+        </h2>
+        <p className="rounded-md border border-line bg-well px-5 py-4">
+          <strong id="review-coverage">{`${reviewedCount} of ${pages.length}`}</strong>{" "}
+          medical pages in the <Link href="/search" className="text-brand underline underline-offset-2">guide library</Link>{" "}
+          carry a signed medical review. This count includes articles, section overviews and research pages.
+        </p>
+        <dl className="space-y-3">
+          <div>
+            <dt className="font-semibold">Not yet medically reviewed</dt>
+            <dd>Our editors drew on published sources. Independent clinical review is still pending.</dd>
+          </div>
+          <div>
+            <dt className="font-semibold">In editorial review</dt>
+            <dd>The page offers a general introduction while the editors prepare the detailed guide.</dd>
+          </div>
+          <div>
+            <dt className="font-semibold">Medically reviewed</dt>
+            <dd>A clinician has checked the page against the checklist below. Follow their name to see their credentials and disclosures.</dd>
+          </div>
+        </dl>
+        <p>
+          <strong>Last updated</strong> tells you when editors changed the page.
+          The date beside a clinician&rsquo;s name tells you when they reviewed it.
+          If the update is newer, the review may predate some changes.
+        </p>
+      </section>
 
       <section aria-labelledby="board-heading" className="space-y-5">
         <h2 id="board-heading" className="text-2xl sm:text-[1.75rem] font-bold tracking-tight text-ink">
@@ -73,10 +105,8 @@ export default function ReviewersPage() {
         {REVIEWERS.length === 0 ? (
           <div className="rounded-md border border-line bg-well px-5 py-4 text-body">
             <p>
-              The board is being formed. Until a reviewer has signed off, every
-              page carries a &ldquo;not yet medically reviewed&rdquo; notice
-              rather than a borrowed credential.
-              Positions are open; see below.
+              We are recruiting clinicians. We verify credentials before
+              publishing a reviewer&rsquo;s profile.
             </p>
           </div>
         ) : (
@@ -96,12 +126,6 @@ export default function ReviewersPage() {
               </li>
             ))}
           </ul>
-        )}
-        {reviewedCount > 0 && (
-          <p className="text-sm text-subtle">
-            {reviewedCount} of {ALL_ARTICLES.length} pages currently carry a
-            reviewer sign-off.
-          </p>
         )}
       </section>
 
