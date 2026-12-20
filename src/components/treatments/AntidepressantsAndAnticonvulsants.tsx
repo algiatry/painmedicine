@@ -268,6 +268,10 @@ export default function AntidepressantsAndAnticonvulsants() {
         ]}
       />
 
+      <H2 id="gabapentin-vs-pregabalin">Gabapentin vs. pregabalin for nerve pain</H2>
+      <P>These two medicines act on the same target in the nervous system. Both can cause sleepiness and dizziness. Kidney function and other medicines, especially opioids, matter when a clinician weighs the risks. Ask what improvement in sleep or daily activities would make treatment worthwhile, and when to reassess it.</P>
+      <P>For a specific example, explore <Link className={link} href="/conditions/diabetic-neuropathy">diabetic nerve pain</Link> and <Link className={link} href="/research-observatory/nerve-pain">how researchers measure relief in nerve pain trials</Link>.</P>
+
       <H2 id="names">Why the names throw people</H2>
       <P>
         A prescription for Cymbalta (duloxetine), Neurontin (gabapentin),

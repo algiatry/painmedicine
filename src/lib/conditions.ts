@@ -1047,7 +1047,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Recognize the signs of diabetic neuropathy, learn why burning and numbness can occur together and explore foot checks and treatment options.",
     status: "sourced",
-    lastUpdated: "2026-09-05",
+    lastUpdated: "2026-12-20",
     answer:
       "Diabetic peripheral neuropathy is nerve damage caused by diabetes, usually beginning in the toes and moving upward in a symmetrical stocking pattern. It can cause burning, shocks, tingling, numbness, or all of them at once. Pain treatment matters, but loss of protective sensation matters just as much: an unnoticed blister or wound can become the more dangerous part of the disease.",
     faqs: [

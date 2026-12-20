@@ -152,14 +152,14 @@ export const TREATMENT_ARTICLES: Article[] = [
   {
     hub: HUB,
     slug: "medications-for-pain",
-    title: "Medications for pain",
-    seoTitle: "Types of Pain Relievers and How They Work",
+    title: "Types of pain medication",
+    seoTitle: "Types of Pain Medication, Examples, Uses and Risks",
     description:
-      "Compare acetaminophen, NSAIDs, topical treatments, nerve pain drugs and opioids. Learn how clinicians match medicines to different kinds of pain.",
+      "Compare common pain relievers, including acetaminophen, ibuprofen, nerve pain medicines and opioids. Find examples, risks and questions for your clinician.",
     status: "sourced",
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-20",
     answer:
-      "Pain medications (pain relievers, or analgesics) are drugs that reduce pain by acting somewhere on the pathway between an injured tissue and the brain. They are not one ladder from weak to strong but different tools for different mechanisms: acetaminophen and anti-inflammatory NSAIDs for everyday tissue-driven pain, a separate group of nerve-pain medications for damaged nerves, opioids for severe acute and cancer pain, and a new non-opioid class approved in 2025. The right pain reliever is the one that matches your pain's mechanism and your health history – a decision to make with your clinician.",
+      "Pain relievers, also called analgesics, work in different ways. Ibuprofen reduces inflammation, while medicines such as gabapentin can help some people with nerve pain. The choice depends on the cause of pain, other medicines and health risks. Use the examples below to prepare questions for a clinician or pharmacist.",
     faqs: [
       {
         question: "What are pain medications?",
@@ -1670,11 +1670,11 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "cgrp-and-headache-treatments",
     title: "CGRP therapies and headache medications",
-    seoTitle: "Migraine Medicines Compared From Triptans to CGRP Drugs",
+    seoTitle: "Migraine Medicines for Attacks and Prevention Compared",
     description:
       "Compare CGRP antibodies, gepants and triptans for migraine. Learn what the trials show and where Botox and cluster headache treatments fit.",
     status: "sourced",
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-20",
     answer:
       "CGRP is a peptide the trigeminal nerve releases during a migraine attack. Since 2018, antibodies and tablets that block it have become first-line options for preventing migraine, and some of the tablets also treat an attack already underway. They sit beside triptans, not in place of them. None makes migraine vanish; the usual win is fewer days, not zero days.",
     faqs: [
@@ -1783,11 +1783,11 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "antidepressants-and-anticonvulsants",
     title: "Antidepressants and anticonvulsants for pain",
-    seoTitle: "Nerve Pain Medicines Compared",
+    seoTitle: "Nerve Pain Medicines Including Gabapentin and Pregabalin",
     description:
       "Compare gabapentin, pregabalin and duloxetine for nerve pain. See what trials found for sciatica and why sedating drug combinations matter.",
     status: "sourced",
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-20",
     answer:
       "These drugs began as seizure medicines and antidepressants. For nerve pain they act on calcium channels or the spinal cord's own brakes. NICE offers amitriptyline, duloxetine, gabapentin, or pregabalin as first choices for most neuropathic pain. They are not general painkillers; pregabalin failed a large sciatica trial.",
     faqs: [
@@ -2612,11 +2612,11 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "acetaminophen-and-nsaids",
     title: "Acetaminophen and NSAIDs",
-    seoTitle: "Tylenol vs. Ibuprofen for Pain Relief",
+    seoTitle: "Acetaminophen vs. Ibuprofen and Naproxen for Pain",
     description:
       "Compare acetaminophen and NSAIDs, learn how to spot duplicate ingredients in cold medicines and see why kidney, heart and stomach history matters.",
     status: "sourced",
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-20",
     answer:
       "Acetaminophen (Tylenol, paracetamol) reduces pain mainly in the brain and spinal cord and is not much of an anti-inflammatory. NSAIDs such as ibuprofen and naproxen block prostaglandin chemistry at injured tissue. Guidelines list NSAIDs among first medication options for many inflammatory pains. Acetaminophen's boundary is the liver, especially when it hides in combination products. NSAIDs tax the stomach, kidneys, and heart.",
     faqs: [

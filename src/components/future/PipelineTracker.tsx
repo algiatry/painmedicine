@@ -394,34 +394,23 @@ export default function PipelineTracker() {
       />
 
       <GuideCallout
-        id="current-treatment-options"
-        title="Looking for pain treatment options available today?"
-        tocLabel="Current treatment options"
+        id="research-profiles"
+        title="Two trial updates worth a closer look"
+        tocLabel="Drug profiles"
         guides={[
           {
-            href: "/treatments",
-            title: "Explore current pain treatments",
-            description: "Compare medications, procedures, and physical and behavioral therapies.",
+            href: "/future-of-pain-medicine/vx-993",
+            title: "VX-993 and diabetic nerve pain",
+            description: "Why a surgery study ended and what the nerve pain trial measures at week 12.",
+          },
+          {
+            href: "/future-of-pain-medicine/cebranopadol",
+            title: "Cebranopadol and the FDA application",
+            description: "What two surgical trials found and which safety questions remain.",
           },
         ]}
       />
 
-      <P>
-        For most of the last forty years, treating pain meant choosing among old
-        drug classes – opioids, anti-inflammatories, a handful of nerve-pain
-        medicines borrowed from other fields. That has started to change. Below
-        is what is moving through development now: what each candidate
-        is, how it works, and how far along it is.
-      </P>
-
-      <P>
-        A word on how to read it, because this is a page where honesty matters
-        more than hype. A candidate in a trial is <strong>not</strong> an
-        available treatment, and most investigational drugs never reach patients
-        at all. Only the entries marked <em>Approved</em> are cleared for use, and even then only for the specific condition on their label. This is
-        reporting on the science, not medical advice; decisions belong with your
-        clinician.
-      </P>
       <P>
         And because much of this pipeline exists to reduce reliance on opioids:
         if you or someone you love is struggling with opioid or other substance

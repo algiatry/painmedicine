@@ -143,6 +143,10 @@ test("everyday questions lead to relevant guides and care navigation", () => {
     ["where do I start", "/reading-paths"],
     ["reading paths", "/reading-paths"],
     ["pain journal", "/pain-toolkit"],
+    ["vx-993", "/future-of-pain-medicine/vx-993"],
+    ["NCT06619860", "/future-of-pain-medicine/vx-993"],
+    ["cebranopadol", "/future-of-pain-medicine/cebranopadol"],
+    ["pain scale", "/understanding-pain/measuring-pain"],
     ["printable appointment checklist", "/visit-checklist"],
     ["first appointment", "/what-is-pain-medicine/your-first-visit"],
   ]) assert.equal(search(index, query)[0]?.href, href, query);

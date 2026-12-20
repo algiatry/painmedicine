@@ -18,3 +18,35 @@ Run `npm run seo:report` around the seventh of each month. Keep the generated `r
 Compare clicks, impressions, CTR and position alongside month length and the estimated non-brand slice. Review high-impression pages with low CTR or positions 4–20 against their referring pages. Thresholds are triage heuristics. Google filters anonymous queries and limits results to the top 25,000 rows per breakdown. Totals come from separate property requests. Missing rows are unavailable.
 
 For a fuller monthly review record indexed versus submitted URLs in Search Console, mobile and desktop Core Web Vitals field status, and existing aggregate landing-page engagement in Vercel privately. These are separate data sources. Avoid collecting patient inputs or associating searches with visits.
+
+## December guide release
+
+Keep a release log with the production deployment date and commit. Separate the date Google recrawls each changed page from the date it went live. When comparing periods, omit incomplete Search Console days and annotate the concurrent homepage artwork experiment.
+
+### Before publishing
+
+- Run `npm run build`, then `python3 scripts/check-rendered.py`. Check the sitemap, canonicals, medical review labels, links and page titles.
+- Generate review packets from this build with `npm run review:packet -- --built future-of-pain-medicine/vx-993 future-of-pain-medicine/cebranopadol`. Packets in `reports/review-build` describe proposed content. Use the matching preview to check diagrams and interactive controls. Follow the existing reviewer process for actual sign-off.
+- Recheck study and regulatory status at release. Record trial identifiers, dates, endpoints, limitations and source differences. In particular, do not combine the enrollment figures from the cebranopadol poster and registry. Update the pipeline, profile, Observatory and related FAQ together if the evidence changes.
+- Check the medication comparison on a small screen. In the private journal, check ratings 0 and 10, blank ratings, deletion, clearing, local download and reload. Use synthetic test entries only.
+
+### After publishing
+
+1. Confirm the two profiles return 200, appear in the live sitemap and have matching canonicals. Inspect the research and medication pages in Search Console after recrawl. An impression count of zero cannot verify exclusion. Check actual URL Inspection results before modifying a route.
+2. In Vercel Web Analytics, verify custom events are available on the project plan and arrive in production. Filter by public guide path. Compare event counts to page views on the same paths and dates. Each milestone is counted once per guide mount. Avoid adding milestones together as unique readers.
+3. After 28 complete days compare each guide with the preceding 28 days. Include clicks, impressions, CTR, position and device. Review query mix before attributing a CTR change to a title. Track the pipeline and both drug profiles together and separately to detect traffic shifting between them.
+4. At 56 days review the guides that received impressions but no visits. Inspect near-page-one terms for missing answers. Prioritize better content and internal discovery for lower-ranked terms. At 90 days verify clinical sources again and review the most frequent unanswered reader needs before commissioning more pages.
+
+### Public guide events
+
+| Event | Interpretation |
+| --- | --- |
+| article_engaged | 45 cumulative seconds in a focused, visible tab within 30 seconds of user input. An attention estimate only. |
+| article_50_percent, article_end_reached | At least 50% or 95% scroll progress through the article. A jump can count. |
+| reference_click, related_guide_click | A link in the reference list or related guide section was followed. |
+| comparison_used | A link in an article comparison table was activated. |
+| guide_print_requested | The browser began a print operation. Completion is unknown. |
+| guide_helpful, guide_unhelpful | Optional response to whether a guide answered the question. Report both counts with any percentage. |
+| pipeline_filter_change, pipeline_candidate_expand | Filter type or expansion only. Selected values and candidate names are excluded. These interactions can repeat. |
+
+Keep the Pain Toolkit, journal, symptom choices and notes outside analytics. Avoid using demo entries, names, searches or health information in event properties. Test download behavior locally. Do not infer use of a private tool from public page views.

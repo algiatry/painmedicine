@@ -74,7 +74,7 @@ export const HUBS: Hub[] = [
   {
     slug: "understanding-pain",
     title: "Understanding pain",
-    seoTitle: "Why We Feel Pain and Why It Can Last",
+    seoTitle: "What Is Pain? Types, Causes and How Pain Works",
     description:
       "Explore the different types of pain and learn how sleep, stress and the nervous system can affect what you feel.",
     status: "sourced",
@@ -495,7 +495,7 @@ export const HUBS: Hub[] = [
     description:
       "See which new pain treatments are available, which are still in trials, and what to ask about study evidence, coverage, and access.",
     status: "sourced",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-20",
     heading: "The future of pain medicine",
     intro: [
       "Explore how pain treatment is changing, from new non-opioid medicines and advances in nerve stimulation to research on how to match treatments to individual patients.",
@@ -506,6 +506,16 @@ export const HUBS: Hub[] = [
         blurb:
           "Which new pain treatments are approved, in trials, or no longer in development? The tracker follows selected drugs and devices.",
         href: "/future-of-pain-medicine/pipeline",
+      },
+      {
+        title: "VX-993 and diabetic nerve pain",
+        href: "/future-of-pain-medicine/vx-993",
+        blurb: "What two different trials can tell us about a nerve signal blocker.",
+      },
+      {
+        title: "Cebranopadol for acute pain",
+        href: "/future-of-pain-medicine/cebranopadol",
+        blurb: "Check the US application status and evidence from surgery trials.",
       },
       {
         title: "Next-generation neuromodulation",

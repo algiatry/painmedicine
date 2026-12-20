@@ -71,6 +71,10 @@ export default function AcetaminophenAndNsaids() {
         of acute liver failure. A pharmacist asking what else you took
         this week is doing the real safety work.
       </P>
+      <H2 id="ibuprofen-vs-naproxen">Ibuprofen vs. naproxen</H2>
+      <P>Both are nonsteroidal anti-inflammatory drugs (NSAIDs). Naproxen generally lasts longer. Switching brands can obscure the fact that two products belong to the same group. Taking both can increase the risk of stomach bleeding and kidney injury. Ask a pharmacist to check the active ingredients, especially if you also take aspirin or a blood thinner.</P>
+      <P>Acetaminophen belongs to a different group and has its own liver risks. See <Link className={link} href="/treatments/medication-organ-safety">how pain medicines affect the liver, kidneys, heart and stomach</Link>.</P>
+
       <H2 id="nsaids">NSAIDs, and why the same chemistry cuts both ways</H2>
       <P>
         Blocking prostaglandins calms swelling and tenderness. It also

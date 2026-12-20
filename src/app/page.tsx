@@ -20,11 +20,10 @@ export const metadata = pageMetadata({ path: "/" });
 /** Curated flagship reads – keeps the site's strongest pages one click deep. */
 const FEATURED = [
   {
-    eyebrow: "Conditions",
-    title: "Low back pain",
-    blurb:
-      "The world's leading cause of disability: what can hurt, why most cases are “non-specific,” and what an MRI can and can't show.",
-    href: "/conditions/low-back-pain",
+    eyebrow: "Prepare for a visit",
+    title: "The 0–10 pain scale",
+    blurb: "Use a rating and an everyday example to describe pain to your clinician.",
+    href: "/understanding-pain/measuring-pain",
   },
   {
     eyebrow: "Conditions",
@@ -51,15 +50,14 @@ const FEATURED = [
     eyebrow: "Understanding pain",
     title: "The placebo effect",
     blurb:
-      "Measurable relief from an inert pill, which an opioid blocker can switch off. Plus its mirror image, the nocebo effect.",
+      "How expectations and past experiences can affect pain, with examples from research.",
     href: "/understanding-pain/the-placebo-effect",
   },
   {
-    eyebrow: "The future",
-    title: "The pipeline",
-    blurb:
-      "A source-cited tracker of the pain drugs and devices in development right now.",
-    href: "/future-of-pain-medicine/pipeline",
+    eyebrow: "Medication safety",
+    title: "Pain medicines and your organs",
+    blurb: "Compare risks for the liver, kidneys, heart and stomach and prepare questions for your pharmacist.",
+    href: "/treatments/medication-organ-safety",
   },
 ];
 
@@ -98,6 +96,25 @@ export default function Home() {
         <Pathways />
       </section>
       <GuideDiscovery />
+      <section aria-labelledby="research-heading" className="mx-auto grid w-[90%] max-w-[74rem] gap-6 border-y border-line py-9 md:grid-cols-2 md:gap-12">
+        <div>
+          <p className="text-sm font-bold uppercase tracking-widest text-brand-strong">Pain research</p>
+          <h2 id="research-heading" className="my-3 text-3xl font-semibold tracking-tight text-ink">What’s in development?</h2>
+          <p>Follow a treatment from its first study to an approval decision. Check the dates, evidence and open questions.</p>
+          <Link href="/future-of-pain-medicine/pipeline" className="mt-3 inline-block py-3 font-semibold text-brand-strong underline underline-offset-4">Compare drugs and devices in the pipeline →</Link>
+        </div>
+        <ul className="divide-y divide-line self-center">
+          {[
+            ["VX-993", "What the diabetic nerve pain trial measures", "/future-of-pain-medicine/vx-993"],
+            ["Cebranopadol", "Two surgical trials and an FDA application", "/future-of-pain-medicine/cebranopadol"],
+            ["Research Observatory", "Explore trials by condition", "/research-observatory"],
+          ].map(([name, detail, href]) => (
+            <li key={href}><Link href={href} prefetch={false} className="block py-3 hover:underline">
+              <span className="block font-semibold text-brand-strong">{name} →</span>{detail}
+            </Link></li>
+          ))}
+        </ul>
+      </section>
       <FeaturedFigures items={previews} count={figures.length} />
       <PatientNextSteps path="/"><VisitQuestions /></PatientNextSteps>
       <section aria-label="Editorial standards" className="mx-auto grid w-[90%] max-w-[74rem] gap-6 border-t border-line py-8 md:grid-cols-2 md:gap-14">
@@ -115,6 +132,9 @@ export default function Home() {
 
       <div className="mx-auto flex w-[90%] max-w-[74rem] flex-wrap gap-x-6 border-t border-line py-3 text-base font-semibold text-brand-strong">
         {[
+          ["Compare common pain relievers", "/treatments/acetaminophen-and-nsaids"],
+          ["Migraine prevention", "/treatments/cgrp-and-headache-treatments"],
+          ["Compare nerve pain medicines", "/treatments/antidepressants-and-anticonvulsants"],
           ["Pain by situation", "/pain-relief-by-situation"],
           ["Prepare for your first visit", "/what-is-pain-medicine/your-first-visit"],
           ["Visit checklist", "/visit-checklist"],

@@ -27,6 +27,7 @@ import { SITE, TREATMENT_COMPARISON, correctionHref } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
 import ArticleEmblem from "@/components/ArticleEmblem";
 import ArticleToc from "@/components/ArticleToc";
+import GuideFeedback from "@/components/GuideFeedback";
 import GuideReader from "@/components/GuideReader";
 
 export const dynamicParams = false;
@@ -278,6 +279,7 @@ export default async function ArticlePage({
             </details>
           </section>
 
+          <GuideFeedback key={articlePath} />
           {a.related.length === 0 && <GuideNextSteps article={a} />}
           {a.related.length > 0 && (
             <section aria-labelledby="related-heading" className="mt-12">
