@@ -104,3 +104,7 @@ test("glossary anchors are unique and nonempty", () => {
   assert.ok(anchors.every(Boolean));
   assert.equal(new Set(anchors).size, anchors.length);
 });
+
+test("public sitemap pages remain crawlable under the shared robots rule", () => {
+  assert.deepEqual(robots().rules, { userAgent: "*", allow: "/" });
+});

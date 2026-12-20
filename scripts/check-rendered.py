@@ -1,6 +1,7 @@
 """Check the static Next.js output after npm run build. Uses only Python's standard library."""
 import gzip
 import json
+from collections import deque
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
@@ -16,6 +17,7 @@ class Page(HTMLParser):
         self.path = path
         self.ids = set()
         self.links = []
+        self.followable = []
         self.directory_guides = []
         self.coverage = None
         self.lang = ""
@@ -81,10 +83,12 @@ class Page(HTMLParser):
             self.review = a["data-review-state"]
         if tag == "a" and "href" in a:
             self.links.append(a["href"])
+            if "nofollow" not in (a.get("rel") or "").lower().split():
+                self.followable.append(a["href"])
             if "data-directory-guide" in a:
                 self.directory_guides.append(a["href"])
-        if tag == "meta" and a.get("name") == "robots":
-            self.robots.update(token.strip() for token in a.get("content", "").lower().split(","))
+        if tag == "meta" and (a.get("name") or "").lower() in {"robots", "googlebot", "bingbot"}:
+            self.robots.update((a.get("content") or "").lower().replace(",", " ").split())
         if tag == "meta" and a.get("name") == "description":
             self.descriptions.append(a.get("content", ""))
         if tag == "link" and a.get("rel") == "canonical":
@@ -118,16 +122,37 @@ class Page(HTMLParser):
             self.capture = None
 
 
+def home_distances(outgoing):
+    """Shortest HTML link paths without using the search directory as a shortcut."""
+    distances = {"/": 0}
+    queue = deque(["/"])
+    while queue:
+        source = queue.popleft()
+        if source == "/search":
+            continue
+        for target in outgoing.get(source, ()):
+            if target not in distances:
+                distances[target] = distances[source] + 1
+                queue.append(target)
+    return distances
+
+
 def discovery(pages, errors):
     # Count a source once, even if its menu and body both link to the destination.
     inbound = {path: set() for path in pages}
+    outgoing = {path: set() for path in pages}
     origin = urlsplit(SITE).netloc
     for source, page in pages.items():
-        for href in page.links:
+        for href in page.followable:
             target = urlsplit(urljoin(SITE + source, href))
             path = target.path.rstrip("/") or "/"
             if target.netloc == origin and path in inbound and path != source:
                 inbound[path].add(source)
+                outgoing[source].add(path)
+
+    distances = home_distances(outgoing)
+    for path in sorted(pages.keys() - distances.keys()):
+        errors.append(f"{path} needs a homepage route outside the search directory")
 
     medical = [page for page in pages.values() if page.review]
     reviewed = sum(page.review == "reviewed" for page in medical)
@@ -160,14 +185,15 @@ def discovery(pages, errors):
         f"{sum(n == 0 for n in counts.values())} orphans. "
         f"{sum(n < 3 for n in counts.values())} pages with fewer than three distinct referring pages.",
         f"Medical pages have at least {min(outside_directory.values(), default=0)} referring pages outside /search.",
-        "", "| Page | Referring pages |", "| --- | ---: |",
+        "Home distance counts links in HTML without going through the search directory.",
+        "", "| Page | Referring pages | Home distance |", "| --- | ---: | ---: |",
     ]
     for path in rows:
         if not counts[path]:
             errors.append(f"{path} has no internal referring page")
         elif counts[path] == 1 and pages[path].review:
             errors.append(f"{path} has only one referring page — add a relevant second path")
-        report.append(f"| `{path}` | {counts[path]} |")
+        report.append(f"| `{path}` | {counts[path]} | {distances.get(path, 'unreachable')} |")
     output = Path("reports")
     output.mkdir(exist_ok=True)
     (output / "discovery.md").write_text("\n".join(report) + "\n")
@@ -180,8 +206,15 @@ def check():
     sitemap = ElementTree.parse(APP / "sitemap.xml.body")
     dates = {}
     for entry in sitemap.getroot():
-        path = urlsplit(entry.findtext("{*}loc")).path or "/"
+        location = entry.findtext("{*}loc") or ""
+        path = urlsplit(location).path or "/"
+        if location != SITE + path and location != SITE:
+            raise SystemExit(f"Unexpected sitemap URL: {location}")
+        if path in dates:
+            raise SystemExit(f"Duplicate sitemap path: {path}")
         dates[path] = entry.findtext("{*}lastmod")[:10]
+    if "/" not in dates:
+        raise SystemExit("Homepage missing from sitemap")
     pages = {path: Page(path) for path in dates}
     index = (APP / "search-index.json.body").read_bytes()
     labels = {entry["href"]: entry["reviewLabel"] for entry in json.loads(index) if "reviewLabel" in entry}
@@ -244,6 +277,9 @@ def check():
         if page.missing_alt or page.duplicate_ids or page.label_ids - page.ids:
             errors.append(f"{path} missing alt: {page.missing_alt}, duplicate IDs: {page.duplicate_ids}, "
                           f"missing ARIA targets: {page.label_ids - page.ids}")
+        blocked = page.robots & {"noindex", "nofollow", "none"}
+        if blocked:
+            errors.append(f"{path} restrictive crawler directives: {sorted(blocked)}")
         url = SITE + path
         if len(page.titles) != 1 or not page.titles[0] or page.titles[0] in titles:
             errors.append(f"{path} missing or duplicate title")
