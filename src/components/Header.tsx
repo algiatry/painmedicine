@@ -50,7 +50,7 @@ export default function Header() {
       <div className="mx-auto max-w-6xl px-2 sm:px-6">
         <div className="flex items-center justify-between gap-1 py-3 @min-[62rem]:py-4 text-ink @min-[62rem]:gap-4">
           <Link
-            href="/"
+            href="/" prefetch={false}
             className="flex min-h-11 min-w-[44px] items-center gap-2 focus-visible:outline-brand"
             aria-label={`${SITE.shortName} home`}
           >

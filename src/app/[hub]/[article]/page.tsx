@@ -1,3 +1,4 @@
+import figureMenus from "@/generated/figureMenus.json";
 import { relatedGroups } from "@/lib/relatedGuides";
 import Image from "next/image";
 import { guideCover } from "@/lib/guideCover";
@@ -145,6 +146,7 @@ export default async function ArticlePage({
 
   const parentHub = getHub(a.hub);
   const parentTitle = parentHub?.title ?? "Understanding pain";
+  const titles = (figureMenus as Record<string, string[]>)[a.slug] ?? [];
   const Body = ARTICLE_BODIES[a.slug];
   const articlePath = `/${a.hub}/${a.slug}`;
   const correction = correctionHref(articlePath);
@@ -268,7 +270,7 @@ export default async function ArticlePage({
               ))}
             </nav>
           )}
-          <GuideIllustrations key={articlePath} />
+          <GuideIllustrations titles={titles} />
           {(hub === "conditions" || hub === "treatments") && (
             <p className="mt-6">
               <Link href="/what-is-pain-medicine/your-first-visit" className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4">

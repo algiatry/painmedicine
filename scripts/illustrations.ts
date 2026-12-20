@@ -34,7 +34,7 @@ function text(markup: string) {
     .replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("&amp;", "&");
 }
 
-export function buildIllustrations(): Illustration[] {
+export function buildIllustrations(menus: Record<string, string[]> = {}): Illustration[] {
   const figures: Illustration[] = [];
   for (const article of ALL_ARTICLES) {
     const { slug, hub } = article;
@@ -45,6 +45,10 @@ export function buildIllustrations(): Illustration[] {
       const caption = figure.match(/<figcaption\b[^>]*>([\s\S]*?)<\/figcaption>/)?.[1];
       const title = svg?.match(/<title\b[^>]*>([\s\S]*?)<\/title>/)?.[1];
       const description = svg?.match(/<desc\b[^>]*>([\s\S]*?)<\/desc>/)?.[1];
+      // The in-guide menu also includes titled HTML figures outside the SVG library.
+      const menuTitle = figure.match(/^<figure\b[^>]*data-figure-title="([^"]+)"/)?.[1]
+        ?? figure.match(/<svg\b[^>]*role="img"[^>]*>[\s\S]*?<title\b[^>]*>([\s\S]*?)<\/title>/)?.[1];
+      if (menuTitle) (menus[slug] ??= []).push(text(menuTitle));
       // Skip quotations, interactive widgets and figures made of HTML lists.
       if (!svg?.includes("<desc") || !svg.includes('role="img"')) continue;
       if (!caption || !title || !description) {
@@ -76,9 +80,11 @@ export function buildIllustrations(): Illustration[] {
 }
 
 if (require.main === module) {
-  const items = buildIllustrations();
+  const menus: Record<string, string[]> = {};
+  const items = buildIllustrations(menus);
   const guides = [...new Set(items.map((item) => item.slug))];
   mkdirSync("src/generated", { recursive: true });
+  writeFileSync("src/generated/figureMenus.json", JSON.stringify(menus));
   writeFileSync("src/generated/illustrations.json", JSON.stringify(items));
   writeFileSync("src/generated/illustratedGuides.json", JSON.stringify(guides));
   console.log(`Indexed ${items.length} figures from ${guides.length} guides`);

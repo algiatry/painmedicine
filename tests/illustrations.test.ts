@@ -5,7 +5,16 @@ import { regions } from "../src/lib/conditionRegions";
 import { filterFigures, guideAnchor, guideFromHash, fromRegion, collections, guidePath, matchesFigure } from "../src/lib/illustrations";
 import { ALL_ARTICLES } from "../src/lib/articles";
 
-const figures = buildIllustrations();
+const menus: Record<string, string[]> = {};
+const figures = buildIllustrations(menus);
+
+test("guide menus include titled HTML figures alongside SVGs in reading order", () => {
+  assert.equal(menus["the-placebo-effect"][0], "Symptom relief in three groups at three weeks");
+  assert.deepEqual(menus.migraine, figures.filter(item => item.slug === "migraine").map(item => item.title));
+  for (const titles of Object.values(menus)) {
+    assert.ok(titles.every(title => title.trim() && !title.includes("<")));
+  }
+});
 
 test("illustrations retain source guide, caption, description and isolated SVG artwork", () => {
   assert.equal(figures.length, 100);

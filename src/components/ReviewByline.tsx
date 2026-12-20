@@ -40,7 +40,7 @@ export default function ReviewByline({
 
   const details = (
     <p>
-      {updated} · <Link href="/reviewers#review-status" className="font-medium text-brand-strong underline underline-offset-2">
+      {updated} · <Link href="/reviewers#review-status" prefetch={false} className="font-medium text-brand-strong underline underline-offset-2">
         What the review labels mean
       </Link>
     </p>

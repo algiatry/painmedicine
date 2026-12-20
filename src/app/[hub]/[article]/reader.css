@@ -182,7 +182,7 @@
 
 }
 @media (scripting: none) {
-  .guide-toolbar, .guide-estimate, .illustration-jump { display: none; }
+  .guide-toolbar, .guide-estimate, .illustration-jump, #guide-illustrations { display: none; }
 }
 /* Some legacy diagrams extend past the text measure on wide displays. */
 @media (width < 80rem) {
