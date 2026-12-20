@@ -19,11 +19,21 @@ export default function MedicineComparison() {
           <button type="button" className="min-h-12 rounded-lg px-2 font-semibold text-brand-strong underline disabled:opacity-50"
             disabled={!query} onClick={() => setQuery("")}>Clear</button>
         </div>
-        <p id="medicine-privacy" className="text-sm text-muted">Your search stays on this page. This list cannot check interactions.</p>
+        <p id="medicine-privacy" className="text-sm text-muted">Your search stays on this page. Results show matching groups. This list cannot recommend a medicine or check interactions.</p>
         <p role="status" className="text-sm font-semibold text-ink">
           {matches.length ? `Showing ${matches.length} of ${medicines.length} groups`
             : "No matching examples. Check the active ingredient on the package or ask a pharmacist."}
         </p>
+        {query && matches.some(row => row.group === "Topical treatments") && (
+          <p className="text-sm text-ink">
+            Of the topical examples below, only diclofenac gel is an NSAID.
+          </p>
+        )}
+        {query && matches.some(row => row.group === "Muscle relaxants") && (
+          <a href="#muscle-relaxants" className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline">
+            Why the cause of muscle pain matters
+          </a>
+        )}
       </div>
       <table id="medicine-table" className="w-full table-fixed text-left text-base">
         <caption className="sr-only">Pain medicine groups, examples, common uses and selected risks</caption>

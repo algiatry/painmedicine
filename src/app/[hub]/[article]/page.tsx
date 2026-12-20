@@ -101,9 +101,9 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
   ],
   "/treatments/medications-for-pain": [
     { id: "types", question: "Which group does my pain medicine belong to?" },
-    { id: "everyday", question: "How do acetaminophen and NSAIDs differ?" },
+    { id: "everyday", question: "Which pain relievers reduce inflammation?" },
     { id: "nerve-pain", question: "Which medicines can help nerve pain?" },
-    { id: "muscle-relaxants", question: "What should I know about muscle relaxants?" },
+    { id: "muscle-relaxants", question: "Do muscle relaxants help muscle pain?" },
   ],
   "/understanding-pain/the-placebo-effect": [
     { id: "psychology", question: "How do expectation and conditioning affect pain?" },
