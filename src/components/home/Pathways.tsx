@@ -138,6 +138,8 @@ function Questions() {
       <Link href="/visit-checklist" prefetch={false} className={row}>
         Full visit checklist →
       </Link>
+      <Link href="/pain-diary" prefetch={false} className={row}>Print a weekly pain diary →</Link>
+      <Link href="/headache-diary" prefetch={false} className={row}>Print a headache diary →</Link>
       <Link href="/pain-toolkit" prefetch={false} className={row}>
         Pain Toolkit →
       </Link>
