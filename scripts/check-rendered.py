@@ -215,6 +215,9 @@ def check():
     for path, page in pages.items():
         if not page.lang or page.mains != 1 or page.headings != 1:
             errors.append(f"{path} expected a document language, one main and one h1")
+        if page.is_guide and "related-heading" in page.ids:
+            if not {"#related-heading", "#guide-summary"}.issubset(page.links):
+                errors.append(f"{path} missing related guides or summary shortcut")
         if page.is_guide and ("refs-heading" not in page.chapters or
                               len(page.chapters) < 2 or "reader-settings" not in page.ids):
             errors.append(f"{path} missing reader settings, reference target or chapter navigation")

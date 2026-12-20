@@ -27,7 +27,7 @@ const pathways = new Map<string, Pathway>([
     art: "/clinical/neuron.webp",
     steps: [
       { question: "What are my options?", label: "Explore migraine treatments", href: "/treatments/cgrp-and-headache-treatments" },
-      { question: "What could I track?", label: "Find words to describe pain", href: "/understanding-pain/measuring-pain" },
+      { question: "What could I track?", label: "Print a weekly headache diary", href: "/headache-diary" },
     ],
     toolkit: "Keep a temporary pain journal",
   }],
