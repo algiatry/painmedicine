@@ -350,6 +350,10 @@ export default function CgrpAndHeadacheTreatments() {
         page covers the disease. This page covers the drugs.
       </P>
 
+      <H2 id="prevention">How can I tell whether migraine prevention is helping?</H2>
+      <P>Compare similar periods before and during treatment. Count days with migraine, days you needed acute medicine and days you missed work, school or family activities. A shorter attack that lets you return to your day can matter even if the number of attacks stays the same.</P>
+      <P>Bring those patterns to your appointment. The <Link className={link} href="/conditions/migraine">migraine guide</Link> explains attack phases and warning signs.</P>
+
       <H2 id="map">Acute, preventive, or both</H2>
       <MapFigure />
       <P>

@@ -74,7 +74,7 @@ export const HUBS: Hub[] = [
   {
     slug: "understanding-pain",
     title: "Understanding pain",
-    seoTitle: "Why We Feel Pain and Why It Can Last",
+    seoTitle: "What Is Pain? Types, Causes and How Pain Works",
     description:
       "Explore the different types of pain and learn how sleep, stress and the nervous system can affect what you feel.",
     status: "sourced",

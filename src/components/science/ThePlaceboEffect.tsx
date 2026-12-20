@@ -155,14 +155,9 @@ function OpenLabelFigure() {
 export default function ThePlaceboEffect() {
   return (
     <div>
-      <P>
-        &ldquo;Placebo&rdquo; may be the most misunderstood word in medicine.
-        In everyday use it means <em>fake</em> – and if a placebo helped you,
-        the implication goes, your problem must not have been real. Pain
-        trials say almost exactly the opposite. The placebo effect in pain is
-        one of the best-documented phenomena in neuroscience, and what it
-        demonstrates is that your brain owns a working pharmacy.
-      </P>
+      <H2 id="psychology">What is the placebo effect in psychology?</H2>
+      <P>In psychology, two ways to understand placebo effects are expectation and learning. Imagine taking a pill in a pain study. If you expect relief, you may feel less pain. If the same routine has helped before, your body may also respond to familiar cues, like the sight of the pill.</P>
+      <P>Now imagine that your pain was already easing before you took the pill. That improvement would also appear in the study diary. Researchers need a comparison to separate these possibilities.</P>
 
       <KeyTakeaways
         items={[
@@ -171,7 +166,7 @@ export default function ThePlaceboEffect() {
             neurobiological response</strong>.
           </>,
           <>
-            Placebo relief can be <strong>blocked by naloxone</strong>, so it
+            Some forms of placebo relief can be <strong>blocked by naloxone</strong>, so it
             runs on the body&rsquo;s own chemistry.
           </>,
           <>
@@ -186,7 +181,7 @@ export default function ThePlaceboEffect() {
         ]}
       />
 
-      <H2 id="placebo-vs-placebo-effect">The pill, the effect, the response</H2>
+      <H2 id="placebo-vs-placebo-effect">What is a placebo, and how does it differ from the placebo effect?</H2>
       <P>
         Three terms do different jobs here, and telling them apart clears up
         most of the confusion:
@@ -277,7 +272,7 @@ export default function ThePlaceboEffect() {
         never the active ingredient.
       </P>
 
-      <H2 id="nocebo">The evil twin: nocebo</H2>
+      <H2 id="nocebo">How does the nocebo effect differ?</H2>
       <P>
         Expectation cuts both ways. When people expect harm, they experience
         harm – the <strong>nocebo</strong> effect. The cleanest demonstration

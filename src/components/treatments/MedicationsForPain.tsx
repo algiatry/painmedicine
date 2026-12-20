@@ -124,53 +124,30 @@ export default function MedicationsForPain() {
         .
       </P>
 
-      <H2 id="types">The different types of pain relievers, at a glance</H2>
-      <P>Seven groups cover nearly everything on the shelf and the prescription pad:</P>
-      <dl className="mt-4 divide-y divide-line rounded-md border border-line bg-paper px-4 sm:px-5">
-        <div className="py-3 sm:grid sm:grid-cols-[minmax(8rem,1fr)_2.2fr] sm:gap-4">
-          <dt className="font-semibold text-ink">Acetaminophen</dt>
-          <dd className="mt-1 min-w-0 text-body sm:mt-0">(Tylenol, paracetamol) – works mostly
-          centrally; little effect on inflammation; the liver is its safety
-          boundary.</dd>
-        </div>
-        <div className="py-3 sm:grid sm:grid-cols-[minmax(8rem,1fr)_2.2fr] sm:gap-4">
-          <dt className="font-semibold text-ink">NSAIDs</dt>
-          <dd className="mt-1 min-w-0 text-body sm:mt-0">(ibuprofen, naproxen, aspirin, prescription
-          relatives) – damp the inflammatory chemistry at the site of injury;
-          stomach, kidney, and heart cautions with longer use.</dd>
-        </div>
-        <div className="py-3 sm:grid sm:grid-cols-[minmax(8rem,1fr)_2.2fr] sm:gap-4">
-          <dt className="font-semibold text-ink">Topicals</dt>
-          <dd className="mt-1 min-w-0 text-body sm:mt-0">(NSAID gels, lidocaine, capsaicin) – act
-          where they are applied with little reaching the bloodstream.</dd>
-        </div>
-        <div className="py-3 sm:grid sm:grid-cols-[minmax(8rem,1fr)_2.2fr] sm:gap-4">
-          <dt className="font-semibold text-ink">Nerve-pain medications</dt>
-          <dd className="mt-1 min-w-0 text-body sm:mt-0">(gabapentin, pregabalin,
-          duloxetine, the tricyclics) – calm sensitized nerves or strengthen
-          the body&rsquo;s own pain brakes; first-line for nerve pain.</dd>
-        </div>
-        <div className="py-3 sm:grid sm:grid-cols-[minmax(8rem,1fr)_2.2fr] sm:gap-4">
-          <dt className="font-semibold text-ink">Muscle relaxants</dt>
-          <dd className="mt-1 min-w-0 text-body sm:mt-0">A short bridge through painful
-          spasm; drowsiness is the common tax.</dd>
-        </div>
-        <div className="py-3 sm:grid sm:grid-cols-[minmax(8rem,1fr)_2.2fr] sm:gap-4">
-          <dt className="font-semibold text-ink">Opioids</dt>
-          <dd className="mt-1 min-w-0 text-body sm:mt-0">Turn the alarm down at the spinal cord and
-          brain; essential for severe acute, surgical, and cancer pain; late
-          in modern guidelines for long-term non-cancer pain.</dd>
-        </div>
-        <div className="py-3 sm:grid sm:grid-cols-[minmax(8rem,1fr)_2.2fr] sm:gap-4">
-          <dt className="font-semibold text-ink">Suzetrigine</dt>
-          <dd className="mt-1 min-w-0 text-body sm:mt-0">The first drug of a new non-opioid
-          class (2025); blocks a sodium channel on pain-sensing nerves.</dd>
-        </div>
-      </dl>
-      <P>
-        Each group is covered in its own section below. First, the picture
-        that makes the list make sense.
-      </P>
+      <H2 id="types">Pain medications compared by use and risk</H2>
+      <P>Follow a medicine name to read about that group. These are examples. A pharmacist can check for overlapping ingredients, interactions and risks specific to you.</P>
+      <div className="my-5 overflow-x-auto rounded-lg border border-line">
+        <table className="w-full table-fixed text-left text-base">
+          <caption className="sr-only">Examples of pain medicines, common uses and selected risks</caption>
+          <thead className="bg-note"><tr>{["Medicine", "Common use", "What to check"].map(label =>
+            <th key={label} scope="col" className="p-2 wrap-anywhere sm:p-4">{label}</th>)}</tr></thead>
+          <tbody>{[
+            ["Acetaminophen (Tylenol)", "Pain or fever", "Liver injury from excess doses or duplicate ingredients", "acetaminophen-and-nsaids"],
+            ["NSAIDs such as ibuprofen and naproxen", "Inflammatory pain", "Stomach bleeding, kidney and heart risks", "medication-organ-safety"],
+            ["Topicals such as lidocaine", "Local pain", "Skin irritation and where to apply it", "topicals-for-pain"],
+            ["Gabapentin or pregabalin", "Some forms of nerve pain", "Dizziness and sleepiness", "antidepressants-and-anticonvulsants"],
+            ["Duloxetine", "Certain types of nerve pain", "Side effects and interactions", "antidepressants-and-anticonvulsants"],
+            ["Muscle relaxants", "Short-term muscle spasms", "Drowsiness and driving safety", "muscle-relaxants-for-pain"],
+            ["Opioids such as morphine", "Selected cases of severe pain", "Dependence, slowed breathing and overdose", "opioid-stewardship"],
+            ["Suzetrigine", "Moderate to severe acute pain in adults", "Interactions with other medicines", "suzetrigine"],
+          ].map(([name, use, caution, slug]) => (
+            <tr key={name} className="border-t border-line align-top wrap-anywhere">
+              <th scope="row" className="p-2 font-semibold sm:p-4"><Link href={"/treatments/" + slug} className={link}>{name}</Link></th>
+              <td className="p-2 sm:p-4">{use}</td><td className="p-2 sm:p-4">{caution}</td>
+            </tr>
+          ))}</tbody>
+        </table>
+      </div>
 
       <H2 id="the-map">The map: where each family acts</H2>
       <MapFigure />

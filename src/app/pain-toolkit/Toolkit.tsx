@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { paths } from "@/lib/readingPaths";
 import { TREATMENT_COMPARISON } from "@/lib/site";
 import { VISIT_QUESTIONS } from "@/lib/visit-questions";
@@ -9,7 +9,7 @@ import styles from "./toolkit.module.css";
 const tools = ["Reading paths", "Compare options", "Plan a visit", "Pain journal", "Saved guides"] as const;
 type Tool = typeof tools[number];
 type Guide = { title: string; blurb: string; href: string };
-type Entry = { pain: string; activity: string; time: string; id: number };
+type Entry = { rating: number | null; pain: string; activity: string; time: string; id: number };
 const readings: readonly { id: string; goal: string; steps: readonly { href: string; label: string }[] }[] = paths.filter(path => ["understand", "daily-life"].includes(path.id));
 const button = "min-h-11 rounded-full border border-brand px-4 py-2 font-semibold text-brand-strong hover:underline disabled:opacity-60";
 const link = "inline-flex min-h-11 items-center text-brand-strong underline underline-offset-4";
@@ -29,6 +29,7 @@ export default function Toolkit({ options }: { options: Guide[] }) {
   const [saved, setSaved] = useState<string[]>([]);
   const [questions, setQuestions] = useState<string[]>([]);
   const [pair, setPair] = useState([0, 1]);
+  const [rating, setRating] = useState<number | null>(null);
   const [pain, setPain] = useState("");
   const [activity, setActivity] = useState("");
   const [entries, setEntries] = useState<Entry[]>([]);
@@ -45,11 +46,24 @@ export default function Toolkit({ options }: { options: Guide[] }) {
     });
   }
 
+  useEffect(() => {
+    function followJournalLink() {
+      if (location.hash === "#journal") openTool("Pain journal");
+    }
+    const frame = requestAnimationFrame(followJournalLink);
+    window.addEventListener("hashchange", followJournalLink);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("hashchange", followJournalLink);
+    };
+  }, []);
+
   function clearSession() {
     dialog.current?.close();
     setSaved([]);
     setQuestions([]);
     setPair([0, 1]);
+    setRating(null);
     setPain("");
     setActivity("");
     setEntries([]);
@@ -57,8 +71,9 @@ export default function Toolkit({ options }: { options: Guide[] }) {
   }
 
   function addEntry() {
-    const entry = { pain, activity, time: new Date().toLocaleString(), id: nextId.current++ };
+    const entry = { rating, pain, activity, time: new Date().toLocaleString(), id: nextId.current++ };
     setEntries(previous => [entry, ...previous]);
+    setRating(null);
     setPain("");
     setActivity("");
   }
@@ -148,17 +163,32 @@ export default function Toolkit({ options }: { options: Guide[] }) {
           {active === "Pain journal" && <div className="space-y-4">
             <h2 className={title}>How was today?</h2>
             <p>Keep identifying details out of your notes. Entries and drafts stay in memory on this page. Reloading clears them.</p>
+            <fieldset className="min-w-0 space-y-3">
+              <legend className="font-semibold">How intense is your pain right now? (optional)</legend>
+              <p>0 means no pain. 10 means the worst pain you can imagine. Compare with your own earlier scores.</p>
+              <div className="grid grid-cols-[repeat(auto-fit,minmax(2.75rem,1fr))] gap-2">
+                {Array.from({ length: 11 }, (_, n) => (
+                  <label key={n} className="relative cursor-pointer">
+                    <input type="radio" name="pain-rating" className="peer sr-only" autoComplete="off"
+                      checked={rating === n} onChange={() => setRating(n)} />
+                    <span className="grid min-h-11 place-items-center rounded-lg border border-brand peer-checked:bg-evergreen peer-checked:font-bold peer-checked:text-white peer-checked:underline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2">{n}</span>
+                  </label>
+                ))}
+              </div>
+              <button className={button} disabled={rating === null} onClick={() => setRating(null)}>Clear rating</button>
+            </fieldset>
             <label className="block">What did you notice about your pain?
               <textarea className={field} rows={3} maxLength={500} autoComplete="off" spellCheck={false} autoCorrect="off" value={pain} onChange={event => setPain(event.target.value)} />
             </label>
             <label className="block">What felt easier or harder to do?
               <textarea className={field} rows={3} maxLength={500} autoComplete="off" spellCheck={false} autoCorrect="off" value={activity} onChange={event => setActivity(event.target.value)} />
             </label>
-            <button className={button} disabled={!pain.trim() && !activity.trim()} onClick={addEntry}>Add entry</button>
+            <button className={button} disabled={rating === null && !pain.trim() && !activity.trim()} onClick={addEntry}>Add entry</button>
             <p role="status">{entries.length} {entries.length === 1 ? "entry" : "entries"}</p>
             {entries.map(entry => (
               <div key={entry.id} className="space-y-2 border-t border-line pt-4 whitespace-pre-wrap">
                 <strong>{entry.time}</strong>
+                {entry.rating !== null && <p>Pain rating {entry.rating}/10</p>}
                 {entry.pain && <p>{entry.pain}</p>}
                 {entry.activity && <p>{entry.activity}</p>}
                 <button className={button} onClick={() => setEntries(entries.filter(item => item.id !== entry.id))}>Delete<span className="sr-only"> entry from {entry.time}</span></button>

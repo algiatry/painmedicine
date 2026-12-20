@@ -278,14 +278,14 @@ export const ARTICLES: Article[] = [
   {
     hub: HUB,
     slug: "measuring-pain",
-    title: "Measuring pain",
-    seoTitle: "How to Describe Pain Beyond a 0–10 Rating",
+    title: "How to use the 0–10 pain scale",
+    seoTitle: "Pain Scale 0–10 Explained and How to Describe Your Pain",
     description:
-      "See what a pain score can miss and how to talk with your care team about the ways pain affects your daily life.",
+      "Learn what the numbers on a pain scale mean, try a private pain journal and describe how pain affects sleep, movement and daily life.",
     status: "sourced",
-    lastUpdated: "2026-08-31",
+    lastUpdated: "2026-12-20",
     answer:
-      "Pain is subjective – there is no blood test or scanner that measures it, and no unit: researchers proposed the “dol” in 1947, but it never held up outside the lab. Clinicians use rating tools like the 0-to-10 numeric scale, the faces scale, and questionnaires to track it over time. A single number is useful shorthand, but describing your pain's quality, timing, and effect on your life tells your care team far more.",
+      "On a 0–10 pain scale, 0 means no pain and 10 means the worst pain you can imagine. Choose the number that fits your experience. A score is most useful when you compare it with your own earlier ratings and describe what changed in your day, such as how far you could walk.",
     faqs: [
       {
         question: "Is a higher pain number always worse?",
@@ -569,14 +569,14 @@ export const ARTICLES: Article[] = [
   {
     hub: HUB,
     slug: "the-placebo-effect",
-    title: "The placebo effect",
-    seoTitle: "The Placebo Effect and How It Works",
+    title: "What is the placebo effect?",
+    seoTitle: "Placebo Effect in Psychology and Pain Relief With Examples",
     description:
-      "What happens when you expect pain relief? Learn how the brain responds, how trials measure the placebo effect and where its limits lie.",
+      "What is a placebo? See how expectations can change pain, why people in a trial may improve for several reasons and how the nocebo effect differs.",
     status: "sourced",
-    lastUpdated: "2026-09-20",
+    lastUpdated: "2026-12-20",
     answer:
-      "The placebo effect is a real, measurable response to the expectation of treatment, not imagination. A placebo is the inert treatment (a sugar pill, a saline shot); the placebo effect is your nervous system's genuine response to it. In pain, expectation activates the brain's own pain-modulation system, including its natural opioid chemistry – blocking that chemistry with a drug blocks placebo relief. Placebos can ease symptoms like pain and nausea, even when people know they're taking one, but they do not treat the underlying disease.",
+      "The placebo effect is a change in symptoms linked to the experience of receiving treatment. Expectations and past experiences can influence how the brain processes pain. For example, a familiar treatment routine may bring some relief even when the pill contains no active medicine. The pain and the relief can both be real.",
     faqs: [
       {
         question: "What is the placebo effect, in plain terms?",
