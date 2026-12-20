@@ -136,6 +136,8 @@ test("everyday questions lead to relevant guides and care navigation", () => {
     ["gabapentin vs pregabalin", "/treatments/antidepressants-and-anticonvulsants"],
     ["nerve pain meds", "/treatments/antidepressants-and-anticonvulsants"],
     ["nerve pain trials", "/research-observatory/nerve-pain"],
+    ["diabetic foot exam", "/conditions/diabetic-neuropathy"],
+    ["knee replacement questions", "/conditions/knee-and-hip-osteoarthritis"],
     ["knee osteoarthritis", "/conditions/knee-and-hip-osteoarthritis"],
     ["knee osteoarthritis trials", "/research-observatory/knee-osteoarthritis"],
     ["NCT06980948", "/research-observatory/nerve-pain"],
