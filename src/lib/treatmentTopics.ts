@@ -24,17 +24,18 @@ export const procedures = {
     "spinal-cord-stimulation",
   ],
 };
+export const medications = {
+  label: "Medications", art: "medication",
+  slugs: [
+    "medications-for-pain", "cgrp-and-headache-treatments", "antidepressants-and-anticonvulsants",
+    "topicals-for-pain", "muscle-relaxants-for-pain", "suzetrigine", "acetaminophen-and-nsaids",
+    "medication-organ-safety", "pain-medicines-and-kidney-disease", "pain-medicines-and-liver-disease", "opioid-stewardship", "opioids-for-acute-pain", "ketamine",
+    "buprenorphine-for-pain", "tapering-opioids",
+  ],
+};
 export const approaches = [
   { label: "Movement & rehabilitation", art: "therapy", slugs: [...movement, "piriformis-syndrome"] },
-  {
-    label: "Medications", art: "medication",
-    slugs: [
-      "medications-for-pain", "cgrp-and-headache-treatments", "antidepressants-and-anticonvulsants",
-      "topicals-for-pain", "muscle-relaxants-for-pain", "suzetrigine", "acetaminophen-and-nsaids",
-      "medication-organ-safety", "pain-medicines-and-kidney-disease", "pain-medicines-and-liver-disease", "opioid-stewardship", "opioids-for-acute-pain", "ketamine",
-      "buprenorphine-for-pain", "tapering-opioids",
-    ],
-  },
+  medications,
   procedures,
   { label: "Mind & body", art: "pool", slugs: ["physical-and-behavioral-therapies", "cbt-and-mindfulness-for-pain"] },
   { label: "Neuromodulation", art: "neuron", slugs: ["spinal-cord-stimulation"] },

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import SearchResult from "./SearchResult";
 import SearchIcon from "./SearchIcon";
@@ -239,7 +240,10 @@ export default function SearchDialog({ onClose, initialQuery = "" }: { onClose: 
           </div>
           {(failed || (index && results.length === 0)) && (
             <div className="px-3 pb-2 text-sm">
-              <h3 className="mt-3 font-serif text-xl font-semibold">Browse by topic</h3>
+              <Link href="/search#directory" prefetch={false} onNavigate={close}
+                className="inline-flex min-h-11 items-center text-base font-semibold text-brand-strong underline underline-offset-4">
+                Browse all guides by topic →
+              </Link>
               <SearchBrowsePaths onNavigate={close} />
             </div>
           )}

@@ -69,7 +69,9 @@ export default function PrivacyPage() {
             <strong>Guide use.</strong> We count active reading time milestones,
             scrolling depth, print requests, section jumps, reference and related
             guide clicks, comparison filters, study example use and optional yes or no feedback. We also
-            count pipeline filters and expansions. We send no journal entries,
+            count pipeline filters and expansions. For the guide directory, we
+            count views and whether a guide link was clicked. These events omit
+            the topic and destination. We send no journal entries,
             ratings of pain, form text or selected medication names in these events.
           </li>
           <li>
