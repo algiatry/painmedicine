@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { followUpGuides } from "@/lib/followUpGuides";
 import illustratedGuides from "@/generated/illustratedGuides.json";
 import { guideAnchor } from "@/lib/illustrations";
 import type { Article } from "@/lib/understanding";
@@ -7,7 +8,12 @@ import HubIcon from "./HubIcon";
 
 export default function GuideNextSteps({ article }: { article: Article }) {
   const illustrated = illustratedGuides.includes(article.slug);
-  const topics = [
+  const direct = followUpGuides.get(`/${article.hub}/${article.slug}`);
+  const topics = direct?.map(guide => ({
+    ...guide,
+    icon: <HubIcon href={guide.href.startsWith("/research-observatory/")
+      ? "/future-of-pain-medicine" : `/${guide.href.split("/")[1]}`} className="size-7 text-[#115e59]" />,
+  })) ?? [
     { hub: "conditions", label: "Related conditions", fallback: "Browse conditions" },
     { hub: "treatments", label: "Treatment options", fallback: "Browse treatments" },
   ].map(({ hub, label, fallback }) => {
@@ -49,7 +55,7 @@ export default function GuideNextSteps({ article }: { article: Article }) {
                 <span className="block font-semibold text-brand-strong group-hover:underline">{label}</span>
                 <span className="block text-sm text-muted">{detail}</span>
               </span>
-              <span aria-hidden="true" className="text-xl text-brand-strong">{local ? "↓" : "→"}</span>
+              <span aria-hidden="true" className="text-xl text-brand-strong">{local ? "↑" : "→"}</span>
             </>
           );
           return (
