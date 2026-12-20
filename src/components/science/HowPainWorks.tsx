@@ -149,7 +149,7 @@ export default function HowPainWorks() {
       <P>
         Here is the twist that matters most for lasting pain. A pain system that
         is asked to fire again and again can turn up its own gain – a process
-        called <strong>central sensitization</strong>. Nerves in the spinal cord
+        called <Link href="/understanding-pain/central-sensitization" className="font-semibold text-brand-strong underline underline-offset-2">central sensitization</Link>. Nerves in the spinal cord
         and brain become more responsive, so the same input produces a louder
         output.
       </P>

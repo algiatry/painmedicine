@@ -9,6 +9,8 @@ After `npm run build`, run `python3 scripts/check-rendered.py`. CI runs this on 
 - Orphans and medical pages with just one referring page fail verification. Two sources trigger a review flag in the summary count. Prefer useful contextual links and existing related sections. Preserve the cross-hub rules.
 - Review coverage reflects the existing visible byline state. Adding navigation does not change review dates.
 
+The directory at `/search` must link once to every page with a medical review byline. Each medical page also needs at least two distinct referring pages outside the directory. Use `reports/referrers.json` to inspect those routes separately. The rendered checks verify public navigation only. Use Google URL Inspection for indexing status.
+
 ## Private monthly search performance
 
 Use a trusted local checkout after building. Set `GSC_SA_KEY_FILE` to a read-only Search Console service account key outside the repository. The existing `GSC_SA_KEY` option also works. The default property is `sc-domain:painmedicine.com`. Override with `GSC_SITE_URL` for the corresponding verified URL-prefix property.
@@ -44,6 +46,8 @@ Keep a release log with the production deployment date and commit. Separate the 
 | article_engaged | 45 cumulative seconds in a focused, visible tab within 30 seconds of user input. An attention estimate only. |
 | article_50_percent, article_end_reached | At least 50% or 95% scroll progress through the article. A jump can count. |
 | reference_click, related_guide_click | A link in the reference list or related guide section was followed. |
+| directory_viewed | A guide directory page was visible. Use this as the denominator because search result URLs are also grouped under /search. |
+| directory_guide_click | A directory guide link was activated, at most once per directory mount. The topic, destination and any search text are omitted. Compare with directory_viewed over the same period. |
 | guide_shortcut_used | A reader followed a quick question link. The question and destination are omitted. |
 | comparison_filtered | The medication table filter received input. No text, names or result counts are sent. |
 | study_example_used | A reader activated a disclosure in the three-group placebo example. The question and open state are omitted. |

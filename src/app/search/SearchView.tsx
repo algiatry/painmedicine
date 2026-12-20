@@ -1,3 +1,4 @@
+import GuideDirectory from "./GuideDirectory";
 import SearchResult from "@/components/SearchResult";
 import SearchForm from "@/components/SearchForm";
 import Link from "next/link";
@@ -22,7 +23,8 @@ export default function SearchView({ q = "", section, page }: {
   section?: string | string[];
   page?: string | string[];
 }) {
-  const matches = q ? search(INDEX, q, INDEX.length) : [];
+  if (!q) return <GuideDirectory />;
+  const matches = search(INDEX, q, INDEX.length);
   const sections = [...new Set(matches.map((result) => result.section))].sort((a, b) => a.localeCompare(b, "en"));
   const activeSection = typeof section === "string" && sections.length > 1 && sections.includes(section) ? section : "";
   // Apply the filter before the display cap so lower-ranked sections remain browsable.
@@ -42,12 +44,10 @@ export default function SearchView({ q = "", section, page }: {
 
       <SearchForm q={q} />
 
-      {q === "" ? (
-        <div className="mt-8">
-          <h2 className="text-xl font-semibold text-ink">Browse by topic</h2>
-          <SearchBrowsePaths />
-        </div>
-      ) : results.length === 0 ? (
+      <Link href="/search#directory" prefetch={false} className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4">
+        Browse all guides by topic
+      </Link>
+      {results.length === 0 ? (
         <div className="mt-8 space-y-2 wrap-anywhere">
           <p>No results for <strong>“{q}”</strong>.</p>
           {suggestion && (

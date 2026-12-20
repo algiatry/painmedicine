@@ -141,6 +141,7 @@ test("everyday questions lead to relevant guides and care navigation", () => {
     ["pain in my knees", "/conditions/knee-and-hip-osteoarthritis"],
     ["pain management", "/what-is-pain-medicine"],
     ["where do I start", "/reading-paths"],
+    ["guide library", "/search#directory"],
     ["reading paths", "/reading-paths"],
     ["migraine clinical trials", "/research-observatory/migraine"],
     ["duplicate ingredients", "/treatments/medication-organ-safety"],

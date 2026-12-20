@@ -206,6 +206,12 @@ export default function KneeAndHipOsteoarthritis() {
         safety review.
       </P>
 
+      <P>
+        To see what researchers actually measured,{" "}
+        <Link className={link} href="/research-observatory/knee-osteoarthritis">compare two knee osteoarthritis trials</Link>.
+        Check when each group reported its pain and follow the links to the original records.
+      </P>
+
       <H2 id="specialist">When to seek care</H2>
       <P>
         Most knee and hip osteoarthritis is managed in primary care with a

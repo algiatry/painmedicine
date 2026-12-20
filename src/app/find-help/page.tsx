@@ -110,6 +110,9 @@ export default function FindHelpPage() {
               neurology, or psychiatry. You can verify any doctor&rsquo;s
               certification yourself, for free, at the sources below.
             </p>
+            <Link className={link} href="/what-is-pain-medicine/how-pain-physicians-train">
+              How pain physicians train and earn certification
+            </Link>
             <ul className="mt-5 space-y-4">
               {DIRECTORIES.map((d) => (
                 <li key={d.url} className="rounded-lg border border-line p-5">

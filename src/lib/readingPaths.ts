@@ -29,6 +29,33 @@ export const paths = [
     ],
   },
   {
+    id: "safety",
+    goal: "Check medicine labels and risks",
+    steps: [
+      { href: "/treatments/medications-for-pain#types", label: "Look up an ingredient or medicine group" },
+      { href: "/treatments/medication-organ-safety#labels", label: "Practice spotting overlapping ingredients" },
+      { href: "/treatments/medication-organ-safety#practical", label: "Prepare a medicine list for a pharmacist" },
+    ],
+  },
+  {
+    id: "procedures",
+    goal: "Prepare for a procedure",
+    steps: [
+      { href: "/treatments/interventional-procedures#procedure-guides", label: "Find the procedure your clinician mentioned" },
+      { href: "/treatments/interventional-procedures#risks", label: "Ask about risks and recovery" },
+      { href: "/understanding-pain/measuring-pain", label: "Plan how to track relief and daily activities" },
+    ],
+  },
+  {
+    id: "research",
+    goal: "Understand a clinical trial",
+    steps: [
+      { href: "/future-of-pain-medicine/reading-clinical-trials", label: "Practice comparing two groups in a study" },
+      { href: "/understanding-pain/the-placebo-effect#example", label: "See why the placebo group matters" },
+      { href: "/search#research-observatory", label: "Compare trial records by condition" },
+    ],
+  },
+  {
     id: "visit",
     goal: "Prepare for a first visit",
     steps: [

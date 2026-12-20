@@ -16,6 +16,7 @@ class Page(HTMLParser):
         self.path = path
         self.ids = set()
         self.links = []
+        self.directory_guides = []
         self.lang = ""
         self.mains = 0
         self.headings = 0
@@ -76,6 +77,8 @@ class Page(HTMLParser):
             self.review = a["data-review-state"]
         if tag == "a" and "href" in a:
             self.links.append(a["href"])
+            if "data-directory-guide" in a:
+                self.directory_guides.append(a["href"])
         if tag == "meta" and a.get("name") == "robots":
             self.robots.update(token.strip() for token in a.get("content", "").lower().split(","))
         if tag == "meta" and a.get("name") == "description":
@@ -122,6 +125,11 @@ def discovery(pages, errors):
 
     medical = [page for page in pages.values() if page.review]
     reviewed = sum(page.review == "reviewed" for page in medical)
+    # A universal directory must not mask the loss of other referring pages.
+    outside_directory = {page.path: len(inbound[page.path] - {"/search"}) for page in medical}
+    for path, count in outside_directory.items():
+        if count < 2:
+            errors.append(f"{path} needs at least two referring pages outside the guide directory")
     counts = {path: len(refs) for path, refs in inbound.items()}
     rows = sorted(counts, key=lambda path: (counts[path], path))
     report = [
@@ -129,6 +137,7 @@ def discovery(pages, errors):
         f"{len(rows)} sitemap pages. {reviewed} of {len(medical)} medical pages reviewed.",
         f"{sum(n == 0 for n in counts.values())} orphans. "
         f"{sum(n < 3 for n in counts.values())} pages with fewer than three distinct referring pages.",
+        f"Medical pages have at least {min(outside_directory.values(), default=0)} referring pages outside /search.",
         "", "| Page | Referring pages |", "| --- | ---: |",
     ]
     for path in rows:
@@ -164,6 +173,12 @@ def check():
     landing = pages.get("/search")
     if not landing or "noindex" in landing.robots or "nofollow" in landing.robots:
         errors.append("Expected an indexable search landing page in the sitemap")
+    if landing:
+        # Check the static anchors themselves, independently of the directory data.
+        expected = {path for path, page in pages.items() if page.review}
+        listed = set(landing.directory_guides)
+        if listed != expected or len(listed) != len(landing.directory_guides):
+            errors.append(f"Guide directory has duplicates or differs from medical pages: {sorted(listed ^ expected)}")
     # The 404 intentionally lives outside the sitemap.
     missing = Page("/_not-found")
     if missing.titles != ["Page not found | PainMedicine.com"] or "noindex" not in missing.robots:

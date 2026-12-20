@@ -6,7 +6,7 @@ export const metadata = pageMetadata({
   path: "/reading-paths",
   title: "Pain Guides by Goal | Where to Start",
   description:
-    "Choose a short reading path to understand pain, explore daily routines, compare treatments or prepare for a first visit with a pain specialist.",
+    "Follow three steps to compare treatments, check medicine labels, understand a clinical trial or prepare for a visit with a pain specialist.",
 });
 
 export default function ReadingPathsPage() {
@@ -15,14 +15,17 @@ export default function ReadingPathsPage() {
       <header className="editorial-header space-y-4">
         <h1 className="editorial-title">What would you like to learn?</h1>
         <p className="editorial-reading text-body">
-          Choose a goal to find three suggested guides. Read them in order or
+          Choose a goal to find three steps. Follow them in order or
           skip straight to the one you need.
         </p>
+        <Link href="/search#directory" prefetch={false} className="me-5 inline-flex min-h-11 items-center font-semibold text-brand-strong underline">
+          Browse all guides by topic
+        </Link>
         <Link href="/pain-relief-by-situation" prefetch={false} className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline">
           Start with your situation and choose questions for a visit
         </Link>
       </header>
-      <nav aria-label="Reading goals" className="mt-6 rounded-md border border-line bg-paper px-4 py-2">
+      <nav aria-label="Reading goals" className="mt-6 grid gap-x-6 rounded-xl border border-line bg-paper px-4 py-2 sm:grid-cols-2">
         {paths.map(({ id, goal }) => (
           <a key={id} href={`#${id}`} className="flex min-h-11 items-center py-2 font-semibold text-brand-strong underline underline-offset-4">
             {goal}

@@ -73,6 +73,11 @@ export default function AcetaminophenAndNsaids() {
       </P>
       <H2 id="ibuprofen-vs-naproxen">Ibuprofen vs. naproxen</H2>
       <P>Both are nonsteroidal anti-inflammatory drugs (NSAIDs). Naproxen generally lasts longer. Switching brands can obscure the fact that two products belong to the same group. Taking both can increase the risk of stomach bleeding and kidney injury. Ask a pharmacist to check the active ingredients, especially if you also take aspirin or a blood thinner.</P>
+      <P>
+        If you have <Link className={link} href="/treatments/pain-medicines-and-kidney-disease">kidney disease</Link>{" "}
+        or <Link className={link} href="/treatments/pain-medicines-and-liver-disease">liver disease</Link>,
+        use these guides to prepare questions for your pharmacist or clinician.
+      </P>
       <P>Acetaminophen belongs to a different group and has its own liver risks. See <Link className={link} href="/treatments/medication-organ-safety">how pain medicines affect the liver, kidneys, heart and stomach</Link>.</P>
 
       <H2 id="nsaids">NSAIDs, and why the same chemistry cuts both ways</H2>
