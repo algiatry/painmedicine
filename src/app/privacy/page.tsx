@@ -67,7 +67,9 @@ export default function PrivacyPage() {
           </li>
           <li>
             <strong>Guide use.</strong> We count active reading time milestones,
-            scrolling depth, print requests, section jumps, reference and related
+            scrolling depth, how often readers reach both 45 active seconds and
+            the halfway point, printable resource clicks, print requests,
+            section jumps, reference and related
             guide clicks, comparison filters, study example use and optional yes or no feedback. We also
             count pipeline filters and expansions. For the guide directory, we
             count views and whether a guide link was clicked. These events omit

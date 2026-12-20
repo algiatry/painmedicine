@@ -45,6 +45,8 @@ Keep a release log with the production deployment date and commit. Separate the 
 | --- | --- |
 | article_engaged | 45 cumulative seconds in a focused, visible tab within 30 seconds of user input. An attention estimate only. |
 | article_50_percent, article_end_reached | At least 50% or 95% scroll progress through the article. A jump can count. |
+| article_engaged_halfway | Both 45 active seconds and 50% progress on the same mounted guide, in either order. A jump can satisfy the depth condition. |
+| guide_printable_click | First click on a diary or visit checklist link within a guide. The event omits which resource. It cannot confirm a download or print. |
 | reference_click, related_guide_click | A link in the reference list or related guide section was followed. |
 | directory_viewed | A guide directory page was visible. Use this as the denominator because search result URLs are also grouped under /search. |
 | directory_guide_click | A directory guide link was activated, at most once per directory mount. The topic, destination and any search text are omitted. Compare with directory_viewed over the same period. |
@@ -57,3 +59,17 @@ Keep a release log with the production deployment date and commit. Separate the 
 | pipeline_filter_change, pipeline_candidate_expand | Filter type or expansion only. Selected values and candidate names are excluded. These interactions can repeat. |
 
 Keep the Pain Toolkit, journal, symptom choices and notes outside analytics. Avoid using demo entries, names, searches or health information in event properties. Test download behavior locally. Do not infer use of a private tool from public page views.
+
+### Interpreting single-page visits
+
+After 28 full days, use event totals for the same guide path and date range.
+Divide article_engaged_halfway by article_engaged to see how often active
+readers also reached halfway. Divide guide_printable_click by guide page
+views for clicks per view. Report the counts alongside each rate and omit
+rates with zero denominators. Each new event fires at most once per guide mount.
+
+If depth is low among active readers, check whether the opening answer already
+meets their needs using guide feedback before moving content. If readers reach
+halfway but rarely follow a relevant printable link, test its wording and placement.
+Compare only guides offering a printable. These measures cannot identify which
+visits bounced or establish that someone read or benefited from the guide.
