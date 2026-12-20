@@ -218,7 +218,8 @@ export default function MedicationsForPain() {
         <Link href="/future-of-pain-medicine/pipeline" className={link}>
           pipeline
         </Link>{" "}
-        tracks what comes after it.
+        tracks other treatments in development. To see how researchers assessed
+        relief, compare the <Link href="/research-observatory/pain-after-surgery" className={link}>pain measures in four surgical trials</Link>.
       </P>
 
       <H2 id="good-pain-reliever">What is a good pain reliever?</H2>
@@ -272,11 +273,10 @@ export default function MedicationsForPain() {
           acetaminophen. Kidney disease, heart disease, high blood pressure,
           a history of ulcers or stomach bleeding, or a blood thinner argues
           for caution with NSAIDs. Age past the mid-sixties raises both sets of
-          cautions. The organ-by-organ detail is on our{" "}
-          <Link href="/treatments/medication-organ-safety" className={link}>
-            medication safety page
-          </Link>
-          .
+          cautions. If you have{" "}
+          <Link href="/treatments/pain-medicines-and-kidney-disease" className={link}>kidney disease</Link>{" "}
+          or <Link href="/treatments/pain-medicines-and-liver-disease" className={link}>liver disease</Link>,
+          use the relevant guide to prepare questions for your pharmacist.
           </span>
         </li>
         <li className="flex gap-3">

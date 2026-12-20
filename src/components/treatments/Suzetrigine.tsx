@@ -74,7 +74,9 @@ export default function Suzetrigine() {
         </Link>{" "}
         on when morphine-class drugs help and when they do not.
       </P>
-      <P>In the <Link className={link} href="/research-observatory/pain-after-surgery">surgical pain trial comparison</Link>, follow the registry records for abdominal and bunion surgery. Both studies measured changes in pain over 48 hours.</P>
+      <P>In the <Link className={link} href="/research-observatory/pain-after-surgery">surgical pain trial comparison</Link>, follow the registry records for abdominal and bunion surgery. Both studies measured changes in pain over 48 hours. The separate{" "}
+        <Link className={link} href="/future-of-pain-medicine/cebranopadol">cebranopadol trials</Link>{" "}
+        used different starting times for counting pain ratings.</P>
       <H2 id="not-chronic">What it is not</H2>
       <P>
         Chronic pain, including{" "}

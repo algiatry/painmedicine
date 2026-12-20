@@ -483,10 +483,11 @@ export default function CgrpAndHeadacheTreatments() {
         the CGRP drugs miss.
       </P>
       <P>
-        Questions worth bringing to a clinician: how many migraine days a
-        month, what you already take for an attack, whether a triptan is
-        unsafe for your heart, whether prevention has ever been offered,
-        and whether the day-count is already in overuse territory. A{" "}
+        Before your visit, use the{" "}
+        <Link className={link} href="/headache-diary">printable headache diary</Link>{" "}
+        to record headache days and days you took medicine for an attack.
+        Ask whether your pattern suggests medication overuse, whether a triptan
+        is safe for your heart and whether prevention could help. A{" "}
         <Link href="/find-help" className={link}>
           fellowship-trained pain or headache specialist
         </Link>{" "}

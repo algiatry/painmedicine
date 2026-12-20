@@ -172,6 +172,14 @@ export default function OpioidsForAcutePain() {
         treat afterward.
       </P>
 
+      <P>
+        How do researchers measure relief after surgery? Compare the{" "}
+        <Link className={link} href="/research-observatory/pain-after-surgery">four trials after abdominal or bunion surgery</Link>{" "}
+        and see why the <Link className={link} href="/future-of-pain-medicine/cebranopadol">cebranopadol studies</Link>{" "}
+        cannot tell us whether it works better than suzetrigine. The trials
+        did not compare the two medicines directly.
+      </P>
+
       <H2 id="harms">The harms column</H2>
       <P>
         Side effects from a short opioid course are common and usually
