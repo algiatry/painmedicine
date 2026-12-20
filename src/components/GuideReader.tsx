@@ -59,7 +59,7 @@ export default function GuideReader({ engagementArticle }: {
       if (!anchor) return;
       if (anchor.closest("[data-quick-questions]")) metrics.action("guide_shortcut_used");
       if (anchor.closest('[aria-labelledby="refs-heading"]')) metrics.action("reference_click");
-      if (anchor.closest('[aria-labelledby="related-heading"]')) metrics.action("related_guide_click");
+      if (anchor.closest('[aria-labelledby="related-heading"] ul')) metrics.action("related_guide_click");
       if (anchor.closest(".guide-copy table")) metrics.action("comparison_used");
     }
     // Count use once. Never read the filter text or send a selected row.

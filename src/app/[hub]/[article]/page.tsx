@@ -1,3 +1,4 @@
+import { relatedGroups } from "@/lib/relatedGuides";
 import Image from "next/image";
 import { guideCover } from "@/lib/guideCover";
 import GuideIllustrations from "@/components/GuideIllustrations";
@@ -154,14 +155,6 @@ export default async function ArticlePage({
 
   const showOverdoseNotice = a.slug === "pain-medicines-and-liver-disease" || a.slug === "medication-organ-safety";
 
-  const relatedGroups = [
-    { labels: ["understanding-pain"], title: "How pain works" },
-    { labels: ["treatments"], title: "Treatment options" },
-    { labels: ["future-of-pain-medicine", "research-observatory"], title: "Research in progress" },
-    { labels: ["conditions"], title: "Related conditions" },
-    { labels: ["what-is-pain-medicine", "glossary", "find-help"], title: "More guides" },
-  ];
-  const knownSections = relatedGroups.flatMap(({ labels }) => labels);
   const questions = a.faqs.map(({ question }, index) => ({
     question,
     id: `guide-question-${index + 1}`,
@@ -207,6 +200,11 @@ export default async function ArticlePage({
               <a className="illustration-jump hover:underline" href="#guide-illustrations">
                 Illustrations <span aria-hidden="true">↓</span>
               </a>
+              {a.related.length > 0 && (
+                <a className="inline-flex min-h-11 items-center hover:underline" href="#related-heading">
+                  Related guides <span aria-hidden="true">↓</span>
+                </a>
+              )}
               {a.references.length > 0 && (
                 <a className="hover:underline" href="#refs-heading">
                   {a.references.length} {a.references.length === 1 ? "reference" : "references"}
@@ -254,7 +252,7 @@ export default async function ArticlePage({
             <span className="guide-label">At a glance</span>
             <span className="guide-estimate text-sm text-subtle" />
           </div>
-          <p className="guide-answer editorial-reading text-body">{a.answer}</p>
+          <p id="guide-summary" tabIndex={-1} className="scroll-mt-[var(--sticky-clearance)] guide-answer editorial-reading text-body">{a.answer}</p>
           {shortcuts.length > 0 && (
             <nav data-quick-questions="" aria-label="Quick questions" className="no-print mt-7">
               <h2 className="mb-2 text-2xl font-semibold tracking-tight text-ink">Common questions</h2>
@@ -365,61 +363,53 @@ export default async function ArticlePage({
           </section>
 
           <GuideFeedback key={articlePath} />
-          {a.related.length === 0 && <GuideNextSteps article={a} />}
           {a.related.length > 0 && (
             <section aria-labelledby="related-heading" className="mt-12">
-              <h2
-                id="related-heading"
-                className="text-2xl sm:text-[1.75rem] font-bold tracking-tight text-ink"
-              >
-                Related guides
-              </h2>
+              <div className="flex flex-wrap items-center justify-between gap-x-4">
+                <h2 id="related-heading" tabIndex={-1}
+                  className="scroll-mt-[var(--sticky-clearance)] text-2xl sm:text-[1.75rem] font-bold tracking-tight text-ink">
+                  Related guides
+                </h2>
+                <a href="#guide-summary" className="no-print inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4">
+                  Back to summary ↑
+                </a>
+              </div>
+              {relatedGroups(a.related).map(({ id, title, items }) => (
+                <div key={id} className="mt-6">
+                  <h3 id={`related-${id}`} tabIndex={-1} className="mb-1 scroll-mt-[var(--sticky-clearance)] text-xl font-semibold text-ink">{title}</h3>
+                  <ul role="list">
+                    {items.map((r) => (
+                      <li key={r.href}>
+                        <Link
+                          href={r.href}
+                          className="group flex gap-3 rounded-xl py-4 transition-colors hover:bg-paper focus-visible:bg-paper sm:gap-4 sm:px-3"
+                        >
+                          <span className="mt-0.5 flex size-11 shrink-0 items-center justify-center rounded-lg bg-plate">
+                            <ArticleEmblem
+                              slug={r.href.split("/").filter(Boolean).pop() ?? ""}
+                              className="size-7"
+                            />
+                          </span>
+                          <span className="flex min-w-0 flex-col gap-1 wrap-anywhere">
+                            <span className="font-semibold text-ink group-hover:text-brand">
+                              {r.title}
+                            </span>
+                            <span className="text-base leading-relaxed text-muted">{r.blurb}</span>
+                          </span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
               {parentHub && !a.related.some(({ href }) => href === `/${a.hub}`) && (
-                <Link
-                  href={`/${a.hub}`}
-                  className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4"
-                >
+                <Link href={`/${a.hub}`} className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4">
                   Back to {parentTitle}
                 </Link>
               )}
-              <GuideNextSteps article={a} />
-              {relatedGroups.map(({ labels, title }) => {
-                const items = a.related.filter(({ href }) => {
-                  const section = href.split("/")[1];
-                  return labels.includes(section) || (title === "More guides" && !knownSections.includes(section));
-                });
-                if (!items.length) return null;
-                return (
-                  <div key={title} className="mt-6">
-                    <h3 id={`related-${labels[0]}`} tabIndex={-1} className="mb-1 scroll-mt-[var(--sticky-clearance)] text-xl font-semibold text-ink">{title}</h3>
-                    <ul role="list">
-                      {items.map((r) => (
-                        <li key={r.href}>
-                          <Link
-                            href={r.href}
-                            className="group flex gap-3 rounded-xl py-4 transition-colors hover:bg-paper focus-visible:bg-paper sm:gap-4 sm:px-3"
-                          >
-                            <span className="mt-0.5 flex size-11 shrink-0 items-center justify-center rounded-lg bg-plate">
-                              <ArticleEmblem
-                                slug={r.href.split("/").filter(Boolean).pop() ?? ""}
-                                className="size-7"
-                              />
-                            </span>
-                            <span className="flex min-w-0 flex-col gap-1 wrap-anywhere">
-                              <span className="font-semibold text-ink group-hover:text-brand">
-                                {r.title}
-                              </span>
-                              <span className="text-base leading-relaxed text-muted">{r.blurb}</span>
-                            </span>
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                );
-              })}
             </section>
           )}
+          <GuideNextSteps article={a} />
 
           {(hub === "conditions" || hub === "treatments") && (
             <nav aria-label="Help with pain medicine" className="mt-8 flex flex-wrap gap-x-5 border-t border-line">
