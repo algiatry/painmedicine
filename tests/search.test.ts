@@ -178,6 +178,8 @@ test("everyday questions lead to relevant guides and care navigation", () => {
     ["what is pain medicine", "/what-is-pain-medicine"],
     ["printable pain diary", "/pain-diary"],
     ["pain log pdf", "/pain-diary"],
+    ["numeric rating scale", "/glossary#numeric-rating-scale"],
+    ["pain score chart", "/understanding-pain/measuring-pain"],
     ["pain scale", "/understanding-pain/measuring-pain"],
     ["printable appointment checklist", "/visit-checklist"],
     ["first appointment", "/what-is-pain-medicine/your-first-visit"],

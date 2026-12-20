@@ -13,11 +13,11 @@ const FACES = [
 function ScaleFigure() {
   const ticks = Array.from({ length: 11 }, (_, i) => i);
   return (
-    <Figure caption="The 0-to-10 numeric scale, paired with faces. Quick and useful, but a single number is only the beginning of the story.">
+    <Figure caption="The 0-to-10 numeric scale, paired with faces. Choose the number that matches how you feel. Your expression may look different from the drawings.">
       <svg
         role="img"
         aria-labelledby="scale-title scale-desc"
-        viewBox="0 0 660 225"
+        viewBox="0 54 660 220"
         className="mx-auto block h-auto w-full max-w-2xl"
       >
         <title id="scale-title">The 0 to 10 pain rating scale</title>
@@ -51,14 +51,14 @@ function ScaleFigure() {
           return (
             <g key={i}>
               <line x1={x} y1="150" x2={x} y2="166" stroke={FIG.white} strokeWidth="1" />
-              <text x={x} y="186" textAnchor="middle" fontSize="13" fontWeight="600" fill={FIG.textMid}>
+              <text x={x} y="207" textAnchor="middle" fontSize="36" fontWeight="600" fill={FIG.textMid}>
                 {i}
               </text>
             </g>
           );
         })}
-        <text x="50" y="208" textAnchor="start" fontSize="12.5" fill={FIG.muted}>No pain</text>
-        <text x="610" y="208" textAnchor="end" fontSize="12.5" fill={FIG.muted}>Worst imaginable</text>
+        <text x="50" y="258" textAnchor="start" fontSize="32" fill={FIG.textMid}>No pain</text>
+        <text x="610" y="258" textAnchor="end" fontSize="32" fill={FIG.textMid}>Worst imaginable</text>
       </svg>
     </Figure>
   );
@@ -216,8 +216,34 @@ export default function MeasuringPain() {
   return (
     <div>
       <H2 id="pain-scale">What does a 0–10 pain score mean?</H2>
-      <P>Start with a time and an activity. Someone might say, “This morning it was 3 out of 10 at rest and 6 when I climbed the stairs. I stopped halfway.” Your own numbers may be different.</P>
+      <P>
+        First, check which time the question asks about. If you’re unsure,
+        ask “Do you mean right now, on average or at its worst?” Then pick the
+        number that comes closest. You can explain what you were doing at the time.
+      </P>
       <ScaleFigure />
+
+      <H2 id="rating-examples">What if my pain changes during the day?</H2>
+      <P>One person might give three different answers at the same visit.</P>
+      <dl className="my-5 divide-y divide-line rounded-xl border border-line bg-surface px-5">
+        <div className="py-4">
+          <dt className="font-semibold text-ink">Right now</dt>
+          <dd>“It’s 2 out of 10 while I’m sitting here.”</dd>
+        </div>
+        <div className="py-4">
+          <dt className="font-semibold text-ink">On average over the past 24 hours</dt>
+          <dd>“Thinking about the whole day, I’d put it at about 4 out of 10.”</dd>
+        </div>
+        <div className="py-4">
+          <dt className="font-semibold text-ink">At its worst over the past 24 hours</dt>
+          <dd>“It reached 6 out of 10 on the stairs this morning. I stopped halfway.”</dd>
+        </div>
+      </dl>
+      <P>
+        These are personal examples. If you’re between two numbers, say so.
+        If the form takes only one, choose the closest and tell your clinician
+        how the pain varied.
+      </P>
       <aside className="my-6 rounded-xl border border-line bg-note p-5">
         <strong>Track your pain on paper or on screen</strong>
         <P>Try comparing the same activity over time. “On Monday I stopped halfway up the stairs. On Friday my pain was still 6 out of 10, but I made it to the top.”</P>
@@ -225,13 +251,6 @@ export default function MeasuringPain() {
         <P>For a quick note, use the online journal. Entries stay in memory and disappear on reload.</P>
         <Link prefetch={false} className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline" href="/pain-toolkit#journal">Open the 0–10 scale and journal →</Link>
       </aside>
-
-      <P>
-        &ldquo;On a scale of zero to ten, how bad is your pain?&rdquo; Almost
-        everyone who has seen a clinician has been asked it. The number is
-        genuinely useful, but pain is one of the hardest things in medicine to
-        measure, and knowing why helps you describe yours far better.
-      </P>
 
       <KeyTakeaways
         items={[
