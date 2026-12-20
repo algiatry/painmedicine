@@ -35,6 +35,11 @@ export const dynamicParams = false;
 
 // Send readers straight to the comparison or example, ahead of the full FAQ.
 const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
+  "/future-of-pain-medicine/pipeline": [
+    { id: "compare-candidates", question: "Which companies and treatments are in the tracker?" },
+    { id: "pipeline-stage-board", question: "How far along is each treatment?" },
+    { id: "mavatrep", question: "What did mavatrep studies find for knee pain?" },
+  ],
   "/understanding-pain/measuring-pain": [
     { id: "pain-scale", question: "How do I choose a number from 0 to 10?" },
     { id: "describe-better", question: "What should I tell my clinician besides the number?" },

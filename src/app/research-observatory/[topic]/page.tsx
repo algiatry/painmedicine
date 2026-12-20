@@ -89,6 +89,9 @@ export default async function ResearchPage(props: Props) {
         </section>
       )}
       <nav aria-label="Continue reading" className="flex flex-col items-start">
+        {page.slug === "knee-osteoarthritis" && (
+          <Link className={link} href="/future-of-pain-medicine/pipeline#mavatrep">Read about pain relief and burn risk in early mavatrep studies</Link>
+        )}
         <Link className={link} href={page.topic.guide}>Read the patient guide for {page.topic.name.toLowerCase()}</Link>
         <Link className={link} href="/future-of-pain-medicine/pipeline">Compare development stages in the tracker</Link>
         <Link className={link} href="/research-observatory#methods">How we check sources</Link>
