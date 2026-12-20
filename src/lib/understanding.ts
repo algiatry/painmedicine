@@ -581,35 +581,40 @@ export const ARTICLES: Article[] = [
       {
         question: "What is the placebo effect, in plain terms?",
         answer:
-          "It is a real improvement in symptoms produced by the expectation and ritual of treatment rather than by the treatment's ingredients. In pain it has a known biological pathway: expecting relief engages the brain's descending pain-control system and its own opioid chemistry, and measured pain signaling genuinely drops – an effect strong enough to be blocked by an opioid-blocking drug.",
+          "The experience of receiving treatment can change how symptoms feel. For example, the expectation of relief can influence the brain pathways that regulate pain. A change after treatment can also have other causes, including natural recovery.",
       },
       {
         question: "What is the difference between a placebo and the placebo effect?",
         answer:
-          "A placebo is the inert thing – a sugar pill, a saline injection, a sham procedure. The placebo effect is your nervous system's real response to receiving it: measurable symptom change driven by expectation and context. Trials also speak of the “placebo response,” which runs larger still because it adds natural recovery and symptoms drifting back from their worst. The pill is inert; the effect is not.",
+          "A placebo is a comparison treatment, such as a pill without the drug being tested. The placebo effect is the change linked to receiving care, including expectations and past learning. The placebo response includes all change observed in the placebo group, whatever the cause.",
       },
       {
         question: "If a placebo helped me, does that mean my pain wasn't real?",
         answer:
-          "No – the opposite. Placebo pain relief can be blocked by naloxone, a drug that blocks opioids, which shows the relief runs on the body's own painkilling chemistry. Imaging even shows reduced pain signaling in the spinal cord. Responding to a placebo means your pain-relief system works, not that your pain was fake.",
+          "No. Pain and relief are real experiences. In some experiments, blocking the body’s opioid receptors reduced placebo pain relief. An individual response cannot establish why a person felt better or how much pain they had.",
       },
       {
         question: "Do placebos work if you know it's a placebo?",
         answer:
-          "Often, for symptoms, in randomized trials, “open-label” placebos given with full honesty still outperformed no treatment in irritable bowel syndrome and outperformed usual care alone in chronic low back pain. The trials are small and short, but they suggest the ritual and expectation of care matter, with no deception required.",
+          "Some people report relief even when they know a pill is a placebo. Small, short studies in irritable bowel syndrome and chronic low back pain found differences in self-reported symptoms. Results vary and cannot predict how one person will respond.",
       },
       {
         question: "How long does the placebo effect last?",
         answer:
-          "As long as the expectation and the context that built it hold, which can be longer than people assume. Within a single treatment it is measured in hours. Across a course it is measured in weeks: in chronic low back pain, three weeks of openly labelled placebo pills lowered pain and disability, and a five-year follow-up of those participants found the improvements had persisted. Placebo relief fades when the ritual and the belief behind it fade, and it never changes the underlying disease, so its duration measures how durable expectation can be, not how far the disease has moved.",
+          "There is no fixed duration. Some experiments measure changes during a single session. A back pain study compared groups after three weeks. A later follow-up cannot isolate the effect of the placebo over five years because symptoms and other treatments may have changed.",
       },
       {
         question: "Can expecting side effects give me side effects?",
         answer:
-          "Yes – that is the nocebo effect. In COVID-19 vaccine trials, about a third of people who received only saline placebo reported “systemic side effects” like headache and fatigue. Researchers estimated nocebo responses accounted for around three-quarters of such side effects reported after a first real vaccine dose.",
+          "Expectations can sometimes contribute to symptoms, a phenomenon called the nocebo effect. Symptoms after a medicine can also come from the medicine itself or another condition. Ask a clinician to evaluate new or concerning symptoms.",
       },
     ],
     references: [
+      {
+        source: "BMJ / PMC",
+        title: "Kaptchuk et al. – Components of placebo effect: randomised controlled trial in patients with irritable bowel syndrome",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2364862/",
+      },
       {
         source: "Lancet / PubMed",
         title: "Levine, Gordon & Fields – The mechanism of placebo analgesia (1978)",

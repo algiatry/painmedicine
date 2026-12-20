@@ -40,6 +40,7 @@ const SECTION: Record<string, string> = {
 export const ALIASES: Record<string, string> = {
   "/what-is-pain-medicine": "pain management pain specialist pain clinic",
   "/what-is-pain-medicine/your-first-visit": "first appointment what to bring questions to ask my doctor",
+  "/understanding-pain/the-placebo-effect": "placebo effect psychology example placebo response sugar pill expectation conditioning",
   "/understanding-pain/pain-and-sleep": "trouble sleeping sleep problems insomnia",
   "/understanding-pain/central-sensitization": "sensitisation nociplastic amplified pain hypersensitivity pain with normal scan",
   "/conditions": "pain atlas body map body areas",
@@ -68,7 +69,7 @@ export const ALIASES: Record<string, string> = {
     "compare pain treatments treatment comparison compare my options",
   "/treatments/cannabis-and-cannabinoids": "marijuana weed thc cbd cbd oil medical marijuana hemp",
   "/treatments/medications-for-pain":
-    "painkillers pain relievers medicine drugs pills nsaids ibuprofen acetaminophen tylenol gabapentin",
+    "common painkillers pain relievers classes list types of pain meds analgesics medicine drugs pills nsaids ibuprofen acetaminophen tylenol gabapentin",
   "/treatments/cgrp-and-headache-treatments":
     "cgrp rimegepant aimovig nurtec ubrelvy qulipta ajovy emgality vyepti gepants triptans botox reyvow lasmiditan migraine medication headache meds zavzpret",
   "/treatments/antidepressants-and-anticonvulsants":

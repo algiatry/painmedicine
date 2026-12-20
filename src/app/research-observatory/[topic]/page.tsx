@@ -84,6 +84,7 @@ export default async function ResearchPage(props: Props) {
           <h2 className="text-xl font-bold text-ink">What do these differences mean?</h2>
           <p>About 10 more people in every 100 were pain-free at two hours with rimegepant than with placebo. The two symptom measures can count the same person, so adding them would be misleading.</p>
           <p>In the prevention trial, both groups had fewer migraine days. The extra reduction averaged less than one day per month. Some people may experience more relief and others less. These group averages cannot predict an individual response.</p>
+          <p>Why did some people improve with placebo? Read about the <Link href="/understanding-pain/the-placebo-effect#placebo-vs-placebo-effect" className="font-semibold text-brand-strong underline">difference between a placebo response and a placebo effect</Link>.</p>
           <p>Both registry records list Pfizer as sponsor. Discuss side effects, possible interactions and what improvement would matter to you with a clinician. <a className={link} href="https://labeling.pfizer.com/ShowLabeling.aspx?id=19036" rel="noreferrer">Read the US prescribing information</a></p>
         </section>
       )}

@@ -82,24 +82,22 @@ function TargetsFigure() {
  */
 function WindowsFigure() {
   const rows = [
-    { label: "Steroid injection", w: 120, note: "weeks to a few months – a bridge" },
-    { label: "Radiofrequency ablation", w: 260, note: "many months to a year – repeatable" },
-    { label: "Stimulator (after a trial)", w: 430, note: "years – adjustable, reversible" },
+    { label: "Steroid injection", w: 120, note: "weeks to a few months" },
+    { label: "Radiofrequency ablation", w: 260, note: "months for some people" },
+    { label: "Stimulator (after a trial)", w: 430, note: "benefit may continue for years" },
   ];
   return (
-    <Figure caption="What each window buys. The durations differ; the rule doesn't: a procedure lowers the pain so movement becomes possible, and the rehabilitation done inside the window is what holds the gains.">
+    <Figure caption="Illustrative time frames for people who experience relief. The bars show possible durations on different time scales. They do not compare success rates or predict individual results.">
       <svg
         role="img"
         aria-labelledby="win-title win-desc"
         viewBox="0 0 680 260"
         className="mx-auto block h-auto w-full max-w-2xl"
       >
-        <title id="win-title">The relief window each procedure buys</title>
+        <title id="win-title">How long relief might last</title>
         <desc id="win-desc">
-          Three horizontal bars of increasing length: steroid injections buy
-          weeks to a few months; radiofrequency ablation many months to a
-          year, repeatable; stimulators years, adjustable and reversible. A
-          closing note reads: every window is for rehabilitation.
+          Some people experience weeks of relief after an injection, months after
+          ablation or years with a stimulator. Others have little or no relief.
         </desc>
 
         {rows.map((r, i) => {
@@ -118,7 +116,7 @@ function WindowsFigure() {
           );
         })}
         <text x="216" y="242" fontSize="12.5" fontWeight="700" fill={FIG.signalText}>
-          every window is for rehabilitation
+          Relief varies and may fade.
         </text>
       </svg>
     </Figure>
@@ -129,34 +127,16 @@ export default function InterventionalProcedures() {
   return (
     <div>
       <P>
-        Between the pharmacy and the operating room sits a whole layer of
-        pain medicine that most patients never hear about until they need
-        it: <strong>interventional procedures</strong> – treatments
-        delivered with imaging guidance to the exact structure generating
-        the pain. Where a pill is mailed to the whole body, a procedure is
-        delivered to an address. That precision is the field&rsquo;s craft
-        and its honest limit at once: aimed at the right structure, a
-        procedure can change the next year; aimed at the wrong one, the
-        world&rsquo;s steadiest needle accomplishes nothing. Which is why
-        everything below begins with diagnosis, not equipment.
+        Start by asking what the procedure is meant to do. A diagnostic block
+        can help narrow down a possible source of pain. A treatment may aim to
+        reduce symptoms enough to walk farther, sleep better or participate in
+        rehabilitation. One procedure can serve both purposes.
       </P>
-
-      <KeyTakeaways
-        items={[
-          <>
-            Procedures deliver treatment to the exact structure generating the pain, so <strong>everything begins with diagnosis</strong>, not equipment.
-          </>,
-          <>
-            Epidural steroid injections give <strong>modest, mostly short-term</strong> relief for radiating nerve-root pain like sciatica.
-          </>,
-          <>
-            Spinal cord stimulation offers a <strong>take-home trial</strong> of about a week before any implant decision.
-          </>,
-          <>
-            Procedures rarely erase pain permanently; they <strong>buy windows</strong>, and what fills the window decides what it was worth.
-          </>,
-        ]}
-      />
+      <KeyTakeaways items={[
+        "A temporary response to a nerve block can help guide a decision about further treatment.",
+        "Epidural steroid injections may offer modest, short-term relief for radiating nerve pain such as sciatica.",
+        "A temporary spinal cord stimulation trial can help assess the benefits and drawbacks before an implant.",
+      ]} />
 
       <GuideCallout
         id="procedure-guides"
@@ -181,7 +161,25 @@ export default function InterventionalProcedures() {
         ]}
       />
 
-      <H2 id="the-map">The precision map</H2>
+      <H2 id="risks">What risks and recovery questions should I ask about?</H2>
+      <P>
+        The risk of bleeding, infection or nerve injury depends on the procedure
+        and your health. Tell the care team about allergies, recent infections
+        and all medicines, especially blood thinners. Ask for instructions
+        before changing any medicine.
+      </P>
+      <ul className="my-5 list-disc space-y-3 ps-6">
+        <li>What alternatives do I have, including waiting or continuing my current care?</li>
+        <li>Will I need sedation, a ride home or time away from work?</li>
+        <li>What symptoms after the procedure require emergency care? Who can I reach after hours?</li>
+        <li>For an implant, what could lead to another operation to adjust or remove it?</li>
+      </ul>
+      <P>
+        <Link className={link} href="/visit-checklist">Bring a printable visit checklist</Link>{" "}
+        and ask for written recovery instructions specific to the procedure.
+      </P>
+
+      <H2 id="the-map">Where do pain procedures work?</H2>
       <TargetsFigure />
       <P>
         Nearly every procedure in the toolbox aims at one of a few
@@ -196,8 +194,8 @@ export default function InterventionalProcedures() {
         and upper-abdominal cancer pain; painful <strong>joints and
         muscle trigger points</strong>; and, for the implanted devices,
         the <strong>spinal cord and its nerve-root ganglia</strong>
-        themselves. All of it happens under live X-ray or ultrasound,
-        usually awake or lightly sedated, usually home the same day.
+        themselves. Clinicians often use live X-ray or ultrasound to guide
+        placement. Sedation and recovery time vary by procedure.
       </P>
 
       <H2 id="blocks">Injections and blocks, and the question inside them</H2>
@@ -211,11 +209,9 @@ export default function InterventionalProcedures() {
           sciatica
         </Link>
         , reviews show real but modest, mostly short-term relief, and
-        little benefit for ordinary back pain. Used as a bridge, that can
-        be enough. Used as a standing appointment, it disappoints. The
-        subtler value of other blocks is diagnostic: numb a specific
-        structure, and the pain&rsquo;s response tells you whether you
-        found the generator. That question is the foundation of{" "}
+        little benefit for ordinary back pain. A different type of injection,
+        a diagnostic block, can give clues about which nerves are involved.
+        This can help guide a discussion about{" "}
         <Link href="/treatments/nerve-blocks-and-rfa" className={link}>
           radiofrequency ablation
         </Link>
@@ -271,20 +267,19 @@ export default function InterventionalProcedures() {
         .
       </P>
 
-      <H2 id="window-rule">The window rule</H2>
+      <H2 id="window-rule">How long might relief last?</H2>
       <WindowsFigure />
       <P>
-        Here is the frame that makes the whole toolbox make sense.
-        Procedures rarely erase pain permanently; they{" "}
-        <strong>buy windows</strong>: weeks from an injection, months
-        from an ablation, years from a stimulator. What fills the window
-        decides what it was worth: the strengthening, the movement, the
-        sleep repaired, the life resumed. So bring three questions to any
-        procedure conversation. <em>What diagnosis is this testing or
-        treating? How large and how long is the expected relief?
-        And what will we do inside the window?</em> A
-        clinician with crisp answers to all three is practicing
-        interventional pain medicine the way it works.
+        A numbing block may last hours. Other treatments can help for weeks
+        or months, and some people get little or no relief. Temporary improvement
+        after a block cannot guarantee the outcome of a later procedure.
+      </P>
+      <P>
+        Before treatment, choose a daily activity to track alongside pain.
+        For example, record how long you can stand to prepare a meal. Ask
+        when to reassess and what to do if relief fades. The{" "}
+        <Link className={link} href="/understanding-pain/measuring-pain">guide to measuring pain</Link>{" "}
+        explains how to describe changes at a follow-up visit.
       </P>
 
       <H2 id="specialist">Whose craft this is</H2>

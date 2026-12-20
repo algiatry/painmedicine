@@ -20,3 +20,14 @@ test("milestones fire once per guide and depth never supplies active time", () =
   assert.equal(events.length, 4);
   assert.equal(events[3], "article_engaged");
 });
+
+test("guide shortcuts, filters and study examples count once each without query data", () => {
+  const events: string[] = [];
+  const guide = guideMetrics(name => events.push(name));
+  const actions = ["guide_shortcut_used", "comparison_filtered", "study_example_used"] as const;
+  for (const action of actions) {
+    guide.action(action);
+    guide.action(action);
+  }
+  assert.deepEqual(events, actions);
+});

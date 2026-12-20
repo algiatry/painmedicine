@@ -44,6 +44,9 @@ Keep a release log with the production deployment date and commit. Separate the 
 | article_engaged | 45 cumulative seconds in a focused, visible tab within 30 seconds of user input. An attention estimate only. |
 | article_50_percent, article_end_reached | At least 50% or 95% scroll progress through the article. A jump can count. |
 | reference_click, related_guide_click | A link in the reference list or related guide section was followed. |
+| guide_shortcut_used | A reader followed a quick question link. The question and destination are omitted. |
+| comparison_filtered | The medication table filter received input. No text, names or result counts are sent. |
+| study_example_used | A reader activated a disclosure in the three-group placebo example. The question and open state are omitted. |
 | comparison_used | A link in an article comparison table was activated. |
 | guide_print_requested | The browser began a print operation. Completion is unknown. |
 | guide_helpful, guide_unhelpful | Optional response to whether a guide answered the question. Report both counts with any percentage. |

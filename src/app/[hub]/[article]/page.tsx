@@ -33,6 +33,25 @@ import GuideReader from "@/components/GuideReader";
 
 export const dynamicParams = false;
 
+// Send readers straight to the comparison or example, ahead of the full FAQ.
+const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
+  "/treatments/medications-for-pain": [
+    { id: "types", question: "Which group does my pain medicine belong to?" },
+    { id: "everyday", question: "How do acetaminophen and NSAIDs differ?" },
+    { id: "muscle-relaxants", question: "What should I know about muscle relaxants?" },
+  ],
+  "/understanding-pain/the-placebo-effect": [
+    { id: "example", question: "What did a real placebo study find?" },
+    { id: "placebo-vs-placebo-effect", question: "How is a placebo response different from a placebo effect?" },
+    { id: "nocebo", question: "How does the nocebo effect differ?" },
+  ],
+  "/treatments/interventional-procedures": [
+    { id: "procedure-guides", question: "Which procedure did my clinician mention?" },
+    { id: "risks", question: "What should I ask about risks and recovery?" },
+    { id: "window-rule", question: "How long could relief last?" },
+  ],
+};
+
 export function generateStaticParams() {
   return ALL_ARTICLES.map((a) => ({ hub: a.hub, article: a.slug }));
 }
@@ -86,7 +105,7 @@ export default async function ArticlePage({
     id: `guide-question-${index + 1}`,
   }));
   // Lead with the existing warning-sign question without reordering the FAQ itself.
-  const shortcuts = questions.slice(0, 3);
+  const shortcuts = sectionShortcuts[articlePath] ?? questions.slice(0, 3);
   const priority = shortcuts.findIndex(({ question }) => question === "How do I know if my back pain is serious?");
   if (priority > 0) {
     shortcuts.unshift(...shortcuts.splice(priority, 1));
@@ -175,7 +194,7 @@ export default async function ArticlePage({
           </div>
           <p className="guide-answer editorial-reading text-body">{a.answer}</p>
           {shortcuts.length > 0 && (
-            <nav aria-label="Quick questions" className="no-print mt-7">
+            <nav data-quick-questions="" aria-label="Quick questions" className="no-print mt-7">
               <h2 className="mb-2 text-2xl font-semibold tracking-tight text-ink">Common questions</h2>
               {shortcuts.map(({ question, id }) => (
                 <a
