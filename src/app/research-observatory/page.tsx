@@ -18,13 +18,13 @@ export default function ObservatoryPage() {
       <JsonLd data={jsonLdGraph(medicalWebPage({ ...meta, about: aboutFor("future-of-pain-medicine", "", true) }))} />
       <Explorer>
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <ReviewByline status={meta.status} lastUpdated={meta.lastUpdated} />
+          <ReviewByline referencesHref="#archive" status={meta.status} lastUpdated={meta.lastUpdated} />
           <Link href="/treatments" className="inline-flex min-h-11 items-center font-bold text-brand-strong underline">Explore treatments available today</Link>
         </div>
       </Explorer>
       <div className="mx-auto max-w-6xl space-y-7 px-4 pb-8 sm:px-6">
         <ResearchReading />
-        <section id="archive" className="space-y-3">
+        <section id="archive" className="scroll-mt-28 space-y-3">
           <h2 className="text-2xl font-semibold text-ink">Monthly research archive</h2>
           <p>Selected announcements by publication month. Follow the original report for details and check the tracker for later changes.</p>
           {Array.from(months, ([month, entries]) => (

@@ -116,7 +116,7 @@ export default function AboutPage() {
         <p className="text-body">
           If you believe something on this site is inaccurate or out of date,
           we want to know. Corrections are reviewed against primary sources
-          and applied with an updated review date.
+          and applied with a new “Last updated” date. The medical review date changes only after clinician sign-off.
         </p>
         <p className="text-body">
           <a href={correction} className="font-medium text-brand-strong underline underline-offset-2">

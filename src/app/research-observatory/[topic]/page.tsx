@@ -43,7 +43,7 @@ export default async function ResearchPage(props: Props) {
       <header className="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
         <h1 className="editorial-title min-w-0 flex-1">{page.title}</h1>
       </header>
-      <ReviewByline status={page.status} lastUpdated={page.lastUpdated} />
+      <ReviewByline referencesHref="#study-records" status={page.status} lastUpdated={page.lastUpdated} />
       <p className="editorial-reading">{page.context}</p>
       <div className="rounded-xl bg-note p-5">
         <h2 className="text-xl font-semibold text-ink">How to read these records</h2>
@@ -52,7 +52,7 @@ export default async function ResearchPage(props: Props) {
         <p className="my-3"><strong>{posted} of {page.studies.length} records had results posted</strong> on ClinicalTrials.gov when we checked on {formatDate(page.lastUpdated)}. Researchers may also publish findings elsewhere.</p>
         <Link className={link} href="/future-of-pain-medicine/reading-clinical-trials">How to read a trial result →</Link>
       </div>
-      <div className="grid gap-5 md:grid-cols-2">
+      <div id="study-records" className="scroll-mt-28 grid gap-5 md:grid-cols-2">
         {page.studies.map(study => {
           const source = studySource(study);
           return (
