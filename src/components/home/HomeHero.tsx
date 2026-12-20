@@ -6,15 +6,10 @@ import { useEffect, useRef, useState } from "react";
 import { activeArtwork } from "@/lib/heroPilot";
 import HomeSearch from "./HomeSearch";
 import styles from "./HomeHero.module.css";
-
-const options = [
-  { name: "Understand", title: "Explore low back pain", href: "/conditions/low-back-pain" },
-  { name: "Compare", title: "Compare treatment guides", href: "/treatments#compare" },
-  { name: "Prepare", title: "Plan your first visit", href: "/what-is-pain-medicine/your-first-visit" },
-];
+import { homeGoals } from "@/lib/homePaths";
 
 export default function HomeHero() {
-  const [choice, setChoice] = useState(options[0]);
+  const [choice, setChoice] = useState<(typeof homeGoals)[number]>(homeGoals[0]);
   const art = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -36,17 +31,24 @@ export default function HomeHero() {
         <div className={styles.controls}>
           <p id="home-goal">What would help you today?</p>
           <div role="group" aria-labelledby="home-goal" className={styles.options}>
-            {options.map((option) => (
+            {homeGoals.map((option) => (
               <button key={option.name} type="button" aria-pressed={choice === option}
                 onClick={() => setChoice(option)}>{option.name}</button>
             ))}
           </div>
-          <div className={styles.links}>
-            <span aria-live="polite" aria-atomic="true">
-              <Link href={choice.href} prefetch={false}>{choice.title} <span aria-hidden="true">→</span></Link>
-            </span>
-            <HomeSearch />
+          <div aria-live="polite" aria-atomic="true">
+            {homeGoals.map(goal => (
+              <nav key={goal.name} aria-label={goal.name} className={styles.links} data-active={choice === goal}>
+                <strong>{goal.name}</strong>
+                {goal.links.map(([label, href]) => (
+                  <Link key={href} href={href} prefetch={false}>
+                    {label} <span aria-hidden="true">→</span>
+                  </Link>
+                ))}
+              </nav>
+            ))}
           </div>
+          <div className={styles.search}><HomeSearch /></div>
         </div>
       </div>
     </div>
