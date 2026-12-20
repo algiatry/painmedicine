@@ -11,6 +11,7 @@ export function guideMetrics(send: (name: string) => void) {
   return {
     tick(active: boolean) {
       if (active && ++seconds === 45) once("article_engaged");
+      return seconds >= 45;
     },
     depth(percent: number) {
       if (percent >= 50) once("article_50_percent");

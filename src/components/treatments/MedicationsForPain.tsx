@@ -129,7 +129,7 @@ export default function MedicationsForPain() {
       <div className="my-5 overflow-x-auto rounded-lg border border-line">
         <table className="w-full table-fixed text-left text-base">
           <caption className="sr-only">Examples of pain medicines, common uses and selected risks</caption>
-          <thead className="bg-note"><tr>{["Medicine", "Common use", "What to check"].map(label =>
+          <thead className="bg-note max-sm:sr-only"><tr>{["Medicine", "Common use", "What to check"].map(label =>
             <th key={label} scope="col" className="p-2 wrap-anywhere sm:p-4">{label}</th>)}</tr></thead>
           <tbody>{[
             ["Acetaminophen (Tylenol)", "Pain or fever", "Liver injury from excess doses or duplicate ingredients", "acetaminophen-and-nsaids"],
@@ -141,9 +141,10 @@ export default function MedicationsForPain() {
             ["Opioids such as morphine", "Selected cases of severe pain", "Dependence, slowed breathing and overdose", "opioid-stewardship"],
             ["Suzetrigine", "Moderate to severe acute pain in adults", "Interactions with other medicines", "suzetrigine"],
           ].map(([name, use, caution, slug]) => (
-            <tr key={name} className="border-t border-line align-top wrap-anywhere">
-              <th scope="row" className="p-2 font-semibold sm:p-4"><Link href={"/treatments/" + slug} className={link}>{name}</Link></th>
-              <td className="p-2 sm:p-4">{use}</td><td className="p-2 sm:p-4">{caution}</td>
+            <tr key={name} className="border-t border-line align-top wrap-anywhere max-sm:grid max-sm:gap-1 max-sm:p-4">
+              <th scope="row" className="font-semibold sm:p-4"><Link href={"/treatments/" + slug} className={link}>{name}</Link></th>
+              <td className="sm:p-4"><span aria-hidden="true" className="font-medium sm:hidden">Common use · </span>{use}</td>
+              <td className="sm:p-4"><span aria-hidden="true" className="font-medium sm:hidden">What to check · </span>{caution}</td>
             </tr>
           ))}</tbody>
         </table>

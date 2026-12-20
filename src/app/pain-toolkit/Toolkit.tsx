@@ -78,6 +78,21 @@ export default function Toolkit({ options }: { options: Guide[] }) {
     setActivity("");
   }
 
+  function downloadSummary() {
+    const text = entries.map(entry => [
+      entry.time,
+      entry.rating !== null && "Pain rating " + entry.rating + "/10",
+      entry.pain && "Pain — " + entry.pain,
+      entry.activity && "Daily activities — " + entry.activity,
+    ].filter(Boolean).join("\n")).join("\n\n");
+    const url = URL.createObjectURL(new Blob([text], { type: "text/plain;charset=utf-8" }));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "visit-notes.txt";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
   function readingRow({ href, label }: { href: string; label: string }) {
     return (
       <div key={href} className="flex flex-wrap items-center justify-between gap-2 border-t border-line py-3">
@@ -185,6 +200,10 @@ export default function Toolkit({ options }: { options: Guide[] }) {
             </label>
             <button className={button} disabled={rating === null && !pain.trim() && !activity.trim()} onClick={addEntry}>Add entry</button>
             <p role="status">{entries.length} {entries.length === 1 ? "entry" : "entries"}</p>
+            {entries.length > 0 && <div className="space-y-3 rounded-xl border border-line p-4">
+              <p>Save your entries for a visit. The text file includes your ratings and notes. It stays on your device after you clear this session. Avoid downloading on a shared device.</p>
+              <button className={button} onClick={downloadSummary}>Download visit notes</button>
+            </div>}
             {entries.map(entry => (
               <div key={entry.id} className="space-y-2 border-t border-line pt-4 whitespace-pre-wrap">
                 <strong>{entry.time}</strong>

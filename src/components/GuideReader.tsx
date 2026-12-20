@@ -48,7 +48,9 @@ export default function GuideReader({ engagementArticle }: {
     const path = location.pathname;
     const visible = () => !document.hidden && location.pathname === path;
     let activeUntil = 0;
-    const activity = () => { activeUntil = performance.now() + 30000; };
+    const activity = () => {
+      if (visible()) activeUntil = performance.now() + 30000;
+    };
     const print = () => { if (visible()) metrics.action("guide_print_requested"); };
     function clicked(event: MouseEvent) {
       if (!visible() || !(event.target instanceof Element)) return;
@@ -59,7 +61,7 @@ export default function GuideReader({ engagementArticle }: {
       if (anchor.closest(".guide-copy table")) metrics.action("comparison_used");
     }
     const timer = window.setInterval(() => {
-      metrics.tick(visible() && document.hasFocus() && performance.now() < activeUntil);
+      if (metrics.tick(visible() && document.hasFocus() && performance.now() < activeUntil)) clearInterval(timer);
     }, 1000);
     const signals = ["pointerdown", "keydown", "wheel", "touchmove"];
     for (const name of signals) window.addEventListener(name, activity, { passive: true });

@@ -6,7 +6,7 @@ import Toolkit from "./Toolkit";
 export const metadata = pageMetadata({
   path: "/pain-toolkit",
   title: "Pain Toolkit | Journal, Saved Guides and Visit Planner",
-  description: "Explore pain guides, compare treatment topics, keep temporary notes and print questions for your next visit. No account needed.",
+  description: "Use a 0–10 pain journal, download your own visit notes, compare treatments and print questions for your appointment. No account needed.",
 });
 
 const topics = [
