@@ -156,8 +156,28 @@ export default function ThePlaceboEffect() {
   return (
     <div>
       <H2 id="psychology">What is the placebo effect in psychology?</H2>
-      <P>In psychology, two ways to understand placebo effects are expectation and learning. Imagine taking a pill in a pain study. If you expect relief, you may feel less pain. If the same routine has helped before, your body may also respond to familiar cues, like the sight of the pill.</P>
-      <P>Now imagine that your pain was already easing before you took the pill. That improvement would also appear in the study diary. Researchers need a comparison to separate these possibilities.</P>
+      <P>
+        Imagine joining a pain study. A researcher applies a cream to your arm
+        before a brief heat test. The heat feels less painful than before.
+        Later you learn the cream contained no pain medicine. What might explain
+        the relief?
+      </P>
+      <dl className="my-5 space-y-4">
+        <div>
+          <dt className="font-bold text-ink">Expectation</dt>
+          <dd>Hearing that the cream might help can change how much pain you expect. That expectation can influence how the heat feels, even the first time you try the cream.</dd>
+        </div>
+        <div>
+          <dt className="font-bold text-ink">Conditioning</dt>
+          <dd>Suppose the researcher quietly turned down the heat each time you used the cream during practice. You may learn to associate the cream with relief. Later, even at the original temperature, the heat may feel less painful when you see the cream applied.</dd>
+        </div>
+      </dl>
+      <P>
+        Both processes can work together. During practice, lower heat alone
+        could explain the relief. To test the effect of applying the cream,
+        researchers could compare pain ratings with and without the cream
+        at the same temperature.
+      </P>
 
       <KeyTakeaways items={[
         "A placebo lacks the specific treatment being tested. The experience of care can still influence symptoms.",

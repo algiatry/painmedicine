@@ -105,6 +105,7 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "muscle-relaxants", question: "What should I know about muscle relaxants?" },
   ],
   "/understanding-pain/the-placebo-effect": [
+    { id: "psychology", question: "How do expectation and conditioning affect pain?" },
     { id: "example", question: "What did a real placebo study find?" },
     { id: "placebo-vs-placebo-effect", question: "How is a placebo response different from a placebo effect?" },
     { id: "nocebo", question: "How does the nocebo effect differ?" },
