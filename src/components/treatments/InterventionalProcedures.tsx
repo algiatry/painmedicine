@@ -282,19 +282,25 @@ export default function InterventionalProcedures() {
         explains how to describe changes at a follow-up visit.
       </P>
 
-      <H2 id="specialist">Whose craft this is</H2>
+      <H2 id="specialist">What does an interventional pain specialist do?</H2>
       <P>
-        Image-guided procedures are the signature craft of{" "}
-        <Link href="/what-is-pain-medicine" className={link}>
-          fellowship-trained pain physicians
-        </Link>{" "}
-        – the anesthesiology-and-beyond specialty built around exactly
-        this toolbox and the diagnostic thinking that aims it.{" "}
-        <Link href="/find-help" className={link}>
-          Finding pain care near you
-        </Link>{" "}
-        covers how to verify that training and what to ask at a first
-        visit, including, now, the three questions above.
+        An interventional pain specialist evaluates what might be causing
+        your pain and whether a procedure could help. A consultation gives
+        you a chance to discuss other options before deciding. Ask the
+        specialist to explain the goal in your case.
+      </P>
+      <ul className="my-5 list-disc space-y-3 ps-6">
+        <li><strong>Testing a possible source of pain.</strong> If a nerve block
+          gives me temporary relief, what would that suggest? What would we
+          do differently if it gave me no relief?</li>
+        <li><strong>Treating symptoms.</strong> Which activity might become
+          easier? When should we check whether the benefit was worth the
+          risks and recovery time?</li>
+      </ul>
+      <P>
+        Learn about <Link href="/what-is-pain-medicine" className={link}>pain medicine training</Link>,
+        see how to <Link href="/find-help#certified" className={link}>check a specialist’s credentials</Link>{" "}
+        or <Link href="/find-help#questions" className={link}>prepare questions for a first visit</Link>.
       </P>
     </div>
   );
