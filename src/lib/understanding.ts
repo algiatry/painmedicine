@@ -279,9 +279,9 @@ export const ARTICLES: Article[] = [
     hub: HUB,
     slug: "measuring-pain",
     title: "How to use the 0–10 pain scale",
-    seoTitle: "Pain Scale 0–10 Explained and How to Describe Your Pain",
+    seoTitle: "0–10 Pain Scale Chart and Examples for Your Next Visit",
     description:
-      "Learn what the numbers on a pain scale mean, use a private pain journal and describe how pain affects sleep, movement and daily life.",
+      "See a 0–10 pain scale chart, choose a number and use everyday examples to describe pain. Print a weekly diary to track activity and sleep.",
     status: "sourced",
     lastUpdated: "2026-12-20",
     answer:

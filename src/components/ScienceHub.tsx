@@ -11,6 +11,8 @@ const link = "inline-block py-2 font-semibold text-brand-strong underline underl
 const kicker = "mb-2 text-xs font-bold uppercase tracking-widest text-brand-strong";
 
 export default function ScienceHub({ hub }: { hub: Hub }) {
+  const mechanism = scienceGuide("how-pain-works");
+  const definition = mechanism.references.find(ref => ref.source === "IASP");
   const duration = scienceGuide("acute-vs-chronic-pain").answer;
   const [acute, chronic, ...context] = duration.split(/(?<=\.) /);
 
@@ -25,10 +27,14 @@ export default function ScienceHub({ hub }: { hub: Hub }) {
         <div>
           <Image unoptimized src="/clinical/neuron.webp" alt="" width={762} height={506} className="mb-5 hidden h-36 w-full rounded-lg object-cover sm:block" />
           <p className={kicker}>Understanding pain · Pain science</p>
-          <h1 className="text-[clamp(2.3rem,5vw,4.25rem)] leading-tight font-semibold tracking-tight text-ink">Why does it <span className="text-brand">hurt?</span></h1>
+          <h1 className="text-[clamp(2.3rem,5vw,4.25rem)] leading-tight font-semibold tracking-tight text-ink">{hub.heading}</h1>
+          <p className="mt-4">{hub.intro[0]}</p>
+          {definition && <a href={definition.url} className={link}>Read the IASP definition of pain</a>}
+          <p className="mt-2">{hub.intro[1]}</p>
+          <Link href="/understanding-pain/measuring-pain#pain-scale" className={link}>See the 0–10 pain scale</Link>
           <p className="signal-tools mt-3">Choose a step to follow a signal through the nervous system.</p>
         </div>
-        <PainSignal answer={scienceGuide("how-pain-works").answer} />
+        <PainSignal answer={mechanism.answer} />
         <div className="space-y-3">
           <Link className={link} href="/understanding-pain/how-pain-works">Read how pain works</Link>
           <ReadingControls />

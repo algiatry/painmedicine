@@ -1,0 +1,27 @@
+.sheet :is(th, td) {
+  border: 1px solid currentColor;
+  padding: 0.4rem;
+  text-align: left;
+  vertical-align: top;
+}
+.sheet tbody th { height: 4rem; font-weight: normal; }
+@media (scripting: none) {
+  .sheet button { display: none; }
+}
+@media print {
+  .sheet {
+    max-width: none;
+    padding: 0;
+    color: black;
+    color-scheme: light;
+    font-size: 11pt;
+    line-height: 1.25;
+  }
+  .sheet > *, .sheet header > * { margin-block: 0 8pt; }
+  .sheet h1 { font-size: 22pt; color: black; }
+  .sheet h2 { font-size: 13pt; padding-bottom: 0; }
+  .sheet > h2 { padding-bottom: 30pt; }
+  .sheet table { font-size: 11pt; }
+  .sheet tbody th { height: 46pt; }
+  .sheet > p { font-size: 9pt; }
+}

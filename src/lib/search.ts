@@ -40,6 +40,7 @@ const SECTION: Record<string, string> = {
 export const ALIASES: Record<string, string> = {
   "/what-is-pain-medicine": "pain management pain specialist pain clinic",
   "/what-is-pain-medicine/your-first-visit": "first appointment what to bring questions to ask my doctor",
+  "/understanding-pain": "understanding pain definition meaning",
   "/understanding-pain/the-placebo-effect": "placebo effect psychology example placebo response sugar pill expectation conditioning",
   "/understanding-pain/pain-and-sleep": "trouble sleeping sleep problems insomnia",
   "/understanding-pain/central-sensitization": "sensitisation nociplastic amplified pain hypersensitivity pain with normal scan",
@@ -135,7 +136,7 @@ export function buildSearchIndex(): SearchEntry[] {
   }));
 
   const hubs = HUBS.map((h) => ({
-    title: h.title,
+    title: h.slug === "understanding-pain" ? h.heading : h.title,
     href: `/${h.slug}`,
     section: "Section",
     summary: h.description,
@@ -217,6 +218,13 @@ export function buildSearchIndex(): SearchEntry[] {
       summary: "Explore daily life, medicine safety, treatment options, clinical trials and preparing for a visit.",
       aliases: "where do I start getting started guides by goal",
       body: "",
+    },
+    {
+      title: "Printable weekly pain diary",
+      href: "/pain-diary",
+      section: "Page",
+      summary: "Print a seven-day chart for pain ratings, activity and sleep.",
+      body: "PDF template tracker log sheet journal 0–10 scale",
     },
     {
       title: "Printable first visit checklist",
