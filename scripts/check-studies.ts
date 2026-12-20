@@ -1,6 +1,7 @@
 import { researchTopics, type Study } from "../src/lib/researchTopics";
 
 type RegistryRecord = {
+  hasResults: boolean;
   protocolSection: {
     identificationModule: { nctId: string };
     designModule: { phases: string[] };
@@ -17,10 +18,11 @@ async function check(study: Study) {
   const response = await fetch("https://clinicaltrials.gov/api/v2/studies/" + study.id,
     { signal: AbortSignal.timeout(15000) });
   if (!response.ok) throw new Error("HTTP " + response.status);
-  const { protocolSection: record } = await response.json() as RegistryRecord;
+  const { protocolSection: record, hasResults } = await response.json() as RegistryRecord;
   const status = record.statusModule;
   const completion = status.completionDateStruct;
   const fields = {
+    hasResults,
     id: record.identificationModule.nctId,
     phase: record.designModule.phases.map(value => value.replace("PHASE", "")).join("/"),
     status: status.overallStatus.toLowerCase().replaceAll("_", " "),

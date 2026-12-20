@@ -1,5 +1,6 @@
 "use client";
 
+import ResearchProfileLink from "../ResearchProfileLink";
 import { track } from "@vercel/analytics";
 import { useMemo, useState } from "react";
 import {
@@ -173,6 +174,7 @@ export default function PipelineMatrix() {
               <div><dt className="font-semibold text-ink">Verified</dt><dd>{c.updated}</dd></div>
               <div><dt className="font-semibold text-ink">Source</dt><dd><CandidateSource source={c.source} /></dd></div>
             </dl>
+            <ResearchProfileLink name={c.name} />
           </details>
         ))}
       </div>
@@ -232,6 +234,7 @@ export default function PipelineMatrix() {
               <tr key={c.name} className="align-top hover:bg-paper/50">
                 <td className="py-3 pr-4 font-semibold text-ink">
                   {c.name}
+                  <ResearchProfileLink name={c.name} />
                   {c.code && (
                     <span className="mt-0.5 block font-mono text-xs font-normal text-subtle">
                       {c.code}

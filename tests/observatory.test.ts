@@ -1,4 +1,4 @@
-import { researchTopics, studySource } from "../src/lib/researchTopics";
+import { findRegisteredStudy, researchTopics, studySource, studyTitle } from "../src/lib/researchTopics";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { candidate, digest, filters, limits, results, searchResearch, topics } from "../src/lib/observatory";
@@ -61,5 +61,24 @@ test("research search uses curated topics, codes and dated headlines without dup
   assert.deepEqual(searchResearch("migraine").items, []);
   for (const term of ["  ", "---", "unknown program"]) {
     assert.deepEqual(searchResearch(term), { groups: [], items: [] });
+  }
+});
+
+test("a trial ID resolves to the specific study even with two trials of one drug", () => {
+  const seen = new Set<string>();
+  for (const page of researchTopics) {
+    for (const study of page.studies) {
+      const hit = findRegisteredStudy(study.id);
+      assert.equal(hit?.item, candidate(study.name));
+      assert.equal(hit?.path, page.path + "#" + study.id);
+      assert.equal(typeof study.hasResults, "boolean");
+      assert.ok(!seen.has(studyTitle(study)));
+      seen.add(studyTitle(study));
+    }
+  }
+  assert.equal(findRegisteredStudy(" nct-06423703 ")?.study.procedure, "Bunion surgery");
+  assert.equal(findRegisteredStudy("NCT 06545097")?.study.procedure, "Abdominal surgery");
+  for (const term of ["NCT", "NCT00000000", "NCT05558410#extra", "05558410"]) {
+    assert.equal(findRegisteredStudy(term), undefined);
   }
 });

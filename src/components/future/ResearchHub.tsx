@@ -92,6 +92,7 @@ export default function ResearchHub({ hub }: { hub: Hub }) {
           <h2 className={heading}>From discovery to patient care</h2>
           <p>Follow a typical drug development pathway. Research can stop at any stage. Devices can follow different routes.</p>
           <DevelopmentStages />
+          <Link href="/future-of-pain-medicine/reading-clinical-trials" className={link}>Try a sample trial and interpret the results →</Link>
         </section>
         <section id="research-snapshot" className="scroll-mt-24">
           <p className={kicker}>Research snapshot · <time dateTime={LAST_REVIEWED}>{formatDate(LAST_REVIEWED)}</time></p>

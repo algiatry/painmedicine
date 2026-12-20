@@ -2373,7 +2373,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Find out how suzetrigine blocks NaV1.8, what its approval covers and which questions about chronic pain are still under study.",
     status: "sourced",
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-20",
     answer:
       "Suzetrigine (Journavx) blocks the NaV1.8 sodium channel on peripheral pain nerves. The FDA approved it in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Phase 2 and 3 surgical-pain trials beat placebo. Headache and nausea were common. Diabetic nerve pain uses are still in studies.",
     faqs: [

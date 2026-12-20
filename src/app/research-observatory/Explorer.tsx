@@ -1,7 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import { researchTopics, studySource } from "@/lib/researchTopics";
+import ResearchProfileLink from "@/components/ResearchProfileLink";
+import { findRegisteredStudy, researchTopics, studySource, studyTitle } from "@/lib/researchTopics";
 import Link from "next/link";
 import { useRef, useState } from "react";
 import { digest, filters, limits, results, searchResearch, stages, stageNotes, topics, views } from "@/lib/observatory";
@@ -39,7 +40,8 @@ function StageChart({ choose }: { choose: (index: number) => void }) {
 export default function Explorer({ children }: { children: React.ReactNode }) {
   const [query, setQuery] = useState("");
   const input = useRef<HTMLInputElement>(null);
-  const search = query ? searchResearch(query) : null;
+  const match = findRegisteredStudy(query);
+  const search = match ? { items: [match.item], groups: [] } : query ? searchResearch(query) : null;
   const [view, setView] = useState(0);
   const [choices, setChoices] = useState([0, 0, 0]);
   const [expanded, setExpanded] = useState<string[]>([]);
@@ -86,7 +88,7 @@ export default function Explorer({ children }: { children: React.ReactNode }) {
               focusResults();
             }}>
             <input ref={input} required type="search" autoComplete="off" maxLength={100} aria-label="Search research"
-              placeholder="Try nerve pain or VX-993" className="min-w-0 flex-1 rounded-full px-3 text-base" />
+              placeholder="Try VX-993 or an NCT number" className="min-w-0 flex-1 rounded-full px-3 text-base" />
             <button className="min-h-12 rounded-full bg-[#ffd098] px-5 font-bold hover:underline">Search</button>
           </form>
         </div>
@@ -108,6 +110,7 @@ export default function Explorer({ children }: { children: React.ReactNode }) {
           {search ? (
             <div>
               <p>Results for “{query}”</p>
+              {match && <Link className={link} href={match.path}>View {studyTitle(match.study)} · {match.study.id} →</Link>}
               {search.groups.map(group => (
                 <button key={group.name} className={link + " mr-4"} onClick={() => select(2, topics.indexOf(group), true)}>
                   Explore {group.name.toLowerCase()} research →
@@ -143,7 +146,7 @@ export default function Explorer({ children }: { children: React.ReactNode }) {
                       <p>{comparison.context}</p>
                       {comparison.studies.map(study => (
                         <details key={study.id} className="rounded-xl bg-surface px-4">
-                          <summary className="cursor-pointer py-3 font-semibold">{study.name} · Phase {study.phase} · {study.status}</summary>
+                          <summary className="cursor-pointer py-3 font-semibold">{studyTitle(study)} · Phase {study.phase} · {study.status}</summary>
                           <p>{study.question}</p>
                           <a className={link} rel="noreferrer" href={studySource(study).url}>{studySource(study).title}</a>
                         </details>
@@ -189,6 +192,7 @@ export default function Explorer({ children }: { children: React.ReactNode }) {
                     <h3 className="my-3 text-2xl font-bold text-ink">{news ? news.headline : item.name}</h3>
                     <p className="text-muted">{news && item.name + " · "}{separateUse || item.indication}</p>
                     <p className="my-3">{limits[item.name]}</p>
+                    <ResearchProfileLink name={item.name} />
                     <details open={isOpen} className="border-t border-line">
                       <summary className="cursor-pointer py-3 font-semibold text-brand-strong underline"
                         onClick={e => {

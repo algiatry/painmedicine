@@ -1,4 +1,4 @@
-import { CANDIDATES, LAST_REVIEWED, type Candidate } from "./pipeline";
+import { CANDIDATES, type Candidate } from "./pipeline";
 import type { PageMeta } from "./schema";
 
 export const observatory = {
@@ -6,7 +6,7 @@ export const observatory = {
   title: "Pain Research Observatory",
   description: "Explore pain research by condition or trial stage. Read dated announcements, check original sources and see which uses have FDA approval.",
   status: "sourced",
-  lastUpdated: LAST_REVIEWED,
+  lastUpdated: "2026-12-20",
 } satisfies PageMeta;
 
 export const views = [
