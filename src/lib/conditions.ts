@@ -149,13 +149,13 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "sciatica",
     title: "Sciatica",
-    seoTitle: "Sciatica Symptoms and Treatment Options",
+    seoTitle: "Sciatica Symptoms, Emergency Signs and Treatment Options",
     description:
       "Find out why pain can travel down the leg, how a herniated disc affects nerve roots and when surgery may help.",
     status: "sourced",
-    lastUpdated: "2026-08-28",
+    lastUpdated: "2026-12-20",
     answer:
-      "Sciatica is nerve pain that runs from the lower back or buttock down the leg, along the path of the sciatic nerve. In roughly nine cases in ten the cause is a herniated disc pressing on, and inflaming, a nerve root in the lower spine. It can be severe, but its natural story is hopeful: most cases improve within weeks to a few months, and herniated discs often shrink away on their own.",
+      "Sciatica often feels like sharp or burning pain traveling from the lower back or buttock down the leg, usually on one side. A herniated disc can irritate a nerve root in the lower back. Many people improve over weeks to months. Sciatica on both sides, new groin numbness, bladder or bowel changes or worsening leg weakness need emergency assessment.",
     faqs: [
       {
         question: "What causes sciatica?",
@@ -184,6 +184,11 @@ export const CONDITION_ARTICLES: Article[] = [
       },
     ],
     references: [
+      {
+        source: "NHS",
+        title: "Sciatica – symptoms and when to get emergency help",
+        url: "https://www.nhs.uk/conditions/sciatica/",
+      },
       {
         source: "NCBI StatPearls",
         title: "Sciatica",
@@ -1162,7 +1167,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn why leaning forward may ease symptoms, how clinicians interpret MRI findings and how therapy, injections and surgery compare.",
     status: "sourced",
-    lastUpdated: "2026-09-05",
+    lastUpdated: "2026-12-20",
     answer:
       "Lumbar spinal stenosis is narrowing around the nerves in the lower spine. It becomes a clinical condition when that narrowing produces neurogenic claudication: pain, heaviness, tingling, or weakness in the buttocks or legs brought on by standing or walking and eased by sitting or bending forward. A narrow-looking scan alone is not the disease; the symptoms and image must match.",
     faqs: [

@@ -1,5 +1,6 @@
+import VisitQuestions from "./VisitQuestions";
 import Link from "next/link";
-import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
+import { Callout, Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
 import { BodyBack } from "../anatomy/BodyOutline";
 
@@ -224,17 +225,21 @@ export default function Sciatica() {
         you, this figure is worth a second look.
       </P>
 
-      <H2 id="red-flags">The red flags</H2>
+      <H2 id="red-flags">When is sciatica an emergency?</H2>
+      <Callout tone="caution" title="Go to an emergency department immediately">
+        Seek emergency care for any one of these signs with sciatica.
+        They can signal pressure on nerves that control bladder and bowel function.
+        <ul className="mt-3 list-disc space-y-2 pl-5">
+          <li>Pain shooting down both legs at once.</li>
+          <li>New numbness around the genitals, anus or inner thighs.</li>
+          <li>New trouble starting to urinate, inability to pass urine or loss of bladder control.</li>
+          <li>New loss of bowel control or difficulty sensing when you need to pass stool.</li>
+          <li>Worsening leg weakness or severe numbness in both legs.</li>
+        </ul>
+      </Callout>
       <P>
-        Sciatica&rsquo;s warning signs are the same short list that governs
-        all back pain, plus two of its own. Seek urgent, same-day care for
-        new numbness in the groin or inner thighs, trouble controlling
-        bladder or bowels, or <strong>sciatica in both legs at once</strong> –
-        together these suggest cauda equina syndrome, a surgical emergency.
-        And treat <strong>progressive weakness</strong> – a foot that has
-        started to drag or slap, a leg that buckles, as a prompt-attention
-        problem even without the others: a nerve losing strength is a nerve
-        asking for a decision, not for more patience.
+        Do not wait for several symptoms to appear. See the{" "}
+        <a className={link} href="https://www.nhs.uk/conditions/sciatica/">NHS emergency guidance for sciatica</a>.
       </P>
 
       <H2 id="treatment">How sciatica is treated today</H2>
@@ -263,26 +268,35 @@ export default function Sciatica() {
         results in spine medicine: early microdiscectomy relieved leg pain{" "}
         <strong>faster</strong> than continued conservative care, but by one
         year, <strong>both groups had recovered at essentially the same
-        rate</strong>. Surgery is not a different destination – it is an
-        express ticket to the same one. That makes it a genuine option for
-        disabling pain that will not yield, and clearly indicated for
-        progressive weakness or cauda equina syndrome; for everyone else it
-        is a preference-sensitive decision about time, risk, and what the
-        pain is costing you now – a decision to make with your surgeon and
-        physician, not from a page.
+        rate</strong>. These group results cannot predict your recovery.
+        If pain remains disabling, discuss the possible benefit of earlier relief,
+        surgical risks and expected recovery time with your care team.
+        The <a href="#red-flags" className={link}>emergency signs above</a>{" "}
+        need immediate assessment.
       </P>
+
+      <H2 id="visit-questions">What should I tell my clinician?</H2>
+      <P>
+        For a routine visit, give an example from your day.
+        “Pain runs from my left buttock to my calf. Sitting for ten minutes brings it on, and my toes sometimes tingle.”
+        A <Link className={link} href="/pain-diary">weekly pain diary</Link>{" "}
+        can help you remember what changed.
+      </P>
+      <VisitQuestions questions={[
+        "Does the path of my pain match what you found on my nerve exam?",
+        "What changes in strength or sensation need emergency attention?",
+        "Would imaging change what we do next?",
+        "How much relief might an injection provide and for how long?",
+        "What are the benefits and risks of waiting compared with surgery?",
+      ]} />
 
       <H2 id="specialist">When to bring in a specialist</H2>
       <P>
-        If leg-dominant pain is still running your days after four to six
-        weeks of first-line care, or sooner if weakness appears or the pain
-        is unmanageable –{" "}
-        <Link href="/what-is-pain-medicine" className={link}>
-          pain medicine
-        </Link>{" "}
-        earns its keep: confirming which root is involved, timing imaging
-        sensibly, delivering targeted injections, and coordinating the
-        surgical conversation if it comes to that.{" "}
+        If leg pain still limits daily life after four to six weeks of care,
+        ask about a specialist assessment. Seek care sooner for new weakness
+        or pain you cannot manage. A{" "}
+        <Link href="/what-is-pain-medicine" className={link}>pain specialist</Link>{" "}
+        can discuss when imaging, an injection or a surgical opinion might help.{" "}
         <Link href="/find-help" className={link}>
           Finding pain care near you
         </Link>{" "}

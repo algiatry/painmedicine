@@ -1,4 +1,5 @@
 import GlossaryLink from "@/components/GlossaryLink";
+import VisitQuestions from "./VisitQuestions";
 import Link from "next/link";
 import { JournalFigure } from "@/components/science/JournalFigure";
 import { Callout, Figure, H2, KeyTakeaways, P, PullQuote } from "../science/Figure";
@@ -187,21 +188,24 @@ export default function LowBackPain() {
 
       <H2 id="nerve-pain">Could leg pain be sciatica or spinal stenosis?</H2>
       <P>
-        In a minority of cases, on the order of 5 to 10%, the pain comes from
-        an irritated or compressed <strong>nerve root</strong>, most often from
-        a disc herniation. The signature is pain that travels: a sharp,
-        electric, or burning line down the buttock and leg, sometimes with
-        numbness, tingling, or weakness.{" "}
-        <Link href="/conditions/sciatica" className={link}>
-          Sciatica
-        </Link>{" "}
-        is a common name for this pattern.{" "}
-        <Link href="/conditions/spinal-stenosis" className={link}>Spinal stenosis</Link>, a narrowing of
-        the canal that tends to come with age, produces its own pattern: leg
-        pain or heaviness on walking that eases when you sit or lean forward.
-        Nerve-root pain deserves a clinical look, because it is assessed and
-        treated differently from non-specific back pain.
+        Where the pain travels and what changes it can help a clinician decide
+        what to examine. These patterns can overlap. Spinal stenosis can also
+        irritate a nerve root and cause sciatica.
       </P>
+      <dl className="my-5 space-y-4 text-body">
+        <div>
+          <dt className="font-bold">Pain mainly in the lower back</dt>
+          <dd>Describe which movements hurt and whether the pain spreads into your buttocks or legs.</dd>
+        </div>
+        <div>
+          <dt className="font-bold"><Link className={link} href="/conditions/sciatica#recognizing">Sciatica</Link></dt>
+          <dd>Sharp, burning or electric pain may travel from the buttock down one leg. Mention tingling, numbness or changes in strength.</dd>
+        </div>
+        <div>
+          <dt className="font-bold"><Link className={link} href="/conditions/spinal-stenosis#claudication">Lumbar spinal stenosis</Link></dt>
+          <dd>Standing or walking may bring on leg pain or heaviness. Tell your clinician if sitting or leaning forward helps.</dd>
+        </div>
+      </dl>
 
       <H2 id="red-flags">When does low back pain need emergency care?</H2>
       <Callout tone="caution" title="Go to an emergency department immediately">
@@ -274,6 +278,21 @@ export default function LowBackPain() {
         follows what&rsquo;s in development and what each approach would mean
         for backs like yours.
       </P>
+
+      <H2 id="visit-questions">What should I tell my clinician?</H2>
+      <P>
+        For a routine visit, give an example from your day.
+        “My back aches when I stand at the sink. Sitting helps, and I can walk to the end of the block.”
+        A <Link className={link} href="/pain-diary">weekly pain diary</Link>{" "}
+        can help you remember what changed.
+      </P>
+      <VisitQuestions questions={[
+        "What did you find when you checked my movement and strength?",
+        "Would an MRI change the treatment plan?",
+        "Which activities can I keep doing while I recover?",
+        "How could physical therapy help with tasks I find difficult?",
+        "When should we reassess if daily activities are still difficult?",
+      ]} />
 
       <H2 id="specialist">When to see a pain specialist</H2>
       <P>

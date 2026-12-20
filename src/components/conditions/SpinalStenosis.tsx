@@ -1,3 +1,4 @@
+import VisitQuestions from "./VisitQuestions";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -169,8 +170,8 @@ export default function SpinalStenosis() {
 
       <H2 id="urgent">When to seek urgent care</H2>
       <P>
-        Slowly limited walking is different from sudden neurological loss. Seek
-        urgent assessment for rapidly worsening leg weakness, new numbness in
+        Slowly limited walking is different from sudden neurological loss. Go to an
+        emergency department immediately for worsening leg weakness, new numbness in
         the groin or inner thighs, inability to urinate, or new loss of bladder
         or bowel control. These can signal cauda equina compression, an
         emergency. Falls, new major balance problems, fever with back pain, or
@@ -190,6 +191,21 @@ export default function SpinalStenosis() {
         continue to evolve, but each needs comparison against good rehabilitation
         and standard decompression, not just against doing nothing.
       </P>
+
+      <H2 id="visit-questions">What should I tell my clinician?</H2>
+      <P>
+        For a routine visit, give an example from your day.
+        “My legs feel heavy after five minutes of walking. Sitting down helps, and leaning on a shopping cart lets me walk farther.”
+        A <Link className={link} href="/pain-diary">weekly pain diary</Link>{" "}
+        can help you remember what changed.
+      </P>
+      <VisitQuestions questions={[
+        "Could something besides spinal narrowing explain my walking limits?",
+        "Do my symptoms and exam match the findings on my scan?",
+        "How could physical therapy help me walk farther?",
+        "What improvement in walking could I expect from decompression surgery?",
+        "What are the risks and recovery time for each option?",
+      ]} />
 
       <H2 id="specialist">When to see a specialist</H2>
       <P>

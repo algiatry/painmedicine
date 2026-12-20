@@ -128,6 +128,9 @@ test("the real site index builds and is searchable end to end", () => {
 test("everyday questions lead to relevant guides and care navigation", () => {
   const index = prepare(buildSearchIndex());
   for (const [query, href] of [
+    ["heavy legs when walking", "/conditions/spinal-stenosis"],
+    ["back pain vs sciatica", "/conditions/low-back-pain"],
+    ["sciatica emergency signs", "/conditions/sciatica"],
     ["pain down my leg", "/conditions/sciatica"],
     ["pain doctor near me", "/find-help"],
     ["nerve pain", "/conditions/neuropathic-pain"],
