@@ -74,7 +74,7 @@ export const ALIASES: Record<string, string> = {
   "/treatments/cgrp-and-headache-treatments":
     "cgrp rimegepant aimovig nurtec ubrelvy qulipta ajovy emgality vyepti gepants triptans botox reyvow lasmiditan migraine medication headache meds zavzpret",
   "/treatments/antidepressants-and-anticonvulsants":
-    "gabapentin lyrica cymbalta pregabalin neurontin duloxetine amitriptyline elavil anticonvulsant nerve pain meds gabapentinoids snri",
+    "nerve pain medication names prescription medicines for neuropathy antidepressants anticonvulsants gabapentin vs pregabalin lyrica cymbalta neurontin duloxetine amitriptyline elavil nerve pain meds gabapentinoids snri",
   "/treatments/topicals-for-pain":
     "voltaren diclofenac gel lidocaine patch capsaicin qutenza aspercreme salonpas topical nsaid icy hot",
   "/treatments/pain-medicines-and-kidney-disease": "kidney disease ckd egfr renal function medication safety",

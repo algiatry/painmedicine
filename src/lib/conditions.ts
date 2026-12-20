@@ -264,11 +264,11 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "neuropathic-pain",
     title: "Neuropathic pain",
-    seoTitle: "Burning or Tingling Nerve Pain Explained",
+    seoTitle: "Neuropathic Pain Symptoms, Causes and Treatment Options",
     description:
       "Learn how neuropathic pain can cause burning in numb areas, why symptoms often start in the feet and what treatment options exist.",
     status: "sourced",
-    lastUpdated: "2026-08-28",
+    lastUpdated: "2026-12-20",
     answer:
       "Neuropathic pain is pain caused by damage or disease in the nervous system itself – the wiring that normally reports pain becomes the thing generating it. It affects roughly 7–10% of adults, most often from diabetes, shingles, chemotherapy, or nerve injury. It feels different (burning, electric, shooting), behaves differently (numb yet painful), and responds to different treatments than ordinary pain.",
     faqs: [
@@ -288,17 +288,22 @@ export const CONDITION_ARTICLES: Article[] = [
           "Burning feet, often worst in bed, is the classic voice of peripheral neuropathy, and there is a reason it starts there: the nerves serving the feet are the longest in the body, and nerves that are struggling metabolically tend to fail from their farthest tips backward. That is why symptoms typically begin in the toes and spread upward in a “stocking” pattern, with hands joining later in a “glove” pattern. New or worsening burning feet deserve a clinical evaluation – diabetes screening included.",
       },
       {
-        question: "Why don't normal painkillers work on nerve pain?",
+        question: "Why might ibuprofen do little for nerve pain?",
         answer:
-          "Because they aim at the wrong mechanism. Ordinary painkillers work mostly by calming inflammation around injured tissue. In neuropathic pain the tissue is often fine – the nerve itself is misfiring, driven by overactive sodium channels and sensitized spinal circuits. The medications with the best evidence target that machinery instead: gabapentinoids calm the overexcited signaling, and certain antidepressants strengthen the spinal cord's own pain-dampening pathways. Different fault, different tools.",
+          "Pain from an injured nerve can feel different from pain caused by inflammation. An anti-inflammatory such as ibuprofen may help an inflamed joint yet do little for nerve pain. A clinician may consider medicines that change how nerves send signals, such as gabapentin or duloxetine.",
       },
       {
         question: "Can neuropathic pain be treated?",
         answer:
-          "Yes, with realistic expectations. Treating the underlying cause matters most where possible – blood sugar control, relieving a compression, changing an offending drug. For the pain itself, first-line medications meaningfully help a substantial minority of patients, and clinicians often combine approaches or move to options like high-concentration capsaicin patches, lidocaine patches, or spinal cord stimulation, which showed strong results for painful diabetic neuropathy in a randomized trial. A realistic win is major relief, not always zero pain, and function often improves ahead of the numbers.",
+          "Yes. A clinician can look for a treatable cause, such as nerve compression, and discuss options for pain relief. Medicines help some people more than others. Agree on a goal, such as sleeping through the night, and a time to review benefits and side effects.",
       },
     ],
     references: [
+      {
+        source: "Lancet Neurology / PubMed",
+        title: "Soliman et al. – Pharmacotherapy and non-invasive neuromodulation for neuropathic pain: a systematic review and meta-analysis (NeuPSIG, 2025)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/40252663/",
+      },
       {
         source: "NIH / NINDS",
         title: "Peripheral Neuropathy – patient information",

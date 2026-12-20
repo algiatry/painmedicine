@@ -149,19 +149,20 @@ export default function MedicationsForPain() {
         over rubbing, and why a hip is not a knee.
       </P>
 
-      <H2 id="nerve-pain">The nerve-pain medications, and their confusing names</H2>
+      <H2 id="nerve-pain">Which medicines can help nerve pain?</H2>
       <P>
-        If your physician offers an &ldquo;antidepressant&rdquo; or a
-        &ldquo;seizure medication&rdquo; for pain, nothing is being implied
-        about your mind. These drugs earned their names from their first
-        jobs, but they have a second, independent pharmacology. The{" "}
-        <Link href="/treatments/antidepressants-and-anticonvulsants" className={link}>
-          antidepressants and anticonvulsants for pain
+        Gabapentin and pregabalin are seizure medicines that can also help
+        with some types of nerve pain. Duloxetine and amitriptyline are
+        antidepressants that clinicians may prescribe for pain even when
+        someone has no depression. The cause matters. A medicine that helps
+        after shingles may do little for sciatica.
+      </P>
+      <P>
+        <Link href="/treatments/antidepressants-and-anticonvulsants#compare" className={link}>
+          Compare four medicines for nerve pain
         </Link>{" "}
-        page covers duloxetine, the tricyclics, gabapentin, and pregabalin
-        in depth: where the evidence holds, where a sciatica trial found
-        nothing, and the breathing warning when gabapentinoids sit next to
-        sedating drugs.
+        and see what to ask about dizziness, sleepiness and interactions
+        with other medicines.
       </P>
 
       <H2 id="muscle-relaxants">Do muscle relaxants help muscle pain?</H2>
@@ -308,23 +309,16 @@ export default function MedicationsForPain() {
         exists to work through.
       </P>
 
-      <H2 id="strongest">&ldquo;Strongest&rdquo; is the wrong question</H2>
+      <H2 id="strongest">Does a stronger painkiller give more relief?</H2>
       <MatchFigure />
       <P>
-        The most searched question about pain relievers is which one is
-        strongest, and the figure above is the answer the question deserves.
-        Potency measures grip on one receptor; relief comes from{" "}
-        <strong>mechanism match</strong>. Nerve-pain drugs underwhelm for a
-        sprained ankle. NSAIDs underwhelm for neuropathy. Opioids underwhelm
-        for the sensitized-system pain of fibromyalgia, where movement and
-        brain-targeted care outperform them. And because long-lasting pain is
-        so often{" "}
+        A medicine can be potent at a small dose and still do little for
+        your particular pain. For example, an anti-inflammatory may help a
+        swollen joint but have little effect on burning from an injured nerve.
+        If you have{" "}
         <Link href="/understanding-pain/types-of-pain" className={link}>
-          mixed-mechanism
-        </Link>
-        , real-world regimens are often thoughtful combinations of modest
-        tools rather than one powerful one. That is not settling
-        for less; it is how the pharmacology works.
+          more than one type of pain
+        </Link>, ask which symptom each treatment aims to improve.
       </P>
 
       <H2 id="ask">Questions worth bringing to your clinician</H2>

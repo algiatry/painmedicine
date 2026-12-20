@@ -181,7 +181,7 @@ export default function NeuropathicPain() {
           <>Neuropathic pain is caused by damage or disease in the nervous system itself, and affects roughly <strong>7 to 10% of adults</strong>.</>,
           <>Damaged nerves fire <strong>spontaneously</strong> – which is why a region can be numb and in pain at the same time.</>,
           <>Peripheral neuropathy classically starts in the <strong>toes and soles</strong> and creeps upward; diabetes is the leading cause of this pattern in the developed world.</>,
-          <>Even first-line drugs deliver meaningful relief to a minority – roughly <strong>one in four to eight</strong> – so finding your medication is often a sequence of fair trials.</>,
+          <>Agree on a <strong>daily activity to track</strong> with your clinician so you can tell whether treatment is helping.</>,
         ]}
       />
 
@@ -263,30 +263,28 @@ export default function NeuropathicPain() {
 
       <H2 id="treatment">How neuropathic pain is treated today</H2>
       <P>
-        First, the cause, wherever one is treatable: steadier blood sugar,
-        decompressing a trapped nerve, changing an offending medication,
-        replacing a missing vitamin. For the pain itself, the international
-        NeuPSIG evidence review ranks the options, and its first line is not
-        what most people expect: <strong>gabapentinoids</strong> to calm
-        overexcited signaling, and <strong>duloxetine, venlafaxine, or the
-        tricyclics</strong> to strengthen the spinal cord&rsquo;s own
-        pain-dampening pathways –{" "}
-        <Link href="/treatments/medications-for-pain" className={link}>
-          the nerve-pain medications
-        </Link>
-        , doing mechanism-matched work. Honesty about the numbers builds
-        better plans than hype: even first-line drugs deliver meaningful
-        relief to a minority of the people who try them, roughly one in
-        four to eight, so finding your medication is often a sequence of
-        fair trials, not a single prescription. For pain in one findable
-        place, second-line topicals earn their keep: lidocaine patches, and
-        high-concentration capsaicin applied in clinic. Opioids sit
-        deliberately late in the rankings – weakly recommended, a
-        specialist-supervised option rather than a path.
+        A clinician can look for causes that can be treated, such as a vitamin
+        deficiency or a trapped nerve. For pain relief, options include
+        gabapentin, pregabalin and certain antidepressants. You can{" "}
+        <Link href="/treatments/antidepressants-and-anticonvulsants#compare" className={link}>
+          compare four nerve pain medicines and their side effects
+        </Link>.
+      </P>
+      <P>
+        Relief varies from person to person. If a study reports one extra
+        person helped for every nine treated, that counts the difference
+        between the medicine and placebo groups. People in both groups may
+        have felt better. A{" "}
+        <Link href="/pain-diary" className={link}>weekly pain diary</Link>{" "}
+        can help you describe changes in sleep and activity at your next visit.
+      </P>
+      <P>
+        For pain in a small area, clinicians may consider lidocaine patches
+        or high-concentration capsaicin applied in a clinic. Specialists
+        generally reserve opioids for later because of their risks.
         If you or someone you love is struggling with opioid or other substance use, the SAMHSA National Helpline is free, confidential, and open 24/7 at 1-800-662-HELP (4357).
       </P>
       <P>
-        When medications underwhelm, the field&rsquo;s hardware has matured.
         For painful diabetic neuropathy, high-frequency{" "}
         <strong>spinal cord stimulation</strong> was tested in a randomized
         trial against continued medical management: about eight in ten
