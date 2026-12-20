@@ -40,9 +40,16 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "describe-better", question: "What should I tell my clinician besides the number?" },
     { id: "tools", question: "What other scales do clinicians use?" },
   ],
+  "/treatments/antidepressants-and-anticonvulsants": [
+    { id: "compare", question: "How do four common nerve pain medicines compare?" },
+    { id: "gabapentin-vs-pregabalin", question: "What do gabapentin and pregabalin have in common?" },
+    { id: "numbers", question: "How much more relief did people get than with placebo?" },
+    { id: "risks", question: "Which side effects need urgent help?" },
+  ],
   "/treatments/medications-for-pain": [
     { id: "types", question: "Which group does my pain medicine belong to?" },
     { id: "everyday", question: "How do acetaminophen and NSAIDs differ?" },
+    { id: "nerve-pain", question: "Which medicines can help nerve pain?" },
     { id: "muscle-relaxants", question: "What should I know about muscle relaxants?" },
   ],
   "/understanding-pain/the-placebo-effect": [

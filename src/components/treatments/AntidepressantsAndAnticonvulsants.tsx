@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
+import { Figure, H2, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
 
 const link =
@@ -208,7 +208,7 @@ function FitFigure() {
         {panel(
           242,
           "Modest",
-          ["fibromyalgia (duloxetine)", "other nerve pain", "switch class if not"],
+          ["fibromyalgia (duloxetine)", "other nerve pain", "review side effects"],
           FIG.signalGround,
           FIG.signal,
         )}
@@ -227,46 +227,34 @@ function FitFigure() {
 export default function AntidepressantsAndAnticonvulsants() {
   return (
     <div>
+      <H2 id="compare">Four medicines for nerve pain compared</H2>
       <P>
-        Two of the most-used pain prescriptions in the country are not
-        painkillers in the everyday sense. Gabapentin and pregabalin began
-        as seizure drugs. Duloxetine and amitriptyline began as
-        antidepressants. They are offered for pain because they act on the
-        nervous system&rsquo;s own volume knobs, not because anyone has decided
-        the pain is imaginary. The names cause more confusion than any
-        other class on the{" "}
-        <Link href="/treatments/medications-for-pain" className={link}>
-          medications map
-        </Link>
-        .
+        The UK guideline from NICE lists these options for adults with many
+        forms of neuropathic pain. They appear here in pairs by drug family.
+        Bring your medicine list to a clinician or pharmacist and ask which
+        risks matter in your situation.
       </P>
-
-      <KeyTakeaways
-        items={[
-          <>
-            The label is the <strong>first job, not the diagnosis</strong>.
-            These drugs treat pain through nerve and spinal-cord mechanisms
-            that do not require depression or epilepsy.
-          </>,
-          <>
-            <strong>Gabapentinoids</strong> quiet overexcited nerve
-            signaling. <strong>SNRIs and tricyclics</strong> strengthen the
-            descending brakes. Different tools, same general territory.
-          </>,
-          <>
-            International guidelines rank them{" "}
-            <strong>first-line for neuropathic pain</strong>. They are not
-            a general-purpose painkiller, and a large sciatica trial of
-            pregabalin found no benefit over placebo.
-          </>,
-          <>
-            The usual win is modest: about{" "}
-            <strong>one in six to eight people</strong> get a substantial
-            drop in pain they would not have gotten on placebo. Switching
-            class is the guideline move when one drug fails.
-          </>,
-        ]}
-      />
+      <dl className="my-6 grid gap-4 sm:grid-cols-2">
+        {[
+          ["Gabapentin (Neurontin)", "A seizure medicine that can cause dizziness and sleepiness.", "Could my kidney function or other medicines change the risks?"],
+          ["Pregabalin (Lyrica)", "A seizure medicine that can cause dizziness and swelling in the feet or ankles.", "What should I do if I notice swelling?"],
+          ["Duloxetine (Cymbalta)", "An antidepressant called an SNRI. It can cause nausea and changes in blood pressure.", "How will we check my blood pressure?"],
+          ["Amitriptyline", "A tricyclic antidepressant that can cause dry mouth, constipation and drowsiness.", "Could this affect my balance or alertness the next day?"],
+        ].map(([name, description, question]) => (
+          <div key={name} className="rounded-xl border border-line bg-surface p-4">
+            <dt className="font-bold text-ink">{name}</dt>
+            <dd className="mt-2 text-body">
+              {description}
+              <span className="mt-3 block font-medium">{question}</span>
+            </dd>
+          </div>
+        ))}
+      </dl>
+      <P>
+        <strong>Breathing warning.</strong> Gabapentin and pregabalin can slow
+        breathing, particularly with opioids or other sedating medicines.{" "}
+        <a href="#risks" className={link}>Check the emergency warning signs</a>.
+      </P>
 
       <H2 id="gabapentin-vs-pregabalin">Gabapentin vs. pregabalin for nerve pain</H2>
       <P>These two medicines act on the same target in the nervous system. Both can cause sleepiness and dizziness. Kidney function and other medicines, especially opioids, matter when a clinician weighs the risks. Ask what improvement in sleep or daily activities would make treatment worthwhile, and when to reassess it.</P>
@@ -337,45 +325,46 @@ export default function AntidepressantsAndAnticonvulsants() {
         there, not gabapentin.
       </P>
 
-      <H2 id="numbers">What first-line means in the numbers</H2>
+      <H2 id="numbers">How many people get extra relief compared with placebo?</H2>
       <P>
-        First-line is a ranking of options, not a promise. Across the
-        NeuPSIG meta-analysis, the number of people you need to treat for
-        one extra person to get a 50% drop in pain sits around six to
-        eight for gabapentinoids, SNRIs, and tricyclics. Many people get
-        little or no benefit. Many stop because of dizziness, sleepiness,
-        fog, swelling, or weight gain. That is why the guidelines say
-        switch class rather than stack dose after dose on a drug that is
-        not working. A realistic win is fewer burning hours and better
-        sleep, not a silent nervous system.
+        A <a className={link} href="https://pubmed.ncbi.nlm.nih.gov/40252663/">2025 NeuPSIG review</a>{" "}
+        estimated how many people would need treatment for one additional
+        person to get meaningful relief compared with placebo. Researchers
+        call this the <strong>number needed to treat</strong>.
+      </P>
+      <ul className="my-4 list-disc space-y-2 ps-6 text-body">
+        <li>About <strong>5 people</strong> for tricyclic antidepressants such as amitriptyline.</li>
+        <li>About <strong>7 people</strong> for SNRIs such as duloxetine.</li>
+        <li>About <strong>9 people</strong> for the group that includes gabapentin and pregabalin.</li>
+      </ul>
+      <P>
+        For example, if three people in a group of nine improved on placebo
+        and four in a similar group improved on medicine, the difference
+        would be one extra person helped. These are illustrative counts.
+        The review pooled different trials, some measuring a 30% or 50%
+        drop in pain and others measuring at least moderate relief.
+        These rounded group estimates cannot tell you which individual
+        medicine will work better for you.
       </P>
 
-      <H2 id="risks">The risks that do not show up on the bottle</H2>
+      <H2 id="risks">Which side effects need urgent help?</H2>
+      <aside className="my-5 rounded-xl border border-line bg-note p-5">
+        <strong>Call emergency services immediately</strong> if someone has
+        slow, shallow or difficult breathing or you cannot wake them.
+        The FDA warns that gabapentin and pregabalin can cause serious
+        breathing problems. Risk is higher with opioids or other sedatives,
+        in older adults and in people with reduced lung function.
+      </aside>
       <P>
-        Common effects are sedation, dizziness, unsteadiness, and, with
-        gabapentinoids, swelling and weight gain. Tricyclics add dry mouth,
-        constipation, and caution in older adults because of confusion and
-        heart-rhythm effects. Duloxetine can raise blood pressure and
-        should not be stopped abruptly. None of these drugs is a vitamin.
-        Stopping gabapentinoids or antidepressants suddenly can produce
-        withdrawal; a planned taper with the prescriber is the way off.
+        Talk to your prescriber about dizziness, sleepiness or other side
+        effects. Ask before changing or stopping a medicine. Stopping
+        suddenly can cause withdrawal symptoms, and your prescriber can
+        help you plan a gradual change.
       </P>
       <P>
-        The less-advertised risk is breathing. In 2019 the FDA warned that
-        gabapentin and pregabalin can cause serious respiratory depression,
-        especially when taken with opioid pain medicines or other sedating
-        drugs, in people with lung disease, and in older adults. That
-        warning exists because gabapentinoids were widely treated as the
-        safe swap during the opioid-prescribing shift, and they are not
-        inert. If opioid or other substance use has become hard to
-        control, the SAMHSA National Helpline is free, confidential, and
-        open around the clock at{" "}
-        <strong>1-800-662-4357</strong>. Pregabalin is a U.S. Schedule V
-        controlled substance; gabapentin is scheduled in many states. The
-        UK reclassified both as controlled drugs in 2019. Misuse is real
-        and rising. That does not make a carefully chosen course for nerve
-        pain a bad idea. It makes the &ldquo;harmless alternative&rdquo;
-        story a bad one.
+        If opioid or other substance use has become hard to control, the
+        SAMHSA National Helpline is free, confidential, and open around
+        the clock at <strong>1-800-662-4357</strong>.
       </P>
 
       <H2 id="fit">How this sits with everything else</H2>
@@ -396,14 +385,11 @@ export default function AntidepressantsAndAnticonvulsants() {
         on the skin matter when the pain is in one findable patch.
       </P>
       <P>
-        Questions worth bringing: is the pain nerve-type, or is this being
-        used as a general pain pill? Has a first drug been given a fair
-        trial, and has a switch of class been offered? Are sedating drugs
-        already in the mix? A{" "}
-        <Link href="/find-help" className={link}>
-          fellowship-trained pain specialist
-        </Link>{" "}
-        can sort those. The names are confusing. The mechanisms are not.
+        Ask when to check back after starting or changing treatment.
+        Use a <Link href="/pain-diary" className={link}>weekly pain diary</Link>{" "}
+        to track one goal, such as walking to the bus stop, alongside
+        side effects. If relief is small or the side effects get in the way,
+        ask your prescriber about other options.
       </P>
     </div>
   );

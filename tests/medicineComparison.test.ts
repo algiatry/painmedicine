@@ -9,6 +9,11 @@ test("medicine lookup matches examples and classes and resets to the entire tabl
   assert.deepEqual(groups("anti-inflammatory"), ["NSAIDs", "Topical treatments"]);
   assert.deepEqual(groups("Tylenol"), ["Acetaminophen"]);
   assert.deepEqual(groups("nerve pain"), ["Gabapentinoids", "Antidepressants"]);
+  assert.deepEqual(groups("medicines for nerve pain"), groups("nerve pain"));
+  assert.deepEqual(groups("nerve pain medication"), groups("nerve pain"));
+  assert.deepEqual(groups("Lyrica"), ["Gabapentinoids"]);
+  assert.deepEqual(groups("Neurontin"), ["Gabapentinoids"]);
+  assert.deepEqual(groups("Cymbalta"), ["Antidepressants"]);
   assert.deepEqual(groups("NSAID"), ["NSAIDs", "Topical treatments"]);
   assert.deepEqual(groups("NSAIDs"), groups("NSAID"));
   assert.deepEqual(groups("?!"), []);

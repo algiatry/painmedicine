@@ -16,12 +16,12 @@ export const medicines = [
     slug: "topicals-for-pain",
   },
   {
-    group: "Gabapentinoids", examples: "Gabapentin, pregabalin",
+    group: "Gabapentinoids", examples: "Gabapentin (Neurontin), pregabalin (Lyrica)",
     use: "Some forms of nerve pain", caution: "Dizziness and sleepiness",
     slug: "antidepressants-and-anticonvulsants",
   },
   {
-    group: "Antidepressants", examples: "Duloxetine, amitriptyline",
+    group: "Antidepressants", examples: "Duloxetine (Cymbalta), amitriptyline",
     use: "Some forms of nerve pain", caution: "Side effects and interactions with other medicines",
     slug: "antidepressants-and-anticonvulsants",
   },
@@ -50,7 +50,8 @@ export function filterMedicines(query: string) {
   if (!query.trim()) return medicines;
   const normalized = normalize(query).replace(/\bnsaids\b/g, "nsaid");
   if (!normalized) return [];
-  const terms = normalized.split(" ");
+  const terms = normalized.split(" ").filter(term => !/^(for|medicines?|medications?|meds)$/.test(term));
+  if (!terms.length) return [];
   return medicines.filter(({ group, examples, use }) => {
     const aliases = (group === "NSAIDs" || examples.includes("NSAID")) ? "anti inflammatory antiinflammatory" : "";
     const text = normalize([group, examples, use, aliases].join(" "));

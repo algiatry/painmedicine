@@ -184,12 +184,12 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         question: "What is the strongest painkiller?",
         answer:
-          "That is the question everyone asks, and it is quietly the wrong one. “Strength” describes potency at one receptor, not effectiveness for your pain. The most potent opioid does little for nerve pain; an anti-inflammatory can outperform it for an inflamed joint; and for sensitized-pain-system conditions like fibromyalgia, most traditional painkillers underperform movement and brain-targeted care. Effectiveness comes from matching the medication's mechanism to the pain's mechanism, which is exactly what a pain physician is trained to do.",
+          "There is no single painkiller that works best for every cause of pain. A medicine that helps an inflamed joint may do little for pain after shingles. Ask which medicine fits the cause, how it could affect your daily activities and what risks come with it.",
       },
       {
         question: "Why was I prescribed an antidepressant or a seizure medication for pain?",
         answer:
-          "Because those labels describe the drug's first job, not its only one. Duloxetine and the tricyclics strengthen the spinal cord's own pain-dampening pathways; gabapentin and pregabalin calm the excitable signaling of damaged nerves. Both effects are independent of mood – the doses and timelines differ from psychiatric use, and international guidelines rank these drugs as first-line treatments for nerve pain. It is mechanism-matching, not a comment on your mental health.",
+          "Some medicines have more than one use. Duloxetine and amitriptyline can change how the nervous system processes pain. Gabapentin and pregabalin can reduce nerve signaling. A prescription for nerve pain does not mean you have depression or epilepsy.",
       },
     ],
     references: [
@@ -1803,19 +1803,19 @@ export const TREATMENT_ARTICLES: Article[] = [
   {
     hub: HUB,
     slug: "antidepressants-and-anticonvulsants",
-    title: "Antidepressants and anticonvulsants for pain",
-    seoTitle: "Nerve Pain Medicines Including Gabapentin and Pregabalin",
+    title: "Medicines for nerve pain",
+    seoTitle: "Nerve Pain Medicines Compared, From Gabapentin to Duloxetine",
     description:
-      "Compare gabapentin, pregabalin and duloxetine for nerve pain. See what trials found for sciatica and why sedating drug combinations matter.",
+      "Compare gabapentin, pregabalin, duloxetine and amitriptyline for nerve pain. See what studies found, which side effects matter and when to seek help.",
     status: "sourced",
     lastUpdated: "2026-12-20",
     answer:
-      "These drugs began as seizure medicines and antidepressants. For nerve pain they act on calcium channels or the spinal cord's own brakes. NICE offers amitriptyline, duloxetine, gabapentin, or pregabalin as first choices for most neuropathic pain. They are not general painkillers; pregabalin failed a large sciatica trial.",
+      "For many types of nerve pain in adults, a clinician may consider gabapentin, pregabalin, duloxetine or amitriptyline. The choice depends on the cause, your other medicines and which side effects could interfere with daily life. Sciatica and trigeminal neuralgia need separate consideration.",
     faqs: [
       {
         question: "Why was I prescribed an antidepressant or a seizure medication for pain?",
         answer:
-          "Because those labels describe the drug's first job, not its only one. Duloxetine and the tricyclics strengthen the spinal cord's own pain-dampening pathways. Gabapentin and pregabalin calm the excitable signaling of damaged nerves. Both effects are independent of mood. International guidelines rank these families as first-line treatments for nerve pain. It is mechanism-matching, not a comment on your mental health.",
+          "These medicines can also change how the nervous system sends or processes pain signals. A clinician may prescribe them for nerve pain even if you have never had depression or seizures.",
       },
       {
         question: "Do gabapentin and Lyrica work for every kind of pain?",
@@ -1825,12 +1825,12 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         question: "What is the difference between gabapentinoids and duloxetine?",
         answer:
-          "Gabapentin and pregabalin quiet overexcited calcium channels on damaged nerves. Duloxetine and the tricyclics strengthen descending inhibitory pathways from the brain to the spinal cord. NICE offers either family as an initial choice for most neuropathic pain, and says to switch class if the first drug is not effective or not tolerated.",
+          "Gabapentin and pregabalin reduce the release of chemical signals from nerve cells. Duloxetine affects serotonin and norepinephrine, which help the brain and spinal cord control pain. Their side effects also differ. Ask how each option fits your medical history.",
       },
       {
         question: "If the first nerve-pain drug does not help, what next?",
         answer:
-          "Switch to one of the other three first-line options rather than stacking dose on a drug that is not working. NICE's sequence is amitriptyline, duloxetine, gabapentin, or pregabalin, then the remaining three. Many people get little benefit from any one of them; that is expected from the numbers, not a personal failure.",
+          "Tell your prescriber what changed in your pain, sleep and activities and which side effects you noticed. They may suggest another option and explain how to make the change safely. Stopping suddenly can cause withdrawal symptoms.",
       },
       {
         question: "Are gabapentinoids a safe swap for opioids?",
@@ -1845,10 +1845,35 @@ export const TREATMENT_ARTICLES: Article[] = [
     ],
     references: [
       {
+        source: "NIH / MedlinePlus",
+        title: "Gabapentin – drug information and precautions",
+        url: "https://medlineplus.gov/druginfo/meds/a694007.html",
+      },
+      {
+        source: "NIH / MedlinePlus",
+        title: "Pregabalin – drug information and precautions",
+        url: "https://medlineplus.gov/druginfo/meds/a605045.html",
+      },
+      {
+        source: "NIH / MedlinePlus",
+        title: "Duloxetine – drug information and precautions",
+        url: "https://medlineplus.gov/druginfo/meds/a604030.html",
+      },
+      {
+        source: "NIH / MedlinePlus",
+        title: "Amitriptyline – drug information and precautions",
+        url: "https://medlineplus.gov/druginfo/meds/a682388.html",
+      },
+      {
+        source: "Lancet Neurology / PubMed",
+        title: "Soliman et al. – Pharmacotherapy and non-invasive neuromodulation for neuropathic pain: a systematic review and meta-analysis (NeuPSIG, 2025)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/40252663/",
+      },
+      {
         source: "NICE",
         title:
           "Neuropathic pain in adults: pharmacological management in non-specialist settings (CG173)",
-        url: "https://www.nice.org.uk/guidance/cg173",
+        url: "https://www.nice.org.uk/guidance/cg173/chapter/Recommendations",
       },
       {
         source: "NICE",
