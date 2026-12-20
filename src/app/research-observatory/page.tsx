@@ -24,6 +24,19 @@ export default function ObservatoryPage() {
       </Explorer>
       <div className="mx-auto max-w-6xl space-y-7 px-4 pb-8 sm:px-6">
         <ResearchReading />
+        <nav aria-label="Drug research profiles" className="rounded-xl border border-line bg-surface p-5">
+          <h2 className="text-2xl font-semibold text-ink">Follow a medicine across studies</h2>
+          <div className="mt-3 grid gap-4 sm:grid-cols-2">
+            <Link prefetch={false} href="/future-of-pain-medicine/vx-993" className="group">
+              <span className="font-semibold text-brand-strong underline underline-offset-4">VX-993</span>
+              <span className="mt-1 block">How do the surgery and diabetic nerve pain studies differ?</span>
+            </Link>
+            <Link prefetch={false} href="/future-of-pain-medicine/cebranopadol" className="group">
+              <span className="font-semibold text-brand-strong underline underline-offset-4">Cebranopadol</span>
+              <span className="mt-1 block">What did two surgical studies report, and what does an FDA application mean?</span>
+            </Link>
+          </div>
+        </nav>
         <section id="archive" className="scroll-mt-28 space-y-3">
           <h2 className="text-2xl font-semibold text-ink">Monthly research archive</h2>
           <p>Selected announcements by publication month. Follow the original report for details and check the tracker for later changes.</p>

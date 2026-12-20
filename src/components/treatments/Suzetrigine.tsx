@@ -87,6 +87,12 @@ export default function Suzetrigine() {
         the approved map. Side effects in the acute trials included
         headache, nausea, constipation, and dizziness.
       </P>
+      <P>
+        Looking for another Vertex medicine? The{" "}
+        <Link className={link} href="/future-of-pain-medicine/vx-993">VX-993 research guide</Link>{" "}
+        covers a separate investigational drug and explains what its diabetic
+        nerve pain study measures.
+      </P>
       <H2 id="fit">How this sits</H2>
       <P>
         Questions for a clinician: is the pain acute, is this on the

@@ -1,3 +1,4 @@
+import PrintableResources from "@/components/PrintableResources";
 import Image from "next/image";
 import Link from "next/link";
 import DirectoryLinks from "./DirectoryLinks";
@@ -21,6 +22,7 @@ export default function GuideDirectory() {
           className="hidden h-52 w-full rounded-2xl object-cover lg:block" />
       </header>
       <div className="mt-4 flex flex-wrap gap-x-6 border-b border-line pb-4">
+        <a href="#printables" className={link}>Print a diary or checklist</a>
         <Link href="/reading-paths" prefetch={false} className={link}>Choose a reading goal</Link>
         <Link href="/glossary" prefetch={false} className={link}>Look up a definition</Link>
         <Link href="/find-help" prefetch={false} className={link}>Find a specialist</Link>
@@ -63,6 +65,7 @@ export default function GuideDirectory() {
           ))}
         </DirectoryLinks>
       </div>
+      <PrintableResources />
     </div>
   );
 }

@@ -29,6 +29,19 @@ export default function ReadingClinicalTrials() {
       <P>Completion describes the study’s status. Results can appear later or in a separate paper. If the only result you can find is a sponsor announcement, check which outcomes it covers and which safety details are missing. A study can finish even if the treatment failed to help.</P>
       <P>Approval is a separate question. Check the regulator’s decision for the specific condition and population. The <Link className={link} href="/future-of-pain-medicine/pipeline">treatment pipeline</Link> separates approved uses from ongoing research.</P>
 
+      <H2 id="examples">Two questions to try with real studies</H2>
+      <P>
+        <strong>Did the researchers study the same condition?</strong>{" "}
+        The <Link className={link} href="/future-of-pain-medicine/vx-993">VX-993 trial profile</Link>{" "}
+        explains why a result after surgery cannot answer whether a medicine
+        helps people with painful diabetic neuropathy.
+      </P>
+      <P>
+        <strong>When did researchers start counting pain relief?</strong>{" "}
+        Compare the <Link className={link} href="/future-of-pain-medicine/cebranopadol">cebranopadol surgery trials</Link>{" "}
+        and check which hours each study included in its main pain score.
+      </P>
+
       <H2 id="ask">Three questions to bring to a visit</H2>
       <ul className="my-4 list-disc space-y-2 ps-6">
         <li>How similar was the study population to people with my condition?</li>

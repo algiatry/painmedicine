@@ -1,3 +1,4 @@
+import PrintableResources from "@/components/PrintableResources";
 import Image from "next/image";
 import { getHub } from "@/lib/hubs";
 import { pageMetadata } from "@/lib/metadata";
@@ -34,10 +35,13 @@ export default function PainToolkitPage() {
             </h1>
           </div>
           <Image unoptimized src="/clinical/pool.webp" alt="" width={762} height={506} className="order-last mt-4 h-36 w-full rounded-md object-cover sm:order-none sm:row-span-2 sm:mt-0 sm:h-auto" />
-          <p className="col-span-full mt-4 sm:col-span-1">Choose one place to start. Switch tools whenever you like.</p>
+          <p className="col-span-full mt-4 sm:col-span-1">Choose one place to start. Prefer paper? <a className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4" href="#printables">Print a diary or checklist</a>.</p>
         </div>
       </header>
       <Toolkit options={options} />
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <PrintableResources />
+      </div>
     </article>
   );
 }
