@@ -111,6 +111,7 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "nocebo", question: "How does the nocebo effect differ?" },
   ],
   "/treatments/interventional-procedures": [
+    { id: "specialist", question: "What does an interventional pain specialist do?" },
     { id: "procedure-guides", question: "Which procedure did my clinician mention?" },
     { id: "risks", question: "What should I ask about risks and recovery?" },
     { id: "window-rule", question: "How long could relief last?" },

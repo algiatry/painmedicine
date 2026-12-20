@@ -81,7 +81,7 @@ export const ALIASES: Record<string, string> = {
   "/treatments/pain-medicines-and-liver-disease": "liver disease cirrhosis apap acetaminophen tylenol",
   "/treatments/medication-organ-safety": "duplicate ingredients drug facts labels APAP side effects liver kidney stomach tylenol ibuprofen nsaids",
   "/treatments/interventional-procedures":
-    "injections epidural steroid nerve block radiofrequency ablation spinal cord stimulator",
+    "interventional pain specialist interventional pain management injections epidural steroid nerve block radiofrequency ablation spinal cord stimulator",
   "/treatments/nerve-blocks-and-rfa":
     "rfa radiofrequency ablation nerve block medial branch facet injection rhizotomy denervation genicular",
   "/treatments/epidural-steroid-injections":

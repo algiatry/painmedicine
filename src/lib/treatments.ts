@@ -312,14 +312,14 @@ export const TREATMENT_ARTICLES: Article[] = [
   {
     hub: HUB,
     slug: "interventional-procedures",
-    title: "Interventional procedures",
-    seoTitle: "Interventional Pain Procedures, Benefits and Risks",
+    title: "What is interventional pain medicine?",
+    seoTitle: "Interventional Pain Medicine and Common Procedures",
     description:
-      "Compare epidural injections, nerve blocks, ablation and spinal cord stimulation. Find questions about risks, recovery and possible relief.",
+      "What does an interventional pain specialist do? Compare injections, nerve blocks, ablation and stimulators, and prepare questions about risks and recovery.",
     status: "sourced",
     lastUpdated: "2026-12-20",
     answer:
-      "Interventional pain procedures can help investigate a possible source of pain or treat symptoms. Examples include injections, nerve blocks, radiofrequency ablation and implanted stimulators. The expected benefit, risks and recovery depend on the diagnosis and the procedure.",
+      "Interventional pain medicine uses procedures to investigate a possible source of pain or relieve symptoms. Examples include injections, nerve blocks, radiofrequency ablation and implanted stimulators. The expected benefit, risks and recovery depend on the diagnosis and the procedure.",
     faqs: [
       {
         question: "What are interventional pain procedures?",
@@ -329,7 +329,7 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         question: "Do epidural steroid injections work?",
         answer:
-          "Honestly: modestly, and mostly short-term. The best systematic review evidence shows epidural steroids provide real but modest relief for radiating nerve-root pain like sciatica, with benefits that fade over weeks to months, and little effect on ordinary back pain. That is not nothing – a rough stretch bridged, a rehab program made possible, sometimes surgery deferred while a disc resorbs on its own. The right frame is a bridge with a known span, not a repair.",
+          "Some people with pain that travels down the leg from an irritated nerve root, such as sciatica, get modest short-term relief. The benefit often fades over weeks to months. Evidence for back pain alone is limited. Ask how an injection might help you work toward a specific goal, such as walking farther.",
       },
       {
         question: "What is radiofrequency ablation and how long does it last?",
