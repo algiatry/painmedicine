@@ -221,7 +221,7 @@ export default function MeasuringPain() {
       <aside className="my-6 rounded-xl border border-line bg-note p-5">
         <strong>Try the scale in your private pain journal</strong>
         <P>Choose a rating and record what you could do today. Entries stay in memory and disappear on reload.</P>
-        <a className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline" href="/pain-toolkit#journal">Open the 0–10 scale and journal →</a>
+        <Link prefetch={false} className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline" href="/pain-toolkit#journal">Open the 0–10 scale and journal →</Link>
       </aside>
 
       <P>

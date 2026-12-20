@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   path: "/privacy",
 });
 
-const LAST_UPDATED = "December 17, 2026";
+const LAST_UPDATED = "December 20, 2026";
 
 export default function PrivacyPage() {
   return (
@@ -29,7 +29,7 @@ export default function PrivacyPage() {
           identifying details out of searches.
         </p>
         <p>
-          The pain toolkit keeps notes, saved guides and visit selections in memory
+          The pain toolkit keeps pain ratings, notes, saved guides and visit selections in memory
           on this page. They are never submitted to the site or included in analytics.
           Reloading clears them. On a shared device, clear the session before
           leaving. Printed or downloaded copies remain outside the toolkit.
@@ -62,8 +62,15 @@ export default function PrivacyPage() {
             Analytics, a cookieless measurement tool. It counts page views and
             general traffic patterns (page visited, country, device type,
             referrer) without cookies, without cross-site tracking, and without
-            building a profile of you. Visitors are not identifiable, and the
-            data cannot be traced back to any individual.
+            building a profile of you. We exclude the toolkit and both relief
+            tools from analytics and remove search terms and URL fragments.
+          </li>
+          <li>
+            <strong>Guide use.</strong> We count active reading time milestones,
+            scrolling depth, print requests, section jumps, reference and related
+            guide clicks, comparisons, and optional yes or no feedback. We also
+            count pipeline filters and expansions. We send no journal entries,
+            ratings of pain, form text or selected medication names in these events.
           </li>
           <li>
             <strong>Homepage artwork pilot.</strong> For 45 days starting December 17, 2026,

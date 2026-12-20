@@ -23,14 +23,6 @@ const pathways = new Map<string, Pathway>([
     ],
     toolkit: "Choose questions for your next visit",
   }],
-  ["/treatments/medications-for-pain", {
-    art: "/clinical/medication.webp",
-    steps: [
-      { question: "Which pain reliever?", label: "Compare acetaminophen, ibuprofen and naproxen", href: "/treatments/acetaminophen-and-nsaids" },
-      { question: "What about nerve pain?", label: "Compare gabapentin, pregabalin and other options", href: "/treatments/antidepressants-and-anticonvulsants" },
-    ],
-    toolkit: "Prepare medication questions",
-  }],
   ["/conditions/migraine", {
     art: "/clinical/neuron.webp",
     steps: [

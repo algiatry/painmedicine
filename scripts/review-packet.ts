@@ -3,6 +3,7 @@
  * medical reviewer can read, mark up, and sign, with no code involved.
  *
  *   npm run review:packet -- conditions/low-back-pain            one page
+ *   npm run review:packet -- conditions/low-back-pain --built    use local production build
  *   npm run review:packet -- conditions/low-back-pain --offline  skip prose fetch
  *   npm run review:packet -- --queue                             print status table
  *   npm run review:packet -- --all                               every non-reviewed page
@@ -23,7 +24,8 @@ import { SITE } from "../src/lib/site";
 import type { Article } from "../src/lib/understanding";
 
 const REPO = path.resolve(__dirname, "..");
-const OUT = path.join(REPO, "reports", "review");
+const built = process.argv.includes("--built");
+const OUT = path.join(REPO, "reports", built ? "review-build" : "review");
 
 const CHECKLIST = [
   "**Accurate** and consistent with current guidelines / best evidence.",
@@ -90,9 +92,11 @@ function articleToMarkdown(html: string): string {
   const headerEnd = body.indexOf("</header>");
   if (headerEnd > 0) body = body.slice(headerEnd + 9);
 
+  // Preserve comparison cells in reading order for clinical review.
+  body = body.replace(/<\/(td|th)>\s*<(?:td|th)\b[^>]*>/gi, " · ");
   const out: string[] = [];
   const re =
-    /<(h2|h3|h4|p|li|figcaption|blockquote)\b[^>]*>([\s\S]*?)<\/\1>/gi;
+    /<(h2|h3|h4|p|li|tr|dt|dd|figcaption|blockquote)\b[^>]*>([\s\S]*?)<\/\1>/gi;
   let m: RegExpExecArray | null;
   while ((m = re.exec(body))) {
     const tag = m[1].toLowerCase();
@@ -112,6 +116,10 @@ function articleToMarkdown(html: string): string {
 /* ---------------------------------------------------------------- packet */
 
 async function fetchProse(pathname: string, offline: boolean): Promise<string> {
+  if (built) {
+    const html = fs.readFileSync(path.join(REPO, ".next/server/app", pathname + ".html"), "utf8");
+    return articleToMarkdown(html);
+  }
   if (offline) return `_(prose omitted; read it at ${SITE.url}${pathname})_`;
   try {
     const res = await fetch(`${SITE.url}${pathname}`, {
@@ -137,19 +145,19 @@ hub: ${hub?.title ?? a.hub}
 status: ${a.status}
 lastUpdated: ${a.lastUpdated}
 packetGenerated: ${today}
-live: ${SITE.url}${pathname}
+${built ? "proposed" : "live"}: ${SITE.url}${pathname}
 ---
 
 # Review packet: ${a.title}
 
-**Live page:** ${SITE.url}${pathname}
+**${built ? "Local build for proposed URL" : "Live page"}:** ${SITE.url}${pathname}
 **Section:** ${hub?.title ?? a.hub} · **Current status:** \`${a.status}\` · **Last updated:** ${a.lastUpdated}
 
 > **How to use this packet.** Read the page below as a patient would. Mark
 > anything inaccurate, overstated, unsafe, or missing directly in this file
 > (or in your own notes, referencing the heading). Work through the checklist,
 > then complete the attestation at the end. Return the whole file. Figures are
-> shown here by caption only; view them on the live page.
+> shown here by caption only. View them on the ${built ? "matching preview" : "live page"}.
 
 ---
 

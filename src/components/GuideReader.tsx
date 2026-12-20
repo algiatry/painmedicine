@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { track } from "@vercel/analytics";
+import { guideMetrics } from "@/lib/guideMetrics";
 import ArticleToc from "./ArticleToc";
 import ReadingControls from "./ReadingControls";
 
@@ -42,11 +44,33 @@ export default function GuideReader({ engagementArticle }: {
     const chapters = article.querySelectorAll("h2[id]").length;
     estimate.textContent = `${Math.max(1, Math.ceil(words / 220))} min read · ${chapters} sections`;
 
+    const metrics = guideMetrics(name => track(name));
+    const path = location.pathname;
+    const visible = () => !document.hidden && location.pathname === path;
+    let activeUntil = 0;
+    const activity = () => { activeUntil = performance.now() + 30000; };
+    const print = () => { if (visible()) metrics.action("guide_print_requested"); };
+    function clicked(event: MouseEvent) {
+      if (!visible() || !(event.target instanceof Element)) return;
+      const anchor = event.target.closest("a");
+      if (!anchor) return;
+      if (anchor.closest('[aria-labelledby="refs-heading"]')) metrics.action("reference_click");
+      if (anchor.closest('[aria-labelledby="related-heading"]')) metrics.action("related_guide_click");
+      if (anchor.closest(".guide-copy table")) metrics.action("comparison_used");
+    }
+    const timer = window.setInterval(() => {
+      metrics.tick(visible() && document.hasFocus() && performance.now() < activeUntil);
+    }, 1000);
+    const signals = ["pointerdown", "keydown", "wheel", "touchmove"];
+    for (const name of signals) window.addEventListener(name, activity, { passive: true });
+    window.addEventListener("beforeprint", print);
+    article.addEventListener("click", clicked, true);
     let frame = 0;
     function refresh() {
       frame = 0;
       const { top, height } = article.getBoundingClientRect();
       const value = Math.round(Math.max(0, Math.min(1, -top / Math.max(1, height - innerHeight))) * 100);
+      if (visible() && activeUntil > 0) metrics.depth(value);
       if (progress.current && percent.current && progress.current.value !== value) {
         progress.current.value = value;
         percent.current.textContent = value + "%";
@@ -81,6 +105,10 @@ export default function GuideReader({ engagementArticle }: {
     }
     article.addEventListener("click", remember);
     return () => {
+      clearInterval(timer);
+      for (const name of signals) window.removeEventListener(name, activity);
+      window.removeEventListener("beforeprint", print);
+      article.removeEventListener("click", clicked, true);
       observer.disconnect();
       window.removeEventListener("scroll", schedule);
       window.removeEventListener("resize", measureToolbar);

@@ -103,7 +103,7 @@ export default function PipelineMatrix() {
             onChange={(e) => {
               const value = e.currentTarget.value as "All" | Phase;
               setPhaseFilter(value);
-              track("pipeline_filter_change", { filter: "phase", value });
+              track("pipeline_filter_change", { filter: "phase" });
             }}
             className="min-h-11 max-w-full rounded-lg border border-line bg-background px-2.5 text-base text-ink md:min-h-0 md:py-1.5 md:text-xs"
           >
@@ -122,7 +122,7 @@ export default function PipelineMatrix() {
             onChange={(e) => {
               const value = e.currentTarget.value as "All" | Modality;
               setModalityFilter(value);
-              track("pipeline_filter_change", { filter: "modality", value });
+              track("pipeline_filter_change", { filter: "modality" });
             }}
             className="min-h-11 max-w-full rounded-lg border border-line bg-background px-2.5 text-base text-ink md:min-h-0 md:py-1.5 md:text-xs"
           >
@@ -146,7 +146,7 @@ export default function PipelineMatrix() {
             className="group"
             onToggle={(e) => {
               if (e.currentTarget.open) {
-                track("pipeline_candidate_expand", { candidate: c.name });
+                track("pipeline_candidate_expand");
               }
             }}
           >

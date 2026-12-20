@@ -29,3 +29,9 @@ test("pain relief today is excluded in either direction", () => {
   assert.equal(analyticsUrl(path + "/?q=test#fragment", home), null);
   assert.equal(analyticsUrl("/conditions", home + path.slice(1)), null);
 });
+
+test("public guide events exclude queries, fragments and other origins", () => {
+  assert.equal(analyticsUrl("/treatments/example?private=1#details", home), "/treatments/example");
+  assert.equal(analyticsUrl("https://other.example/?q=test", home), null);
+  assert.equal(analyticsUrl("/pain-toolkit#journal", home), null);
+});
