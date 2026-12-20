@@ -35,6 +35,11 @@ export const dynamicParams = false;
 
 // Send readers straight to the comparison or example, ahead of the full FAQ.
 const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
+  "/understanding-pain/measuring-pain": [
+    { id: "pain-scale", question: "How do I choose a number from 0 to 10?" },
+    { id: "describe-better", question: "What should I tell my clinician besides the number?" },
+    { id: "tools", question: "What other scales do clinicians use?" },
+  ],
   "/treatments/medications-for-pain": [
     { id: "types", question: "Which group does my pain medicine belong to?" },
     { id: "everyday", question: "How do acetaminophen and NSAIDs differ?" },

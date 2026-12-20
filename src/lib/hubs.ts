@@ -76,13 +76,13 @@ export const HUBS: Hub[] = [
     title: "Understanding pain",
     seoTitle: "What Is Pain? Types, Causes and How Pain Works",
     description:
-      "Explore the different types of pain and learn how sleep, stress and the nervous system can affect what you feel.",
+      "Learn what pain means, follow a signal from nerves to brain and see how to describe pain intensity and its impact on daily life.",
     status: "sourced",
-    lastUpdated: "2026-11-15",
-    heading: "Understanding pain",
+    lastUpdated: "2026-12-20",
+    heading: "What is pain?",
     intro: [
-      "Pain is not a simple alarm wire from body to brain. It is an experience the nervous system constructs, which is why two people with the same injury can hurt very differently, and why pain can persist after tissue has healed.",
-      "Understanding the kind of pain you have matters, because different kinds of pain respond to different treatments. These plain-language guides build that foundation, drawn from primary sources and cited on every page.",
+      "Pain is an unpleasant experience that involves both physical sensations and emotions. It can signal an injury, and it can also continue after tissues heal.",
+      "The same injury can feel different to two people. Sleep, stress and past experiences can all shape how much it hurts.",
     ],
     planned: [
       {

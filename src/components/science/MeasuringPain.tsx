@@ -219,8 +219,10 @@ export default function MeasuringPain() {
       <P>Start with a time and an activity. Someone might say, “This morning it was 3 out of 10 at rest and 6 when I climbed the stairs. I stopped halfway.” Your own numbers may be different.</P>
       <ScaleFigure />
       <aside className="my-6 rounded-xl border border-line bg-note p-5">
-        <strong>Try the scale in your private pain journal</strong>
-        <P>Choose a rating and record what you could do today. Entries stay in memory and disappear on reload.</P>
+        <strong>Track your pain on paper or on screen</strong>
+        <P>Try comparing the same activity over time. “On Monday I stopped halfway up the stairs. On Friday my pain was still 6 out of 10, but I made it to the top.”</P>
+        <Link className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline" href="/pain-diary">Print a seven-day pain diary →</Link>
+        <P>For a quick note, use the online journal. Entries stay in memory and disappear on reload.</P>
         <Link prefetch={false} className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline" href="/pain-toolkit#journal">Open the 0–10 scale and journal →</Link>
       </aside>
 
