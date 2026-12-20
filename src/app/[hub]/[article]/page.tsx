@@ -35,6 +35,25 @@ export const dynamicParams = false;
 
 // Send readers straight to the comparison or example, ahead of the full FAQ.
 const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
+  "/conditions/low-back-pain": [
+    { id: "red-flags", question: "How do I know if my back pain is serious?" },
+    { id: "nerve-pain", question: "How do back pain, sciatica and spinal stenosis compare?" },
+    { id: "imaging", question: "When can an MRI help?" },
+    { id: "treatment", question: "What treatments can help?" },
+    { id: "visit-questions", question: "What should I ask at my visit?" },
+  ],
+  "/conditions/sciatica": [
+    { id: "red-flags", question: "When is sciatica an emergency?" },
+    { id: "recognizing", question: "How can a clinician tell if this is sciatica?" },
+    { id: "treatment", question: "How do injections and surgery compare with waiting?" },
+    { id: "visit-questions", question: "How can I describe pain down my leg?" },
+  ],
+  "/conditions/spinal-stenosis": [
+    { id: "urgent", question: "Which symptoms need emergency care?" },
+    { id: "claudication", question: "Why does leaning forward help?" },
+    { id: "surgery", question: "What can decompression surgery change?" },
+    { id: "visit-questions", question: "How can I describe my walking limits?" },
+  ],
   "/conditions/migraine": [
     { id: "diagnosis", question: "When is a headache or possible aura an emergency?" },
     { id: "phases", question: "What happens during a migraine attack?" },
