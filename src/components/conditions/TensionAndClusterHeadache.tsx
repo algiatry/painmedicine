@@ -139,7 +139,13 @@ export default function TensionAndClusterHeadache() {
         .
       </P>
 
-      <H2 id="overuse">The medication trap</H2>
+      <H2 id="overuse">What is medication overuse headache?</H2>
+      <P>
+        A <Link className={link} href="/headache-diary">printable headache diary</Link>{" "}
+        lets you compare days with pain and days you took medicine for relief.
+        Bring both counts and the medicine names to your clinician before
+        making changes.
+      </P>
       <P>
         There is a catch that applies to every frequent headache. Regular or
         frequent use of pain relievers and migraine medicines can increase how

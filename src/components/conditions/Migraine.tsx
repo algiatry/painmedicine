@@ -1,4 +1,5 @@
 import GlossaryLink from "@/components/GlossaryLink";
+import VisitQuestions from "./VisitQuestions";
 import Link from "next/link";
 import { JournalSequence } from "@/components/science/JournalFigure";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
@@ -142,9 +143,8 @@ export default function Migraine() {
           Sleep
         </Link>{" "}
         earns special mention: it is one of the few levers with mechanism
-        and evidence on its side. A simple diary beats an internet trigger
-        list: it finds <em>your</em> pattern, and sometimes reveals that a
-        supposed trigger was the prodrome all along.
+        and evidence on its side. A diary can help you spot patterns.
+        Something that seems to trigger an attack may actually be an early symptom.
       </P>
 
       <H2 id="diagnosis">How is migraine diagnosed? When is a headache an emergency?</H2>
@@ -207,6 +207,28 @@ export default function Migraine() {
         follows the candidates; migraine research remains the clearest
         demonstration in all of pain medicine that the frontier pays out.
       </P>
+
+      <H2 id="headache-days">How do I count headache days?</H2>
+      <P>
+        Count calendar days separately from attacks. A headache that starts
+        Monday evening and continues into Tuesday counts as two headache
+        days. Two headaches on Wednesday count as one headache day.
+        If you took medicine for relief only on Monday, that adds one
+        medicine day to your record.
+      </P>
+      <P>
+        <Link className={link} href="/headache-diary">Print a weekly headache diary</Link>{" "}
+        to record how long symptoms lasted, what you took and which activities
+        you missed. Bring the record to your visit, including days without pain.
+      </P>
+      <H2 id="visit-questions">What should I ask about migraine treatment?</H2>
+      <VisitQuestions questions={[
+        "Which changes in my usual symptoms need emergency care?",
+        "What should I do at the start of an attack, and what if it continues?",
+        "Could the number of days I use medicine for relief be affecting my headaches?",
+        "Would prevention help given how often I miss work or other activities?",
+        "What should we track to decide whether treatment is helping?",
+      ]} />
 
       <H2 id="specialist">When to bring in a specialist</H2>
       <P>

@@ -20,6 +20,7 @@ export default function PainDiary() {
           <p>Print a blank copy to fill in by hand. You can also choose “Save as PDF” in the print dialog. Keep completed copies somewhere private.</p>
           <PrintButton />
           <noscript>Use your browser’s Print command to print or save this sheet.</noscript>
+          <p>Tracking headaches? <Link className={link} href="/headache-diary">Print a headache diary</Link>.</p>
           <p>Prefer to type? <Link className={link} href="/pain-toolkit#journal">Open the temporary pain journal</Link>.</p>
         </div>
         <p>Pick an activity you want to follow this week. Each day, rate your pain during that activity. Write down what you could do and how you slept.</p>
