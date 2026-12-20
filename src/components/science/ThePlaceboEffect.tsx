@@ -159,162 +159,134 @@ export default function ThePlaceboEffect() {
       <P>In psychology, two ways to understand placebo effects are expectation and learning. Imagine taking a pill in a pain study. If you expect relief, you may feel less pain. If the same routine has helped before, your body may also respond to familiar cues, like the sight of the pill.</P>
       <P>Now imagine that your pain was already easing before you took the pill. That improvement would also appear in the study diary. Researchers need a comparison to separate these possibilities.</P>
 
-      <KeyTakeaways
-        items={[
-          <>
-            The pill is inert, but the <strong>placebo effect is a real
-            neurobiological response</strong>.
-          </>,
-          <>
-            Some forms of placebo relief can be <strong>blocked by naloxone</strong>, so it
-            runs on the body&rsquo;s own chemistry.
-          </>,
-          <>
-            It can work even when patients are <strong>told it is a
-            placebo</strong>, though the trials are small and short.
-          </>,
-          <>
-            Effects are modest and show up for{" "}
-            <strong>self-reported symptoms</strong>, not objective disease
-            outcomes.
-          </>,
-        ]}
-      />
+      <KeyTakeaways items={[
+        "A placebo lacks the specific treatment being tested. The experience of care can still influence symptoms.",
+        "Feeling better after a placebo does not tell us what caused the improvement.",
+        "Pain and relief are real experiences. A response to a placebo cannot tell anyone whether your pain is real.",
+      ]} />
 
-      <H2 id="placebo-vs-placebo-effect">What is a placebo, and how does it differ from the placebo effect?</H2>
+      <H2 id="placebo-vs-placebo-effect">What is the difference between a placebo, an effect and a response?</H2>
+      <dl className="my-5 space-y-4">
+        <div>
+          <dt className="font-bold text-ink">Placebo</dt>
+          <dd>A comparison treatment, such as a look-alike pill without the drug or a simulated procedure.</dd>
+        </div>
+        <div>
+          <dt className="font-bold text-ink">Placebo effect</dt>
+          <dd>The part of a change in symptoms that arises from the treatment context, including expectations and previous learning.</dd>
+        </div>
+        <div>
+          <dt className="font-bold text-ink">Placebo response</dt>
+          <dd>The overall change observed in people who received a placebo. This can also reflect natural recovery or symptoms returning to a more typical level after a flare.</dd>
+        </div>
+      </dl>
+
+      <H2 id="example">What is an example of the placebo effect in a study?</H2>
       <P>
-        Three terms do different jobs here, and telling them apart clears up
-        most of the confusion:
+        Researchers randomly assigned 262 adults with irritable bowel syndrome
+        (IBS) to three groups. Two groups received the same simulated acupuncture.
+        One had limited contact with the practitioner. The other had longer visits
+        with more warmth, attention and encouragement. A third group waited.
       </P>
-      <ul className="mt-4 space-y-3 text-body">
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>A placebo</strong>, the thing itself: a sugar pill, a
-            saline injection, a sham procedure. Inert by design; it contains
-            nothing that acts on the body.
-          </span>
-        </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>The placebo effect</strong>: the genuine neurobiological
-            response: real changes in symptoms produced by expectation,
-            context, and the ritual of care. This is what the rest of this page
-            is about.
-          </span>
-        </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>The placebo response</strong>: what a trial&rsquo;s
-            placebo arm measures. It runs larger than the placebo effect,
-            because it also sweeps in natural recovery and the statistical
-            tendency of symptoms measured at their worst to drift back toward
-            typical.
-          </span>
-        </li>
-      </ul>
+      <figure className="my-6 rounded-xl border border-line bg-surface p-4 sm:p-6"
+        data-figure-title="Symptom relief in three groups at three weeks">
+        <figcaption className="font-semibold text-ink">Who reported adequate relief of IBS symptoms at three weeks?</figcaption>
+        <dl className="my-5 space-y-5">
+          {[
+            { group: "Waiting list", value: 28, color: "bg-slate-500" },
+            { group: "Simulated acupuncture with limited contact", value: 44, color: "bg-teal-600" },
+            { group: "Simulated acupuncture with extra support", value: 62, color: "bg-teal-800 dark:bg-teal-400" },
+          ].map(({ group, value, color }) => (
+            <div key={group} className="grid grid-cols-[1fr_auto] items-end gap-x-3 gap-y-2">
+              <dt className="text-base">{group}</dt>
+              <dd className="font-bold tabular-nums">{value}%</dd>
+              <dd aria-hidden="true" className="col-span-full h-3 overflow-hidden rounded-full bg-black/10 dark:bg-white/15">
+                <div className={color + " h-full rounded-full"} style={{ width: value + "%" }} />
+              </dd>
+            </div>
+          ))}
+        </dl>
+        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2364862/" className="text-sm text-brand-strong underline underline-offset-4">
+          Read the original study by Kaptchuk and colleagues in The BMJ (2008)
+        </a>
+      </figure>
       <P>
-        The pill is inert. The effect is not. Keep those two apart and the
-        science below reads cleanly, and the phrase &ldquo;it was{" "}
-        <em>just</em> a placebo&rdquo; stops making sense.
+        With extra support, 62% reported relief compared with 44% with limited
+        contact. That difference of <strong>18 percentage points</strong> suggests
+        the way care was delivered mattered in this study.
+      </P>
+      <div data-study-example="" className="my-5 divide-y divide-line rounded-xl border border-line px-4">
+        <details>
+          <summary className="cursor-pointer py-4 font-semibold text-brand-strong">Why include a waiting list?</summary>
+          <p className="pb-4">Even in the waiting group, 28% reported relief. Symptoms can fluctuate over time. Counting everyone who felt better after simulated treatment would include people who might have improved anyway.</p>
+        </details>
+        <details>
+          <summary className="cursor-pointer py-4 font-semibold text-brand-strong">What can’t we tell from the 18-point difference?</summary>
+          <p className="pb-4">Several things changed together, including visit length and communication. We cannot separate the effect of each one. Participants reported overall IBS relief, so these percentages cannot predict how much someone’s back pain will change.</p>
+        </details>
+      </div>
+      <P>
+        Try changing the comparison group in the{" "}
+        <Link className="font-semibold text-brand-strong underline" href="/future-of-pain-medicine/reading-clinical-trials#headline">clinical trial example</Link>{" "}
+        or compare <Link className="font-semibold text-brand-strong underline" href="/research-observatory/migraine">two migraine studies with placebo groups</Link>.
       </P>
 
-      <H2 id="block-it">Relief you can block with a drug</H2>
+      <H2 id="block-it">How does the placebo effect work in the nervous system?</H2>
       <PathwayFigure />
       <P>
-        The pivotal experiment is nearly fifty years old. In 1978, researchers
-        studied patients recovering from dental surgery and found that placebo
-        pain relief could be undone by <strong><GlossaryLink>naloxone</GlossaryLink></strong> – a drug whose
-        only job is to block opioid receptors. If blocking the body&rsquo;s
-        opioid system erases the relief, the relief was running on the
-        body&rsquo;s <em>own</em> opioids. Imagination has no receptor to
-        block.
+        In a 1978 study of people recovering from dental surgery, the opioid
+        blocker <GlossaryLink>naloxone</GlossaryLink> reduced placebo pain
+        relief in people who had responded to the placebo. This suggests
+        the body’s own opioids can contribute to some forms of relief.
       </P>
       <P>
-        Modern imaging filled in the pathway. Expecting relief engages the
-        brain&rsquo;s descending pain-control system – the same
-        &ldquo;volume control&rdquo; described in{" "}
-        <Link
-          href="/understanding-pain/pain-and-emotion"
-          className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
-        >
+        Expecting relief can engage pathways that carry signals from the
+        brain down to the spinal cord. In 2009, researchers observed less
+        pain-related activity in the spinal cord during placebo treatment.
+        The guide to{" "}
+        <Link href="/understanding-pain/pain-and-emotion" className="font-semibold text-brand-strong underline">
           pain and emotion
         </Link>{" "}
-        – and brain scans show pain-processing regions genuinely quieting down.
-        In 2009, researchers imaging the spinal cord itself watched placebo
-        treatment reduce pain-related activity in the cord&rsquo;s dorsal horn:
-        the signal was being damped at the earliest stage of the central
-        nervous system, long before &ldquo;believing&rdquo; could plausibly
-        intervene.
+        explains how the nervous system can change pain signals.
       </P>
       <P>
-        One aside the word &ldquo;opioid&rdquo; should always carry, even when
-        it refers to the brain&rsquo;s own chemistry: if you or someone you
-        love is struggling with opioid or other substance use, the SAMHSA
-        National Helpline is free, confidential, and open 24/7 at{" "}
+        If you or someone you love is struggling with opioid or other
+        substance use, the SAMHSA National Helpline is free, confidential,
+        and open 24/7 at{" "}
         <strong>1-800-662-HELP (4357)</strong>.
       </P>
 
       <H2 id="honest-placebo">It can work even when you know</H2>
       <OpenLabelFigure />
       <P>
-        The strangest finding in the field may be the most reassuring. In{" "}
-        <strong>open-label</strong> trials, patients are told, plainly, that
-        they are receiving an inert pill, and some still improve. In
-        irritable bowel syndrome, 59% of patients on honestly-labeled placebo
-        reported adequate relief versus 35% with no treatment. In chronic low
-        back pain, adding an openly-labeled placebo to usual care roughly
-        tripled the pain reduction patients reported. These are small, short
-        trials measuring self-reported symptoms, and they deserve that caveat, but they suggest something important: the ritual of care, expectation,
-        and a trusted explanation carry real therapeutic weight. Deception was
-        never the active ingredient.
+        In an <strong>open-label</strong> study, participants know they are
+        receiving a placebo. In a separate IBS trial, 59% of those given
+        openly labeled placebo pills reported adequate relief, compared
+        with 35% in the group that received no study treatment. In a small
+        back pain trial, participants who added an openly labeled placebo
+        to usual care reported greater pain reduction after three weeks.
+        Neither study establishes how long the improvement lasts.
       </P>
 
       <H2 id="nocebo">How does the nocebo effect differ?</H2>
       <P>
-        Expectation cuts both ways. When people expect harm, they experience
-        harm – the <strong>nocebo</strong> effect. The cleanest demonstration
-        came from the COVID-19 vaccine trials: across twelve randomized trials
-        with more than 45,000 participants, about{" "}
-        <strong>35% of people who received only saline</strong> reported
-        &ldquo;systemic side effects&rdquo; like headache and fatigue after
-        their first dose. Comparing arms, researchers estimated that nocebo
-        responses accounted for roughly three-quarters of such side effects
-        reported after a first real dose. None of those symptoms were
-        imaginary; headaches from expectation still ache. The lesson is that
-        what you are told, and what you brace for, measurably shapes what your
-        body produces. Nocebo has enough evidence of its own to deserve{" "}
-        <Link
-          href="/understanding-pain/the-nocebo-effect"
-          className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
-        >
-          its own page
-        </Link>
-        .
+        Expecting a negative outcome can sometimes increase discomfort.
+        For example, hearing that a procedure will be very painful can heighten
+        anxiety and make the sensation feel more intense. A new symptom could
+        also reflect a side effect or another health problem. Discuss it with
+        your clinician. The{" "}
+        <Link href="/understanding-pain/the-nocebo-effect" className="font-semibold text-brand-strong underline">
+          nocebo guide
+        </Link>{" "}
+        explains how to ask about risks and warning signs.
       </P>
 
-      <H2 id="limits">What it can and cannot do</H2>
+      <H2 id="limits">What can a placebo response tell us about pain?</H2>
       <P>
-        Honesty about scope matters, because the placebo effect attracts hype
-        in both directions. Across hundreds of trials, placebo effects show up
-        reliably for <strong>self-reported symptoms</strong> – pain and nausea
-        above all, and the average effects are modest, not miraculous. For
-        objective disease outcomes, they show essentially nothing: placebos do
-        not shrink tumors, heal fractures, or clear infections. Expectation has
-        its hands on the nervous system&rsquo;s dials, and pain happens to be
-        the most dial-controlled experience the body produces. That is exactly
-        why the effect is strongest there, and why it stops at the border of
-        symptom and disease.
-      </P>
-      <P>
-        The effect is strong enough to complicate science itself. In US
-        clinical trials of nerve-pain drugs, placebo responses have climbed
-        steadily for decades, by 2013, placebo arms were averaging ~30% pain
-        reduction – making it genuinely harder for new drugs to prove their
-        worth. An effect powerful enough to challenge the pharmaceutical
-        industry is not &ldquo;nothing.&rdquo;
+        Reviews comparing placebo with no treatment find variable, often modest
+        differences in reported symptoms such as pain. A lower pain score alone
+        cannot establish that an underlying condition has healed. Placebos
+        cannot replace treatment for an infection, fracture or cancer.
       </P>
 
       <H2 id="real-care">What this means in real care</H2>
@@ -327,12 +299,9 @@ export default function ThePlaceboEffect() {
         clear explanations, credible plans, a clinician you trust.
       </P>
       <P>
-        And if you have ever responded to a placebo, or wondered whether your
-        relief &ldquo;counts,&rdquo; keep the naloxone experiment in mind. A
-        placebo response is your descending pain-control system doing its job.
-        It is not evidence your pain was fake; it is evidence your brain&rsquo;s
-        own pain-relief machinery, the very system pain medicine works to
-        recruit, is switched on and listening.
+        If you feel better, describe what changed and for how long. Were you
+        able to sleep or walk more easily? Recording both symptoms and daily
+        activities can help you and your clinician judge whether care is helping.
       </P>
     </div>
   );

@@ -164,22 +164,22 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         question: "What are pain medications?",
         answer:
-          "Pain medications, also called pain relievers or analgesics, are drugs that reduce pain by acting at some point on the pathway that carries a pain signal from injured tissue, through the nerves and spinal cord, to the brain. Some are sold over the counter (acetaminophen, ibuprofen, naproxen, aspirin, and topical gels and patches); others require a prescription (the nerve-pain medications, muscle relaxants, opioids, and the new sodium-channel blocker suzetrigine). They treat the symptom of pain, not its cause, which is why they work alongside, not instead of, treating what is driving the pain.",
+          "Pain medications, or analgesics, can reduce pain by changing inflammation or the way the nervous system handles pain signals. Examples include over-the-counter products such as acetaminophen and ibuprofen and prescription medicines such as duloxetine. Availability varies by product, strength and country.",
       },
       {
         question: "What are the different types of pain relievers?",
         answer:
-          "Seven groups cover nearly everything: acetaminophen; NSAIDs (anti-inflammatory painkillers such as ibuprofen, naproxen, and aspirin); topical treatments applied to the skin (NSAID gels, lidocaine, capsaicin); the nerve-pain medications (gabapentinoids and certain antidepressants used for their pain effects); muscle relaxants for short-term spasm; opioids; and, since 2025, suzetrigine, the first drug of a new non-opioid class that quiets pain-signaling nerves directly. Each acts at a different point on the pain pathway, which is why no single type fits every pain.",
+          "Examples include acetaminophen, NSAIDs such as ibuprofen and naproxen, certain antidepressants and anticonvulsants, muscle relaxants, opioids and selective sodium channel blockers. Some medicines come in topical forms such as gels or patches. Check the active ingredient even when the packaging looks different.",
       },
       {
         question: "What is a good pain reliever?",
         answer:
-          "A good pain reliever is the one whose mechanism matches your pain's mechanism, carries the lowest risk for your particular body, and is used for a defined purpose and period. For a sprain, a sore joint, or a dental ache, that is usually acetaminophen or an NSAID – guidelines list them first-line, and they are as effective as anything for that kind of pain. For burning or shooting nerve pain, it is usually a nerve-pain medication, and the everyday painkillers underperform. “Good” is defined by the fit, not by potency: a modest drug that matches the pain beats a powerful one that does not.",
+          "The choice depends on the cause of pain, other medicines, health conditions and your goals. For example, pain from an inflamed joint and pain from an injured nerve can respond to different medicines. Ask what improvement to expect in a daily activity, which risks matter to you and when to reassess.",
       },
       {
         question: "Which pain reliever is right for you?",
         answer:
-          "It depends on three things your clinician or pharmacist can help you work through. First, the type of pain: tissue and inflammation point toward acetaminophen or an NSAID; nerve damage points toward the nerve-pain medications; a sensitized pain system such as fibromyalgia responds better to movement and brain-targeted care than to any painkiller. Second, your health history: liver disease and regular alcohol use argue for caution with acetaminophen, while kidney disease, heart disease, stomach ulcers, high blood pressure, and blood thinners argue for caution with NSAIDs. Third, the location: pain in one findable place may suit a topical, which keeps the risk local. No page can make that match for you – describe your pain and your other medications to a pharmacist or physician and let them do it.",
+          "A clinician or pharmacist can review the type of pain, your other treatments and health risks such as kidney or liver disease, heart problems and previous stomach bleeding. Bring the labels of prescription and over-the-counter products, including cold remedies and sleep aids.",
       },
       {
         question: "What is the strongest painkiller?",
@@ -193,6 +193,12 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      {
+        source: "JAMA / PubMed",
+        title:
+          "Friedman et al. – Naproxen With Cyclobenzaprine, Oxycodone/Acetaminophen, or Placebo for Treating Acute Low Back Pain: A Randomized Clinical Trial",
+        url: "https://pubmed.ncbi.nlm.nih.gov/26501533/",
+      },
       {
         source: "NIH / MedlinePlus",
         title: "Pain relievers – patient information",
@@ -307,18 +313,18 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "interventional-procedures",
     title: "Interventional procedures",
-    seoTitle: "Pain Procedures From Injections to Implants",
+    seoTitle: "Interventional Pain Procedures, Benefits and Risks",
     description:
-      "Explore epidural injections, nerve blocks, radiofrequency ablation, stimulators and pain pumps. Learn how each works and what studies show.",
+      "Compare epidural injections, nerve blocks, ablation and spinal cord stimulation. Find questions about risks, recovery and possible relief.",
     status: "sourced",
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-20",
     answer:
-      "Interventional pain procedures are the middle layer between medication and surgery: image-guided treatments delivered to the exact structure generating pain – an injection around an irritated nerve root, heat treatment of the tiny nerves serving an arthritic joint, or an implanted stimulator talking directly to the spinal cord. Their honest promise is not permanence: a well-chosen procedure buys a window of relief, and rehabilitation is what furnishes it.",
+      "Interventional pain procedures can help investigate a possible source of pain or treat symptoms. Examples include injections, nerve blocks, radiofrequency ablation and implanted stimulators. The expected benefit, risks and recovery depend on the diagnosis and the procedure.",
     faqs: [
       {
         question: "What are interventional pain procedures?",
         answer:
-          "Targeted treatments delivered with imaging guidance to a specific pain generator. The main families: epidural steroid injections and nerve blocks; joint and trigger-point injections; radiofrequency ablation, which quiets the small nerves serving painful joints for months at a time; neuromodulation – spinal cord, dorsal root ganglion, and peripheral nerve stimulators; and implanted pumps that deliver medication directly to the spinal fluid. Each targets a different structure, which is why the diagnosis matters more than the menu.",
+          "A clinician may use an injection, a temporary nerve block, radiofrequency ablation or an implanted device to investigate or treat pain. Many procedures use imaging to guide placement. Ask which structure the clinician plans to target and how the result could change your treatment plan.",
       },
       {
         question: "Do epidural steroid injections work?",
@@ -328,7 +334,7 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         question: "What is radiofrequency ablation and how long does it last?",
         answer:
-          "A two-step, test-then-treat approach used most for facet-joint pain in the neck and back. First, a temporary numbing block of the small medial branch nerves answers a question: is this joint the pain source? If relief follows, radiofrequency ablation uses precisely placed heat to quiet those same nerves for longer, typically many months to a year. The nerves regrow and the procedure can be repeated. Its results live or die on that diagnostic step, which is why the block comes first.",
+          "Radiofrequency ablation uses heat to interrupt signals from selected nerves. For suspected facet joint pain, a clinician may first use temporary numbing blocks to help predict whether ablation could help. Some people experience relief for months, while others get little benefit. Pain can return as nerves recover.",
       },
       {
         question: "What is a spinal cord stimulator and who is it for?",
@@ -343,7 +349,7 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         question: "Are procedures a substitute for physical therapy?",
         answer:
-          "No – they are how physical therapy becomes possible. The pattern behind nearly every interventional success story is the same: the procedure lowers the pain enough to move, and the movement, strengthening, and retraining that follow are what hold the gains. A procedure that buys a window no one uses tends to wear off into disappointment. Arriving with the question “what will we do with the relief?” is the difference between a cycle of injections and a trajectory.",
+          "Procedures and rehabilitation have different goals. Temporary relief may help someone participate in therapy, but results vary. Ask which activities are safe during recovery and how the care team will check whether function improves.",
       },
     ],
     references: [

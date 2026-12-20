@@ -296,15 +296,13 @@ export default function AttentionAndDistraction() {
         the physiology on this page, a hand holding the dial up.
       </P>
       <P>
-        The same mechanism is why warnings and expectations can make pain
-        worse. Being told a procedure &ldquo;will really hurt&rdquo; aims
-        attention at the sensation before it arrives, and the{" "}
-        <Link href="/understanding-pain/the-nocebo-effect" className={link}>
-          nocebo effect
-        </Link>{" "}
-        describes the chemistry that follows. None of this means pain is
-        caused by paying attention to it. It means the pain system has an
-        amplifier, and attention is one of its inputs, in both directions.
+        Expectations can also change what we notice. Hearing that a
+        procedure will hurt can draw attention to the sensation and may
+        intensify it. This is one example of the{" "}
+        <Link href="/understanding-pain/the-nocebo-effect" className={link}>nocebo effect</Link>.
+        In other situations, a familiar treatment routine can ease symptoms.
+        See how researchers studied{" "}
+        <Link href="/understanding-pain/the-placebo-effect#example" className={link}>the placebo effect in three groups</Link>.
       </P>
 
       <H2 id="limits">The limits</H2>

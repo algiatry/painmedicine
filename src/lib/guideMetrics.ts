@@ -17,7 +17,8 @@ export function guideMetrics(send: (name: string) => void) {
       if (percent >= 50) once("article_50_percent");
       if (percent >= 95) once("article_end_reached");
     },
-    action(name: "reference_click" | "related_guide_click" | "guide_print_requested" | "comparison_used") {
+    action(name: "reference_click" | "related_guide_click" | "guide_print_requested" | "comparison_used"
+      | "comparison_filtered" | "guide_shortcut_used" | "study_example_used") {
       once(name);
     },
   };

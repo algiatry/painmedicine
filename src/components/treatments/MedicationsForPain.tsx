@@ -1,3 +1,4 @@
+import MedicineComparison from "./MedicineComparison";
 import Link from "next/link";
 import { JournalSequence } from "@/components/science/JournalFigure";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
@@ -71,84 +72,39 @@ function MatchFigure() {
 export default function MedicationsForPain() {
   return (
     <div>
+      <H2 id="types">Common pain relievers by class, use and risk</H2>
       <P>
-        Walk down any pharmacy aisle and the shelf says &ldquo;pain
-        relievers,&rdquo; as if pain were one thing and relief were one
-        substance. It isn&rsquo;t, and this is the single most useful idea on
-        this page: painkillers are not a ladder from weak to strong.
-        They are <strong>different tools that act at different points</strong>{" "}
-        on the pathway between an injured tissue and the brain that feels it.
-        A medication that transforms one person&rsquo;s arthritis can do
-        nothing for another person&rsquo;s nerve pain. Neither pain is less real.
-        The mechanisms differ. Match the tool
-        to the mechanism and modest drugs work well; mismatch them and even
-        potent ones fail.
+        Find the active ingredient on your package or prescription. Look for
+        it in the table, then follow the group name for the full guide.
+        A group can describe how a drug works or how you use it. For example,
+        diclofenac gel is both a topical treatment and an anti-inflammatory
+        medicine called an NSAID.
       </P>
-
-      <TreatmentPathwayInteractive />
-
-      <KeyTakeaways
-        items={[
-          <>
-            Painkillers are not a ladder from weak to strong; they are <strong>different tools that act at different points</strong> on the pain pathway.
-          </>,
-          <>
-            Relief comes from <strong>mechanism match</strong>, not potency: a modest drug that fits beats a powerful one that does not.
-          </>,
-          <>
-            Pain medications treat the <strong>symptom, not the cause</strong>, so they work best as one part of a plan that also addresses what set the pain off.
-          </>,
-          <>
-            A good pain reliever is used <strong>for a defined purpose and period</strong>, with a plan for what &ldquo;working&rdquo; looks like and when to stop.
-          </>,
-        ]}
-      />
+      <MedicineComparison />
+      <P>
+        Two products for different symptoms can contain the same ingredient.
+        Different ingredients can also carry overlapping risks.{" "}
+        <Link className={link} href="/treatments/medication-organ-safety#labels">Practice comparing two Drug Facts labels</Link>{" "}
+        and ask a pharmacist to check your full list before combining medicines.
+      </P>
 
       <H2 id="what-are-pain-medications">What are pain medications?</H2>
       <P>
-        Pain medications – pain relievers, or <em>analgesics</em> in the
-        clinic – are drugs that reduce pain by acting at some point on the
-        pathway that carries a pain signal from injured tissue, through the
-        nerves and spinal cord, to the brain. Some are sold over the counter:
-        acetaminophen, the anti-inflammatory NSAIDs such as ibuprofen and
-        naproxen, aspirin, and the gels and patches applied to the skin. Others
-        require a prescription: the nerve-pain medications, muscle relaxants,
-        opioids, and the new sodium-channel blocker approved in 2025. What
-        every one of them has in common is that it treats the{" "}
-        <em>symptom</em>. A pain reliever turns the alarm down; it does not
-        repair what set the alarm off. That is why medications work best as
-        one part of a plan that also addresses the cause, and why{" "}
-        <Link href="/treatments/comparing-your-options" className={link}>
-          almost every pain treatment, drugs included, helps &ldquo;modestly&rdquo; on its own
-        </Link>
-        .
+        Pain medications, also called analgesics, can reduce pain by changing
+        inflammation or the way nerves, the spinal cord and the brain process
+        signals. Some are sold over the counter and others require a prescription.
+        Even products sold without a prescription can cause serious side effects.
       </P>
-
-      <H2 id="types">Pain medications compared by use and risk</H2>
-      <P>Follow a medicine name to read about that group. These are examples. A pharmacist can check for overlapping ingredients, interactions and risks specific to you.</P>
-      <div className="my-5 overflow-x-auto rounded-lg border border-line">
-        <table className="w-full table-fixed text-left text-base">
-          <caption className="sr-only">Examples of pain medicines, common uses and selected risks</caption>
-          <thead className="bg-note max-sm:sr-only"><tr>{["Medicine", "Common use", "What to check"].map(label =>
-            <th key={label} scope="col" className="p-2 wrap-anywhere sm:p-4">{label}</th>)}</tr></thead>
-          <tbody>{[
-            ["Acetaminophen (Tylenol)", "Pain or fever", "Liver injury from excess doses or duplicate ingredients", "acetaminophen-and-nsaids"],
-            ["NSAIDs such as ibuprofen and naproxen", "Inflammatory pain", "Stomach bleeding, kidney and heart risks", "medication-organ-safety"],
-            ["Topicals such as lidocaine", "Local pain", "Skin irritation and where to apply it", "topicals-for-pain"],
-            ["Gabapentin or pregabalin", "Some forms of nerve pain", "Dizziness and sleepiness", "antidepressants-and-anticonvulsants"],
-            ["Duloxetine", "Certain types of nerve pain", "Side effects and interactions", "antidepressants-and-anticonvulsants"],
-            ["Muscle relaxants", "Short-term muscle spasms", "Drowsiness and driving safety", "muscle-relaxants-for-pain"],
-            ["Opioids such as morphine", "Selected cases of severe pain", "Dependence, slowed breathing and overdose", "opioid-stewardship"],
-            ["Suzetrigine", "Moderate to severe acute pain in adults", "Interactions with other medicines", "suzetrigine"],
-          ].map(([name, use, caution, slug]) => (
-            <tr key={name} className="border-t border-line align-top wrap-anywhere max-sm:grid max-sm:gap-1 max-sm:p-4">
-              <th scope="row" className="font-semibold sm:p-4"><Link href={"/treatments/" + slug} className={link}>{name}</Link></th>
-              <td className="sm:p-4"><span aria-hidden="true" className="font-medium sm:hidden">Common use · </span>{use}</td>
-              <td className="sm:p-4"><span aria-hidden="true" className="font-medium sm:hidden">What to check · </span>{caution}</td>
-            </tr>
-          ))}</tbody>
-        </table>
-      </div>
+      <KeyTakeaways items={[
+        "The cause of pain, other medicines and health conditions all affect which options make sense.",
+        "Ask what improvement to expect, when to check progress and what side effects need attention.",
+        "A treatment plan may include movement, rehabilitation and other ways to improve daily function.",
+      ]} />
+      <P>
+        The <Link href="/treatments/comparing-your-options" className={link}>treatment comparison guide</Link>{" "}
+        explains how medicines fit alongside other approaches.
+      </P>
+      <TreatmentPathwayInteractive />
 
       <H2 id="the-map">The map: where each family acts</H2>
       <MapFigure />
@@ -168,19 +124,17 @@ export default function MedicationsForPain() {
         pathway.
       </P>
 
-      <H2 id="everyday">The everyday two: acetaminophen and the NSAIDs</H2>
+      <H2 id="everyday">How do acetaminophen and NSAIDs differ?</H2>
       <P>
-        The{" "}
-        <Link href="/treatments/acetaminophen-and-nsaids" className={link}>
+        Both can relieve pain and lower fever. NSAIDs such as ibuprofen
+        also reduce inflammation. Too much acetaminophen can damage the liver.
+        NSAIDs can cause stomach bleeding and can affect the kidneys and heart.
+        Compare <Link href="/treatments/acetaminophen-and-nsaids" className={link}>
           acetaminophen and NSAIDs
         </Link>{" "}
-        page covers how they differ (central versus tissue), the stacking
-        trap in combination cold medicines, and why stomach, kidney, and
-        heart history decide whether ibuprofen is ordinary or unwise. The{" "}
-        <Link href="/treatments/medication-organ-safety" className={link}>
-          organ-safety
-        </Link>{" "}
-        page is the health-history half.
+        or review <Link href="/treatments/medication-organ-safety" className={link}>
+          risks and overlapping ingredients
+        </Link> with a pharmacist.
       </P>
 
       <H2 id="topicals">Topicals: relief without the body-wide dose</H2>
@@ -210,17 +164,19 @@ export default function MedicationsForPain() {
         sedating drugs.
       </P>
 
-      <H2 id="muscle-relaxants">Muscle relaxants, briefly</H2>
+      <H2 id="muscle-relaxants">Do muscle relaxants help muscle pain?</H2>
       <P>
-        For painful muscle spasm (the seized-up back, the wry neck)
-        clinicians sometimes add a short course. The{" "}
-        <Link href="/treatments/muscle-relaxants-for-pain" className={link}>
-          muscle relaxants
-        </Link>{" "}
-        page covers what the name hides: most of these pills sedate the
-        nervous system, the evidence is days not months, and adding
-        cyclobenzaprine to naproxen did not improve function at one week
-        in an emergency-department trial.
+        It depends on what is causing the pain. Clinicians sometimes consider
+        a short course for painful muscle spasms. Some medicines in this
+        group cause drowsiness that can affect driving.
+      </P>
+      <P>
+        In an emergency department trial of adults with recent low back pain
+        without pain radiating down the leg, adding cyclobenzaprine to naproxen
+        did not improve function at one week compared with adding a placebo.
+        The study cannot answer the same question for every type of muscle pain.
+        Read more about{" "}
+        <Link href="/treatments/muscle-relaxants-for-pain" className={link}>muscle relaxants and back pain</Link>.
       </P>
 
       <H2 id="opioids">Opioids: the picture</H2>

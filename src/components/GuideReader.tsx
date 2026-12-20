@@ -54,12 +54,18 @@ export default function GuideReader({ engagementArticle }: {
     const print = () => { if (visible()) metrics.action("guide_print_requested"); };
     function clicked(event: MouseEvent) {
       if (!visible() || !(event.target instanceof Element)) return;
+      if (event.target.closest("[data-study-example] summary")) metrics.action("study_example_used");
       const anchor = event.target.closest("a");
       if (!anchor) return;
+      if (anchor.closest("[data-quick-questions]")) metrics.action("guide_shortcut_used");
       if (anchor.closest('[aria-labelledby="refs-heading"]')) metrics.action("reference_click");
       if (anchor.closest('[aria-labelledby="related-heading"]')) metrics.action("related_guide_click");
       if (anchor.closest(".guide-copy table")) metrics.action("comparison_used");
     }
+    // Count use once. Never read the filter text or send a selected row.
+    const filter = article.querySelector("#medicine-filter");
+    const filtered = () => { if (visible()) metrics.action("comparison_filtered"); };
+    filter?.addEventListener("input", filtered);
     const timer = window.setInterval(() => {
       if (metrics.tick(visible() && document.hasFocus() && performance.now() < activeUntil)) clearInterval(timer);
     }, 1000);
@@ -108,6 +114,7 @@ export default function GuideReader({ engagementArticle }: {
     article.addEventListener("click", remember);
     return () => {
       clearInterval(timer);
+      filter?.removeEventListener("input", filtered);
       for (const name of signals) window.removeEventListener(name, activity);
       window.removeEventListener("beforeprint", print);
       article.removeEventListener("click", clicked, true);
