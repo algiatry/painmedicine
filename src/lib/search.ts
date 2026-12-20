@@ -70,14 +70,14 @@ export const ALIASES: Record<string, string> = {
   "/treatments/medications-for-pain":
     "painkillers pain relievers medicine drugs pills nsaids ibuprofen acetaminophen tylenol gabapentin",
   "/treatments/cgrp-and-headache-treatments":
-    "cgrp aimovig nurtec ubrelvy qulipta ajovy emgality vyepti gepants triptans botox reyvow lasmiditan migraine medication headache meds zavzpret",
+    "cgrp rimegepant aimovig nurtec ubrelvy qulipta ajovy emgality vyepti gepants triptans botox reyvow lasmiditan migraine medication headache meds zavzpret",
   "/treatments/antidepressants-and-anticonvulsants":
     "gabapentin lyrica cymbalta pregabalin neurontin duloxetine amitriptyline elavil anticonvulsant nerve pain meds gabapentinoids snri",
   "/treatments/topicals-for-pain":
     "voltaren diclofenac gel lidocaine patch capsaicin qutenza aspercreme salonpas topical nsaid icy hot",
   "/treatments/pain-medicines-and-kidney-disease": "kidney disease ckd egfr renal function medication safety",
   "/treatments/pain-medicines-and-liver-disease": "liver disease cirrhosis apap acetaminophen tylenol",
-  "/treatments/medication-organ-safety": "side effects liver kidney stomach tylenol ibuprofen nsaids",
+  "/treatments/medication-organ-safety": "duplicate ingredients drug facts labels APAP side effects liver kidney stomach tylenol ibuprofen nsaids",
   "/treatments/interventional-procedures":
     "injections epidural steroid nerve block radiofrequency ablation spinal cord stimulator",
   "/treatments/nerve-blocks-and-rfa":
@@ -174,6 +174,7 @@ export function buildSearchIndex(): SearchEntry[] {
       section: "Page",
       summary: topic.description,
       reviewLabel: reviewLabel(topic),
+      aliases: topic.slug === "migraine" ? "migraine clinical trials rimegepant trial results nurtec research" : undefined,
       body: topic.studies.map(s => studyTitle(s) + " " + s.id).join(" "),
     })),
     {

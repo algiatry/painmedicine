@@ -1,3 +1,4 @@
+import TrialOutcomes from "@/components/TrialOutcomes";
 import ResearchProfileLink from "@/components/ResearchProfileLink";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -60,6 +61,7 @@ export default async function ResearchPage(props: Props) {
               <h2 className="text-2xl font-bold text-ink">{studyTitle(study)}</h2>
               <p className="text-muted">{study.hasResults ? "Results posted on ClinicalTrials.gov" : "No results posted in this registry record"}</p>
               <p>{study.question}</p>
+              {study.outcomes && <TrialOutcomes study={study} />}
               <dl className="mt-auto border-t border-line pt-3 text-sm">
                 {[
                   ["Study started", study.started],
@@ -77,6 +79,14 @@ export default async function ResearchPage(props: Props) {
           );
         })}
       </div>
+      {page.slug === "migraine" && (
+        <section className="space-y-3 rounded-xl border border-line p-5">
+          <h2 className="text-xl font-bold text-ink">What do these differences mean?</h2>
+          <p>About 10 more people in every 100 were pain-free at two hours with rimegepant than with placebo. The two symptom measures can count the same person, so adding them would be misleading.</p>
+          <p>In the prevention trial, both groups had fewer migraine days. The extra reduction averaged less than one day per month. Some people may experience more relief and others less. These group averages cannot predict an individual response.</p>
+          <p>Both registry records list Pfizer as sponsor. Discuss side effects, possible interactions and what improvement would matter to you with a clinician. <a className={link} href="https://labeling.pfizer.com/ShowLabeling.aspx?id=19036" rel="noreferrer">Read the US prescribing information</a></p>
+        </section>
+      )}
       <nav aria-label="Continue reading" className="flex flex-col items-start">
         <Link className={link} href={page.topic.guide}>Read the patient guide for {page.topic.name.toLowerCase()}</Link>
         <Link className={link} href="/future-of-pain-medicine/pipeline">Compare development stages in the tracker</Link>

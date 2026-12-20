@@ -139,7 +139,7 @@ export default function Explorer({ children }: { children: React.ReactNode }) {
                   <p>{items.length ? "These entries match selected uses. Check the study status and exact indication."
                     : "This tracker has no matching entry. Research elsewhere may still be underway."}</p>
                   <Link className={link} href={topic.guide}>Related guide for {topic.name.toLowerCase()}</Link>
-                  {topic.name === "Migraine" && <Link className={link + " block sm:ml-5"} href="/treatments/cgrp-and-headache-treatments">Explore migraine treatments</Link>}
+
                   {comparison && (
                     <div key={comparison.slug} className="mt-4 space-y-2">
                       <h3 className="text-2xl font-bold">What did the studies measure?</h3>
@@ -193,6 +193,9 @@ export default function Explorer({ children }: { children: React.ReactNode }) {
                     <p className="text-muted">{news && item.name + " · "}{separateUse || item.indication}</p>
                     <p className="my-3">{limits[item.name]}</p>
                     <ResearchProfileLink name={item.name} />
+                    {search && !match && researchTopics.filter(page => page.studies.some(study => study.name === item.name)).map(page => (
+                      <Link key={page.path} href={page.path} className={link}>Compare trials for {page.topic.name.toLowerCase()} →</Link>
+                    ))}
                     <details open={isOpen} className="border-t border-line">
                       <summary className="cursor-pointer py-3 font-semibold text-brand-strong underline"
                         onClick={e => {

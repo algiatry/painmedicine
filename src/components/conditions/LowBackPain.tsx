@@ -185,7 +185,7 @@ export default function LowBackPain() {
         , and the scanner photographs structure, not pain.
       </P>
 
-      <H2 id="nerve-pain">When back pain is a nerve problem</H2>
+      <H2 id="nerve-pain">Could leg pain be sciatica or spinal stenosis?</H2>
       <P>
         In a minority of cases, on the order of 5 to 10%, the pain comes from
         an irritated or compressed <strong>nerve root</strong>, most often from
@@ -195,35 +195,30 @@ export default function LowBackPain() {
         <Link href="/conditions/sciatica" className={link}>
           Sciatica
         </Link>{" "}
-        is the everyday name; radicular pain is the clinical one. Spinal stenosis, a narrowing of
+        is a common name for this pattern.{" "}
+        <Link href="/conditions/spinal-stenosis" className={link}>Spinal stenosis</Link>, a narrowing of
         the canal that tends to come with age, produces its own pattern: leg
         pain or heaviness on walking that eases when you sit or lean forward.
         Nerve-root pain deserves a clinical look, because it is assessed and
         treated differently from non-specific back pain.
       </P>
 
-      <H2 id="red-flags">The red flags: when to seek care now</H2>
-      <Callout tone="caution" title="Seek same-day care for these">
-        New <strong>numbness in the groin or inner thighs</strong>,{" "}
-        <strong>trouble controlling bladder or bowels</strong>, or{" "}
-        <strong>progressive leg weakness</strong> together can signal cauda
-        equina syndrome – a rare nerve-compression emergency. Don&rsquo;t wait
-        it out; go to urgent care.
+      <H2 id="red-flags">When does low back pain need emergency care?</H2>
+      <Callout tone="caution" title="Go to an emergency department immediately">
+        With back pain, any of these signs can indicate a nerve emergency. Watch for
+        new numbness around the groin or inner thighs, new trouble passing urine
+        or controlling the bladder or bowels, or worsening leg weakness.
+        Do not wait for all the signs to appear.
       </Callout>
       <P>
-        A short list of warning signs matters far more than any scan. Seek
-        urgent care, same day, for new <strong>numbness in the groin or
-        inner thighs</strong>, <strong>trouble controlling bladder or
-        bowels</strong>, or <strong>progressive leg weakness</strong>. Together
-        these suggest <GlossaryLink>cauda equina syndrome</GlossaryLink>, a rare compression of the nerve
-        bundle at the base of the spine that is treated as a surgical
-        emergency. See a clinician promptly, if less urgently, for back pain
-        with fever; pain after significant trauma; pain that is worst at rest
-        or at night; or back pain alongside a history of cancer, osteoporosis,
-        or unexplained weight loss. These are the roughly-one-in-a-hundred
-        cases the whole diagnostic process is designed to catch – uncommon,
-        and taken seriously precisely so that everyone else can be reassured
-        with confidence.
+        These changes can occur with <GlossaryLink>cauda equina syndrome</GlossaryLink>,
+        a rare compression of nerves at the base of the spine. Prompt treatment
+        can help prevent permanent loss of function.
+      </P>
+      <P>
+        Back pain after major trauma or with fever also needs immediate evaluation.
+        Tell a clinician promptly about unexplained weight loss, pain that is
+        worst at rest or at night, or a history of cancer or osteoporosis.
       </P>
 
       <H2 id="treatment">How low back pain is treated today</H2>

@@ -239,7 +239,7 @@ function MapFigure() {
     </g>
   );
   return (
-    <Figure caption="Three jobs, not one ladder. Acute drugs stop an attack that has started. Preventives lower how often attacks arrive. A few gepants can do both. Botox sits only in the chronic-migraine column.">
+    <Figure caption="Three jobs, not one ladder. Acute drugs stop an attack that has started. Preventives lower how often attacks arrive. Rimegepant has both uses in adults. Botox sits only in the chronic-migraine column.">
       <svg
         role="img"
         aria-labelledby="cgrp-map-title cgrp-map-desc"
@@ -289,40 +289,16 @@ export default function CgrpAndHeadacheTreatments() {
   return (
     <div>
       <P>
-        Headache medicine spent decades borrowing blood-pressure pills,
-        seizure drugs, and antidepressants, then asking them to prevent
-        migraine on the side. That still works for some people. What changed
-        in 2018 is that the field finally got drugs built from migraine&rsquo;s
-        own biology: the peptide CGRP, released by the trigeminal nerve
-        onto the brain&rsquo;s pain-sensitive coverings. Blocking it does not
-        make migraine vanish. It cuts how often attacks arrive, and for a
-        large minority it cuts them a lot.
+        When comparing migraine medicines, start with the goal. Being able
+        to return to work during an attack is different from having fewer
+        migraine days next month. Both can matter to the same person.
       </P>
 
-      <KeyTakeaways
-        items={[
-          <>
-            <strong>CGRP</strong> is the peptide a migraine attack runs on.
-            Antibodies and gepants were designed to block it.
-          </>,
-          <>
-            Antibodies are{" "}
-            <strong>prevention</strong> (monthly or quarterly). Gepants are
-            tablets: some treat an attack, some prevent, rimegepant can do
-            both.
-          </>,
-          <>
-            <strong>Triptans</strong> still treat attacks. They narrow blood
-            vessels; gepants and the antibodies do not.
-          </>,
-          <>
-            The usual trial win is about{" "}
-            <strong>half of people getting half as many days</strong>, not
-            zero days. That is a real change in a life. It is not a
-            disappearing act.
-          </>,
-        ]}
-      />
+      <KeyTakeaways items={[
+        "CGRP is a chemical messenger involved in migraine. Several medicines block its effects.",
+        "CGRP antibodies help prevent attacks. Gepants come as tablets or a nasal spray and their uses differ by product.",
+        "Triptans can relieve an attack but narrow blood vessels. A clinician can review cardiovascular risks with you.",
+      ]} />
 
       <H2 id="cgrp">What CGRP is, and why it was worth targeting</H2>
       <PathwayFigure />
@@ -348,6 +324,20 @@ export default function CgrpAndHeadacheTreatments() {
           migraine
         </Link>{" "}
         page covers the disease. This page covers the drugs.
+      </P>
+
+      <H2 id="rimegepant">How does rimegepant (Nurtec ODT) fit both goals?</H2>
+      <P>
+        In the US, rimegepant is approved for adults to treat migraine attacks
+        with or without aura and to prevent episodic migraine. The evidence for
+        each use comes from a different study.{" "}
+        <Link className={link} href="/research-observatory/migraine">Compare rimegepant with placebo at two hours and over weeks 9 to 12</Link>.
+      </P>
+      <P>
+        The US label warns about serious allergic reactions, new or worsening
+        high blood pressure and Raynaud’s phenomenon, which can cause painful
+        color changes in fingers or toes. A clinician or pharmacist can check
+        for interactions with other medicines.
       </P>
 
       <H2 id="prevention">How can I tell whether migraine prevention is helping?</H2>

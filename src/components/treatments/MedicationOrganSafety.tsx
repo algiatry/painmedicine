@@ -2,182 +2,131 @@ import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
 
-/**
- * /treatments/medication-organ-safety – the organ-by-organ safety map for
- * the everyday pain medications. Prints established label limits as
- * harm-reduction literacy per CONTENT-INTAKE.md §2 (limits, never
- * instructions).
- */
+const link = "font-semibold text-brand-strong underline underline-offset-4";
+
+const examples = [
+  {
+    products: [["Pain reliever", "Acetaminophen"], ["Cold remedy", "Acetaminophen, dextromethorphan"]],
+    question: "Which ingredient appears twice?",
+    answer: "Both products contain acetaminophen. The cold remedy counts toward the same daily total. FDA guidance warns against using more than one acetaminophen product at a time.",
+  },
+  {
+    products: [["Pain reliever", "Ibuprofen"], ["Arthritis pain reliever", "Naproxen sodium"]],
+    question: "Why could different ingredients still overlap?",
+    answer: "Ibuprofen and naproxen are both NSAIDs. Combining them can increase the risk of stomach bleeding and kidney injury. Check the warnings and ask a pharmacist about overlapping drug classes.",
+  },
+];
+
+function LabelExamples() {
+  return (
+    <div className="my-6 space-y-5">
+      {examples.map(({ products, question, answer }) => (
+        <div key={question} className="rounded-xl border border-line p-4">
+          <div className="grid gap-3 sm:grid-cols-2">
+            {products.map(([product, ingredients]) => (
+              <div key={product} className="rounded-lg bg-note p-3">
+                <p className="font-bold text-ink">{product}</p>
+                <p className="mt-2 text-sm text-muted">Active ingredients</p>
+                <p>{ingredients}</p>
+              </div>
+            ))}
+          </div>
+          <details className="mt-2">
+            <summary className="min-h-11 cursor-pointer py-3 font-semibold text-brand-strong">{question}</summary>
+            <p>{answer}</p>
+          </details>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 export default function MedicationOrganSafety() {
   return (
     <div>
-      <KeyTakeaways
-        items={[
-          <>
-            Each medication class concentrates its risk in a specific organ: acetaminophen in the <strong>liver</strong>, NSAIDs in the kidneys, heart, and stomach.
-          </>,
-          <>
-            The established FDA adult ceiling is <strong>4,000 milligrams of acetaminophen in 24 hours</strong> from all products combined: a ceiling, not a target.
-          </>,
-          <>
-            Injuries come from <strong>stacking</strong>: hidden acetaminophen, the NSAID &ldquo;triple whammy,&rdquo; and opioids or sedatives combined with benzodiazepines, sleep aids, or alcohol.
-          </>,
-          <>
-            A pharmacist&rsquo;s <strong>interaction and duplication check</strong> takes minutes and catches these patterns early.
-          </>,
-        ]}
-      />
+      <KeyTakeaways items={[
+        "Check the active ingredients on pain, cold and sleep products for duplicates.",
+        "Too much acetaminophen can cause severe liver damage even before you feel sick.",
+        "Ibuprofen and naproxen can affect kidney function, blood pressure and the risk of stomach bleeding.",
+      ]} />
 
+      <H2 id="labels">Can you spot the overlap on two medicine labels?</H2>
+      <P>
+        Look for <strong>Active ingredient</strong> near the top of the US Drug
+        Facts panel. Compare these simplified, fictional examples, then open
+        each question to check your answer. Real labels also list the amount
+        of each ingredient, warnings and directions.
+      </P>
+      <LabelExamples />
+      <P>
+        A prescription label may shorten acetaminophen to <strong>APAP</strong>.
+        If you are unsure, show both packages to a pharmacist before using them.
+        <Link className={link} href="/treatments/acetaminophen-and-nsaids"> Compare acetaminophen and NSAIDs</Link>.
+      </P>
+
+      <H2 id="the-map">How can pain medicines affect different organs?</H2>
+      <P>
+        The liver processes acetaminophen. Too much can damage liver cells.
+        Nonsteroidal anti-inflammatory drugs (NSAIDs) reduce substances called
+        prostaglandins that contribute to pain but also help protect the stomach
+        lining and maintain blood flow to the kidneys.
+      </P>
       <OrganMapFigure />
 
-      <H2 id="the-map">Every pain reliever has a home organ</H2>
+      <H2 id="liver">How does acetaminophen add up across products?</H2>
       <P>
-        The everyday pain medications are among the safest drugs ever made,
-        at their label limits, in the bodies they were studied in. Injuries
-        happen at the edges: above the limit, in an organ that was already
-        working hard, or in combinations nobody deliberately chose. Each
-        medication class concentrates its risk in a specific organ, and once
-        you know the map, the safety rules stop being arbitrary warnings and
-        start being obvious.
+        The FDA adult maximum of <strong>4,000 milligrams in 24 hours</strong>{" "}
+        includes acetaminophen from every prescription and over-the-counter
+        product combined. Product labels may set lower limits. The maximum is
+        not a personal dosing recommendation. Liver disease and alcohol use
+        can change the risk. See{" "}
+        <Link href="/treatments/pain-medicines-and-liver-disease" className={link}>questions to ask about pain medicines and liver disease</Link>.
       </P>
 
+      <H2 id="kidneys">When can NSAIDs affect kidney function?</H2>
       <P>
-        <strong>Acetaminophen</strong> (Tylenol and hundreds of generics) is
-        processed almost entirely by the liver. <strong>NSAIDs</strong> (ibuprofen, naproxen, and their prescription relatives) work by
-        damping prostaglandin chemistry, which is exactly why they touch so
-        many organs: prostaglandins maintain the stomach lining, regulate
-        kidney blood flow, and influence blood pressure and clotting. One
-        mechanism, four organs.
+        NSAIDs can reduce blood flow to the kidneys, especially during
+        dehydration or in people with kidney disease or heart failure.
+        A combination sometimes called the <strong>triple whammy</strong>{" "}
+        involves an NSAID, an ACE inhibitor or ARB for blood pressure and
+        a diuretic (water pill). Together they can increase the risk of acute
+        kidney injury. Ask your pharmacist to check your prescriptions alongside
+        over-the-counter products. Learn more about{" "}
+        <Link href="/treatments/pain-medicines-and-kidney-disease" className={link}>pain medicines and kidney disease</Link>.
       </P>
 
-      <H2 id="liver">The liver: acetaminophen&rsquo;s one hard boundary</H2>
+      <H2 id="heart">What does the heart warning mean?</H2>
       <P>
-        The established FDA adult ceiling is{" "}
-        <strong>4,000 milligrams of acetaminophen in 24 hours, from all
-        products combined</strong>. The <em>combined</em> is the part that
-        injures people. Acetaminophen hides inside prescription combination
-        painkillers (the &ldquo;-cet&rdquo; in hydrocodone-acetaminophen) and
-        inside dozens of cold, flu, sinus, and nighttime sleep products, so
-        someone treating a cold and a backache can cross the ceiling without
-        ever opening a bottle labeled Tylenol. The FDA limited prescription
-        combination products to 325 milligrams per tablet for exactly this
-        reason, and every label now carries the liver warning.
-      </P>
-      <P>
-        The ceiling also moves. Regular alcohol use, prolonged fasting, and
-        existing liver disease all lower the amount a given liver can safely
-        process, sometimes substantially. Acetaminophen is the leading cause
-        of acute liver failure in the United States, and roughly half of those
-        cases are unintentional: not overdoses in the dramatic sense, but
-        stacking. <strong>The established limit is a ceiling, not a
-        target</strong> – and your own safe amount may be lower. That number
-        belongs in a conversation with your physician or pharmacist, not in a
-        guess.
+        Non-aspirin NSAIDs can raise blood pressure, worsen heart failure and
+        increase the risk of heart attack or stroke. The risk can begin in the
+        first weeks of use and may increase at higher doses or with longer use.
+        People with existing heart disease have a higher starting risk.
       </P>
 
-      <H2 id="kidneys">The kidneys: prostaglandins are plumbing</H2>
+      <H2 id="gut">What are the warning signs of stomach bleeding?</H2>
       <P>
-        Your kidneys use prostaglandins to keep their own blood vessels open, especially when the body is under stress: dehydration, illness, heart
-        failure, older age, or existing kidney disease. NSAIDs block those
-        prostaglandins, and the kidney&rsquo;s blood flow narrows with them.
-        For a healthy, hydrated adult taking a short course, the margin is
-        wide. The OTC Drug Facts self-care ceilings reflect the conservative
-        end: <strong>1,200 milligrams per day for ibuprofen</strong> and{" "}
-        <strong>660 milligrams per day for naproxen sodium</strong>, for no
-        more than ten days of self-treatment unless a clinician directs
-        otherwise.
-      </P>
-      <P>
-        The combination nephrologists name outright is the{" "}
-        <strong>&ldquo;triple whammy&rdquo;</strong>: an NSAID layered onto an
-        ACE inhibitor or ARB (common blood-pressure medications – lisinopril,
-        losartan and relatives) plus a diuretic (a water pill). Each drug
-        narrows kidney blood flow through a different route; together they can
-        push a vulnerable kidney into acute injury, particularly during
-        dehydration. Millions of people take two of the three safely; the
-        danger is the unexamined third. If your medication list includes a
-        blood-pressure pill and a water pill, an NSAID is not an
-        over-the-counter decision anymore; it is a question for the prescriber.
+        <strong>Seek emergency care for black, tarry stools, bloody stools or
+        vomit that contains blood or looks like coffee grounds.</strong>{" "}
+        NSAIDs can cause ulcers and bleeding. Older age, a previous ulcer,
+        blood thinners, corticosteroids and alcohol can increase the risk.
       </P>
 
-      <H2 id="heart">The heart and vessels: the 2015 warning, in plain terms</H2>
-      <P>
-        In 2015 the FDA took the unusual step of strengthening an existing
-        warning: non-aspirin NSAIDs increase the chance of heart attack and
-        stroke. The key findings, as the agency stated them: the risk can
-        begin <em>within the first weeks</em> of use; it rises with longer use
-        and at higher doses; and it applies to people with and without known
-        heart disease, though the absolute risk is greater the more
-        cardiovascular risk factors you carry. NSAIDs can also raise blood
-        pressure and worsen heart failure, partly through the same kidney
-        chemistry above: less prostaglandin signaling means more salt and
-        water retained, and higher pressure against the heart.
-      </P>
-      <P>
-        Context keeps this honest. A few days of ibuprofen for a sprained
-        ankle in a healthy 30-year-old is a small, time-limited exposure; the
-        warning is not about that. It is about the quiet default of daily
-        NSAIDs for months of arthritis or back pain, especially past 60,
-        especially with hypertension, cholesterol, diabetes, or smoking in the
-        picture. Daily use deserves to be a deliberate, reviewed decision,
-        the kind a clinician can only make if they know you are taking it.
-        (Aspirin is the exception that proves the rule: it is an NSAID, but at
-        the low doses used for heart protection its antiplatelet effect
-        dominates, a separate question entirely for your physician.)
-      </P>
-
-      <H2 id="gut">The stomach: the price of blocking the shield</H2>
-      <P>
-        The stomach protects itself from its own acid with a layer of mucus
-        and bicarbonate, maintained, again, by prostaglandins. Block them,
-        and the shield thins: NSAIDs carry warnings about ulcers and GI
-        bleeding, a risk that climbs steeply with age over 65, a previous
-        ulcer, blood thinners, corticosteroids, SSRI antidepressants, and
-        alcohol. Warning signs worth acting on immediately: black or bloody
-        stools, vomiting blood or material that looks like coffee grounds, and
-        persistent stomach pain. Acetaminophen does not share this mechanism, which is why, for someone with a fragile stomach, clinicians often
-        reach for it first, and why every choice on this page is a trade
-        between organs, not a verdict on a drug.
-      </P>
-
+      <H2 id="combinations">Which combinations should I ask about?</H2>
       <CombinationStackFigure />
-
-      <H2 id="combinations">Where the injuries come from</H2>
       <P>
-        Read the injury data and three patterns repeat.{" "}
-        <strong>Hidden acetaminophen stacking</strong> – a combination
-        prescription plus a cold product – quietly doubles a liver load.{" "}
-        <strong>The triple whammy</strong> adds an innocent-looking ibuprofen
-        to two legitimate blood-pressure medications. And{" "}
-        <strong>opioids or sedatives combined with benzodiazepines, sleep
-        aids, or alcohol</strong> suppress breathing through a shared pathway
-        – the combination behind most accidental overdose deaths (covered in
-        depth on the{" "}
-        <Link
-          href="/treatments/opioid-stewardship"
-          className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
-        >
-          opioid safety page
-        </Link>
-        ). None of these requires a bad decision; all three are assembled
-        accidentally, one reasonable product at a time.
+        Alongside duplicate ingredients and kidney risks, ask about medicines
+        that affect alertness and breathing. Combining opioids with alcohol,
+        benzodiazepines or other sedatives can slow or stop breathing.
+        <Link href="/treatments/opioid-stewardship" className={link}> Read about opioid safety</Link>.
       </P>
 
-      <H2 id="practical">The five-minute safety review</H2>
+      <H2 id="practical">What should I bring to a medication review?</H2>
       <P>
-        The single highest-value step costs nothing and embarrasses no one:
-        bring everything you take (prescriptions, OTC products, supplements,
-        sleep aids, the gummy, all of it) to a pharmacist and ask for an
-        interaction and duplication check. Pharmacists are trained for exactly
-        this, it takes minutes, and it catches the stacking patterns above
-        before they become lab results. Beyond that: read the Drug Facts
-        &ldquo;active ingredients&rdquo; line on every product (that is where
-        hidden acetaminophen and duplicate NSAIDs live), treat label ceilings
-        as ceilings rather than starting points, stay hydrated when using
-        NSAIDs, and tell every prescriber the full list, including the
-        over-the-counter half. This page describes the established limits and
-        the evidence behind them; the right choices for your organs belong to
-        you and your care team.
+        Bring packages or clear photos of the labels for prescriptions,
+        nonprescription medicines, cold remedies, sleep aids and supplements.
+        Include occasional products. Ask your pharmacist, “Do any of these
+        repeat an ingredient, work in the same way or interact with my other
+        medicines?” Share the updated list with each prescriber.
       </P>
     </div>
   );
@@ -203,7 +152,7 @@ function OrganMapFigure() {
   } as const;
 
   return (
-    <Figure caption="One mechanism, four organs. Acetaminophen's risk concentrates in the liver; NSAIDs touch kidneys, heart, and stomach through the same prostaglandin chemistry that relieves pain. The limits shown are the established label ceilings – ceilings, not targets.">
+    <Figure caption="Acetaminophen and NSAIDs have different risks. Product labels and individual limits may be lower than the FDA adult maximum shown here.">
       <svg
         role="img"
         aria-labelledby="organ-map-title organ-map-desc"
@@ -252,7 +201,7 @@ function OrganMapFigure() {
 
 function CombinationStackFigure() {
   return (
-    <Figure caption="The three stacking patterns behind most pain-medication injuries – each assembled accidentally, one reasonable product at a time.">
+    <Figure caption="Three combinations to review with a pharmacist, including products sold without a prescription.">
       <svg
         role="img"
         aria-labelledby="stack-title stack-desc"
@@ -270,7 +219,7 @@ function CombinationStackFigure() {
           {
             x: 20,
             title: "Hidden acetaminophen",
-            lines: ["Rx combination painkiller", "+ cold / sleep product", "→ silent liver stacking"],
+            lines: ["Rx combination painkiller", "+ cold / sleep product", "→ excess acetaminophen"],
             ground: FIG.signalGround,
             edge: FIG.signalDark,
             text: FIG.signalTextDark,
@@ -285,7 +234,7 @@ function CombinationStackFigure() {
           },
           {
             x: 513,
-            title: "Sedative pile-up",
+            title: "Slowed breathing",
             lines: ["opioid or sedative", "+ benzodiazepine / alcohol", "→ breathing suppression"],
             ground: FIG.cautionGround,
             edge: FIG.caution,

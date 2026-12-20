@@ -4,9 +4,9 @@ import assert from "node:assert/strict";
 import { candidate, digest, filters, limits, results, searchResearch, topics } from "../src/lib/observatory";
 import { CANDIDATES, LAST_REVIEWED } from "../src/lib/pipeline";
 
-test("stage and condition views cover each sourced entry and allow empty topics", () => {
+test("stage and condition views cover each sourced entry including migraine", () => {
   assert.deepEqual(filters.map((group, view) => group.map((_, index) => results(view, index).length)),
-    [[6, 1, 1, 3, 1], [10, 1, 4, 2, 2, 1], [4, 3, 2, 2, 1, 0]]);
+    [[6, 1, 1, 3, 1], [11, 1, 4, 2, 3, 1], [4, 3, 2, 2, 1, 1]]);
   assert.deepEqual(new Set(results(1, 0)), new Set(CANDIDATES));
   assert.deepEqual(new Set(topics.flatMap((_, i) => results(2, i))), new Set(CANDIDATES));
   for (const item of CANDIDATES) {
@@ -58,7 +58,7 @@ test("research search uses curated topics, codes and dated headlines without dup
   assert.deepEqual(new Set(searchResearch("NERVE pain").items), new Set(results(2, 0)));
   assert.deepEqual(searchResearch("Dogwood").items, [candidate("Halneuron")]);
   assert.equal(searchResearch("migraine").groups[0].name, "Migraine");
-  assert.deepEqual(searchResearch("migraine").items, []);
+  assert.deepEqual(searchResearch("migraine").items, [candidate("Rimegepant")]);
   for (const term of ["  ", "---", "unknown program"]) {
     assert.deepEqual(searchResearch(term), { groups: [], items: [] });
   }
@@ -76,9 +76,19 @@ test("a trial ID resolves to the specific study even with two trials of one drug
       seen.add(studyTitle(study));
     }
   }
-  assert.equal(findRegisteredStudy(" nct-06423703 ")?.study.procedure, "Bunion surgery");
-  assert.equal(findRegisteredStudy("NCT 06545097")?.study.procedure, "Abdominal surgery");
+  assert.equal(findRegisteredStudy(" nct-06423703 ")?.study.focus, "Bunion surgery");
+  assert.equal(findRegisteredStudy("NCT 06545097")?.study.focus, "Abdominal surgery");
   for (const term of ["NCT", "NCT00000000", "NCT05558410#extra", "05558410"]) {
     assert.equal(findRegisteredStudy(term), undefined);
   }
+});
+
+test("migraine outcomes keep the two-hour percentages separate from monthly changes", () => {
+  const acute = findRegisteredStudy("NCT03461757")!.study;
+  const prevention = findRegisteredStudy("NCT03732638")!.study;
+  assert.ok(acute.hasResults && prevention.hasResults);
+  const differences = (study: typeof acute) => study.outcomes?.map(o =>
+    [o.unit, (o.treatment - o.placebo).toFixed(1)]);
+  assert.deepEqual(differences(acute), [["percent", "10.3"], ["percent", "8.3"]]);
+  assert.deepEqual(differences(prevention), [["monthly-days", "-0.8"]]);
 });
