@@ -1048,7 +1048,7 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "diabetic-neuropathy",
     title: "Diabetic neuropathy",
-    seoTitle: "Diabetic Nerve Pain and Foot Numbness",
+    seoTitle: "Diabetic Neuropathy Symptoms, Foot Checks and Pain Relief",
     description:
       "Recognize the signs of diabetic neuropathy, learn why burning and numbness can occur together and explore foot checks and treatment options.",
     status: "sourced",
@@ -2304,11 +2304,11 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "knee-and-hip-osteoarthritis",
     title: "Knee and hip osteoarthritis",
-    seoTitle: "Knee and Hip Osteoarthritis Relief Options",
+    seoTitle: "Knee and Hip Osteoarthritis Treatment and Surgery Options",
     description:
-      "Compare exercise, anti-inflammatory medicines and injections for knee and hip arthritis. Learn when joint replacement enters the discussion.",
+      "Compare exercise, anti-inflammatory medicines and injections for knee and hip arthritis. Choose questions to ask about joint replacement.",
     status: "sourced",
-    lastUpdated: "2026-11-14",
+    lastUpdated: "2026-12-20",
     answer:
       "Knee and hip osteoarthritis is a disease of the whole joint that causes pain, stiffness, and loss of function. Exercise, weight loss where relevant, and education are the foundation of treatment at every stage. Anti-inflammatory medicines and steroid injections add shorter-term relief, and joint replacement effectively relieves pain when the disease is advanced.",
     faqs: [

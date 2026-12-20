@@ -1,3 +1,4 @@
+import VisitQuestions from "./VisitQuestions";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -212,7 +213,27 @@ export default function KneeAndHipOsteoarthritis() {
         Check when each group reported its pain and follow the links to the original records.
       </P>
 
-      <H2 id="specialist">When to seek care</H2>
+      <H2 id="visit-questions">What should I ask at my appointment?</H2>
+      <P>Choose one activity that matters to you. For example, “I can walk to the shop, but I need to rest on the way back.” Describe what you have tried and how long any relief lasted.</P>
+      <VisitQuestions questions={[
+        "Which exercises could help me walk or climb stairs more comfortably?",
+        "Would a gel or a tablet make sense for this joint given my other medicines?",
+        "If I try an injection, how long might relief last and what are the risks?",
+        "What changes in my daily activities would suggest it is time to discuss joint replacement?",
+        "When should we review my progress and consider a different approach?",
+      ]} />
+      <P>
+        Use a <Link className={link} href="/pain-diary">weekly pain diary</Link>{" "}
+        to track changes in activity and sleep, or{" "}
+        <Link className={link} href="/visit-checklist">print the first visit checklist</Link>.
+      </P>
+
+      <H2 id="specialist">When does knee or hip pain need urgent care?</H2>
+      <P>
+        <strong>Seek same-day medical care</strong> if a joint suddenly becomes
+        hot, red and swollen, especially with fever, or if you cannot put
+        weight on the leg after a fall.
+      </P>
       <P>
         Most knee and hip osteoarthritis is managed in primary care with a
         physical therapist. Ask about a surgical opinion when pain and loss of
@@ -221,10 +242,6 @@ export default function KneeAndHipOsteoarthritis() {
           pain specialist
         </Link>{" "}
         can help when surgery is not an option or pain continues after it.
-        Seek prompt care for a joint that becomes suddenly hot, red, and
-        swollen, especially with fever, or that cannot bear weight after a
-        fall: these are not typical of osteoarthritis and need to be checked
-        the same day.
       </P>
     </div>
   );

@@ -35,6 +35,19 @@ export const dynamicParams = false;
 
 // Send readers straight to the comparison or example, ahead of the full FAQ.
 const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
+  "/conditions/diabetic-neuropathy": [
+    { id: "feet", question: "Which foot changes need prompt care?" },
+    { id: "screening", question: "How does a clinician check for nerve damage?" },
+    { id: "two-jobs", question: "What can help diabetic nerve pain?" },
+    { id: "visit-questions", question: "Which questions should I bring to a foot exam?" },
+  ],
+  "/conditions/knee-and-hip-osteoarthritis": [
+    { id: "specialist", question: "When should I seek same-day care?" },
+    { id: "foundation", question: "How can exercise help?" },
+    { id: "injections", question: "What can knee or hip injections do?" },
+    { id: "replacement", question: "When is joint replacement an option?" },
+    { id: "visit-questions", question: "What should I ask about my treatment options?" },
+  ],
   "/future-of-pain-medicine/pipeline": [
     { id: "compare-candidates", question: "Which companies and treatments are in the tracker?" },
     { id: "pipeline-stage-board", question: "How far along is each treatment?" },

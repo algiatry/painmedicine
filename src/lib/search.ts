@@ -52,10 +52,10 @@ export const ALIASES: Record<string, string> = {
   "/conditions/tension-and-cluster-headache":
     "head hurts headache headaches tension headache stress headache rebound headache medication overuse",
   "/conditions/arthritis-pain": "osteoarthritis rheumatoid joint pain",
-  "/conditions/knee-and-hip-osteoarthritis": "pain in my knees knee pain hip pain knee arthritis knee osteoarthritis hip arthritis knee replacement cortisone shot glucosamine prp",
+  "/conditions/knee-and-hip-osteoarthritis": "pain in my knees knee pain hip pain knee arthritis knee osteoarthritis hip arthritis knee replacement surgery questions cortisone shot glucosamine prp",
   "/conditions/fibromyalgia": "fibro widespread pain",
   "/conditions/persistent-postsurgical-pain": "pain after surgery operation postoperative",
-  "/conditions/diabetic-neuropathy": "diabetes nerve pain feet peripheral neuropathy",
+  "/conditions/diabetic-neuropathy": "diabetes nerve pain feet peripheral neuropathy diabetic foot exam checklist burning numb toes",
   "/conditions/spinal-stenosis": "narrowing spine neurogenic claudication",
   "/conditions/crps": "complex regional pain syndrome reflex sympathetic dystrophy rsd",
   "/conditions/tmj-disorders": "jaw pain jaw clicking jaw hurts temporomandibular",

@@ -1,3 +1,4 @@
+import VisitQuestions from "./VisitQuestions";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -144,14 +145,12 @@ export default function DiabeticNeuropathy() {
         belong with a clinician; this page provides no dosing guidance.
       </P>
 
-      <H2 id="feet">The numb foot is the safety problem</H2>
+      <H2 id="feet">How to check your feet and when to get urgent help</H2>
       <P>
-        Pain demands attention, but numbness removes the alarm that normally
-        protects skin. A pebble in a shoe, hot bath, tight seam, blister, or cut
-        can deepen unnoticed. Diabetes may also impair circulation and healing.
-        Daily visual checks – soles included, using a mirror or another person
-        when needed, and properly fitting footwear are therefore part of
-        medical prevention, not cosmetic foot care.
+        Look at both feet every day, including the soles. Use a mirror or ask
+        someone to help. Look for blisters, cuts and changes in skin color.
+        Check inside your shoes for pebbles or rough seams. Numbness can
+        hide an injury, and diabetes can slow healing.
       </P>
       <P>
         Broken skin, drainage, spreading redness, swelling, dark tissue, a bad
@@ -160,6 +159,21 @@ export default function DiabeticNeuropathy() {
         acute Charcot neuroarthropathy and should not be walked on while waiting
         to see whether it settles. Regular professional foot examinations should
         assess sensation, skin, deformity, footwear, and circulation.
+      </P>
+
+      <H2 id="visit-questions">What should I ask at my appointment?</H2>
+      <P>For a routine visit, describe both pain and changes in feeling. For example, “My toes burn at night, but I barely felt a blister last week.” Mention any current wound promptly, even if it does not hurt.</P>
+      <VisitQuestions questions={[
+        "Can you check the feeling and circulation in my feet today?",
+        "How can I check the soles of my feet if I cannot see them easily?",
+        "Who should I call if I find a blister or a break in the skin?",
+        "What can help with burning at night, and could it affect my balance?",
+        "How will we check whether treatment is helping me sleep?",
+      ]} />
+      <P>
+        Use a <Link className={link} href="/pain-diary">weekly pain diary</Link>{" "}
+        to track changes in activity and sleep, or{" "}
+        <Link className={link} href="/visit-checklist">print the first visit checklist</Link>.
       </P>
 
       <H2 id="refractory">When first-line pain treatment is not enough</H2>
