@@ -38,7 +38,7 @@ export default function Breadcrumbs({ trail }: { trail: ReturnType<typeof breadc
               {current ? (
                 <span aria-current="page" className="max-sm:truncate text-body">{name}</span>
               ) : (
-                <Link href={path} className="max-sm:truncate hover:text-brand hover:underline">{name}</Link>
+                <Link href={path} prefetch={false} className="max-sm:truncate hover:text-brand hover:underline">{name}</Link>
               )}
             </li>
           );
