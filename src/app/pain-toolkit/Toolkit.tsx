@@ -97,7 +97,7 @@ export default function Toolkit({ options }: { options: Guide[] }) {
     <div className="@container mx-auto max-w-6xl px-4 py-8 sm:px-6">
       <div ref={nav} role="group" aria-label="Toolkit" className={styles.interactive + " mb-6 grid scroll-mt-28 gap-2 @min-[19rem]:grid-cols-2 @min-[48rem]:grid-cols-5"}>
         {tools.map((name) => (
-          <button key={name} aria-pressed={active === name} onClick={() => openTool(name)}
+          <button key={name} id={name === "Pain journal" ? "journal" : undefined} aria-pressed={active === name} onClick={() => openTool(name)}
             className="min-h-12 rounded-md border border-edge bg-surface px-2 py-2 font-semibold text-ink hover:underline aria-pressed:bg-evergreen aria-pressed:text-white aria-pressed:underline @min-[19rem]:@max-[48rem]:last:col-span-2">
             {name}{name === "Saved guides" && ` (${saved.length})`}
           </button>

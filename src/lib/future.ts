@@ -1,5 +1,6 @@
+import { drugProfiles } from "./drugProfiles";
 import type { Article } from "./understanding";
-import { LAST_REVIEWED } from "./pipeline";
+
 
 /**
  * "Future of Pain Medicine" spoke pages. Same Article shape as the
@@ -13,11 +14,11 @@ export const FUTURE_ARTICLES: Article[] = [
     hub: "future-of-pain-medicine",
     slug: "pipeline",
     title: "The pain treatment pipeline",
-    seoTitle: "New Non-Opioid Pain Drugs and Devices in Development",
+    seoTitle: "New Pain Medicines and Devices in Development",
     description:
       "Track pain treatments including suzetrigine and VX-993 by company, trial phase and approval status. See how each drug or device works.",
     status: "sourced",
-    lastUpdated: LAST_REVIEWED,
+    lastUpdated: "2026-12-20",
     answer:
       "After decades with few genuinely new options, pain treatment is moving again. This tracker follows the notable drugs and devices in development – what each one is, how it works, and how far along it is. Cebranopadol is not approved: its developer submitted an FDA application on 9 November 2026. This is reporting on the science, not medical advice.",
     faqs: [
@@ -114,6 +115,7 @@ export const FUTURE_ARTICLES: Article[] = [
     ],
   },
 
+  ...drugProfiles,
   {
     hub: "future-of-pain-medicine",
     slug: "neuromodulation",

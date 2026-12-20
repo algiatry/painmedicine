@@ -127,10 +127,10 @@ export const CANDIDATES: Candidate[] = [
     modality: "Small molecule",
     indication: "Moderate-to-severe acute pain",
     phase: "Phase 3",
-    why: "Aims to keep opioid-level pain relief while lowering abuse potential. In human abuse-potential studies it was reported less abusable than oxycodone and tramadol.",
+    why: "Researchers are studying whether acting on two receptors can relieve acute pain. Important questions about opioid-related risks remain.",
     note: "Not approved. Adneuris submitted a New Drug Application on 9 November 2026 for moderate-to-severe acute pain in adults. The FDA has about 60 days to decide whether to accept the file. Phase 3 trials ALLEVIATE-1 and ALLEVIATE-2 met their primary endpoints. It still engages the µ-opioid receptor, so it is opioid-adjacent, not opioid-free.",
     access: {
-      studied: "Two Phase 3 studies enrolled 303 people having abdominal surgery and 242 having bunion surgery. The sponsor-funded conference poster does not report participant race or ethnicity.",
+      studied: "The poster reports 303 people randomized for abdominal surgery and 242 enrolled for bunion surgery. The trial registries list 279 and 240 respectively. The sponsor-funded conference poster does not report participant race or ethnicity.",
       barriers: "While the drug is investigational, routine availability and insurance coverage remain unknown.",
       source: {
         label: "ALLEVIATE trial results poster (PDF)",

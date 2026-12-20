@@ -7,6 +7,8 @@ import PainAndSleep from "./science/PainAndSleep";
 import PainAndEmotion from "./science/PainAndEmotion";
 import ThePlaceboEffect from "./science/ThePlaceboEffect";
 import TheNoceboEffect from "./science/TheNoceboEffect";
+import Vx993 from "./future/Vx993";
+import Cebranopadol from "./future/Cebranopadol";
 import PipelineTracker from "./future/PipelineTracker";
 import Neuromodulation from "./future/Neuromodulation";
 import BiologicsGeneTherapy from "./future/BiologicsGeneTherapy";
@@ -86,6 +88,8 @@ export const ARTICLE_BODIES: Record<string, ComponentType> = {
   "the-placebo-effect": ThePlaceboEffect,
   "the-nocebo-effect": TheNoceboEffect,
   pipeline: PipelineTracker,
+  "vx-993": Vx993,
+  cebranopadol: Cebranopadol,
   neuromodulation: Neuromodulation,
   "biologics-and-gene-therapy": BiologicsGeneTherapy,
   "precision-pain-medicine": PrecisionPainMedicine,

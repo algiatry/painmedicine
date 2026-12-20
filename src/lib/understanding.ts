@@ -281,7 +281,7 @@ export const ARTICLES: Article[] = [
     title: "How to use the 0–10 pain scale",
     seoTitle: "Pain Scale 0–10 Explained and How to Describe Your Pain",
     description:
-      "Learn what the numbers on a pain scale mean, try a private pain journal and describe how pain affects sleep, movement and daily life.",
+      "Learn what the numbers on a pain scale mean, use a private pain journal and describe how pain affects sleep, movement and daily life.",
     status: "sourced",
     lastUpdated: "2026-12-20",
     answer:

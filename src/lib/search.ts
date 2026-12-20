@@ -108,6 +108,8 @@ export const ALIASES: Record<string, string> = {
   "/treatments/opioid-stewardship": "addiction dependence overdose naloxone",
   "/treatments/tapering-opioids": "taper tapering withdrawal coming off opioids stopping reduce dose wean weaning",
   "/treatments/buprenorphine-for-pain": "butrans belbuca suboxone",
+  "/future-of-pain-medicine/vx-993": "vx-993 vx993 vertex nav1.8 diabetic neuropathy nct06619860 nct06619847",
+  "/future-of-pain-medicine/cebranopadol": "cebranopadol alleviate adneuris tris pharma nct06545097 nct06423703",
   "/future-of-pain-medicine/pipeline": "new drugs clinical trials suzetrigine journavx",
   "/future-of-pain-medicine/neuromodulation": "spinal cord stimulator scs brain stimulation",
 };
@@ -194,7 +196,8 @@ export function buildSearchIndex(): SearchEntry[] {
       href: "/pain-toolkit",
       section: "Page",
       summary: "Keep a temporary pain journal, save guides and choose questions for your visit.",
-      body: "pain diary saved guides",
+      aliases: "pain journal pain diary",
+      body: "saved guides",
     },
     {
       title: "Reading paths by goal",

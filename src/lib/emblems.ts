@@ -173,6 +173,12 @@ export const EMBLEMS: Record<string, string> = {
   // ——— The future ———
 
   // Stages narrowing toward the one that gets through.
+  "vx-993": g(
+    `<path stroke="${T}" d="M5 14h12v20H5m38-20H31v20h12"/><path stroke="${A}" d="M24 6v15m-4-4 4 4 4-4M18 27h12"/>`,
+  ),
+  cebranopadol: g(
+    `<path stroke="${T}" d="M4 26v5a8 8 0 0 0 16 0v-5m8 0v5a8 8 0 0 0 16 0v-5"/><path stroke="${A}" d="M12 28V16h24v12M24 16V7"/>`,
+  ),
   pipeline: g(
     `<path stroke="${T}" d="M8 11l9 13-9 13"/>` +
       `<path stroke="${T}" d="M20 15l6.5 9-6.5 9" stroke-opacity="0.72"/>` +
