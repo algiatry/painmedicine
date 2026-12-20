@@ -19,13 +19,13 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "low-back-pain",
     title: "Low back pain",
-    seoTitle: "Low Back Pain Causes and When to Get Help",
+    seoTitle: "Low Back Pain Causes, Sciatica and When to Get Help",
     description:
-      "Learn what can cause lower back pain, which warning signs need urgent care, when MRI can help and how guidelines approach treatment.",
+      "Learn when lower back pain needs emergency care, how sciatica and spinal stenosis can affect the legs and when an MRI may help.",
     status: "sourced",
-    lastUpdated: "2026-08-28",
+    lastUpdated: "2026-12-20",
     answer:
-      "Most low back pain, roughly nine cases in ten, is “non-specific”: it arises from the muscles, ligaments, discs, and joints of the back without one identifiable culprit, and it usually eases over days to weeks. Less often the pain comes from an irritated nerve root, and rarely from a serious underlying condition. It is also the world's leading cause of disability. If your back hurts, you are in vast company.",
+      "Most low back pain improves over days to weeks without a single cause being identified. Pain traveling down a leg can involve a nerve. Seek emergency care for new groin numbness, trouble passing urine, loss of bladder or bowel control or worsening leg weakness.",
     faqs: [
       {
         question: "What causes pain in the lower back?",
@@ -35,7 +35,7 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         question: "How do I know if my back pain is serious?",
         answer:
-          "Most back pain is not dangerous, but seek care urgently for the red flags: new numbness in the groin or inner thighs, trouble controlling bladder or bowels, or worsening leg weakness (possible cauda equina syndrome – an emergency); fever alongside back pain; pain after significant trauma; or back pain with a history of cancer, osteoporosis, or unexplained weight loss. When none of these are present and the pain is recent, serious causes are rare.",
+          "Seek emergency care for new numbness in the groin or inner thighs, difficulty passing urine, loss of bladder or bowel control or worsening leg weakness. Any one of these can signal cauda equina syndrome. Back pain with fever or after significant trauma also needs immediate assessment. A history of cancer, osteoporosis or unexplained weight loss warrants prompt medical advice.",
       },
       {
         question: "Should I get an MRI for low back pain?",
@@ -390,13 +390,13 @@ export const CONDITION_ARTICLES: Article[] = [
     hub: HUB,
     slug: "migraine",
     title: "Migraine",
-    seoTitle: "Migraine Symptoms, Phases and Treatments",
+    seoTitle: "Migraine Symptoms, Aura, Warning Signs and Treatment",
     description:
-      "Explore the four phases of a migraine attack, the role of CGRP, medication-overuse headache and newer targeted treatments.",
+      "Learn how a migraine attack can unfold, when headache or aura needs emergency care and how treating an attack differs from preventing one.",
     status: "sourced",
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-20",
     answer:
-      "Migraine is an inherited neurological disease, not a bad headache – the headache is one phase of a whole-brain attack that can begin a day before the pain and end a day after it. It affects roughly one person in seven, ranks second among the world's causes of disability, first among young women, and is now treatable with drugs designed for its specific biology.",
+      "Migraine is a neurological condition with recurring attacks. Headache is one phase of an attack. Nausea and sensitivity to light or sound are also common. Some people experience aura, such as spreading zigzag lines in their vision. Treatment can help relieve an attack or reduce how often attacks happen.",
     faqs: [
       {
         question: "Is migraine just a bad headache?",

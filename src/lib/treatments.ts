@@ -683,41 +683,51 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "medication-organ-safety",
     title: "Pain medications & your organs: liver, kidneys, heart, and gut",
-    seoTitle: "How Pain Medicines Affect Your Liver, Kidneys and Heart",
+    seoTitle: "Pain Medicine Safety and How to Check for Duplicates",
     description:
-      "Review safety concerns with acetaminophen and NSAIDs, including stomach risks, blood pressure and overlapping ingredients in medicines.",
+      "Practice reading two Drug Facts labels. Spot duplicate acetaminophen and overlapping NSAIDs and learn about liver, kidney, heart and stomach risks.",
     status: "sourced",
-    lastUpdated: "2026-09-05",
+    lastUpdated: "2026-12-20",
     answer:
-      "The most common pain medications are safe for most adults at their established label limits, but each class concentrates its risk in a specific organ. Acetaminophen's boundary is the liver, and the danger is stacking it across combination cold and pain products. NSAIDs (ibuprofen, naproxen) stress the kidneys, raise blood pressure, carry a cardiovascular warning, and can injure the stomach. Knowing which organ each drug touches, and which combinations multiply the load, is the difference between safe use and the most common medication injuries in the country.",
+      "Check the active ingredients on each package. Pain and cold medicines can both contain acetaminophen, which can damage the liver in excess. Ibuprofen and naproxen have different names but belong to the same drug class, NSAIDs. Both can affect the kidneys, heart and stomach.",
     faqs: [
       {
         question: "How much acetaminophen is too much?",
         answer:
-          "The established FDA adult ceiling is 4,000 milligrams in 24 hours – across every product combined. That total is the part people miss: acetaminophen hides inside prescription combination painkillers and dozens of cold, flu, sleep, and sinus products, so a person can exceed the ceiling without ever taking a tablet labeled “Tylenol.” Regular alcohol use, fasting, and existing liver disease lower the safe amount well below the ceiling. Your own limit may be lower – confirm with your physician or pharmacist.",
+          "The FDA adult maximum is 4,000 milligrams in 24 hours from all products combined. Lower limits can apply. For a possible overdose, get medical help immediately, even without symptoms. In the US, call Poison Help at 1-800-222-1222.",
       },
       {
         question: "Can ibuprofen damage my kidneys?",
         answer:
-          "It can, with the risk concentrated in specific situations: dehydration, existing kidney disease, heart failure, older age, and especially the triple combination of an NSAID plus a blood-pressure medication from the ACE-inhibitor/ARB family plus a diuretic (water pill) – nephrologists call it the “triple whammy.” The OTC self-care ceiling is 1,200 mg per day, and NSAIDs work by damping the prostaglandin chemistry your kidneys use to regulate their own blood flow. Short courses in a healthy, hydrated adult rarely cause problems; daily long-term use is a conversation for your physician.",
+          "Yes. Ibuprofen can reduce blood flow to the kidneys. Dehydration, heart failure and kidney disease can increase the risk. Ask a pharmacist about interactions, especially if you take a diuretic and an ACE inhibitor or ARB.",
       },
       {
         question: "Do NSAIDs raise the risk of heart attack and stroke?",
         answer:
-          "The FDA strengthened this warning in 2015: non-aspirin NSAIDs increase the chance of heart attack and stroke, the risk can begin within the first weeks of use, rises with longer use and higher doses, and is higher in people who already have heart disease or its risk factors. NSAIDs can also raise blood pressure and worsen heart failure. This does not mean a few days of ibuprofen for a sprain is dangerous – it means daily use, especially with cardiovascular risk factors, deserves a deliberate choice with your clinician.",
+          "Yes. The FDA warns that non-aspirin NSAIDs can increase the risk of heart attack or stroke even in the first weeks of use. Higher doses and longer use can increase that risk.",
       },
       {
         question: "Which is safer for my stomach – acetaminophen or ibuprofen?",
         answer:
-          "For the stomach specifically, acetaminophen. NSAIDs injure the stomach and intestinal lining directly (they block the prostaglandins that maintain its protective mucus) which is why they carry warnings about ulcers and GI bleeding, a risk that climbs with age, prior ulcers, blood thinners, corticosteroids, and alcohol. Acetaminophen does not share that mechanism; its boundary is the liver instead. Every class trades one organ's risk for another's, which is exactly the point of matching the drug to your health picture.",
+          "Ibuprofen carries a risk of ulcers and gastrointestinal bleeding. Acetaminophen generally has a lower risk of stomach bleeding but too much can cause severe liver injury. A clinician can review your health conditions and other medicines.",
       },
       {
         question: "What medication combinations are most dangerous for pain patients?",
         answer:
-          "Three patterns dominate the injury statistics. First, hidden acetaminophen stacking – a prescription combination painkiller plus OTC cold medicine, silently doubling the liver load. Second, the kidney “triple whammy”: an NSAID layered onto an ACE-inhibitor/ARB and a diuretic. Third, opioids or sedatives combined with benzodiazepines, sleep medications, or alcohol – the combination behind most accidental overdose deaths, because each suppresses breathing through a shared pathway. A pharmacist can check your full list in minutes; bringing it to them is one of the highest-value safety steps available. And if opioids or sedative combinations are part of your life and worry is growing, the SAMHSA helpline (1-800-662-4357) is free and confidential.",
+          "Examples include two products containing acetaminophen, two NSAIDs, an NSAID with certain blood pressure medicines and a diuretic, or an opioid with other sedatives or alcohol. Ask a pharmacist to review the full list. For substance use support in the US, the SAMHSA helpline is free and confidential at 1-800-662-4357.",
       },
     ],
     references: [
+      {
+        source: "FDA",
+        title: "Acetaminophen",
+        url: "https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen",
+      },
+      {
+        source: "FDA",
+        title: "The Over-the-Counter Drug Facts Label",
+        url: "https://www.fda.gov/drugs/nonprescription-over-counter-drugs-consumer-information/over-counter-drug-facts-label",
+      },
       {
         source: "FDA",
         title: "Don't Overuse Acetaminophen (consumer update)",
@@ -1672,11 +1682,11 @@ export const TREATMENT_ARTICLES: Article[] = [
     title: "CGRP therapies and headache medications",
     seoTitle: "Migraine Medicines for Attacks and Prevention Compared",
     description:
-      "Compare CGRP antibodies, gepants and triptans for migraine. Learn what the trials show and where Botox and cluster headache treatments fit.",
+      "Compare CGRP antibodies, gepants and triptans. See how rimegepant trials measured attack relief and prevention, and what to ask about risks.",
     status: "sourced",
     lastUpdated: "2026-12-20",
     answer:
-      "CGRP is a peptide the trigeminal nerve releases during a migraine attack. Since 2018, antibodies and tablets that block it have become first-line options for preventing migraine, and some of the tablets also treat an attack already underway. They sit beside triptans, not in place of them. None makes migraine vanish; the usual win is fewer days, not zero days.",
+      "Migraine medicines have two main goals. Acute treatments relieve symptoms during an attack. Preventive treatments aim to reduce the number of migraine days over time. Some medicines, including rimegepant, have evidence for both uses in adults.",
     faqs: [
       {
         question: "What is CGRP, and why do migraine drugs target it?",
@@ -1710,6 +1720,11 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      {
+        source: "Pfizer",
+        title: "Nurtec ODT US prescribing information, sections 1, 5, 7 and 14",
+        url: "https://labeling.pfizer.com/ShowLabeling.aspx?id=19036",
+      },
       {
         source: "NEJM / PubMed",
         title:

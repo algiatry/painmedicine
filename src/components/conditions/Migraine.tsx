@@ -74,27 +74,17 @@ export default function Migraine() {
   return (
     <div>
       <P>
-        Migraine may be the most consequential disease that people are still
-        told to walk off. It affects roughly <strong>one person in
-        seven</strong> (about a billion people), runs strongly in families,
-        and in the Global Burden of Disease studies ranks{" "}
-        <strong>second among all causes of disability on Earth, and first
-        among young women</strong>, who live with it at two to three times the
-        rate of men. None of that describes &ldquo;a bad headache.&rdquo; It
-        describes a neurological disease with its own machinery, machinery
-        that science has now traced well enough to build drugs against,
-        which is why migraine has become pain medicine&rsquo;s biggest
-        recent success story.
+        How do you describe an attack that starts before your head hurts?
+        Changes in energy, concentration or appetite can appear hours before
+        pain. After the headache lifts, fatigue can still interrupt your day.
+        Tracking the whole episode can make these patterns easier to discuss.
       </P>
 
-      <KeyTakeaways
-        items={[
-          <>Migraine affects roughly <strong>one person in seven</strong> and ranks second among all causes of disability on Earth.</>,
-          <>An attack is a sequence: prodrome, aura (about one in three people), headache, postdrome, not just a <strong>headache</strong>.</>,
-          <>The trigeminal nerve releases <strong>CGRP</strong>, and blocking it works.</>,
-          <>Acute medications work best taken <strong>early</strong>; use on too many days a month can cause medication-overuse headache.</>,
-        ]}
-      />
+      <KeyTakeaways items={[
+        "Migraine affects about one person in seven. Symptoms vary across attacks.",
+        "An attack can include prodrome, aura, headache and postdrome. Some phases may be absent.",
+        "Treating an attack and reducing future migraine days are different goals.",
+      ]} />
 
       <H2 id="phases">An attack is more than a headache</H2>
       <PhasesFigure />
@@ -157,60 +147,52 @@ export default function Migraine() {
         supposed trigger was the prodrome all along.
       </P>
 
-      <H2 id="diagnosis">How it&rsquo;s diagnosed, and the red flags</H2>
+      <H2 id="diagnosis">How is migraine diagnosed? When is a headache an emergency?</H2>
       <P>
-        Migraine is a clinical diagnosis: there is no blood test or scan
-        that shows it. The international criteria look for the pattern:
-        attacks lasting hours to days, pain that throbs and favors one
-        side, worsens with routine movement, and travels with nausea or
-        with sensitivity to light and sound. A typical story needs no
-        imaging. What changes the calculus are the red flags: a{" "}
-        <strong>thunderclap</strong> headache reaching full force in
-        seconds, a first severe headache after fifty, fever with a stiff
-        neck, aura-like symptoms that include weakness or trouble speaking,
-        symptoms that arrive suddenly rather than marching gradually, or a
-        long-stable pattern that transforms. Those earn urgent evaluation;
-        everything else earns a proper migraine plan.
+        <strong>Seek emergency care now</strong> for a sudden, severe headache that
+        peaks in seconds, new weakness or trouble speaking, or headache with fever
+        and a stiff neck. A first episode of possible aura also needs emergency
+        evaluation. Even if you have had migraine for years, a major change in
+        pattern or a first severe headache after age 50 needs urgent assessment.
+      </P>
+      <P>
+        Clinicians ask how long attacks last, whether activity makes the pain
+        worse and whether nausea or sensitivity to light and sound comes with it.
+        No single blood test or scan can confirm migraine. A history and exam
+        help determine whether you need other tests.
+      </P>
+      <P>
+        To prepare for a visit, compare the timing of{" "}
+        <Link href="/conditions/tension-and-cluster-headache" className={link}>tension, cluster and migraine headaches</Link>.
+        Mention pain with chewing or brief electric shocks in the face. Clinicians
+        may also consider{" "}
+        <Link href="/conditions/tmj-disorders" className={link}>jaw joint and muscle disorders</Link>{" "}
+        or <Link href="/conditions/trigeminal-neuralgia" className={link}>trigeminal neuralgia</Link>.
       </P>
 
-      <H2 id="treatment">How migraine is treated today</H2>
+      <H2 id="treatment">How do migraine attack treatment and prevention differ?</H2>
       <P>
-        Acute treatment is a race: medications work best taken{" "}
-        <strong>early</strong>, while the attack is still building.
-        Anti-inflammatory painkillers genuinely help many attacks; the{" "}
-        <strong>triptans</strong> – the first drugs ever designed from
-        migraine&rsquo;s biology, back in the 1990s – remain the workhorses;
-        and the newer <strong>gepants</strong> and{" "}
-        <strong>lasmiditan</strong> cover people whose attacks laugh at
-        triptans or whose hearts shouldn&rsquo;t meet them. Opioids,
-        deliberately, have almost no place in routine migraine care.
-        If you or someone you love is struggling with opioid or other substance use, the SAMHSA National Helpline is free, confidential, and open 24/7 at 1-800-662-HELP (4357). And one
-        honest warning belongs in bold type: acute relief used on too many
-        days a month, for months, can flip episodic migraine into a
-        near-daily <strong><GlossaryLink>medication-overuse headache</GlossaryLink></strong> that the
-        same pills no longer touch. Counting days is not pedantry. It is
-        how you keep your rescue medicines working.
+        <strong>Acute treatment</strong> aims to relieve an attack already underway.
+        Options include anti-inflammatory medicines, triptans and some gepants.
+        A clinician can review heart and blood vessel conditions, other medicines
+        and past side effects before recommending an option. Opioids are generally
+        avoided for routine migraine care.
+        If you or someone you love is struggling with opioid or other substance use, the SAMHSA National Helpline is free, confidential, and open 24/7 at 1-800-662-HELP (4357).
       </P>
       <P>
-        Prevention is where the revolution happened. When attacks claim
-        several days a month, guidelines shift from rescuing to preventing:
-        long-standing oral options: blood-pressure, seizure, and
-        antidepressant medications with earned migraine evidence, plus, for
-        chronic migraine, botulinum toxin injections. Since 2018 they have
-        been joined by the <strong>CGRP monoclonal antibodies</strong> –
-        monthly or quarterly injections that lower attack frequency with
-        strikingly little side-effect baggage, and{" "}
-        <strong>preventive gepants</strong> in tablet form. For many people
-        these are the first treatments that feel designed for their disease,
-        because they were. The{" "}
-        <Link href="/treatments/cgrp-and-headache-treatments" className={link}>
-          CGRP therapies and headache medications
-        </Link>{" "}
-        page walks through the antibodies, gepants, triptans, and Botox in
-        depth. Which of any of this fits you, including
-        wearable neuromodulation devices for those who prefer hardware to
-        pharmacology – is a plan to build with your clinician, not a menu to
-        self-serve.
+        <strong>Prevention</strong> aims to reduce how often migraine interferes
+        with daily life. Options include certain blood pressure and seizure
+        medicines, antidepressants, CGRP antibodies and preventive gepants.
+        Botulinum toxin injections are an option for chronic migraine.
+        <Link href="/treatments/cgrp-and-headache-treatments" className={link}> Compare migraine medicines and their risks</Link>.
+      </P>
+      <P>
+        What counts as improvement? The{" "}
+        <Link href="/research-observatory/migraine" className={link}>two rimegepant trials</Link>{" "}
+        measured freedom from pain at two hours and changes in monthly migraine days
+        separately. For your visit, record days with migraine, activities you
+        missed and days you used acute medicines. Frequent use of some medicines
+        can contribute to <GlossaryLink>medication-overuse headache</GlossaryLink>.
       </P>
 
       <H2 id="whats-coming">What&rsquo;s coming</H2>

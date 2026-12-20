@@ -2,6 +2,7 @@ import Image from "next/image";
 import { guideCover } from "@/lib/guideCover";
 import GuideIllustrations from "@/components/GuideIllustrations";
 import GuideNextSteps from "@/components/GuideNextSteps";
+import AcetaminophenNotice from "@/components/AcetaminophenNotice";
 import UrgentNotice from "@/components/UrgentNotice";
 import "./reader.css";
 import "./diagrams.css";
@@ -69,6 +70,8 @@ export default async function ArticlePage({
     a.slug === "interventional-procedures" || a.slug === "pipeline"
       ? a.slug
       : undefined;
+
+  const showOverdoseNotice = a.slug === "pain-medicines-and-liver-disease" || a.slug === "medication-organ-safety";
 
   const relatedGroups = [
     { labels: ["understanding-pain"], title: "How pain works" },
@@ -142,7 +145,8 @@ export default async function ArticlePage({
             {hub === "conditions" && (
               <UrgentNotice />
             )}
-            <div className={hub === "conditions" ? "" : "lg:col-span-2"}>
+            {showOverdoseNotice && <AcetaminophenNotice />}
+            <div className={hub === "conditions" || showOverdoseNotice ? "" : "lg:col-span-2"}>
               <ReviewByline
                 status={a.status}
                 review={a.review}

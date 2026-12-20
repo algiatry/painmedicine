@@ -142,6 +142,8 @@ test("everyday questions lead to relevant guides and care navigation", () => {
     ["pain management", "/what-is-pain-medicine"],
     ["where do I start", "/reading-paths"],
     ["reading paths", "/reading-paths"],
+    ["migraine clinical trials", "/research-observatory/migraine"],
+    ["duplicate ingredients", "/treatments/medication-organ-safety"],
     ["pain journal", "/pain-toolkit"],
     ["how to read clinical trial results", "/future-of-pain-medicine/reading-clinical-trials"],
     ["NCT05553366", "/research-observatory/pain-after-surgery"],

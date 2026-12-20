@@ -13,7 +13,7 @@
  * and each affected entry's `updated` when you re-check.
  */
 
-export const LAST_REVIEWED = "2026-12-16";
+export const LAST_REVIEWED = "2026-12-20";
 
 export type Phase =
   | "Approved"
@@ -93,6 +93,22 @@ export const CANDIDATES: Candidate[] = [
     source: {
       label: "Vertex – third-quarter 2026 results (2 Nov 2026)",
       url: "https://news.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results",
+    },
+  },
+  {
+    name: "Rimegepant",
+    code: "Nurtec ODT",
+    sponsor: "Pfizer",
+    mechanism: "CGRP receptor blocker (gepant)",
+    modality: "Small molecule",
+    indication: "Migraine attacks with or without aura and prevention of episodic migraine in adults",
+    phase: "Approved",
+    why: "Two separate trials tested relief during an attack and the number of migraine days over time.",
+    note: "US prescribing information covers both uses in adults. The studies used different treatment schedules and outcomes. Ask about interactions, especially with other prescriptions.",
+    updated: "2026-12",
+    source: {
+      label: "Nurtec ODT US prescribing information, sections 1 and 14",
+      url: "https://labeling.pfizer.com/ShowLabeling.aspx?id=19036",
     },
   },
   {

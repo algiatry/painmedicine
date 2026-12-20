@@ -20,6 +20,7 @@ class Page(HTMLParser):
         self.mains = 0
         self.headings = 0
         self.urgent_notices = []
+        self.overdose_notices = []
         self.is_guide = False
         self.in_guide = False
         self.chapters = []
@@ -57,6 +58,8 @@ class Page(HTMLParser):
             self.headings += 1
         if tag == "aside" and a.get("aria-label") == "Red flags: when to seek urgent care":
             self.urgent_notices.append(self.headings == 1 and self.review is None)
+        if tag == "aside" and a.get("aria-label") == "Possible acetaminophen overdose":
+            self.overdose_notices.append(self.headings == 1 and self.review is None)
         if tag == "img" and a.get("src", "").startswith("/"):
             src = urlsplit(a["src"]).path
             if src.endswith((".svg", ".webp")):
@@ -191,6 +194,9 @@ def check():
             errors.append(f"{path} missing reader settings, reference target or chapter navigation")
         if path.startswith("/conditions/") and page.urgent_notices != [True]:
             errors.append(f"{path} expected one urgent care notice between the title and review panel")
+        if path in {"/treatments/medication-organ-safety", "/treatments/pain-medicines-and-liver-disease"}:
+            if page.overdose_notices != [True] or "tel:+18002221222" not in page.links:
+                errors.append(f"{path} expected one early overdose notice and a US Poison Help phone link")
         if "/search" not in page.links or "site-search-results" in page.ids:
             errors.append(f"{path} expected a search link without the initial dialog")
         if "#main-content" not in page.links or "main-content" not in page.ids:

@@ -40,12 +40,13 @@ export const topics = [
     names: ["Suzetrigine", "Cebranopadol"] },
   { name: "Trunk & limb pain", guide: "/treatments/spinal-cord-stimulation",
     names: ["Evoke closed-loop SCS"] },
-  { name: "Migraine", guide: "/conditions/migraine", names: [] as string[] },
+  { name: "Migraine", guide: "/conditions/migraine", names: ["Rimegepant"] },
 ];
 
 export const limits: Record<string, string> = {
   Suzetrigine: "FDA approval covers moderate-to-severe acute pain in adults. Diabetic neuropathy is a separate investigational use.",
   "Evoke closed-loop SCS": "The FDA indication includes intractable low back pain and leg pain. It does not cover every type of back pain.",
+  Rimegepant: "Acute relief and prevention of episodic migraine are separate approved uses in adults. The outcomes differ between studies.",
   Cebranopadol: "A submitted application does not establish FDA approval.",
   Resiniferatoxin: "The cited Grünenthal Phase 3 study is complete. Completion alone does not establish benefit or approval.",
   Pilavapadin: "The company described Phase 3 plans. Its announcement did not report that those studies had started.",

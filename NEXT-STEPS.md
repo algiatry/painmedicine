@@ -75,8 +75,13 @@ choices. Close the loop before the next wave.
 
 1. **Search Console.** Follow the setup comment in `scripts/gsc-report.mjs`,
    then `npm run gsc -- --days=90`.
-2. **Bing Webmaster.** Export the Keyword Research CSV into
-   `reports/bing/inbox/` and run `npm run bing`.
+2. **Bing Webmaster.** Keep the daily Search Performance Overview CSV
+   outside the keyword inbox. Run `python3 scripts/bing-overview.py path/to/export.csv`
+   to compare consecutive 28-day and 7-day windows ending on the last date
+   in the export. Match those dates in Search Console and report each search
+   engine separately. Review page and query exports before attributing changes
+   to a guide. For Keyword Research CSVs, use `reports/bing/inbox/` and
+   `npm run bing`.
 3. **`npm run indexnow` after every content deploy.** Twelve pages have
    shipped since September; confirm it was run for them.
 4. **One dated report a month** in `reports/`, read before choosing the

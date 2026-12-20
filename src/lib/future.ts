@@ -36,7 +36,7 @@ export const FUTURE_ARTICLES: Article[] = [
         question:
           "Which companies are researching new approaches to non-opioid pain treatment?",
         answer:
-          "On this page: Vertex (suzetrigine and VX-993), Grünenthal (resiniferatoxin), Lexicon (pilavapadin), Levicept (LEVI-04), Dogwood Therapeutics (Halneuron, a purified tetrodotoxin for chemotherapy-induced nerve pain), Sangamo (ST-503; the Phase 1/2 study is listed as suspended while Sangamo seeks a new sponsor), and Saluda Medical (the Evoke stimulator). Adneuris Therapeutics, a Tris Pharma company, is developing cebranopadol, which is opioid-adjacent rather than opioid-free, and is not approved. Pfizer and Lilly's tanezumab was discontinued in 2021. Only suzetrigine and Evoke are FDA-approved, and only for the uses on their labels. This is not every company in the field.",
+          "On this page: Vertex (suzetrigine and VX-993), Grünenthal (resiniferatoxin), Lexicon (pilavapadin), Levicept (LEVI-04), Dogwood Therapeutics (Halneuron, a purified tetrodotoxin for chemotherapy-induced nerve pain), Sangamo (ST-503; the Phase 1/2 study is listed as suspended while Sangamo seeks a new sponsor), and Saluda Medical (the Evoke stimulator). Adneuris Therapeutics, a Tris Pharma company, is developing cebranopadol, which is opioid-adjacent rather than opioid-free, and is not approved. Pfizer and Lilly's tanezumab was discontinued in 2021. The tracker also includes Pfizer’s rimegepant for migraine. Rimegepant, suzetrigine and Evoke have FDA approval for their specific labeled uses. This is not every company in the field.",
       },
       {
         question: "Does a drug being “in the pipeline” mean I can get it?",
