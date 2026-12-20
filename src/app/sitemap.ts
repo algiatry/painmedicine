@@ -21,6 +21,7 @@ const STATIC_PAGES: { path: string; lastModified: string }[] = [
   { path: "/pain-toolkit", lastModified: "2026-12-20" },
   ...researchTopics.map(({ path, lastUpdated }) => ({ path, lastModified: lastUpdated })),
   { path: "/" + observatory.slug, lastModified: observatory.lastUpdated },
+  { path: "/headache-diary", lastModified: "2026-12-20" },
   { path: "/pain-diary", lastModified: "2026-12-20" },
   { path: "/visit-checklist", lastModified: "2026-12-20" },
   { path: "/glossary", lastModified: "2026-12-13" },

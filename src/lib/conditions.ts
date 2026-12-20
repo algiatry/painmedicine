@@ -2184,7 +2184,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Compare headache location, timing and symptoms. Learn about treatments, medication overuse and warning signs that need attention.",
     status: "sourced",
-    lastUpdated: "2026-11-14",
+    lastUpdated: "2026-12-20",
     answer:
       "Tension-type headache is a mild-to-moderate pressure on both sides of the head, the most common headache there is. Cluster headache is rare and excruciating: one-sided pain around the eye, in attacks of 15 minutes to three hours that return daily for weeks. They are treated very differently, so naming the headache correctly is the first step.",
     faqs: [

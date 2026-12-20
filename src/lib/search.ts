@@ -220,6 +220,14 @@ export function buildSearchIndex(): SearchEntry[] {
       body: "",
     },
     {
+      title: "Printable headache diary",
+      href: "/headache-diary",
+      section: "Page",
+      summary: "Track headache days, symptoms and medicine use on a weekly sheet.",
+      aliases: "migraine diary headache tracker calendar log pdf",
+      body: "print journal",
+    },
+    {
       title: "Printable weekly pain diary",
       href: "/pain-diary",
       section: "Page",

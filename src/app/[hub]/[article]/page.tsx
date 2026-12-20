@@ -35,6 +35,19 @@ export const dynamicParams = false;
 
 // Send readers straight to the comparison or example, ahead of the full FAQ.
 const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
+  "/conditions/migraine": [
+    { id: "diagnosis", question: "When is a headache or possible aura an emergency?" },
+    { id: "phases", question: "What happens during a migraine attack?" },
+    { id: "treatment", question: "How do attack treatment and prevention differ?" },
+    { id: "headache-days", question: "How do I track headache days in a diary?" },
+    { id: "visit-questions", question: "Which questions should I bring to my visit?" },
+  ],
+  "/conditions/tension-and-cluster-headache": [
+    { id: "urgent", question: "Which headache symptoms need urgent care?" },
+    { id: "compare", question: "How do tension and cluster headaches differ?" },
+    { id: "overuse", question: "How can I track medicine use?" },
+    { id: "cluster-treatment", question: "How are cluster headaches treated?" },
+  ],
   "/conditions/diabetic-neuropathy": [
     { id: "feet", question: "Which foot changes need prompt care?" },
     { id: "screening", question: "How does a clinician check for nerve damage?" },
