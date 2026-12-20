@@ -118,6 +118,33 @@ export const FUTURE_ARTICLES: Article[] = [
   ...drugProfiles,
   {
     hub: "future-of-pain-medicine",
+    slug: "reading-clinical-trials",
+    title: "How to read a pain clinical trial",
+    seoTitle: "How to Read Clinical Trial Results for Pain Relief",
+    description: "Try a sample pain study, compare treatment with placebo and learn where to check outcomes, side effects and missing results on ClinicalTrials.gov.",
+    status: "sourced",
+    lastUpdated: "2026-12-20",
+    answer: "Start with who took part, what the treatment was compared with and how long researchers followed people. Then compare how many people benefited and how many had side effects in each group. Check whether the study measured a change you care about, such as walking farther or sleeping better.",
+    faqs: [
+      { question: "What is a primary outcome?", answer: "It is a main measure researchers choose to answer their study question. In pain research it might be the change in a weekly pain score or the amount of relief over the first two days after surgery." },
+      { question: "What is the difference between a percentage and a percentage point?", answer: "If 40% improve with treatment and 30% improve with placebo, the gap is 10 percentage points. That means 10 more people in every 100 improved in the treatment group in this example." },
+      { question: "Does a completed clinical trial mean the drug worked?", answer: "No. Completion means the study ended normally. You need the results to assess benefits and harms. FDA approval for a particular use requires a separate decision." },
+      { question: "How can I find a trial by number?", answer: "Search ClinicalTrials.gov for the letters NCT followed by eight digits. Check the treatment, condition and study dates to confirm you have the right record." },
+    ],
+    references: [
+      { source: "ClinicalTrials.gov", title: "How to read a study record", url: "https://clinicaltrials.gov/study-basics/how-to-read-study-record" },
+      { source: "ClinicalTrials.gov", title: "How to read study results", url: "https://clinicaltrials.gov/study-basics/how-to-read-study-results" },
+      { source: "US FDA", title: "Step 3, clinical research", url: "https://www.fda.gov/patients/drug-development-process/step-3-clinical-research" },
+      { source: "ClinicalTrials.gov", title: "NCT05558410 · Suzetrigine after abdominoplasty", url: "https://clinicaltrials.gov/study/NCT05558410" },
+    ],
+    related: [
+      { title: "Surgery trials", href: "/research-observatory/pain-after-surgery", blurb: "Compare four trials with different starting points." },
+      { title: "Nerve pain studies", href: "/research-observatory/nerve-pain", blurb: "See why researchers use different outcomes." },
+      { title: "Knee arthritis research", href: "/research-observatory/knee-osteoarthritis", blurb: "Compare two trials that used the same questionnaire." },
+    ],
+  },
+  {
+    hub: "future-of-pain-medicine",
     slug: "neuromodulation",
     title: "Next-generation neuromodulation",
     seoTitle: "How New Nerve Stimulators Target Pain",

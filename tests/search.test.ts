@@ -143,6 +143,8 @@ test("everyday questions lead to relevant guides and care navigation", () => {
     ["where do I start", "/reading-paths"],
     ["reading paths", "/reading-paths"],
     ["pain journal", "/pain-toolkit"],
+    ["how to read clinical trial results", "/future-of-pain-medicine/reading-clinical-trials"],
+    ["NCT05553366", "/research-observatory/pain-after-surgery"],
     ["vx-993", "/future-of-pain-medicine/vx-993"],
     ["NCT06619860", "/future-of-pain-medicine/vx-993"],
     ["cebranopadol", "/future-of-pain-medicine/cebranopadol"],

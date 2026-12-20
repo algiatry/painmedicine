@@ -13,6 +13,7 @@ export default function Cebranopadol() {
         <li><a className="underline" href="https://clinicaltrials.gov/study/NCT06423703">Bunion surgery (NCT06423703)</a>. The registry lists 240 participants. The poster reports 242 enrolled.</li>
       </ul>
       <P>The records and poster give different counts. They may count people at different stages of the studies. We could not confirm the reason, so we show each source separately. Neither registry record had posted results at our December 20 check.</P>
+      <P><Link className="underline" href="/research-observatory/pain-after-surgery">Compare the surgical trials</Link> to see when each study started measuring pain and which records have results posted.</P>
       <H2 id="safety">What do we know about risks?</H2>
       <P>Cebranopadol activates both the nociceptin (NOP) and mu-opioid receptors. Investigators reported nausea, vomiting and dizziness. Short studies after surgery cannot settle questions about dependence, rare breathing problems or safety over months of use.</P>
       <P>If you are preparing for surgery, ask how your team will monitor side effects, when to call for help and how to manage pain at home. See <Link className="underline" href="/treatments/opioids-for-acute-pain">questions about opioids for acute pain</Link>.</P>

@@ -173,6 +173,10 @@ export const EMBLEMS: Record<string, string> = {
   // ——— The future ———
 
   // Stages narrowing toward the one that gets through.
+  "reading-clinical-trials": g(
+    `<path stroke="${S}" d="M7 6v36h36"/><path stroke="${T}" d="M14 14h25M14 22h18"/><path stroke="${A}" d="M14 30h11"/>`,
+    3.5,
+  ),
   "vx-993": g(
     `<path stroke="${T}" d="M5 14h12v20H5m38-20H31v20h12"/><path stroke="${A}" d="M24 6v15m-4-4 4 4 4-4M18 27h12"/>`,
   ),

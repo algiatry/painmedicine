@@ -1,3 +1,4 @@
+import { researchTopics } from "./researchTopics";
 import { SITE, SUPPORT_LINKS } from "./site";
 import { HUBS } from "./hubs";
 import { ALL_ARTICLES } from "./articles";
@@ -31,6 +32,9 @@ export function renderLlmsTxt(): string {
     }
   }
 
+  lines.push("");
+  lines.push("## Research comparisons", "");
+  for (const page of researchTopics) lines.push(`- ${page.path} — ${page.title}. ${page.description}`);
   lines.push("");
   lines.push("## Other pages");
   lines.push("");

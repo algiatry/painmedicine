@@ -1,11 +1,12 @@
+import ResearchProfileLink from "@/components/ResearchProfileLink";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Breadcrumbs, { breadcrumbTrail } from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
 import ReviewByline, { formatDate } from "@/components/ReviewByline";
 import { pageMetadata } from "@/lib/metadata";
-import { candidate, observatory } from "@/lib/observatory";
-import { researchTopics, studySource } from "@/lib/researchTopics";
+import { observatory } from "@/lib/observatory";
+import { researchTopics, studySource, studyTitle } from "@/lib/researchTopics";
 import { breadcrumbList, jsonLdGraph, medicalWebPage } from "@/lib/schema";
 
 export const dynamicParams = false;
@@ -30,6 +31,7 @@ const link = "inline-flex min-h-11 items-center font-semibold text-brand-strong 
 export default async function ResearchPage(props: Props) {
   const page = await getTopic(props);
   const trail = breadcrumbTrail({ segments: [observatory.slug, page.slug], currentLabel: page.topic.name });
+  const posted = page.studies.filter(study => study.hasResults).length;
   return (
     <article className="editorial-shell space-y-7 wrap-anywhere">
       <JsonLd data={jsonLdGraph(
@@ -46,16 +48,17 @@ export default async function ResearchPage(props: Props) {
         <h2 className="text-xl font-semibold text-ink">How to read these records</h2>
         <p className="mt-2">Each status reflects the registry update shown. Enrollment may have changed since then.
           A completed study alone cannot establish benefit or FDA approval. Each question describes a planned measure.</p>
-        <Link className={link} href="/research-observatory#methods">How we check sources</Link>
+        <p className="my-3"><strong>{posted} of {page.studies.length} records had results posted</strong> on ClinicalTrials.gov when we checked on {formatDate(page.lastUpdated)}. Researchers may also publish findings elsewhere.</p>
+        <Link className={link} href="/future-of-pain-medicine/reading-clinical-trials">How to read a trial result →</Link>
       </div>
       <div className="grid gap-5 md:grid-cols-2">
         {page.studies.map(study => {
           const source = studySource(study);
           return (
-            <section key={study.id} className="flex flex-col gap-3 rounded-2xl border border-line bg-surface p-5">
+            <section id={study.id} key={study.id} className="scroll-mt-28 target:ring-2 target:ring-brand flex flex-col gap-3 rounded-2xl border border-line bg-surface p-5">
               <p className="font-semibold text-brand-strong">Phase {study.phase} · {study.status} as of {formatDate(study.posted)}</p>
-              <h2 className="text-2xl font-bold text-ink">{study.name}</h2>
-              <p className="text-muted">{candidate(study.name).indication}</p>
+              <h2 className="text-2xl font-bold text-ink">{studyTitle(study)}</h2>
+              <p className="text-muted">{study.hasResults ? "Results posted on ClinicalTrials.gov" : "No results posted in this registry record"}</p>
               <p>{study.question}</p>
               <dl className="mt-auto border-t border-line pt-3 text-sm">
                 {[
@@ -68,6 +71,7 @@ export default async function ResearchPage(props: Props) {
                   </div>
                 ))}
               </dl>
+              <ResearchProfileLink name={study.name} />
               <a className={link} href={source.url} rel="noreferrer">ClinicalTrials.gov · {study.id}</a>
             </section>
           );
@@ -76,6 +80,7 @@ export default async function ResearchPage(props: Props) {
       <nav aria-label="Continue reading" className="flex flex-col items-start">
         <Link className={link} href={page.topic.guide}>Read the patient guide for {page.topic.name.toLowerCase()}</Link>
         <Link className={link} href="/future-of-pain-medicine/pipeline">Compare development stages in the tracker</Link>
+        <Link className={link} href="/research-observatory#methods">How we check sources</Link>
         <Link className={link} href="/research-observatory#archive">Read dated research announcements</Link>
       </nav>
     </article>

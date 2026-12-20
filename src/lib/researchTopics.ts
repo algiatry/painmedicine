@@ -1,7 +1,9 @@
-import { observatory, topics } from "./observatory";
+import { candidate, observatory, topics } from "./observatory";
 
 export type Study = {
   name: string;
+  procedure?: string;
+  hasResults: boolean;
   id: string;
   phase: string;
   status: "Completed" | "Suspended" | "Recruiting" | "Active, not recruiting";
@@ -19,7 +21,7 @@ function researchTopic(slug: string, group: string, title: string, description: 
     slug, title, description, context, topic, studies,
     path: `/${observatory.slug}/${slug}`,
     status: "sourced" as const,
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-20",
   };
 }
 
@@ -28,16 +30,16 @@ export const researchTopics = [
     "Compare four nerve pain studies by cause, trial phase and outcome. Check the original records for diabetic, chemotherapy-related and small fiber neuropathy.",
     "Two studies looked at pain from diabetic neuropathy, but they measured pain at different times. The chemotherapy study followed a different group of people. The small fiber study focused first on safety. These differences matter when you read a headline about nerve pain relief.",
     [
-      { name: "Pilavapadin", id: "NCT06203002", phase: "2", status: "Completed",
+      { name: "Pilavapadin", id: "NCT06203002", hasResults: false, phase: "2", status: "Completed",
         started: "2023-11-29", completed: "2025-02-24", posted: "2025-10-10",
         question: "How much did the average daily pain score change from the start of the study to week 8?" },
-      { name: "VX-993", id: "NCT06619860", phase: "2", status: "Recruiting",
+      { name: "VX-993", id: "NCT06619860", hasResults: false, phase: "2", status: "Recruiting",
         started: "2024-10-18", posted: "2026-06-01",
         question: "At week 12, how did a week’s average of daily pain ratings compare with the starting score?" },
-      { name: "Halneuron", id: "NCT06848348", phase: "2", status: "Active, not recruiting",
+      { name: "Halneuron", id: "NCT06848348", hasResults: false, phase: "2", status: "Active, not recruiting",
         started: "2025-02-21", posted: "2026-09-16",
         question: "What did pain ratings and safety checks show over four weeks in people with nerve pain after chemotherapy?" },
-      { name: "ST-503", id: "NCT06980948", phase: "1/2", status: "Suspended",
+      { name: "ST-503", id: "NCT06980948", hasResults: false, phase: "1/2", status: "Suspended",
         started: "2025-12-04", posted: "2026-11-03",
         question: "Over 12 weeks, how often did new or worsening health problems occur and how severe were they?" },
     ]),
@@ -45,18 +47,49 @@ export const researchTopics = [
     "Compare two completed knee arthritis trials of resiniferatoxin and LEVI-04. Learn when researchers measured pain and how to check the study records.",
     "Both trials measured knee pain using the pain section of an arthritis questionnaire called WOMAC. One compared scores after 12 weeks and the other after 17 weeks. The studies did not compare the two treatments directly, so these records cannot tell you which works better.",
     [
-      { name: "Resiniferatoxin", id: "NCT05449132", phase: "3", status: "Completed",
+      { name: "Resiniferatoxin", id: "NCT05449132", hasResults: true, phase: "3", status: "Completed",
         started: "2022-09-26", completed: "2024-08-15", posted: "2026-03-18",
         question: "How much did knee pain scores change from the start of the study to week 12 after an injection of RTX or placebo?" },
-      { name: "LEVI-04", id: "NCT05618782", phase: "2", status: "Completed",
+      { name: "LEVI-04", id: "NCT05618782", hasResults: true, phase: "2", status: "Completed",
         started: "2022-10-19", completed: "2024-05-20", posted: "2025-11-20",
         question: "How much did the WOMAC pain score change from the start of the study to week 17?" },
     ]),
+  researchTopic("pain-after-surgery", "Acute pain", "Pain after surgery: four clinical trials compared",
+    "Compare suzetrigine and cebranopadol studies after abdominal and bunion surgery. Check timing, pain measurements and results on ClinicalTrials.gov.",
+    "These studies asked how much pain people felt during the first two days after surgery. The suzetrigine trials measured changes from a starting score. The cebranopadol trials combined pain ratings starting two or four hours after treatment. The trials did not compare these two drugs directly, so their scores cannot tell us which works better.",
+    [
+      { name: "Suzetrigine", procedure: "Abdominal surgery", id: "NCT05558410", hasResults: true, phase: "3", status: "Completed",
+        started: "2022-10-10", completed: "2023-09-11", posted: "2025-07-01",
+        question: "How much did pain change from the starting score over 48 hours after the first dose following abdominoplasty?" },
+      { name: "Cebranopadol", procedure: "Abdominal surgery", id: "NCT06545097", hasResults: false, phase: "3", status: "Completed",
+        started: "2024-09-03", completed: "2024-12-30", posted: "2026-01-22",
+        question: "How much pain did people report from hour 4 through hour 48 after abdominoplasty?" },
+      { name: "Suzetrigine", procedure: "Bunion surgery", id: "NCT05553366", hasResults: true, phase: "3", status: "Completed",
+        started: "2022-10-03", completed: "2023-12-15", posted: "2025-08-01",
+        question: "How much did pain change from the starting score over 48 hours after the first dose following bunion removal?" },
+      { name: "Cebranopadol", procedure: "Bunion surgery", id: "NCT06423703", hasResults: false, phase: "3", status: "Completed",
+        started: "2024-07-18", completed: "2025-01-31", posted: "2026-01-26",
+        question: "How did pain ratings from hour 2 through hour 48 compare with placebo after bunion removal?" },
+    ]),
 ];
+
+export function studyTitle(study: Study) {
+  return study.procedure ? study.name + " · " + study.procedure : study.name;
+}
+
+// Keep registry identifiers out of the URL and match only the curated records.
+export function findRegisteredStudy(input: string) {
+  const id = input.toUpperCase().replace(/[ -]/g, "");
+  if (!/^NCT[0-9]{8}$/.test(id)) return;
+  for (const page of researchTopics) {
+    const study = page.studies.find(item => item.id === id);
+    if (study) return { study, path: page.path + "#" + id, item: candidate(study.name) };
+  }
+}
 
 export function studySource(study: Study) {
   return {
-    title: `${study.name} · ClinicalTrials.gov · ${study.id}`,
+    title: `${studyTitle(study)} · ClinicalTrials.gov · ${study.id}`,
     url: "https://clinicaltrials.gov/study/" + study.id,
   };
 }

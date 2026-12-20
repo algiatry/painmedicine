@@ -1,4 +1,4 @@
-import { researchTopics } from "./researchTopics";
+import { researchTopics, studyTitle } from "./researchTopics";
 import { observatory } from "./observatory";
 import { verifiedReviewer, type PageMeta } from "./schema";
 import { HUBS } from "./hubs";
@@ -108,6 +108,7 @@ export const ALIASES: Record<string, string> = {
   "/treatments/opioid-stewardship": "addiction dependence overdose naloxone",
   "/treatments/tapering-opioids": "taper tapering withdrawal coming off opioids stopping reduce dose wean weaning",
   "/treatments/buprenorphine-for-pain": "butrans belbuca suboxone",
+  "/future-of-pain-medicine/reading-clinical-trials": "how to read clinical trial results primary outcome placebo control group",
   "/future-of-pain-medicine/vx-993": "vx-993 vx993 vertex nav1.8 diabetic neuropathy nct06619860 nct06619847",
   "/future-of-pain-medicine/cebranopadol": "cebranopadol alleviate adneuris tris pharma nct06545097 nct06423703",
   "/future-of-pain-medicine/pipeline": "new drugs clinical trials suzetrigine journavx",
@@ -173,7 +174,7 @@ export function buildSearchIndex(): SearchEntry[] {
       section: "Page",
       summary: topic.description,
       reviewLabel: reviewLabel(topic),
-      body: topic.studies.map(s => s.name + " " + s.id).join(" "),
+      body: topic.studies.map(s => studyTitle(s) + " " + s.id).join(" "),
     })),
     {
       title: observatory.title,
