@@ -82,28 +82,24 @@ export default function JointSteroidInjections() {
         </Link>{" "}
         and movement for a reachable knee.
       </P>
-      <H2 id="limits">What it cannot do</H2>
+      <H2 id="limits">What are the risks of a joint injection?</H2>
       <P>
-        It cannot straighten an X-ray. Frequent, closely spaced shots
-        raise questions about cartilage and about masking a joint that
-        needs a different plan. Blood-sugar bumps in people with
-        diabetes are expected for a few days. Infection in the joint is
-        uncommon and the reason the skin is prepped as if it matters.
-        A hip usually needs imaging; a guessed trajectory is how the
-        drug misses the capsule.
+        A steroid injection can raise blood sugar for a few days in people
+        with diabetes. Joint infection is uncommon. Frequent injections
+        raise concerns about cartilage damage. Ask how these risks affect
+        your options, especially if you have had a previous injection.
       </P>
-      <H2 id="fit">How this sits with everything else</H2>
+      <H2 id="fit">What should I ask before a cortisone shot?</H2>
+      <ul className="my-5 list-disc space-y-3 ps-6">
+        <li>Which joint are you targeting, and will you use imaging to guide the injection?</li>
+        <li>What activity might get easier, and how soon should we check for improvement?</li>
+        <li>What symptoms after the injection need urgent care? Who should I call?</li>
+      </ul>
       <P>
-        This is one tool on the{" "}
-        <Link href="/treatments/interventional-procedures" className={link}>
-          interventional
-        </Link>{" "}
-        map. Questions for the visit: which joint, how long a prior shot
-        lasted, what will fill the weeks it buys, and whether{" "}
-        <Link href="/treatments/physical-and-behavioral-therapies" className={link}>
-          movement
-        </Link>{" "}
-        is already in the plan.
+        If you had a shot before, describe how long any relief lasted.
+        Ask how <Link href="/treatments/physical-and-behavioral-therapies" className={link}>movement or physical therapy</Link>{" "}
+        fits into your plan and how the shot compares with other{" "}
+        <Link href="/treatments/interventional-procedures" className={link}>pain procedures</Link>.
       </P>
     </div>
   );

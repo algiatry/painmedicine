@@ -99,6 +99,21 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "numbers", question: "How much more relief did people get than with placebo?" },
     { id: "risks", question: "Which side effects need urgent help?" },
   ],
+  "/treatments/tapering-opioids": [
+    { id: "visit-plan", question: "What should I ask before a taper?" },
+    { id: "withdrawal", question: "What can withdrawal feel like?" },
+    { id: "stuck", question: "What if the taper is not working?" },
+  ],
+  "/treatments/joint-steroid-injections": [
+    { id: "numbers", question: "How long might a knee injection help?" },
+    { id: "limits", question: "What are the risks?" },
+    { id: "fit", question: "What should I ask before a cortisone shot?" },
+  ],
+  "/treatments/intrathecal-pumps": [
+    { id: "who", question: "Who might benefit from a pump?" },
+    { id: "risks", question: "What can go wrong with a pump?" },
+    { id: "fit", question: "How should I plan for refills and alarms?" },
+  ],
   "/treatments/medications-for-pain": [
     { id: "types", question: "Which group does my pain medicine belong to?" },
     { id: "everyday", question: "Which pain relievers reduce inflammation?" },

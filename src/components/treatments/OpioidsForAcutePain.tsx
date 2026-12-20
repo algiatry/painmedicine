@@ -217,6 +217,10 @@ export default function OpioidsForAcutePain() {
         department or call your clinician the same day.
       </P>
 
+      <P>
+        If you are still taking an opioid regularly, ask your prescriber whether you need a <Link className={link} href="/treatments/tapering-opioids#how">plan for gradually reducing it</Link> before changing your dose.
+      </P>
+
       <H2 id="takeaway">What to take from this</H2>
       <P>
         You are not imagining your pain, and you are not being fobbed off

@@ -332,6 +332,10 @@ export default function TopicalsForPain() {
         page is the body-wide half of that conversation.
       </P>
 
+      <P>
+        If your clinician has suggested a cortisone shot for knee arthritis, compare your goals for the gel with <Link className={link} href="/treatments/joint-steroid-injections#numbers">how long relief from a knee injection may last</Link>.
+      </P>
+
       <H2 id="lidocaine">Lidocaine for a strip of nerve pain</H2>
       <P>
         Prescription lidocaine patches are labeled for post-herpetic

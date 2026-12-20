@@ -253,6 +253,10 @@ export default function SpinalCordStimulation() {
         handheld remote or a phone app.
       </P>
 
+      <P>
+        A stimulator sends electrical pulses. An <Link className={link} href="/treatments/intrathecal-pumps">intrathecal pain pump</Link> delivers medicine into spinal fluid and requires refills. Ask which device your clinician means.
+      </P>
+
       <H2 id="trial-first">The trial comes first</H2>
       <TrialPathwayFigure />
       <P>

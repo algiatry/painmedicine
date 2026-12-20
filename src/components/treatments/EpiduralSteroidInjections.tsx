@@ -237,6 +237,10 @@ export default function EpiduralSteroidInjections() {
         procedure for the wrong pain.
       </P>
 
+      <P>
+        A cortisone shot into a knee or hip targets a joint. If that is the procedure you were offered, see <Link className={link} href="/treatments/joint-steroid-injections#fit">questions to ask before a joint injection</Link>.
+      </P>
+
       <H2 id="numbers">What the reviews measured</H2>
       <WindowFigure />
       <P>

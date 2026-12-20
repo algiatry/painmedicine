@@ -1596,7 +1596,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Learn what CDC guidance says about planning a taper with your clinician, withdrawal symptoms and the risks of sudden dose changes.",
     status: "sourced",
-    lastUpdated: "2026-11-14",
+    lastUpdated: "2026-12-20",
     answer:
       "Long-term opioids should never be stopped suddenly. The CDC's 2022 guideline says they should not be discontinued abruptly or reduced rapidly, and that a taper should be a shared plan – gradual, individualized, often lasting months to years, with room to pause. Rapid or forced tapers have been linked to withdrawal, overdose, and mental health crises.",
     faqs: [
@@ -2334,7 +2334,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Learn what to expect from steroid injections in the knee, shoulder or hip and what research shows about short-term osteoarthritis relief.",
     status: "sourced",
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-20",
     answer:
       "A joint steroid injection puts corticosteroid into the synovial space of a knee, shoulder, hip, or smaller joint. Relief, when it comes, lasts weeks. Cochrane evidence for knee osteoarthritis is short-term. It does not rebuild cartilage, and it is a different procedure from an epidural steroid injection aimed at a nerve root.",
     faqs: [
@@ -2582,7 +2582,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Learn how a pump delivers medicine into spinal fluid, when it is considered for cancer pain and what to ask about refills and device risks.",
     status: "sourced",
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-20",
     answer:
       "An intrathecal pump delivers medicine through a catheter into the spinal fluid so a small dose can act at the cord. The best evidence is in cancer pain that outruns pills. Morphine-class drugs and ziconotide are the labeled options. Infection, catheter failure, and granuloma are the hardware risks. If use of these medicines has become hard to control, the SAMHSA helpline is 1-800-662-4357.",
     faqs: [

@@ -232,6 +232,10 @@ export default function ComparingYourOptions() {
         risk</em>.
       </P>
 
+      <P>
+        For an implanted device, compare the follow-up care as well as the expected relief. For example, <Link className={link} href="/treatments/intrathecal-pumps#fit">who would refill a pain pump</Link> if you moved or traveled?
+      </P>
+
       <H2 id="four-rules">Four rules for reading the evidence</H2>
       <P>
         <strong>One: averages hide responders.</strong> A modest mean

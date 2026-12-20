@@ -75,20 +75,21 @@ export default function IntrathecalPumps() {
         become hard to control, the SAMHSA National Helpline is free,
         confidential, and open around the clock at 1-800-662-4357.
       </P>
-      <H2 id="fit">How this sits</H2>
+      <H2 id="fit">Who will refill and monitor the pump?</H2>
       <P>
-        A pump is a late rung on the{" "}
-        <Link href="/treatments/interventional-procedures" className={link}>
-          interventional
-        </Link>{" "}
-        ladder, after{" "}
-        <Link href="/treatments/spinal-cord-stimulation" className={link}>
-          stimulation
-        </Link>{" "}
-        has been considered for nerve-type pain, and after the cancer
-        team has run out of easier routes. Questions: which drug, who
-        refills it, what happens if it fails, and what the goal is
-        besides a smaller oral bottle.
+        Before deciding on an implant, ask the team to write down the follow-up
+        plan. Talk through what you would do if you were away from home.
+      </P>
+      <ul className="my-5 list-disc space-y-3 ps-6">
+        <li>Which medicine would the pump deliver, and how will we judge whether it helps?</li>
+        <li>Where will I go for refills? Who can help if I cannot make an appointment?</li>
+        <li>What should I do if the pump alarms? Which symptoms require emergency care, and who answers calls after hours?</li>
+      </ul>
+      <P>
+        Ask how a pump compares with other{" "}
+        <Link href="/treatments/interventional-procedures" className={link}>pain procedures</Link>.
+        If your team mentions <Link href="/treatments/spinal-cord-stimulation" className={link}>spinal cord stimulation</Link>,
+        ask how the goals and follow-up differ.
       </P>
     </div>
   );
