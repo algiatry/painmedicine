@@ -20,7 +20,7 @@ export const FUTURE_ARTICLES: Article[] = [
     status: "sourced",
     lastUpdated: "2026-12-20",
     answer:
-      "After decades with few genuinely new options, pain treatment is moving again. This tracker follows the notable drugs and devices in development – what each one is, how it works, and how far along it is. Cebranopadol is not approved: its developer submitted an FDA application on 9 November 2026. This is reporting on the science, not medical advice.",
+      "Compare pain medicines and devices by company, condition and trial stage. Vertex’s suzetrigine (VX-548, Journavx) has FDA approval for moderate to severe acute pain in adults. VX-993 is a separate investigational drug. An approval applies only to the uses on the label.",
     faqs: [
       {
         question: "Is cebranopadol FDA approved?",
@@ -55,6 +55,16 @@ export const FUTURE_ARTICLES: Article[] = [
       },
     ],
     references: [
+      {
+        source: "PubMed",
+        title: "Mayorga et al. – Randomized single-dose study of mavatrep for painful knee osteoarthritis",
+        url: "https://pubmed.ncbi.nlm.nih.gov/28850367/",
+      },
+      {
+        source: "PubMed",
+        title: "Manitpisitkul et al. – Multiple-dose double-blind randomized study of mavatrep (JNJ-39439335)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/29794306/",
+      },
       {
         source: "U.S. FDA",
         title:

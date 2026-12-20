@@ -113,7 +113,7 @@ export const ALIASES: Record<string, string> = {
   "/future-of-pain-medicine/reading-clinical-trials": "how to read clinical trial results primary outcome placebo control group",
   "/future-of-pain-medicine/vx-993": "vx-993 vx993 vertex nav1.8 diabetic neuropathy nct06619860 nct06619847",
   "/future-of-pain-medicine/cebranopadol": "cebranopadol alleviate adneuris tris pharma nct06545097 nct06423703",
-  "/future-of-pain-medicine/pipeline": "new drugs clinical trials suzetrigine journavx",
+  "/future-of-pain-medicine/pipeline": "vertex pain pipeline new drugs clinical trials suzetrigine journavx mavatrep jnj-39439335 trpv1 knee osteoarthritis",
   "/future-of-pain-medicine/neuromodulation": "spinal cord stimulator scs brain stimulation",
 };
 

@@ -42,16 +42,20 @@ function CandidateSource({ source }: { source: Candidate["source"] }) {
 }
 
 export default function PipelineMatrix() {
+  const [query, setQuery] = useState("");
   const [phaseFilter, setPhaseFilter] = useState<"All" | Phase>("All");
   const [modalityFilter, setModalityFilter] = useState<"All" | Modality>("All");
   const [sortKey, setSortKey] = useState<SortKey>("phase");
   const [sortAsc, setSortAsc] = useState<boolean>(true);
 
   const rows = useMemo(() => {
+    const normalize = (text: string) => text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f-]/g, "");
+    const terms = normalize(query).trim().split(/\s+/);
     const filtered = CANDIDATES.filter((c) => {
       if (phaseFilter !== "All" && c.phase !== phaseFilter) return false;
       if (modalityFilter !== "All" && c.modality !== modalityFilter) return false;
-      return true;
+      const text = normalize([c.name, c.code, c.sponsor, c.indication, c.mechanism].join(" "));
+      return terms.every(term => text.includes(term));
     });
 
     return [...filtered].sort((a, b) => {
@@ -65,7 +69,7 @@ export default function PipelineMatrix() {
       }
       return sortAsc ? cmp : -cmp;
     });
-  }, [phaseFilter, modalityFilter, sortKey, sortAsc]);
+  }, [query, phaseFilter, modalityFilter, sortKey, sortAsc]);
 
   const sortDirection = (key: SortKey) =>
     sortKey === key ? (sortAsc ? "ascending" : "descending") : undefined;
@@ -96,6 +100,19 @@ export default function PipelineMatrix() {
         </span>
       </div>
 
+      <div className="no-print mt-4 [@media(scripting:none)]:hidden">
+        <label className="block text-sm font-semibold" htmlFor="candidate-query">Search by name, code, company or condition</label>
+        <div className="mt-2 flex flex-wrap gap-2">
+          <input id="candidate-query" type="search" autoComplete="off" spellCheck={false}
+            placeholder="Try Vertex or VX-993" value={query} maxLength={80}
+            onChange={event => setQuery(event.target.value)}
+            className="min-h-11 min-w-0 flex-1 rounded-lg border border-line bg-surface px-3 text-base" />
+          <button type="button" className="min-h-11 font-semibold text-brand-strong underline"
+            onClick={() => { setQuery(""); setPhaseFilter("All"); setModalityFilter("All"); }}>
+            Reset filters
+          </button>
+        </div>
+      </div>
       <div className="mt-4 flex flex-wrap gap-3">
         <label className="flex max-w-full flex-wrap items-center gap-2 text-xs font-medium text-muted">
           Phase
@@ -137,7 +154,7 @@ export default function PipelineMatrix() {
       </div>
 
       {rows.length === 0 && (
-        <p className="mt-4 text-sm text-body">No candidates match these filters.</p>
+        <p className="mt-4 text-sm text-body">No candidates match these filters. <a className="underline" href="#mavatrep">See historical mavatrep studies separately</a>.</p>
       )}
 
       <div className="mt-4 divide-y divide-line md:hidden">

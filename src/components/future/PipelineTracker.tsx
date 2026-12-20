@@ -458,6 +458,35 @@ export default function PipelineTracker() {
         );
       })}
 
+      <H2 id="mavatrep">What did mavatrep studies find for knee pain?</H2>
+      <P>
+        Mavatrep (JNJ-39439335) blocks TRPV1, a receptor involved in sensing
+        painful heat. Two early studies illustrate why researchers look at
+        safety alongside pain relief. These historical results do not establish
+        a current development stage, so mavatrep is separate from the tracker above.
+      </P>
+      <P>
+        <strong>Pain on stairs.</strong> A{" "}
+        <a className="text-brand-strong underline" href="https://pubmed.ncbi.nlm.nih.gov/28850367/">phase 1b crossover study</a>{" "}
+        randomly assigned 33 people with knee osteoarthritis to different
+        treatment sequences. Each person was scheduled to try mavatrep,
+        naproxen and placebo in separate periods. Over four hours after
+        treatment, stair climbing pain fell more with mavatrep than with
+        placebo. This short test cannot tell us how walking would feel months later.
+      </P>
+      <P>
+        <strong>Heat sensitivity.</strong> In that study, 9% of people who
+        received mavatrep experienced minor burns. A{" "}
+        <a className="text-brand-strong underline" href="https://pubmed.ncbi.nlm.nih.gov/29794306/">separate study of repeated doses</a>{" "}
+        also reported minor burns. Reduced sensitivity to heat can make it
+        harder to notice when something is hot enough to injure skin.
+      </P>
+      <P>
+        <Link className="text-brand-strong underline" href="/research-observatory/knee-osteoarthritis">
+          Compare other knee osteoarthritis trials
+        </Link>{" "}to see which activities researchers measured and for how long.
+      </P>
+
       <H2 id="method">How this tracker is maintained</H2>
       <P>
         Every entry is dated and linked to a primary source – a regulator, a
