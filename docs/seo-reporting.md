@@ -5,6 +5,8 @@
 After `npm run build`, run `python3 scripts/check-rendered.py`. CI runs this on PRs, pushes to main and on the seventh of each month. The job summary shows build coverage, not Google indexing or traffic.
 
 - `reports/discovery.md` lists sitemap paths ordered by distinct referring pages. `reports/referrers.json` lists the actual sources. Both are generated locally and ignored by Git.
+- Home distance is the shortest number of links from the homepage without using /search as an intermediate page. A missing route fails CI even if isolated pages link to one another. Links marked nofollow do not count.
+- CI rejects duplicate paths, off-site sitemap URLs and restrictive robots, Googlebot or Bingbot meta tags on sitemap pages. Check production response headers separately for X-Robots-Tag and redirects.
 - Only rendered anchors from sitemap pages count. Repeated links, queries and fragments from the same page count once. Self-links and external sites do not count. Shared navigation counts. Use the source list to check editorial relevance.
 - Orphans and medical pages with just one referring page fail verification. Two sources trigger a review flag in the summary count. Prefer useful contextual links and existing related sections. Preserve the cross-hub rules.
 - Review coverage reflects the existing visible byline state. Adding navigation does not change review dates.
