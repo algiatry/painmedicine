@@ -1,4 +1,4 @@
-import Image from "next/image";
+import ClinicalArt from "./ClinicalArt";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import SearchIcon from "./SearchIcon";
@@ -44,8 +44,9 @@ export default function NavLinks({ close, search }: { close: () => void; search:
         {groups.map(({ title, art, links }) => (
           <section key={title} className="min-w-0">
             <div className="flex items-center gap-3 md:block">
-              <Image alt="" src={`/clinical/${art}.webp`} unoptimized width={320} height={96}
-                className="size-12 rounded-xl object-cover md:mb-3 md:h-24 md:w-full" />
+              <div className="relative size-12 shrink-0 overflow-hidden rounded-xl md:mb-3 md:h-24 md:w-full">
+                <ClinicalArt src={`/clinical/${art}.webp`} className="object-cover" />
+              </div>
               <h3 className="text-2xl font-semibold tracking-tight">{title}</h3>
             </div>
             <ul className="mt-3 grid gap-2">

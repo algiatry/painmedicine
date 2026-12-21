@@ -1,4 +1,4 @@
-import Image from "next/image";
+import ClinicalArt from "./ClinicalArt";
 import Link from "next/link";
 
 const guides = {
@@ -14,7 +14,7 @@ export default function GuideCard({ name }: { name: keyof typeof guides }) {
     <Link href={guide.href} prefetch={false}
       className="@container/card group flex h-full min-w-0 overflow-hidden rounded-lg border border-line bg-surface text-ink hover:border-brand md:flex-col">
       <span className="relative hidden w-[32%] shrink-0 overflow-hidden bg-plate @min-[15rem]/card:block md:block md:aspect-[1.85] md:w-full">
-        <Image src={guide.art} alt="" fill unoptimized className="object-cover object-[center_38%]" />
+        <ClinicalArt src={guide.art} className="object-cover object-[center_38%]" />
       </span>
       <span className="flex min-h-16 min-w-0 flex-1 items-center justify-between gap-2 p-3 wrap-anywhere md:p-4">
         <span>
