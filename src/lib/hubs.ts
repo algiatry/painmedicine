@@ -518,6 +518,11 @@ export const HUBS: Hub[] = [
         blurb: "Check the US application status and evidence from surgery trials.",
       },
       {
+        title: "Regenerative medicine for pain",
+        href: "/future-of-pain-medicine/regenerative-medicine",
+        blurb: "Compare PRP, stem cells, exosomes and prolotherapy. See how teams around the world measured relief and quality of life.",
+      },
+      {
         title: "Can BPC-157 or TB-500 relieve pain?",
         href: "/future-of-pain-medicine/peptides",
         blurb: "Look behind the knee pain numbers and see what peptide studies measured in people.",

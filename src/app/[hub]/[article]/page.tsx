@@ -82,6 +82,13 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "replacement", question: "When is joint replacement an option?" },
     { id: "visit-questions", question: "What should I ask about my treatment options?" },
   ],
+  "/future-of-pain-medicine/regenerative-medicine": [
+    { id: "relief", question: "How much pain relief?" },
+    { id: "quality", question: "Does quality of life improve?" },
+    { id: "global", question: "How many people could benefit?" },
+    { id: "teams", question: "Who studied these treatments?" },
+    { id: "safety", question: "What should I ask a clinic?" },
+  ],
   "/future-of-pain-medicine/peptides": [
     { id: "knee", question: "What does 11 out of 12 mean?" },
     { id: "research", question: "How many people have been studied?" },

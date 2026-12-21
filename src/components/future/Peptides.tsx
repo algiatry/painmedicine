@@ -26,6 +26,7 @@ export default function Peptides() {
         reported that seven of the twelve described relief lasting more than
         six months. This was the same group of patients counted again.
       </P>
+      <P>For a knee study with a comparison group, see how <Link className={link} href="/future-of-pain-medicine/regenerative-medicine#relief">platelet-rich plasma compared with saline</Link>.</P>
       <H2 id="research">How much human research is there?</H2>
       <P>
         Of 36 studies in that sports medicine review, 35 were preclinical.
