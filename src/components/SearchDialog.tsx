@@ -3,23 +3,17 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { takeEntries } from "@/lib/searchEntries";
 import SearchResult from "./SearchResult";
 import SearchIcon from "./SearchIcon";
 import SearchBrowsePaths from "@/components/SearchBrowsePaths";
-import { prepare, search, suggestSpelling, type PreparedEntry, type SearchEntry } from "@/lib/search";
+import { prepare, search, suggestSpelling, type PreparedEntry } from "@/lib/search";
 
 /** Starting points shown before anything is typed. */
 const SUGGESTIONS = ["Low back pain", "Sciatica", "Nerve pain", "Opioids", "Nociplastic"];
 
 // Keep the prepared index across dialog mounts and retry a failed request.
 let pendingIndex: Promise<PreparedEntry[]> | undefined;
-
-async function fetchIndex() {
-  const response = await fetch("/search-index.json");
-  if (!response.ok) throw new Error(String(response.status));
-  const entries: SearchEntry[] = await response.json();
-  return prepare(entries);
-}
 
 export default function SearchDialog({ onClose, initialQuery = "" }: { onClose: () => void; initialQuery?: string }) {
   const router = useRouter();
@@ -53,7 +47,7 @@ export default function SearchDialog({ onClose, initialQuery = "" }: { onClose: 
   }
 
   function loadIndex() {
-    pendingIndex ??= fetchIndex();
+    pendingIndex ??= takeEntries().then(prepare);
     pendingIndex.then(setIndex, () => {
       pendingIndex = undefined;
       setFailed(true);

@@ -1,10 +1,10 @@
 "use client";
 
-import { lazy, Suspense, useEffect, useEffectEvent } from "react";
+import { Suspense, useEffect, useEffectEvent } from "react";
 import Link from "next/link";
 import SearchIcon from "./SearchIcon";
 
-const SearchDialog = lazy(() => import("./SearchDialog"));
+import SearchDialog from "@/components/LazySearchDialog";
 
 export default function SiteSearch({ open, onOpen, onClose }: {
   open: boolean;
