@@ -313,6 +313,8 @@ export default function NeuropathicPain() {
         follows all of it.
       </P>
 
+      <P><Link className={link} href="/treatments/cannabis-and-cannabinoids#evidence">How much nerve pain relief did THC and CBD trials find?</Link></P>
+
       <H2 id="specialist">When to bring in a specialist</H2>
       <P>
         If nerve pain is still running your nights after a cause hunt and a

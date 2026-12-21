@@ -1489,81 +1489,34 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "cannabis-and-cannabinoids",
     title: "Cannabis and cannabinoids for pain",
-    seoTitle: "Can Cannabis, THC or CBD Ease Chronic Pain?",
-    description:
-      "Review the evidence on pain relief, side effects, FDA approvals and the limits of long-term research on cannabis and cannabinoids.",
+    seoTitle: "CBD, THC and Cannabis for Chronic Pain | Benefits and Risks",
+    description: "Compare THC and CBD for nerve pain, arthritis and fibromyalgia. See how often pain, sleep and function improve, plus side effects and medication risks.",
     status: "sourced",
-    lastUpdated: "2026-11-20",
-    answer:
-      "In pooled clinical trials, cannabis-based medicines give a small to very small improvement in chronic pain, physical function, and sleep, with common side effects such as dizziness and drowsiness. The FDA has not approved cannabis for any condition. A leading guideline gives a weak recommendation for a trial alongside standard care when that care has not been enough.",
+    lastUpdated: "2026-12-21",
+    answer: "Some THC-containing medicines offer small average improvements in chronic pain over one to six months. CBD alone did not outperform placebo in trials of knee arthritis or fibromyalgia. Better sleep is possible, but dizziness and drowsiness can make daily activities harder. Long-term benefits remain uncertain.",
     faqs: [
-      {
-        question: "Does cannabis help chronic pain?",
-        answer:
-          "On average, a little. A 2021 review of 32 trials found that non-inhaled medical cannabis or cannabinoids gave a small improvement in pain: about 10 more people in every 100 reached a noticeable improvement than with placebo. A separate review for the International Association for the Study of Pain judged the trials too weak to support or refute claims of efficacy. Most trials were in nerve pain and lasted under six months.",
-      },
-      {
-        question: "What are the side effects of cannabis-based medicines?",
-        answer:
-          "Dizziness, drowsiness, nausea, and trouble with attention or thinking are the most common. In a Cochrane review of nerve-pain trials, nervous-system side effects affected 61% of people on cannabis-based medicines compared with 29% on placebo, and psychiatric side effects 17% compared with 5%. Long-term risks were not measured in those trials.",
-      },
-      {
-        question: "Is CBD by itself effective for pain?",
-        answer:
-          "There is little good trial evidence either way. Most of the studied pain effect comes from products containing THC. CBD does not cause a high, but it is not risk-free: the NIH notes it has been associated with liver injury and with interactions with other medicines. CBD products sold in shops are not FDA-approved, so mention them to your pharmacist or clinician.",
-      },
-      {
-        question: "Is medical cannabis FDA-approved for pain?",
-        answer:
-          "No. The FDA has not approved cannabis for the treatment of any disease or condition. It has approved one purified CBD medicine and three synthetic cannabinoid medicines, none of them for pain. Products from dispensaries and shops have not passed the purity, strength, and consistency testing an approved medicine requires. State laws differ and continue to change.",
-      },
-      {
-        question: "Can you become dependent on cannabis?",
-        answer:
-          "Yes. Some people who use cannabis develop cannabis use disorder, with craving, withdrawal, and loss of control over use. Cannabis has also been linked to a higher risk of motor vehicle crashes, falls and injuries in older adults, and psychosis in people predisposed to it. If use is becoming hard to control, the SAMHSA National Helpline is 1-800-662-HELP (4357).",
-      },
+      { question: "Does cannabis help chronic pain?", answer: "A review estimated that about 10 extra people per 100 had noticeable pain relief with non-inhaled cannabinoids compared with placebo. That estimate combines different products and conditions. It cannot predict the effect of a particular CBD oil or gummy." },
+      { question: "Is CBD by itself effective for pain?", answer: "Oral CBD showed no clear benefit over placebo in knee or hand arthritis trials. In a fibromyalgia trial, the placebo group improved more. A clinician or pharmacist can check how CBD could interact with your medicines." },
+      { question: "What are the side effects of cannabis-based medicines?", answer: "Dizziness, drowsiness, nausea and difficulty concentrating can occur. CBD can also affect the liver and interact with prescription medicines." },
+      { question: "Is medical cannabis FDA-approved for pain?", answer: "No. FDA approvals for specific cannabinoid medicines cover other uses. Permission to buy medical cannabis under state law does not mean the product has FDA approval for pain." },
+      { question: "Can you become dependent on cannabis?", answer: "Yes. Cravings, withdrawal and difficulty cutting down can be signs of cannabis use disorder. Talk with a healthcare professional if use is interfering with your life." },
     ],
     references: [
-      {
-        source: "The BMJ / PubMed",
-        title: "Wang et al. – Medical cannabis or cannabinoids for chronic non-cancer and cancer related pain: a systematic review and meta-analysis of randomised clinical trials",
-        url: "https://pubmed.ncbi.nlm.nih.gov/34497047/",
-      },
-      {
-        source: "The BMJ / PubMed",
-        title: "Busse et al. – Medical cannabis or cannabinoids for chronic pain: a clinical practice guideline",
-        url: "https://pubmed.ncbi.nlm.nih.gov/34497062/",
-      },
-      {
-        source: "Pain (IASP) / PubMed",
-        title: "Fisher et al. – Cannabinoids, cannabis, and cannabis-based medicine for pain management: a systematic review of randomised controlled trials",
-        url: "https://pubmed.ncbi.nlm.nih.gov/32804836/",
-      },
-      {
-        source: "Cochrane / PubMed",
-        title: "Mücke et al. – Cannabis-based medicines for chronic neuropathic pain in adults",
-        url: "https://pubmed.ncbi.nlm.nih.gov/29513392/",
-      },
-      {
-        source: "Annals of Internal Medicine / PubMed",
-        title: "McDonagh et al. – Cannabis-based products for chronic pain: a systematic review",
-        url: "https://pubmed.ncbi.nlm.nih.gov/35667066/",
-      },
-      {
-        source: "FDA",
-        title: "FDA and Cannabis: Research and Drug Approval Process",
-        url: "https://www.fda.gov/news-events/public-health-focus/fda-and-cannabis-research-and-drug-approval-process",
-      },
-      {
-        source: "NIH / NCCIH",
-        title: "Cannabis (Marijuana) and Cannabinoids: What You Need To Know",
-        url: "https://www.nccih.nih.gov/health/cannabis-marijuana-and-cannabinoids-what-you-need-to-know",
-      },
-      {
-        source: "Federal Register / DEA",
-        title: "Schedules of Controlled Substances: Rescheduling of Marijuana (proposed rule, 91 FR 22777)",
-        url: "https://www.federalregister.gov/documents/2026/04/28/2026-08177/schedules-of-controlled-substances-rescheduling-of-marijuana",
-      },
+      { source: "PubMed", title: "Cannabis-Based Products for Chronic Pain : An Updated Systematic Review", url: "https://pubmed.ncbi.nlm.nih.gov/41429020/" },
+      { source: "PubMed", title: "Cannabis-based medicines for chronic neuropathic pain in adults", url: "https://pubmed.ncbi.nlm.nih.gov/41548880/" },
+      { source: "PubMed", title: "Cannabidiol versus placebo in patients with fibromyalgia: a randomised, double-blind, placebo-controlled, parallel-group, single-centre trial", url: "https://pubmed.ncbi.nlm.nih.gov/40846590/" },
+      { source: "PubMed", title: "Oral cannabidiol (CBD) as add-on to paracetamol for painful chronic osteoarthritis of the knee: a randomized, double-blind, placebo-controlled clinical trial", url: "https://pubmed.ncbi.nlm.nih.gov/38033459/" },
+      { source: "PubMed", title: "Cannabidiol treatment in hand osteoarthritis and psoriatic arthritis: a randomized, double-blind, placebo-controlled trial", url: "https://pubmed.ncbi.nlm.nih.gov/34510141/" },
+      { source: "PubMed", title: "Medical cannabis or cannabinoids for chronic non-cancer and cancer related pain: a systematic review and meta-analysis of randomised clinical trials", url: "https://pubmed.ncbi.nlm.nih.gov/34497047/" },
+      { source: "PubMed", title: "Cannabis or Cannabinoids for the Management of Chronic Noncancer Pain: Best Practice Advice From the American College of Physicians", url: "https://pubmed.ncbi.nlm.nih.gov/40183677/" },
+      { source: "PubMed", title: "Medical cannabis or cannabinoids for chronic pain: a clinical practice guideline", url: "https://pubmed.ncbi.nlm.nih.gov/34497062/" },
+      { source: "PubMed", title: "Use of Cannabidiol and Cannabigerol in the Treatment of Trigeminal Neuralgia and Postherpetic Pain", url: "https://pubmed.ncbi.nlm.nih.gov/41281696/" },
+      { source: "PubMed", title: "Effect of cannabidiol, cannabinol and tetrahydrocannabivarin in managing inflammatory pain", url: "https://pubmed.ncbi.nlm.nih.gov/42151379/" },
+      { source: "NIH / NCCIH", title: "Cannabis and cannabinoids", url: "https://www.nccih.nih.gov/health/cannabis-marijuana-and-cannabinoids-what-you-need-to-know" },
+      { source: "CDC", title: "Cannabis use disorder", url: "https://www.cdc.gov/cannabis/health-effects/cannabis-use-disorder.html" },
+      { source: "FDA", title: "Regulation of cannabis and cannabis-derived products, including CBD", url: "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd" },
+      { source: "Health Canada", title: "Cannabis for medical purposes under the Cannabis Act", url: "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/medical-use-cannabis.html" },
+      { source: "NICE", title: "Cannabis-based medicinal products, section 1.2 on chronic pain", url: "https://www.nice.org.uk/guidance/ng144/chapter/Recommendations#chronic-pain" },
     ],
     related: [
       {
