@@ -1393,7 +1393,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn which limb changes can suggest CRPS, how the Budapest criteria guide diagnosis and where movement and mirror therapy fit.",
     status: "sourced",
-    lastUpdated: "2026-08-28",
+    lastUpdated: "2026-12-21",
     answer:
       "Complex regional pain syndrome (CRPS) is severe, persistent limb pain out of proportion to the injury that started it, usually a fracture, surgery, or sprain, in a limb that visibly changes: color, temperature, swelling, sweating, movement. It is rare, real, and time-sensitive: recognized and treated early, with movement at the center, most people improve substantially.",
     faqs: [

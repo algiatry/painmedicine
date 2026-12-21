@@ -254,18 +254,12 @@ export default function Crps() {
         , short early anti-inflammatory strategies, bone-targeted drugs
         with promising trial results, with honesty that no single pill
         has proven itself the answer. Sympathetic nerve blocks can help
-        selected patients, with mixed trial evidence. And for CRPS that
-        resists all of it, neuromodulation has real receipts:{" "}
-        <strong>spinal cord stimulation</strong> proved itself in CRPS in
-        a randomized trial back in 2000, and{" "}
-        <strong>dorsal root ganglion stimulation</strong> (pinpoint
-        stimulation of the nerve cluster serving the painful territory)
-        beat conventional stimulation head-to-head in the ACCURATE trial,
-        making CRPS the condition where{" "}
-        <Link href="/future-of-pain-medicine/neuromodulation" className={link}>
-          next-generation neuromodulation
+        selected patients, with mixed trial evidence. For persistent lower limb CRPS, the ACCURATE trial found
+        that more people met the three-month pain relief and safety goals with{" "}
+        <Link href="/future-of-pain-medicine/neuromodulation#precise" className={link}>
+          dorsal root ganglion stimulation
         </Link>{" "}
-        earned its reputation. Psychological support belongs in the plan
+        than with conventional spinal cord stimulation. Psychological support belongs in the plan
         too. CRPS is not a psychological condition, but pain this severe
         deserves every ally, and fear of movement is a treatment
         target in its own right.
