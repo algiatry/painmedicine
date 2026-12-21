@@ -518,6 +518,11 @@ export const HUBS: Hub[] = [
         blurb: "Check the US application status and evidence from surgery trials.",
       },
       {
+        title: "Can human growth hormone relieve pain?",
+        href: "/future-of-pain-medicine/growth-hormone",
+        blurb: "Compare fibromyalgia pain scores and see what trials in arthritis and surgery measured.",
+      },
+      {
         title: "How to read a pain clinical trial",
         href: "/future-of-pain-medicine/reading-clinical-trials",
         blurb: "Try a fictional trial and see how a placebo group changes what a headline means.",

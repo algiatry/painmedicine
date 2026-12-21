@@ -159,6 +159,8 @@ test("everyday questions lead to relevant guides and care navigation", () => {
     ["duplicate ingredients", "/treatments/medication-organ-safety"],
     ["interventional pain specialist", "/treatments/interventional-procedures"],
     ["interventional pain medicine", "/treatments/interventional-procedures"],
+    ["HGH for pain", "/future-of-pain-medicine/growth-hormone"],
+    ["somatropin", "/future-of-pain-medicine/growth-hormone"],
     ["placebo effect example", "/understanding-pain/the-placebo-effect"],
     ["placebo effect psychology", "/understanding-pain/the-placebo-effect"],
     ["placebo conditioning", "/understanding-pain/the-placebo-effect"],

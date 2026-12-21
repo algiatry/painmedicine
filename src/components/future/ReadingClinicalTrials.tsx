@@ -25,6 +25,8 @@ export default function ReadingClinicalTrials() {
       </ol>
       <P>Try this with the <Link className={link} href="/research-observatory/pain-after-surgery#NCT05558410">suzetrigine abdominal surgery trial</Link>. Follow the registry link and look for the change in pain intensity over 48 hours. Compare that time window with the measurements in the other studies before comparing headlines.</P>
 
+      <P>In a <Link className={link} href="/future-of-pain-medicine/growth-hormone#timing">growth hormone trial for fibromyalgia</Link>, the placebo group switched treatments halfway through the treatment period. Compare the results before and after the switch.</P>
+
       <H2 id="missing-results">What if the record says “Completed”?</H2>
       <P>Completion describes the study’s status. Results can appear later or in a separate paper. If the only result you can find is a sponsor announcement, check which outcomes it covers and which safety details are missing. A study can finish even if the treatment failed to help.</P>
       <P>Approval is a separate question. Check the regulator’s decision for the specific condition and population. The <Link className={link} href="/future-of-pain-medicine/pipeline">treatment pipeline</Link> separates approved uses from ongoing research.</P>
