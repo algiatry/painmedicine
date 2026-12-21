@@ -538,9 +538,9 @@ export const HUBS: Hub[] = [
         blurb: "Try a fictional trial and see how a placebo group changes what a headline means.",
       },
       {
-        title: "Next-generation neuromodulation",
+        title: "Neuromodulation for pain",
         blurb:
-          "How do some spinal cord stimulators adjust as you move, and how do they differ from devices that work outside the body?",
+          "Compare implanted and noninvasive devices by diagnosis, pain relief, daily function and risks.",
         href: "/future-of-pain-medicine/neuromodulation",
       },
       {

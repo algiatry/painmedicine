@@ -82,6 +82,14 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "replacement", question: "When is joint replacement an option?" },
     { id: "visit-questions", question: "What should I ask about my treatment options?" },
   ],
+  "/future-of-pain-medicine/neuromodulation": [
+    { id: "old-idea", question: "Does it help low back pain?" },
+    { id: "cant-feel", question: "What about diabetic nerve pain?" },
+    { id: "precise", question: "How do DRG and PNS differ?" },
+    { id: "no-surgery", question: "Can I avoid an implant?" },
+    { id: "listen", question: "Is closed-loop stimulation AI?" },
+    { id: "arc", question: "What risks and costs should I ask about?" },
+  ],
   "/future-of-pain-medicine/regenerative-medicine": [
     { id: "relief", question: "How much pain relief?" },
     { id: "quality", question: "Does quality of life improve?" },

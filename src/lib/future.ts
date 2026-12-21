@@ -254,55 +254,27 @@ export const FUTURE_ARTICLES: Article[] = [
   {
     hub: "future-of-pain-medicine",
     slug: "neuromodulation",
-    title: "Next-generation neuromodulation",
-    seoTitle: "How New Nerve Stimulators Target Pain",
-    description:
-      "Explore advances in neuromodulation, from spinal cord devices that adjust as you move to targeted nerve and noninvasive brain stimulation.",
+    title: "Neuromodulation for pain",
+    seoTitle: "Neuromodulation for Pain | Spinal Cord, DRG, PNS and rTMS",
+    description: "Compare spinal cord, DRG, peripheral nerve and brain stimulation for pain. See trial results by condition, quality of life, risks and follow-up needs.",
     status: "sourced",
-    lastUpdated: "2026-10-04",
-    answer:
-      "Neuromodulation treats pain with carefully placed electricity instead of drugs, and it is getting far more precise. Newer systems can stimulate without the old tingling sensation, read the spinal cord's own signals and adjust themselves in real time, target a single cluster of nerves, or work entirely from outside the skull. The shared idea is stimulation matched to the person, not a fixed setting.",
+    lastUpdated: "2026-12-21",
+    answer: "Neuromodulation uses electrical or magnetic pulses to change how the nervous system processes pain. Some people with diabetic nerve pain or complex regional pain syndrome get substantial relief. For low back pain, a six-month placebo comparison found little benefit. The diagnosis, device and comparison treatment all matter.",
     faqs: [
-      {
-        question: "What is spinal cord stimulation?",
-        answer:
-          "An implanted device delivers mild electrical pulses near the spinal cord to interrupt pain signals before they reach the brain. It is used mainly for chronic back and leg pain and some nerve pain when other treatments have not worked well enough.",
-      },
-      {
-        question: "What makes the newer stimulators different?",
-        answer:
-          "Older stimulators masked pain with a constant tingling (paresthesia) at a fixed setting. Newer approaches can be paresthesia-free (high-frequency 10 kHz stimulation), closed-loop – measuring the spinal cord's response and adjusting more than 100 times a second, or aimed at the dorsal root ganglion for focal, hard-to-reach pain.",
-      },
-      {
-        question: "Can pain be treated without surgery or an implant?",
-        answer:
-          "Sometimes. Non-invasive brain stimulation such as rTMS (magnetic pulses over the scalp) is being studied for drug-resistant nerve pain and fibromyalgia. The evidence is growing but still mixed, so it is a promising option under investigation rather than a settled standard of care.",
-      },
+      { question: "How long does spinal cord stimulation relieve pain?", answer: "Some participants with diabetic nerve pain reported relief two years after implantation. The follow-up included people who switched treatments, so it cannot tell us how many would have improved with medical care alone." },
+      { question: "Is a nerve stimulator always permanent?", answer: "No. A temporary spinal cord stimulation trial can help you and your care team decide whether to proceed with an implant. Magnetic brain stimulation uses an external coil." },
+      { question: "Can stimulation reduce pain without improving quality of life?", answer: "Yes. In one trial, magnetic stimulation over the motor cortex reduced nerve pain more than sham treatment, but the groups saw similar changes in sleep and quality of life." },
     ],
     references: [
-      {
-        source: "NeurologyLive",
-        title:
-          "FDA Approves Nevro Senza (10 kHz SCS) for Painful Diabetic Neuropathy",
-        url: "https://www.neurologylive.com/view/fda-approves-senza-system-chronic-pain-diabetic-neuropathy",
-      },
-      {
-        source: "Abbott",
-        title:
-          "ACCURATE trial – dorsal root ganglion stimulation vs. traditional SCS for CRPS",
-        url: "https://abbott.mediaroom.com/2017-01-17-New-Data-Confirms-Abbotts-Dorsal-Root-Ganglion-Stimulation-Offers-Greater-Treatment-Success-over-Traditional-Spinal-Cord-Stimulation",
-      },
-      {
-        source: "Saluda Medical",
-        title: "FDA approval of the Evoke closed-loop (ECAP) SCS system",
-        url: "https://www.saludamedical.com/press-releases/saluda-medical-receives-fda-approval-for-the-evoke-spinal-cord-stimulation-system-to-treat-chronic-intractable/",
-      },
-      {
-        source: "NCBI / PMC",
-        title:
-          "Bai et al. – Repetitive transcranial magnetic stimulation regulates neuroinflammation in neuropathic pain (review)",
-        url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10167032/",
-      },
+      { source: "PubMed", title: "Effect of High-frequency (10-kHz) Spinal Cord Stimulation in Patients With Painful Diabetic Neuropathy: A Randomized Clinical Trial", url: "https://pubmed.ncbi.nlm.nih.gov/33818600/" },
+      { source: "PubMed", title: "Long-term efficacy of high-frequency (10 kHz) spinal cord stimulation for the treatment of painful diabetic neuropathy: 24-Month results of a randomized controlled trial", url: "https://pubmed.ncbi.nlm.nih.gov/37536514/" },
+      { source: "PubMed", title: "Spinal cord stimulation for low back pain", url: "https://pubmed.ncbi.nlm.nih.gov/36878313/" },
+      { source: "PubMed", title: "Dorsal root ganglion stimulation yielded higher treatment success rate for complex regional pain syndrome and causalgia at 3 and 12 months: a randomized comparative trial", url: "https://pubmed.ncbi.nlm.nih.gov/28030470/" },
+      { source: "PubMed", title: "Percutaneous peripheral nerve stimulation for the treatment of chronic neuropathic postamputation pain: a multicenter, randomized, placebo-controlled trial", url: "https://pubmed.ncbi.nlm.nih.gov/30954936/" },
+      { source: "PubMed", title: "Repetitive transcranial magnetic stimulation for neuropathic pain: a randomized multicentre sham-controlled trial", url: "https://pubmed.ncbi.nlm.nih.gov/34196698/" },
+      { source: "PubMed", title: "ECAP-controlled closed-loop versus open-loop SCS for the treatment of chronic pain: 36-month results of the EVOKE blinded randomized clinical trial", url: "https://pubmed.ncbi.nlm.nih.gov/37640452/" },
+      { source: "PubMed", title: "Development of Machine Learning-Based Models to Predict Treatment Response to Spinal Cord Stimulation", url: "https://pubmed.ncbi.nlm.nih.gov/35179133/" },
+      { source: "PubMed", title: "Evidence-based consensus guidelines on patient selection and trial stimulation for spinal cord stimulation therapy for chronic non-cancer pain", url: "https://pubmed.ncbi.nlm.nih.gov/37001888/" },
     ],
     related: [
       {
