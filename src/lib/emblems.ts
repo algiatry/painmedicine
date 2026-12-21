@@ -172,6 +172,9 @@ export const EMBLEMS: Record<string, string> = {
 
   // ——— The future ———
 
+  peptides: g(
+    `<path stroke="${S}" d="M10 29l9-9m10 8 9-9"/><circle stroke="${T}" cx="8" cy="32" r="5"/><circle stroke="${A}" cx="21" cy="17" r="5"/><path stroke="${S}" d="M24 21l4 6"/><circle stroke="${T}" cx="31" cy="31" r="5"/><circle stroke="${A}" cx="40" cy="15" r="5"/>`,
+  ),
   // Stages narrowing toward the one that gets through.
   "growth-hormone": g(
     `<path stroke="${S}" d="M6 6v36h36"/><path stroke="${T}" d="M12 12l24 13"/><path stroke="${A}" d="M12 18l24 12"/>`,

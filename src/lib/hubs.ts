@@ -518,6 +518,11 @@ export const HUBS: Hub[] = [
         blurb: "Check the US application status and evidence from surgery trials.",
       },
       {
+        title: "Can BPC-157 or TB-500 relieve pain?",
+        href: "/future-of-pain-medicine/peptides",
+        blurb: "Look behind the knee pain numbers and see what peptide studies measured in people.",
+      },
+      {
         title: "Can human growth hormone relieve pain?",
         href: "/future-of-pain-medicine/growth-hormone",
         blurb: "Compare fibromyalgia pain scores and see what trials in arthritis and surgery measured.",

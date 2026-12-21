@@ -96,6 +96,7 @@ export default function GrowthHormone() {
         can follow the treatment plan. The registry had no posted results
         when we checked in December 2026.
       </P>
+      <P>Some peptides stimulate the body to release growth hormone. See what researchers measured in <Link className={link} href="/future-of-pain-medicine/peptides#hormones">studies of CJC-1295 and ipamorelin</Link>.</P>
       <H2 id="risks">Can growth hormone itself cause pain?</H2>
       <P>
         Yes. Somatropin can cause fluid retention, joint or muscle pain and
