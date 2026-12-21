@@ -6,8 +6,8 @@
     "node": "24.x"
   },
   "scripts": {
-    "predev": "tsx scripts/illustrations.ts",
-    "prebuild": "tsx scripts/illustrations.ts",
+    "predev": "tsx scripts/illustrations.ts && node scripts/clinical-images.mjs",
+    "prebuild": "tsx scripts/illustrations.ts && node scripts/clinical-images.mjs",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
@@ -38,6 +38,7 @@
     "@types/react-dom": "^19",
     "eslint": "^10.17.0",
     "eslint-config-next": "16.5.1",
+    "sharp": "0.35.6",
     "tailwindcss": "^4",
     "tsx": "^4.23.15",
     "typescript": "^6"

@@ -1,3 +1,4 @@
+import ClinicalArt from "./ClinicalArt";
 import Image from "next/image";
 import Link from "next/link";
 import { TREATMENT_COMPARISON } from "@/lib/site";
@@ -77,9 +78,9 @@ export default function PatientNextSteps({ path, children }: { path: string; chi
     <nav aria-labelledby="patient-next-steps"
       className="no-print @container mt-6 rounded-2xl border border-line bg-surface p-4 shadow-sm sm:p-5">
       <div className="grid grid-cols-[1fr_auto] items-center gap-3 @min-[52rem]:grid-cols-[12rem_1fr] @min-[52rem]:gap-x-6">
-        {/* eslint-disable-next-line @next/next/no-img-element -- Locally compressed decorative WebP. */}
-        <img src={pathway.art} width={760} height={504} alt="" loading="lazy" decoding="async"
-          className="col-start-2 row-start-1 w-16 rounded-lg bg-evergreen @min-[52rem]:col-start-1 @min-[52rem]:row-span-3 @min-[52rem]:w-full @min-[52rem]:rounded-xl" />
+        <div className="relative col-start-2 row-start-1 aspect-[760/504] w-16 overflow-hidden rounded-lg bg-evergreen @min-[52rem]:col-start-1 @min-[52rem]:row-span-3 @min-[52rem]:w-full @min-[52rem]:rounded-xl">
+          <ClinicalArt src={pathway.art} className="object-cover" />
+        </div>
         <span id="patient-next-steps" className="col-start-1 row-start-1 text-sm font-bold tracking-widest text-brand-strong uppercase @min-[52rem]:col-start-2">
           Choose your next step
         </span>

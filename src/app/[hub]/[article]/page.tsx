@@ -1,6 +1,6 @@
 import figureMenus from "@/generated/figureMenus.json";
 import { relatedGroups } from "@/lib/relatedGuides";
-import Image from "next/image";
+import ClinicalArt from "@/components/ClinicalArt";
 import { guideCover } from "@/lib/guideCover";
 import GuideIllustrations from "@/components/GuideIllustrations";
 import GuideNextSteps from "@/components/GuideNextSteps";
@@ -234,7 +234,7 @@ export default async function ArticlePage({
           </div>
         </div>
         <div className="guide-cover no-print">
-          <Image src={guideCover(a)} alt="" fill unoptimized loading="eager" fetchPriority="high" className="object-cover" />
+          <ClinicalArt src={guideCover(a)} eager className="object-cover" />
         </div>
       </header>
       <GuideReader key={articlePath} engagementArticle={engagementArticle} />
