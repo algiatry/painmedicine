@@ -115,6 +115,7 @@ export const ALIASES: Record<string, string> = {
   "/future-of-pain-medicine/psychedelics": "psilocybin LSD psychedelics psychedelic therapy magic mushrooms microdosing cluster headache migraine fibromyalgia neuroplasticity",
   "/future-of-pain-medicine/longevity": "longevity anti aging metformin knee pain low dose naltrexone LDN fibromyalgia NAD+ nicotinamide riboside senolytics biological age mitochondria inflammation",
   "/future-of-pain-medicine/glp-1": "GLP-1 GLP1 semaglutide Wegovy Ozempic tirzepatide Zepbound Mounjaro liraglutide knee arthritis weight loss fibromyalgia STEP 9",
+  "/future-of-pain-medicine/microbiome": "gut microbiome microbiota probiotics prebiotics synbiotics gut brain axis low FODMAP gut bacteria migraine fibromyalgia stool testing",
   "/future-of-pain-medicine/peptides": "BPC-157 BPC157 TB-500 TB500 thymosin beta 4 CJC-1295 CJC1295 ipamorelin peptides knee pain tendon injury",
   "/future-of-pain-medicine/growth-hormone": "HGH human growth hormone somatropin rhGH IGF-1 fibromyalgia knee arthritis pain relief NCT00933686",
   "/future-of-pain-medicine/reading-clinical-trials": "how to read clinical trial results primary outcome placebo control group",
