@@ -82,6 +82,12 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "replacement", question: "When is joint replacement an option?" },
     { id: "visit-questions", question: "What should I ask about my treatment options?" },
   ],
+  "/future-of-pain-medicine/growth-hormone": [
+    { id: "fibromyalgia", question: "How did HGH compare with placebo?" },
+    { id: "timing", question: "Why did later results look better?" },
+    { id: "joints", question: "What about knee or shoulder pain?" },
+    { id: "risks", question: "Can HGH cause pain?" },
+  ],
   "/future-of-pain-medicine/pipeline": [
     { id: "compare-candidates", question: "Which companies and treatments are in the tracker?" },
     { id: "pipeline-stage-board", question: "How far along is each treatment?" },

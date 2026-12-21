@@ -282,6 +282,8 @@ export default function Fibromyalgia() {
         field goes next.
       </P>
 
+      <P><Link className={link} href="/future-of-pain-medicine/growth-hormone#fibromyalgia">Compare growth hormone and placebo in fibromyalgia trials</Link> and see why early and later results differ.</P>
+
       <H2 id="specialist">When to bring in a specialist</H2>
       <P>
         Diagnosis often starts with rheumatology, the mimics live there,
