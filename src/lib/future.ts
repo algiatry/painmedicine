@@ -127,6 +127,37 @@ export const FUTURE_ARTICLES: Article[] = [
 
   {
     hub: "future-of-pain-medicine",
+    slug: "peptides",
+    title: "Can BPC-157 or TB-500 relieve pain?",
+    seoTitle: "BPC-157 and TB-500 for Pain Relief | Human Studies and Risks",
+    description: "See what 16 knee patients reported after peptide injections. Compare human studies of BPC-157, TB-500, CJC-1295 and ipamorelin with FDA safety concerns.",
+    status: "sourced",
+    lastUpdated: "2026-12-20",
+    answer: "We do not yet know whether BPC-157 or TB-500 reliably relieves joint or tendon pain. A small knee study found that most people felt better after BPC-157, but it had no comparison group. Neither peptide has FDA approval for pain relief, and important safety questions remain.",
+    faqs: [
+      { question: "Can BPC-157 repair a torn tendon in people?", answer: "Animal studies suggest possible effects on tissue repair. The human knee study asked about pain and could not establish that a torn tendon healed. A registered shoulder study has yet to report results." },
+      { question: "Does combining BPC-157 and TB-500 work better?", answer: "The knee study included only four people who received a combination described as BPC-157 and thymosin beta-4. It cannot show whether adding TB-500 improves relief." },
+      { question: "Does a compounded peptide have FDA approval?", answer: "No. The FDA does not verify a compounded drug’s safety, effectiveness or quality before it is marketed." },
+    ],
+    references: [
+      { source: "PubMed", title: "Poolton et al. – Human evidence for BPC-157 in orthopaedic and regenerative medicine", url: "https://pubmed.ncbi.nlm.nih.gov/42885452/" },
+      { source: "PubMed", title: "Lee et al. – Intra-Articular Injection of BPC 157 for Multiple Types of Knee Pain", url: "https://pubmed.ncbi.nlm.nih.gov/34324435/" },
+      { source: "PubMed", title: "Vasireddi et al. – Emerging Use of BPC-157 in Orthopaedic Sports Medicine", url: "https://pubmed.ncbi.nlm.nih.gov/40756949/" },
+      { source: "PubMed", title: "Teichman et al. – Prolonged stimulation of growth hormone (GH) and insulin-like growth factor I secretion by CJC-1295", url: "https://pubmed.ncbi.nlm.nih.gov/16352683/" },
+      { source: "PubMed", title: "Beck et al. – Prospective, randomized, controlled, proof-of-concept study of the Ghrelin mimetic ipamorelin", url: "https://pubmed.ncbi.nlm.nih.gov/25331030/" },
+      { source: "FDA", title: "Compounding substances that may present significant safety risks", url: "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks" },
+      { source: "FDA", title: "Compounding and the FDA", url: "https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers" },
+      { source: "ClinicalTrials.gov", title: "BPC 157 for acute hamstring muscle strain repair", url: "https://clinicaltrials.gov/study/NCT07437547" },
+      { source: "ClinicalTrials.gov", title: "Impact of BPC-157 on recovery following rotator cuff repair surgery", url: "https://clinicaltrials.gov/study/NCT07803250" },
+    ],
+    related: [
+      { title: "Reading clinical trials", href: "/future-of-pain-medicine/reading-clinical-trials", blurb: "See why a comparison group changes the answer." },
+      { title: "Knee and hip osteoarthritis", href: "/conditions/knee-and-hip-osteoarthritis", blurb: "Compare treatment options for joint pain." },
+      { title: "Growth hormone for pain", href: "/future-of-pain-medicine/growth-hormone", blurb: "Compare pain scores in placebo-controlled research." },
+    ],
+  },
+  {
+    hub: "future-of-pain-medicine",
     slug: "growth-hormone",
     title: "Can human growth hormone relieve pain?",
     seoTitle: "HGH for Pain Relief in Fibromyalgia and Arthritis",

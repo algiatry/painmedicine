@@ -82,6 +82,13 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "replacement", question: "When is joint replacement an option?" },
     { id: "visit-questions", question: "What should I ask about my treatment options?" },
   ],
+  "/future-of-pain-medicine/peptides": [
+    { id: "knee", question: "What does 11 out of 12 mean?" },
+    { id: "research", question: "How many people have been studied?" },
+    { id: "tb500", question: "Was TB-500 tested?" },
+    { id: "hormones", question: "What about CJC-1295 and ipamorelin?" },
+    { id: "safety", question: "What are the risks?" },
+  ],
   "/future-of-pain-medicine/growth-hormone": [
     { id: "fibromyalgia", question: "How did HGH compare with placebo?" },
     { id: "timing", question: "Why did later results look better?" },

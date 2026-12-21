@@ -111,6 +111,7 @@ export const ALIASES: Record<string, string> = {
   "/treatments/opioid-stewardship": "addiction dependence overdose naloxone",
   "/treatments/tapering-opioids": "taper tapering withdrawal coming off opioids stopping reduce dose wean weaning",
   "/treatments/buprenorphine-for-pain": "butrans belbuca suboxone",
+  "/future-of-pain-medicine/peptides": "BPC-157 BPC157 TB-500 TB500 thymosin beta 4 CJC-1295 CJC1295 ipamorelin peptides knee pain tendon injury",
   "/future-of-pain-medicine/growth-hormone": "HGH human growth hormone somatropin rhGH IGF-1 fibromyalgia knee arthritis pain relief NCT00933686",
   "/future-of-pain-medicine/reading-clinical-trials": "how to read clinical trial results primary outcome placebo control group",
   "/future-of-pain-medicine/vx-993": "vx-993 vx993 vertex nav1.8 diabetic neuropathy nct06619860 nct06619847",
