@@ -175,6 +175,9 @@ export const EMBLEMS: Record<string, string> = {
   "regenerative-medicine": g(
     `<circle stroke="${S}" cx="24" cy="24" r="19"/><circle stroke="${T}" cx="17" cy="19" r="5"/><circle stroke="${A}" cx="31" cy="27" r="7"/>`,
   ),
+  psychedelics: g(
+    `<path stroke="${S}" d="M5 24Q24 2 43 24Q24 46 5 24Z"/><circle stroke="${T}" cx="24" cy="24" r="7"/><path stroke="${A}" d="M24 4v4m0 32v4"/>`,
+  ),
   peptides: g(
     `<path stroke="${S}" d="M10 29l9-9m10 8 9-9"/><circle stroke="${T}" cx="8" cy="32" r="5"/><circle stroke="${A}" cx="21" cy="17" r="5"/><path stroke="${S}" d="M24 21l4 6"/><circle stroke="${T}" cx="31" cy="31" r="5"/><circle stroke="${A}" cx="40" cy="15" r="5"/>`,
   ),

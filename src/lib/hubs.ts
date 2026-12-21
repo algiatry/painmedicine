@@ -523,6 +523,11 @@ export const HUBS: Hub[] = [
         blurb: "Compare PRP, stem cells, exosomes and prolotherapy. See how teams around the world measured relief and quality of life.",
       },
       {
+        title: "Psychedelics for chronic pain",
+        href: "/future-of-pain-medicine/psychedelics",
+        blurb: "Compare psilocybin and LSD research with ketamine trials. See what changed for pain, sleep and everyday life.",
+      },
+      {
         title: "Can BPC-157 or TB-500 relieve pain?",
         href: "/future-of-pain-medicine/peptides",
         blurb: "Look behind the knee pain numbers and see what peptide studies measured in people.",

@@ -97,6 +97,13 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "teams", question: "Who studied these treatments?" },
     { id: "safety", question: "What should I ask a clinic?" },
   ],
+  "/future-of-pain-medicine/psychedelics": [
+    { id: "fibromyalgia", question: "What changed in fibromyalgia?" },
+    { id: "headaches", question: "What about migraine and cluster headache?" },
+    { id: "ketamine", question: "How is ketamine different?" },
+    { id: "plasticity", question: "Can pain pathways change?" },
+    { id: "safety", question: "What are the risks?" },
+  ],
   "/future-of-pain-medicine/peptides": [
     { id: "knee", question: "What does 11 out of 12 mean?" },
     { id: "research", question: "How many people have been studied?" },

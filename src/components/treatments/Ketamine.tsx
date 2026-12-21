@@ -244,6 +244,8 @@ export default function Ketamine() {
         the usual proof of benefit and safety has not been gathered.
       </P>
 
+      <P>For a comparison with classic psychedelics, see <Link className={link} href="/future-of-pain-medicine/psychedelics#ketamine">how ketamine differs from psilocybin and LSD</Link>.</P>
+
       <H2 id="infusion-vs-home">Why a monitored infusion is a different thing</H2>
       <P>
         An infusion for pain is given in a clinic, through an IV, over hours,
