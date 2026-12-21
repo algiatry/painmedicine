@@ -282,6 +282,7 @@ export default function Fibromyalgia() {
         field goes next.
       </P>
 
+      <P>See what <Link className={link} href="/future-of-pain-medicine/glp-1#fibromyalgia">GLP-1 prescription records</Link> can tell us about fibromyalgia symptoms.</P>
       <P>Compare three <Link className={link} href="/future-of-pain-medicine/longevity#ldn">low-dose naltrexone trials for fibromyalgia</Link> and read about opioid interactions.</P>
       <P>See what the <Link className={link} href="/future-of-pain-medicine/psychedelics#fibromyalgia">five-person psilocybin study</Link> measured and why a comparison group matters.</P>
       <P><Link className={link} href="/future-of-pain-medicine/growth-hormone#fibromyalgia">Compare growth hormone and placebo in fibromyalgia trials</Link> and see why early and later results differ.</P>

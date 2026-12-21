@@ -533,6 +533,11 @@ export const HUBS: Hub[] = [
         blurb: "Compare changes in pain, movement and quality of life with changes in markers of aging.",
       },
       {
+        title: "GLP-1 medications and chronic pain",
+        href: "/future-of-pain-medicine/glp-1",
+        blurb: "Compare semaglutide and placebo for knee pain. See what tirzepatide studies tell us about joint symptoms.",
+      },
+      {
         title: "Can BPC-157 or TB-500 relieve pain?",
         href: "/future-of-pain-medicine/peptides",
         blurb: "Look behind the knee pain numbers and see what peptide studies measured in people.",
