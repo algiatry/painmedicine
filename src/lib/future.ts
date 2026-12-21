@@ -127,6 +127,38 @@ export const FUTURE_ARTICLES: Article[] = [
 
   {
     hub: "future-of-pain-medicine",
+    slug: "regenerative-medicine",
+    title: "Regenerative medicine for pain",
+    seoTitle: "PRP, Stem Cells and Prolotherapy for Knee Pain",
+    description: "Compare PRP, stem cells, exosomes and prolotherapy for knee pain. See how much relief lasted and how research teams measured quality of life worldwide.",
+    status: "sourced",
+    lastUpdated: "2026-12-21",
+    answer: "Some people with knee osteoarthritis report less pain after injections sold as regenerative medicine. The extra relief compared with placebo varies by product and may fade. Evidence for lasting improvements in quality of life is limited. Feeling better alone cannot show that cartilage has grown back.",
+    faqs: [
+      { question: "Will PRP regrow knee cartilage?", answer: "In the RESTORE trial, people receiving PRP and saline had similar changes in cartilage volume after a year. Pain relief alone cannot establish tissue repair." },
+      { question: "Which injection gives the longest relief?", answer: "Trials used different products, patient groups and follow-up times. A positive result at one year in one study cannot establish that a treatment lasts longer than another tested elsewhere." },
+      { question: "Can I use knee studies to decide about tendon pain?", answer: "Look for trials of your specific tendon problem. In a UK trial of chronic midportion Achilles pain, one PRP injection showed no clear benefit over a sham procedure at six months." },
+    ],
+    references: [
+      { source: "PubMed", title: "Effect of Intra-articular Platelet-Rich Plasma vs Placebo Injection on Pain and Medial Tibial Cartilage Volume in Patients With Knee Osteoarthritis: The RESTORE Randomized Clinical Trial", url: "https://pubmed.ncbi.nlm.nih.gov/34812863/" },
+      { source: "PubMed", title: "Efficacy of intra-articular platelet-rich plasma compared with placebo in knee osteoarthritis: A systematic review and meta-analysis", url: "https://pubmed.ncbi.nlm.nih.gov/40653151/" },
+      { source: "PubMed", title: "Younger age and platelet-rich plasma characteristics influence short-term outcomes in knee osteoarthritis, but independent effects remain uncertain: A systematic review with meta-analysis and meta-regression of placebo-controlled randomised trials", url: "https://pubmed.ncbi.nlm.nih.gov/42605960/" },
+      { source: "PubMed", title: "Stem cell injections for osteoarthritis of the knee", url: "https://pubmed.ncbi.nlm.nih.gov/40169165/" },
+      { source: "PubMed", title: "Efficacy of Intra-Articular Hypertonic Dextrose (Prolotherapy) for Knee Osteoarthritis: A Randomized Controlled Trial", url: "https://pubmed.ncbi.nlm.nih.gov/32393559/" },
+      { source: "PubMed", title: "Safety and efficacy of placental mesenchymal stromal cells-derived extracellular vesicles in knee osteoarthritis: a randomized, triple-blind, placebo-controlled clinical trial", url: "https://pubmed.ncbi.nlm.nih.gov/39465400/" },
+      { source: "PubMed", title: "Effect of Platelet-Rich Plasma Injection vs Sham Injection on Tendon Dysfunction in Patients With Chronic Midportion Achilles Tendinopathy: A Randomized Clinical Trial", url: "https://pubmed.ncbi.nlm.nih.gov/34255009/" },
+      { source: "PubMed", title: "Global, regional, and national burden of osteoarthritis, 1990-2020 and projections to 2050: a systematic analysis for the Global Burden of Disease Study 2021", url: "https://pubmed.ncbi.nlm.nih.gov/37675071/" },
+      { source: "PubMed", title: "Kolasinski et al. – 2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee", url: "https://pubmed.ncbi.nlm.nih.gov/31908163/" },
+      { source: "FDA", title: "Important patient and consumer information about regenerative medicine therapies", url: "https://www.fda.gov/vaccines-blood-biologics/consumers-biologics/important-patient-and-consumer-information-about-regenerative-medicine-therapies" },
+    ],
+    related: [
+      { title: "Knee and hip osteoarthritis", href: "/conditions/knee-and-hip-osteoarthritis", blurb: "Compare injections with other options." },
+      { title: "Knee osteoarthritis trials", href: "/research-observatory/knee-osteoarthritis", blurb: "Check study designs and results." },
+      { title: "Peptides for pain", href: "/future-of-pain-medicine/peptides", blurb: "Examine the evidence for BPC-157 and TB-500." },
+    ],
+  },
+  {
+    hub: "future-of-pain-medicine",
     slug: "peptides",
     title: "Can BPC-157 or TB-500 relieve pain?",
     seoTitle: "BPC-157 and TB-500 for Pain Relief | Human Studies and Risks",
