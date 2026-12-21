@@ -29,8 +29,8 @@ const APPROACHES = [
     accent: FIG.violet,
     tint: FIG.violetTint,
     title: "Psychedelics",
-    l1: "Testing whether plasticity",
-    l2: "can reset chronic pain.",
+    l1: "Studying changes in pain",
+    l2: "and daily function.",
     tag: "Early research",
   },
 ];
@@ -184,15 +184,13 @@ export default function MindAndBrain() {
 
       <H2 id="psychedelics">The psychedelic question</H2>
       <P>
-        The most speculative frontier is <strong>psychedelics</strong>. Small
-        early trials are testing whether a supervised dose of psilocybin,
-        paired with therapy, can help conditions like fibromyalgia and
-        phantom-limb pain – the idea being that a temporary surge of brain
-        plasticity might let a stuck, sensitized pain system be reset. The
-        rationale is serious and the early safety signals are encouraging, but
-        the summary is: this is <em>investigational</em>. The studies are
-        tiny, it is not an available treatment, and enthusiasm has run well ahead
-        of the evidence.
+        Researchers are studying whether psilocybin with psychological
+        support can reduce pain or make it easier to manage. In a five-person
+        fibromyalgia pilot, symptoms improved, but everyone received the same
+        treatment. Compare the findings with controlled headache trials in{" "}
+        <Link className="font-semibold text-brand-strong underline underline-offset-4" href="/future-of-pain-medicine/psychedelics">
+          psychedelics for chronic pain
+        </Link>.
       </P>
 
       <H2 id="not-imaginary">Why this is not &ldquo;all in your head&rdquo;</H2>

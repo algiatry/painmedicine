@@ -159,6 +159,39 @@ export const FUTURE_ARTICLES: Article[] = [
   },
   {
     hub: "future-of-pain-medicine",
+    slug: "psychedelics",
+    title: "Psychedelics for chronic pain",
+    seoTitle: "Psychedelics for Chronic Pain | Psilocybin, LSD and Ketamine",
+    description: "Do psychedelics relieve chronic pain? Compare psilocybin and LSD studies in fibromyalgia and headache with ketamine trials, side effects and limits.",
+    status: "sourced",
+    lastUpdated: "2026-12-21",
+    answer: "Psilocybin and LSD remain experimental for chronic pain. Some people reported fewer headaches or less disruption from fibromyalgia, but small studies leave the size and duration of any benefit uncertain. Ketamine works differently and may provide temporary relief for some people with severe nerve pain.",
+    faqs: [
+      { question: "Does microdosing psilocybin relieve chronic pain?", answer: "The studies reviewed here do not establish that microdosing provides lasting pain relief. Even small amounts can disrupt sleep and worsen anxiety." },
+      { question: "Does a drop in cluster attacks mean the treatment worked?", answer: "Cluster periods can end naturally. Comparing people who received the treatment with a similar group who received a placebo helps account for that change." },
+      { question: "Can pain improve without better daily function?", answer: "Yes. In one trial of ketamine for complex regional pain syndrome, pain scores fell but physical function did not improve. Sleep, mobility and work are worth tracking separately." },
+    ],
+    references: [
+      { source: "PubMed", title: "Classic Psychedelics for Chronic Pain: A Critical Review of the Literature and Practical Advice for Clinicians", url: "https://pubmed.ncbi.nlm.nih.gov/42243569/" },
+      { source: "PubMed", title: "Preliminary safety and effectiveness of psilocybin-assisted therapy in adults with fibromyalgia: an open-label pilot clinical trial", url: "https://pubmed.ncbi.nlm.nih.gov/40171515/" },
+      { source: "PubMed", title: "Comparing single- and repeat-dose psilocybin with active placebo for migraine prevention in an exploratory randomized controlled clinical trial", url: "https://pubmed.ncbi.nlm.nih.gov/41459830/" },
+      { source: "PubMed", title: "Exploratory investigation of a patient-informed low-dose psilocybin pulse regimen in the suppression of cluster headache: Results from a randomized, double-blind, placebo-controlled trial", url: "https://pubmed.ncbi.nlm.nih.gov/36416492/" },
+      { source: "PubMed", title: "Psilocybin pulse regimen reduces cluster headache attack frequency in the blinded extension phase of a randomized controlled trial", url: "https://pubmed.ncbi.nlm.nih.gov/38581739/" },
+      { source: "PubMed", title: "Response of cluster headache to psilocybin and LSD", url: "https://pubmed.ncbi.nlm.nih.gov/16801660/" },
+      { source: "PubMed", title: "Ketamine produces effective and long-term pain relief in patients with Complex Regional Pain Syndrome Type 1", url: "https://pubmed.ncbi.nlm.nih.gov/19604642/" },
+      { source: "PubMed", title: "Ketamine and other NMDA receptor antagonists for chronic pain", url: "https://pubmed.ncbi.nlm.nih.gov/40819842/" },
+      { source: "NCCIH", title: "Psilocybin for mental health and addiction", url: "https://www.nccih.nih.gov/health/psilocybin-for-mental-health-and-addiction-what-you-need-to-know" },
+      { source: "ClinicalTrials.gov", title: "The impact of psilocybin on pain in fibromyalgia patients", url: "https://clinicaltrials.gov/study/NCT06368492" },
+      { source: "American Society of Anesthesiologists", title: "Guidance on safe use of ketamine", url: "https://www.asahq.org/advocating-for-you/guidance/ketamine-safe-use" },
+    ],
+    related: [
+      { title: "Ketamine for pain", href: "/treatments/ketamine", blurb: "Understand monitoring and risks with repeated use." },
+      { title: "Fibromyalgia", href: "/conditions/fibromyalgia", blurb: "Explore options for pain, fatigue and sleep." },
+      { title: "Mind and brain", href: "/future-of-pain-medicine/mind-and-brain", blurb: "Compare other approaches to changing pain perception." },
+    ],
+  },
+  {
+    hub: "future-of-pain-medicine",
     slug: "peptides",
     title: "Can BPC-157 or TB-500 relieve pain?",
     seoTitle: "BPC-157 and TB-500 for Pain Relief | Human Studies and Risks",
@@ -451,9 +484,9 @@ export const FUTURE_ARTICLES: Article[] = [
     description:
       "Explore the evidence for pain reprocessing therapy and virtual reality, plus early research on sound, nature and psychedelics for chronic pain.",
     status: "sourced",
-    lastUpdated: "2026-10-04",
+    lastUpdated: "2026-12-21",
     answer:
-      "If the brain builds the experience of pain, then the brain can be part of the treatment, and that is no longer just a metaphor. Pain reprocessing therapy helped most patients in a landmark trial become pain-free by unlearning a false alarm. An FDA-authorized virtual-reality program treats chronic back pain at home. And early research is testing whether psychedelics can help reset a sensitized pain system.",
+      "If the brain builds the experience of pain, then the brain can be part of the treatment, and that is no longer just a metaphor. Pain reprocessing therapy helped most patients in a landmark trial become pain-free by unlearning a false alarm. An FDA-authorized virtual-reality program treats chronic back pain at home. Early studies of psychedelics have yet to establish lasting relief.",
     faqs: [
       {
         question: "Isn't a “mind-based” treatment just saying my pain is imaginary?",
@@ -473,7 +506,7 @@ export const FUTURE_ARTICLES: Article[] = [
       {
         question: "Are psychedelics used to treat pain?",
         answer:
-          "Not yet in everyday practice. Small early trials are testing psilocybin for conditions like fibromyalgia and phantom-limb pain. The results are preliminary and it remains investigational, but the idea, that a burst of brain plasticity could help reset chronic pain, is drawing serious research.",
+          "Psilocybin remains experimental for pain. A small fibromyalgia study reported improvements in sleep and pain, but without a comparison group it could not show how much the drug contributed.",
       },
     ],
     references: [

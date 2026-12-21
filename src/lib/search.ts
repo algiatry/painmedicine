@@ -112,6 +112,7 @@ export const ALIASES: Record<string, string> = {
   "/treatments/tapering-opioids": "taper tapering withdrawal coming off opioids stopping reduce dose wean weaning",
   "/treatments/buprenorphine-for-pain": "butrans belbuca suboxone",
   "/future-of-pain-medicine/regenerative-medicine": "regenerative medicine PRP platelet rich plasma stem cell injections exosomes dextrose prolotherapy knee osteoarthritis tendon quality of life",
+  "/future-of-pain-medicine/psychedelics": "psilocybin LSD psychedelics psychedelic therapy magic mushrooms microdosing cluster headache migraine fibromyalgia neuroplasticity",
   "/future-of-pain-medicine/peptides": "BPC-157 BPC157 TB-500 TB500 thymosin beta 4 CJC-1295 CJC1295 ipamorelin peptides knee pain tendon injury",
   "/future-of-pain-medicine/growth-hormone": "HGH human growth hormone somatropin rhGH IGF-1 fibromyalgia knee arthritis pain relief NCT00933686",
   "/future-of-pain-medicine/reading-clinical-trials": "how to read clinical trial results primary outcome placebo control group",

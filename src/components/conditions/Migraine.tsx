@@ -208,6 +208,8 @@ export default function Migraine() {
         demonstration in all of pain medicine that the frontier pays out.
       </P>
 
+      <P>See how researchers used headache diaries to <Link className={link} href="/future-of-pain-medicine/psychedelics#headaches">compare psilocybin with an active placebo</Link>.</P>
+
       <H2 id="headache-days">How do I count headache days?</H2>
       <P>
         Count calendar days separately from attacks. A headache that starts
