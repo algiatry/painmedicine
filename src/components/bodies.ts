@@ -12,6 +12,7 @@ import Psychedelics from "./future/Psychedelics";
 import Longevity from "./future/Longevity";
 import Glp1 from "./future/Glp1";
 import Microbiome from "./future/Microbiome";
+import Neuroinflammation from "./future/Neuroinflammation";
 import Peptides from "./future/Peptides";
 import GrowthHormone from "./future/GrowthHormone";
 import ReadingClinicalTrials from "./future/ReadingClinicalTrials";
@@ -101,6 +102,7 @@ export const ARTICLE_BODIES: Record<string, ComponentType> = {
   longevity: Longevity,
   "glp-1": Glp1,
   microbiome: Microbiome,
+  neuroinflammation: Neuroinflammation,
   "peptides": Peptides,
   "growth-hormone": GrowthHormone,
   "reading-clinical-trials": ReadingClinicalTrials,

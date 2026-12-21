@@ -543,6 +543,11 @@ export const HUBS: Hub[] = [
         blurb: "Compare probiotic and diet studies in migraine and fibromyalgia. Learn what a home gut test can tell you.",
       },
       {
+        title: "Neuroinflammation and chronic pain",
+        href: "/future-of-pain-medicine/neuroinflammation",
+        blurb: "Explore the role of microglia and what human trials found for back pain, migraine and fibromyalgia.",
+      },
+      {
         title: "Can BPC-157 or TB-500 relieve pain?",
         href: "/future-of-pain-medicine/peptides",
         blurb: "Look behind the knee pain numbers and see what peptide studies measured in people.",

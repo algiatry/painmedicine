@@ -293,6 +293,10 @@ export default function Fibromyalgia() {
         <Link className={link} href="/future-of-pain-medicine/microbiome#fibromyalgia">What probiotic and diet trials found in fibromyalgia</Link>
       </P>
 
+      <P>
+        <Link className={link} href="/future-of-pain-medicine/neuroinflammation#scans">What PET scans reveal about fatigue and pain in fibromyalgia</Link>
+      </P>
+
       <H2 id="specialist">When to bring in a specialist</H2>
       <P>
         Diagnosis often starts with rheumatology, the mimics live there,

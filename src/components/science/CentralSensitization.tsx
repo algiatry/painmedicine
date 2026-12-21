@@ -180,6 +180,10 @@ export default function CentralSensitization() {
         .
       </P>
 
+      <P>
+        <Link className={link} href="/future-of-pain-medicine/neuroinflammation#microglia">How immune cells may contribute to pain sensitivity</Link>
+      </P>
+
       <H2 id="diagnosis">How clinicians recognize it</H2>
       <P>
         There is no blood test or scan that shows central sensitization in an
