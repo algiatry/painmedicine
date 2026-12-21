@@ -219,6 +219,8 @@ export default function KneeAndHipOsteoarthritis() {
       <P>Considering peptides? See why the <Link className={link} href="/future-of-pain-medicine/peptides#knee">BPC-157 knee study</Link> cannot predict your chances of relief.</P>
       <P>See what happened when researchers <Link className={link} href="/future-of-pain-medicine/growth-hormone#joints">added growth hormone to a knee injection</Link> and why the length of follow-up matters.</P>
 
+      <P><Link className={link} href="/treatments/cannabis-and-cannabinoids#cbd">Did adding oral CBD to acetaminophen help knee pain?</Link></P>
+
       <H2 id="visit-questions">What should I ask at my appointment?</H2>
       <P>Choose one activity that matters to you. For example, “I can walk to the shop, but I need to rest on the way back.” Describe what you have tried and how long any relief lasted.</P>
       <VisitQuestions questions={[

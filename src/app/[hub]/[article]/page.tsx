@@ -143,6 +143,14 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "describe-better", question: "What should I tell my clinician besides the number?" },
     { id: "tools", question: "What other scales do clinicians use?" },
   ],
+  "/treatments/cannabis-and-cannabinoids": [
+    { id: "evidence", question: "How much does nerve pain improve?" },
+    { id: "cbd", question: "Does CBD help arthritis or fibromyalgia?" },
+    { id: "balance", question: "How often do people benefit?" },
+    { id: "risks", question: "What are the long-term risks?" },
+    { id: "guidance", question: "What do guidelines say?" },
+    { id: "whats-coming", question: "What about CBG and CBN?" },
+  ],
   "/treatments/antidepressants-and-anticonvulsants": [
     { id: "compare", question: "How do four common nerve pain medicines compare?" },
     { id: "gabapentin-vs-pregabalin", question: "What do gabapentin and pregabalin have in common?" },

@@ -335,7 +335,7 @@ export const HUBS: Hub[] = [
       {
         title: "Cannabis and cannabinoids for pain",
         blurb:
-          "Neither wonder drug nor nothing: the small average benefit in trials, the common side effects, and what the FDA has and has not approved.",
+          "Compare THC and CBD trials for nerve pain, arthritis and fibromyalgia, including effects on sleep and daily life.",
         href: "/treatments/cannabis-and-cannabinoids",
       },
       {

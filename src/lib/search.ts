@@ -69,7 +69,7 @@ export const ALIASES: Record<string, string> = {
   "/treatments": "pain treatment options treatment explorer",
   "/treatments/comparing-your-options":
     "compare pain treatments treatment comparison compare my options",
-  "/treatments/cannabis-and-cannabinoids": "marijuana weed thc cbd cbd oil medical marijuana hemp",
+  "/treatments/cannabis-and-cannabinoids": "marijuana weed THC CBD CBD oil medical marijuana hemp cannabidiol tetrahydrocannabinol CBG cannabigerol CBN cannabinol cannabis for nerve pain",
   "/treatments/medications-for-pain":
     "common painkillers pain relievers classes list types of pain meds analgesics medicine drugs pills nsaids ibuprofen acetaminophen tylenol gabapentin",
   "/treatments/cgrp-and-headache-treatments":

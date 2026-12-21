@@ -5,52 +5,33 @@ import { FIG } from "@/lib/fig";
 const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
 
-/** Benefit and harm side by side, from the Cochrane neuropathic-pain review. */
 function BalanceFigure() {
   const rows = [
-    { y: 84, label: "Pain down by 30% or more", active: 39, placebo: 33 },
-    { y: 150, label: "Nervous-system side effects", active: 61, placebo: 29 },
-    { y: 216, label: "Psychiatric side effects", active: 17, placebo: 5 },
-    { y: 282, label: "Stopped because of side effects", active: 10, placebo: 5 },
+    { label: "Less pain", extra: 10, color: FIG.nerve },
+    { label: "Better sleep", extra: 6, color: FIG.nerve },
+    { label: "Easier daily activities", extra: 4, color: FIG.nerve },
+    { label: "Drowsiness", extra: 5, color: FIG.violet },
+    { label: "Nausea", extra: 5, color: FIG.violet },
   ];
-  const scale = 3.6;
   return (
-    <Figure caption="Benefit and harm in the same trials. In a Cochrane review of 16 studies in chronic nerve pain, cannabis-based medicines helped a few more people than placebo did, and caused side effects in many more. Percentages are of trial participants.">
-      <svg
-        role="img"
-        aria-labelledby="can-title can-desc"
-        viewBox="0 0 680 330"
-        className="mx-auto block h-auto w-full max-w-2xl"
-      >
-        <title id="can-title">Cannabis-based medicines versus placebo for chronic nerve pain</title>
+    <Figure caption="Estimated extra people per 100 compared with placebo in a 2021 BMJ review. Each dot represents one additional person. Each row measures a separate outcome, and one person can appear in several rows.">
+      <svg role="img" aria-labelledby="can-title can-desc" viewBox="0 0 400 302"
+        className="mx-auto block h-auto w-full max-w-lg">
+        <title id="can-title">Benefits and side effects of non-inhaled cannabinoids for chronic pain</title>
         <desc id="can-desc">
-          Four pairs of bars. Pain reduced by at least 30 percent: 39 percent
-          with cannabis-based medicines, 33 percent with placebo. Nervous-system
-          side effects: 61 versus 29 percent. Psychiatric side effects: 17
-          versus 5 percent. Stopped treatment because of side effects: 10
-          versus 5 percent.
+          For every 100 people treated compared with placebo, about 10 more
+          experienced noticeable pain relief, 6 more slept better and 4 more
+          improved physical function. Five more experienced drowsiness and
+          5 more had nausea.
         </desc>
-
-        <g fontSize="12.5" fill={FIG.textMid}>
-          <rect x="300" y="24" width="14" height="14" rx="3" fill={FIG.nerve} />
-          <text x="320" y="36">Cannabis-based medicine</text>
-          <rect x="490" y="24" width="14" height="14" rx="3" fill={FIG.faint} />
-          <text x="510" y="36">Placebo</text>
-        </g>
-
-        {rows.map((r) => (
-          <g key={r.label}>
-            <text x="24" y={r.y + 4} fontSize="14" fontWeight="700" fill={FIG.ink}>
-              {r.label}
-            </text>
-            <rect x="300" y={r.y - 16} width={r.active * scale} height="15" rx="3" fill={FIG.nerve} />
-            <text x={300 + r.active * scale + 8} y={r.y - 4} fontSize="13" fontWeight="700" fill={FIG.ink}>
-              {r.active}%
-            </text>
-            <rect x="300" y={r.y + 3} width={r.placebo * scale} height="15" rx="3" fill={FIG.faint} />
-            <text x={300 + r.placebo * scale + 8} y={r.y + 15} fontSize="13" fill={FIG.textMid}>
-              {r.placebo}%
-            </text>
+        <text x="12" y="24" fill={FIG.ink} fontSize="19" fontWeight="700">Extra people per 100 vs placebo</text>
+        {rows.map(({ label, extra, color }, index) => (
+          <g key={label} transform={`translate(12 ${55 + index * 52})`}>
+            <text fill={FIG.ink} fontSize="18">{label}</text>
+            <text x="374" textAnchor="end" fill={FIG.ink} fontWeight="700" fontSize="19">{extra} more</text>
+            {Array.from({ length: extra }, (_, i) => (
+              <circle key={i} cx={7 + i * 23} cy="17" r="7" fill={color} />
+            ))}
           </g>
         ))}
       </svg>
@@ -61,102 +42,87 @@ function BalanceFigure() {
 export default function CannabisAndCannabinoids() {
   return (
     <div>
-      <P>
-        Cannabis is increasingly used for chronic pain, and it is one of the
-        hardest treatments to get a straight answer about. Advocates
-        describe a safe natural painkiller. Skeptics point to the lack of FDA
-        approval. The trial evidence supports neither extreme. It shows a real
-        but small average benefit, clear short-term side effects, and large
-        gaps where long-term data should be.
-      </P>
+      <KeyTakeaways items={[
+        <>Some <strong>THC-containing medicines</strong> produce a small average reduction in pain over weeks to months.</>,
+        <><strong>CBD alone</strong> failed to beat placebo in trials of fibromyalgia and knee arthritis.</>,
+        <><strong>Dizziness and drowsiness</strong> can make walking or driving less safe even if pain improves.</>,
+      ]} />
 
-      <KeyTakeaways
-        items={[
-          <>In pooled trials, cannabis-based medicines produce a <strong>small to very small</strong> improvement in chronic pain, physical function, and sleep.</>,
-          <>Side effects are common: <strong>dizziness, drowsiness, and trouble concentrating</strong>, with dizziness rising in longer trials.</>,
-          <>The FDA has <strong>not approved cannabis for any condition</strong>, and dispensary and CBD products are not held to medicine standards.</>,
-          <>A leading guideline gives only a <strong>weak recommendation</strong> for a trial, alongside standard care, when that care has not been enough.</>,
-        ]}
-      />
-
-      <H2 id="what-it-is">What &ldquo;cannabis for pain&rdquo; covers</H2>
+      <H2 id="what-it-is">What is the difference between THC and CBD?</H2>
       <P>
-        The cannabis plant contains more than 80 compounds called
-        cannabinoids. Two matter most. <strong>THC</strong> produces the high
-        and most of the studied pain effects. <strong>CBD</strong> does not
-        produce a high. Products differ enormously in how much of each they
-        contain, which is one reason results are hard to compare.
+        THC (tetrahydrocannabinol) is the main compound in cannabis that
+        produces a high. CBD (cannabidiol) does not produce the same high,
+        but it can still cause side effects and interact with medicines.
+        Both belong to a family of compounds called cannabinoids.
       </P>
       <P>
-        The research covers three different things: purified or synthetic
-        cannabinoids made to pharmaceutical standards, a mouth spray combining
-        THC and CBD that is licensed in some countries, and the plant itself.
-        Most trials tested the first two. Most people use the third. That
-        mismatch runs through everything below.
-      </P>
-      <P>
-        Cannabinoids act on the body&rsquo;s own cannabinoid receptors, which
-        are found on nerve cells throughout the pain pathways described in{" "}
-        <Link href="/understanding-pain/how-pain-works" className={link}>
-          how pain works
-        </Link>
-        . That gives a plausible reason to expect an effect on pain. Whether
-        the effect is large enough to matter is a question only trials can
-        answer.
+        Most trials studied specific medicines taken by mouth or sprayed
+        inside the cheek. Results for a standardized spray cannot tell you
+        how well a dispensary gummy, a skin cream or inhaled cannabis will
+        work. Products can differ in strength, ingredients and how much
+        reaches the bloodstream.
       </P>
 
       <H2 id="evidence">What the trials found</H2>
       <P>
-        Two large reviews published in 2021 reached conclusions that sound
-        different and are closer than they seem.
+        In an <a className={link} href="https://pubmed.ncbi.nlm.nih.gov/41429020/">updated review of 25 trials</a>,
+        most participants had <Link className={link} href="/conditions/neuropathic-pain">nerve pain</Link>.
+        Across studies lasting one to six months, mouth sprays with similar
+        amounts of THC and CBD reduced pain by about 0.54 points more than
+        placebo on a 0–10 scale. The average difference for oral THC-like
+        medicines was 0.78 points. These were separate placebo comparisons,
+        so the numbers cannot establish which product works better.
       </P>
       <P>
-        A review in <em>The BMJ</em> pooled 32 trials with 5,174 adults with
-        chronic pain. It found, with moderate to high certainty, that
-        non-inhaled medical cannabis or cannabinoids produce a small to very
-        small improvement in pain relief, physical functioning, and sleep
-        quality compared with placebo. In concrete terms, about 10 more people
-        in every 100 reached a pain improvement they would notice. There was
-        no improvement in emotional, role, or social functioning.
-      </P>
-      <P>
-        A review commissioned by the International Association for the Study
-        of Pain looked at 36 trials and judged the evidence itself more
-        harshly. Every included study had a high or uncertain risk of bias,
-        and the authors concluded that the evidence neither supports nor
-        refutes claims of efficacy and safety. Read together: there is
-        probably a small benefit, and the studies behind it are weaker than
-        anyone would like.
+        What if your goal is to cut pain in half? A{" "}
+        <a className={link} href="https://pubmed.ncbi.nlm.nih.gov/41548880/">2026 Cochrane review</a>{" "}
+        of 21 nerve pain studies with 2,187 participants found no clear
+        evidence that THC-dominant, balanced or CBD-dominant products increased
+        the chance of that much relief. A small change in the group average
+        can coexist with uncertainty about major relief for individuals.
       </P>
 
-      <H2 id="balance">The benefit-harm balance</H2>
+      <H2 id="cbd">Does CBD help arthritis or fibromyalgia?</H2>
+      <dl className="my-6 space-y-5">
+        <div>
+          <dt className="font-semibold text-ink">Fibromyalgia · Denmark</dt>
+          <dd>At the Parker Institute, researchers randomized 200 people to
+            CBD tablets or placebo. At 24 weeks, average pain fell 0.4 points
+            with CBD and 1.1 with placebo on a 0–10 scale. The difference
+            favored placebo. See <Link className={link} href="/conditions/fibromyalgia">fibromyalgia care options</Link>.</dd>
+        </div>
+        <div>
+          <dt className="font-semibold text-ink">Knee osteoarthritis · Austria</dt>
+          <dd>In Vienna, 86 people continued acetaminophen and added oral CBD
+            or placebo. After eight weeks, pain fell 2.5 points with CBD and
+            2.4 with placebo on a 0–10 scale. More people on CBD had rises in
+            liver enzymes. Compare <Link className={link} href="/conditions/knee-and-hip-osteoarthritis">other knee treatments</Link>.</dd>
+        </div>
+        <div>
+          <dt className="font-semibold text-ink">Hand osteoarthritis or psoriatic arthritis · Denmark</dt>
+          <dd>In a 12-week trial at Aalborg University Hospital, 136 people
+            were randomized and 129 contributed to the main analysis.
+            CBD showed no clear advantage for pain or sleep quality.</dd>
+        </div>
+      </dl>
+
+      <H2 id="balance">How often do people notice a difference?</H2>
+      <P>
+        A McMaster University team reviewed 32 trials involving 5,174 adults.
+        The researchers estimated that about 10 more people in every 100
+        would notice pain relief with non-inhaled cannabinoids than with
+        placebo. They defined noticeable relief as at least a one-point drop
+        on a 0–10 scale. The 95% confidence interval ranged from 5 to 15
+        extra people per 100.
+      </P>
       <BalanceFigure />
       <P>
-        Most trials enrolled people with{" "}
-        <Link href="/conditions/neuropathic-pain" className={link}>
-          neuropathic pain
-        </Link>
-        , so that is where the numbers are firmest. In a Cochrane review of 16
-        studies, 39% of people taking a cannabis-based medicine had their pain
-        fall by at least 30%, compared with 33% on placebo. Nervous-system
-        side effects such as dizziness and drowsiness affected 61% compared
-        with 29%, and psychiatric side effects 17% compared with 5%. Twice as
-        many people stopped treatment because of side effects. The authors
-        concluded that the potential benefits might be outweighed by the
-        potential harms.
-      </P>
-      <P>
-        The BMJ review found the same pattern across chronic pain generally:
-        small increases in drowsiness, nausea, impaired attention, and brief
-        problems with thinking, and a larger increase in dizziness that grew
-        in trials lasting three months or longer.
-      </P>
-      <P>
-        Two limits apply to all of these figures. The trials ran from weeks to
-        about six months, so they say little about years of use. And they
-        mostly excluded people with a history of substance use problems or
-        serious mental or physical illness, who may be the people at greatest
-        risk.
+        The review found smaller gains in sleep and physical function.
+        Emotional and social functioning showed no clear improvement.
+        Dizziness was especially common in longer trials. In studies lasting
+        at least three months, about 28 more people per 100 reported dizziness
+        than with placebo. Follow-up ended by five and a half months, leaving
+        the long-term balance uncertain.
       </P>
 
       <H2 id="risks">Risks beyond the trials</H2>
@@ -182,69 +148,59 @@ export default function CannabisAndCannabinoids() {
         <strong>1-800-662-HELP (4357)</strong>.
       </P>
 
-      <H2 id="regulation">What is and is not approved</H2>
       <P>
-        The FDA has not approved cannabis itself for the treatment of any
-        disease or condition. It has approved one cannabis-derived medicine, a
-        purified CBD for certain seizure disorders, and three synthetic
-        cannabinoid medicines; none is approved for pain. The agency states
-        that no other cannabis or CBD product on the market has its approval.
-      </P>
-      <P>
-        In practice this means products bought from a dispensary or a shop
-        have not been through the testing for purity, strength, and
-        consistency that an approved medicine must pass, and what is on the
-        label is not guaranteed by the FDA.
-      </P>
-      <P>
-        Cannabis also sits in a particular place in federal law: it has long
-        been a <strong>Schedule I</strong> controlled substance, the most
-        restrictive category of the Controlled Substances Act, defined as
-        drugs the government classes as having a high potential for abuse and
-        no currently accepted medical use. That classification is one reason
-        rigorous trials have been hard to run, and it coexists awkwardly with
-        the state medical-cannabis programs that now operate across much of
-        the country. A federal proposal to move cannabis to the less
-        restrictive Schedule III began in 2024 and, as of 2026, has not been
-        finalized. Because the federal picture and state laws both keep
-        changing, the legal position where you live is worth checking directly
-        rather than assuming.
+        Before combining cannabis with sleep medicines, sedatives or alcohol,
+        ask a pharmacist about increased drowsiness. Do not drive while impaired.
+        The American College of Physicians advises against cannabis for chronic
+        noncancer pain during pregnancy, while trying to conceive or while
+        breastfeeding. It also warns that risks likely outweigh benefits for
+        young people, people prone to falls and those with serious mental
+        illness or a history of substance use disorder.
       </P>
 
-      <H2 id="guidance">What guidelines say</H2>
+      <H2 id="regulation">Is medical cannabis approved for pain?</H2>
       <P>
-        The clinical guideline published alongside the BMJ review gives a
-        weak recommendation to offer a trial of non-inhaled medical cannabis
-        or cannabinoids to people with chronic pain, in addition to standard
-        care, when that care has not been sufficient. The panel called the
-        recommendation weak because benefits and harms are closely balanced,
-        and said the choice depends on how much an individual values a small
-        improvement against a modest risk of side effects.
-      </P>
-      <P>
-        That is a different message from both &ldquo;it works&rdquo; and
-        &ldquo;it doesn&rsquo;t.&rdquo; It places cannabis among the options
-        where the average effect is modest, like most entries in{" "}
-        <Link href="/treatments/comparing-your-options" className={link}>
-          comparing your options
-        </Link>
-        , and where a conversation with a clinician matters more than
-        a headline. Anyone considering it should tell their clinicians,
-        especially when driving is part of daily life or when taking other
-        medicines that cause drowsiness. This page gives no dosing or product guidance.
+        In the United States, the FDA has approved a purified CBD medicine
+        for certain seizure disorders and synthetic cannabinoid medicines for
+        other indications. None has FDA approval for chronic pain. A state
+        medical cannabis program may allow access under local law. That
+        does not establish that a particular product has passed FDA review.
       </P>
 
-      <H2 id="whats-coming">What&rsquo;s coming</H2>
       <P>
-        Research is moving in two directions. NIH-funded studies are testing
-        whether lesser-known cannabinoids and other compounds in the plant
-        relieve pain without the effects of THC. And reviewers are calling for
-        larger, longer, better-designed trials of the products people actually
-        use. Other non-opioid approaches in development are tracked in the{" "}
-        <Link href="/future-of-pain-medicine/pipeline" className={link}>
-          pain-treatment pipeline
-        </Link>
-        .
+        In Canada, patients with authorization from a healthcare provider
+        can register with a federally licensed seller for medical access.
+        Check the rules where you live and ask what evidence supports the
+        specific product for your condition.
+      </P>
+
+      <H2 id="guidance">Why do recommendations differ?</H2>
+      <P>
+        A BMJ guideline panel gave a weak recommendation for a trial of a
+        non-inhaled product alongside usual care when that care falls short.
+        The panel judged the trade-off close. In England, NICE advises against
+        offering THC, THC with CBD, nabilone or dronabinol for chronic pain
+        in adults. It limits CBD for this purpose to clinical trials.
+        The American College of Physicians advises against inhaled cannabis
+        for chronic noncancer pain.
+      </P>
+      <P>
+        When <Link className={link} href="/treatments/comparing-your-options">comparing options</Link>,
+        ask which product researchers tested for your condition. Choose one
+        goal, such as walking to the shops or sleeping through the night.
+        Agree with your clinician when to review progress and what side
+        effects would be a reason to stop. Include alertness the next morning
+        when judging whether sleep improved.
+      </P>
+
+      <H2 id="whats-coming">What about CBG and CBN?</H2>
+      <P>
+        Cannabigerol (CBG) and cannabinol (CBN) are less studied cannabinoids.
+        A Brazilian case report described relief in one patient with facial
+        nerve pain who received CBD and CBG together alongside other care.
+        The report cannot isolate the effect of CBG. A study of CBN for
+        inflammatory joint pain used rats. Neither study tells us how often
+        people with chronic pain would benefit or what risks emerge over time.
       </P>
     </div>
   );
