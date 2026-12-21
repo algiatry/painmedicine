@@ -553,6 +553,11 @@ export const HUBS: Hub[] = [
         blurb: "Compare CoQ10 trials for migraine, fibromyalgia fatigue and diabetic nerve pain.",
       },
       {
+        title: "Epigenetics and chronic pain",
+        href: "/future-of-pain-medicine/epigenetics",
+        blurb: "Can DNA marks predict pain after surgery or explain relief from yoga? See what human studies found.",
+      },
+      {
         title: "Can BPC-157 or TB-500 relieve pain?",
         href: "/future-of-pain-medicine/peptides",
         blurb: "Look behind the knee pain numbers and see what peptide studies measured in people.",

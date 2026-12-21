@@ -14,6 +14,7 @@ import Glp1 from "./future/Glp1";
 import Microbiome from "./future/Microbiome";
 import Neuroinflammation from "./future/Neuroinflammation";
 import Mitochondria from "./future/Mitochondria";
+import Epigenetics from "./future/Epigenetics";
 import Peptides from "./future/Peptides";
 import GrowthHormone from "./future/GrowthHormone";
 import ReadingClinicalTrials from "./future/ReadingClinicalTrials";
@@ -105,6 +106,7 @@ export const ARTICLE_BODIES: Record<string, ComponentType> = {
   microbiome: Microbiome,
   neuroinflammation: Neuroinflammation,
   mitochondria: Mitochondria,
+  epigenetics: Epigenetics,
   "peptides": Peptides,
   "growth-hormone": GrowthHormone,
   "reading-clinical-trials": ReadingClinicalTrials,

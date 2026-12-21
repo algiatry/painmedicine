@@ -301,6 +301,10 @@ export default function Fibromyalgia() {
         <Link className={link} href="/future-of-pain-medicine/mitochondria#fatigue">What CoQ10 trials tell us about pain and fatigue</Link>
       </P>
 
+      <P>
+        <Link className={link} href="/future-of-pain-medicine/epigenetics#fibromyalgia">Can DNA methylation identify fibromyalgia?</Link>
+      </P>
+
       <H2 id="specialist">When to bring in a specialist</H2>
       <P>
         Diagnosis often starts with rheumatology, the mimics live there,
