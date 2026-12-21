@@ -11,7 +11,6 @@ import SiteSearch from "@/components/SiteSearch";
 export default function Header() {
   const pathname = usePathname();
   const header = useRef<HTMLElement>(null);
-  const [scrolled, setScrolled] = useState(false);
   const menu = useRef<HTMLDialogElement>(null);
   const [searchOpen, setSearchOpen] = useState(false);
   function close() {
@@ -29,7 +28,7 @@ export default function Header() {
     const observer = new ResizeObserver(measure);
     observer.observe(element);
     window.addEventListener("resize", measure);
-    const onScroll = () => setScrolled(window.scrollY > 4);
+    const onScroll = () => element.toggleAttribute("data-scrolled", window.scrollY > 4);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => {
@@ -41,11 +40,7 @@ export default function Header() {
 
   return (
     <header ref={header}
-      className={`@container sticky data-[tall=true]:static top-0 z-40 border-b bg-chrome transition-shadow ${
-        scrolled
-          ? "border-line shadow-[0_1px_12px_-4px_rgb(15_23_42/0.12)] dark:shadow-[0_1px_12px_-4px_rgb(0_0_0/0.5)]"
-          : "border-line"
-      }`}
+      className="@container sticky data-[tall=true]:static top-0 z-40 border-b border-line bg-chrome transition-shadow data-scrolled:shadow-[0_1px_12px_-4px_rgb(15_23_42/0.12)] dark:data-scrolled:shadow-[0_1px_12px_-4px_rgb(0_0_0/0.5)]"
     >
       <div className="mx-auto max-w-6xl px-2 sm:px-6">
         <div className="flex items-center justify-between gap-1 py-3 @min-[62rem]:py-4 text-ink @min-[62rem]:gap-4">

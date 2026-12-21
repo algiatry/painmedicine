@@ -1,10 +1,10 @@
 "use client";
 
-import { lazy, Suspense, useState } from "react";
+import { Suspense, useState } from "react";
 import Link from "next/link";
 import SearchIcon from "../SearchIcon";
 
-const SearchDialog = lazy(() => import("../SearchDialog"));
+import SearchDialog from "@/components/LazySearchDialog";
 
 export default function HomeSearch() {
   const [open, setOpen] = useState(false);

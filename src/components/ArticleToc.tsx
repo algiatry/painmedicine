@@ -47,7 +47,9 @@ export default function ArticleToc({
 
     // Scan after a frame so the server-rendered article body is laid out, and
     // so the first setState lands outside the synchronous effect body.
-    const raf = requestAnimationFrame(() => {
+    let raf = 0;
+    const scan = () => {
+      raf = 0;
       const root = document.querySelector("[data-toc-root]");
       if (!root) return;
       nodes = Array.from(root.querySelectorAll<HTMLElement>("h2[id]"));
@@ -65,9 +67,20 @@ export default function ArticleToc({
       update();
       window.addEventListener("scroll", schedule, { passive: true });
       window.addEventListener("resize", schedule);
-    });
+    };
+
+    // The inline selector is available at every width. Build the separate
+    // rail only when its CSS breakpoint is reached, including on rotation.
+    const start = () => {
+      if (variant === "rail" && !desktop.matches) return;
+      desktop.removeEventListener("change", start);
+      raf = requestAnimationFrame(scan);
+    };
+    if (variant === "rail") desktop.addEventListener("change", start);
+    start();
 
     return () => {
+      desktop.removeEventListener("change", start);
       cancelAnimationFrame(raf);
       cancelAnimationFrame(frame);
       window.removeEventListener("scroll", schedule);
