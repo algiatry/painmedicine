@@ -119,6 +119,14 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "fibromyalgia", question: "Does it help fibromyalgia?" },
     { id: "safety", question: "Which risks should I discuss?" },
   ],
+  "/future-of-pain-medicine/microbiome": [
+    { id: "gut-brain", question: "How do the gut and brain communicate?" },
+    { id: "migraine", question: "Can probiotics prevent migraine?" },
+    { id: "fibromyalgia", question: "Do they help fibromyalgia?" },
+    { id: "diet", question: "What did diet changes achieve?" },
+    { id: "nerve-pain", question: "What about nerve pain?" },
+    { id: "testing", question: "Is a stool test useful?" },
+  ],
   "/future-of-pain-medicine/peptides": [
     { id: "knee", question: "What does 11 out of 12 mean?" },
     { id: "research", question: "How many people have been studied?" },

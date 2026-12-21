@@ -538,6 +538,11 @@ export const HUBS: Hub[] = [
         blurb: "Compare semaglutide and placebo for knee pain. See what tirzepatide studies tell us about joint symptoms.",
       },
       {
+        title: "The gut microbiome and chronic pain",
+        href: "/future-of-pain-medicine/microbiome",
+        blurb: "Compare probiotic and diet studies in migraine and fibromyalgia. Learn what a home gut test can tell you.",
+      },
+      {
         title: "Can BPC-157 or TB-500 relieve pain?",
         href: "/future-of-pain-medicine/peptides",
         blurb: "Look behind the knee pain numbers and see what peptide studies measured in people.",
