@@ -127,6 +127,14 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "nerve-pain", question: "What about nerve pain?" },
     { id: "testing", question: "Is a stool test useful?" },
   ],
+  "/future-of-pain-medicine/neuroinflammation": [
+    { id: "microglia", question: "How can immune cells affect pain?" },
+    { id: "scans", question: "Can a scan measure pain?" },
+    { id: "back-pain", question: "Did minocycline ease back pain?" },
+    { id: "migraine", question: "Did ibudilast help migraine?" },
+    { id: "evidence", question: "What did treatment trials find?" },
+    { id: "visit", question: "What should I ask my clinician?" },
+  ],
   "/future-of-pain-medicine/peptides": [
     { id: "knee", question: "What does 11 out of 12 mean?" },
     { id: "research", question: "How many people have been studied?" },

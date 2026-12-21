@@ -187,6 +187,9 @@ export const EMBLEMS: Record<string, string> = {
   microbiome: g(
     `<circle stroke="${S}" cx="24" cy="24" r="20"/><path stroke="${T}" d="M14 21q-4-6 2-8t7 5-9 3Zm13 9q0-8 6-6t2 9-8-3Z"/><circle stroke="${A}" cx="18" cy="32" r="3"/><circle stroke="${A}" cx="31" cy="15" r="2"/>`,
   ),
+  neuroinflammation: g(
+    `<path stroke="${S}" d="M24 24 11 14 5 15m6-1-1-7m14 17 12-12 6 1m-6-1 1-7M24 24l1 13-6 6m6-6 7 4"/><circle fill="${T}" stroke="${S}" cx="24" cy="24" r="6"/><circle stroke="${A}" cx="39" cy="27" r="3"/>`,
+  ),
   peptides: g(
     `<path stroke="${S}" d="M10 29l9-9m10 8 9-9"/><circle stroke="${T}" cx="8" cy="32" r="5"/><circle stroke="${A}" cx="21" cy="17" r="5"/><path stroke="${S}" d="M24 21l4 6"/><circle stroke="${T}" cx="31" cy="31" r="5"/><circle stroke="${A}" cx="40" cy="15" r="5"/>`,
   ),
