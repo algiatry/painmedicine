@@ -104,6 +104,14 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "plasticity", question: "Can pain pathways change?" },
     { id: "safety", question: "What are the risks?" },
   ],
+  "/future-of-pain-medicine/longevity": [
+    { id: "metformin", question: "Does metformin help knee pain?" },
+    { id: "aging", question: "Can a test explain my pain?" },
+    { id: "senolytics", question: "Do senolytics work?" },
+    { id: "nad", question: "What about NAD+ boosters?" },
+    { id: "ldn", question: "Does LDN help fibromyalgia?" },
+    { id: "goals", question: "How can I judge a claim?" },
+  ],
   "/future-of-pain-medicine/peptides": [
     { id: "knee", question: "What does 11 out of 12 mean?" },
     { id: "research", question: "How many people have been studied?" },
