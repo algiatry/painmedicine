@@ -211,6 +211,10 @@ export default function DiabeticNeuropathy() {
         <Link className={link} href="/future-of-pain-medicine/microbiome#nerve-pain">What gut microbiome research tells us about nerve pain</Link>
       </P>
 
+      <P>
+        <Link className={link} href="/future-of-pain-medicine/mitochondria#neuropathy">Did adding CoQ10 to pregabalin improve pain and sleep?</Link>
+      </P>
+
       <H2 id="specialist">When to seek specialist care</H2>
       <P>
         Ask for prompt assessment when symptoms progress quickly, affect one

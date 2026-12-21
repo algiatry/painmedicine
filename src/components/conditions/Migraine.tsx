@@ -240,6 +240,10 @@ export default function Migraine() {
         <Link className={link} href="/future-of-pain-medicine/neuroinflammation#migraine">What a trial of ibudilast found for chronic migraine</Link>
       </P>
 
+      <P>
+        <Link className={link} href="/future-of-pain-medicine/mitochondria#migraine">How many people had fewer attacks with CoQ10?</Link>
+      </P>
+
       <H2 id="specialist">When to bring in a specialist</H2>
       <P>
         If migraine is costing you multiple days a month despite a fair

@@ -548,6 +548,11 @@ export const HUBS: Hub[] = [
         blurb: "Explore the role of microglia and what human trials found for back pain, migraine and fibromyalgia.",
       },
       {
+        title: "Mitochondrial dysfunction and chronic pain",
+        href: "/future-of-pain-medicine/mitochondria",
+        blurb: "Compare CoQ10 trials for migraine, fibromyalgia fatigue and diabetic nerve pain.",
+      },
+      {
         title: "Can BPC-157 or TB-500 relieve pain?",
         href: "/future-of-pain-medicine/peptides",
         blurb: "Look behind the knee pain numbers and see what peptide studies measured in people.",

@@ -135,6 +135,14 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "evidence", question: "What did treatment trials find?" },
     { id: "visit", question: "What should I ask my clinician?" },
   ],
+  "/future-of-pain-medicine/mitochondria": [
+    { id: "energy", question: "How do cells use energy?" },
+    { id: "markers", question: "What did blood tests show?" },
+    { id: "fatigue", question: "Did CoQ10 reduce fatigue?" },
+    { id: "migraine", question: "Did migraine attacks decrease?" },
+    { id: "neuropathy", question: "What about diabetic nerve pain?" },
+    { id: "safety", question: "Which interactions matter?" },
+  ],
   "/future-of-pain-medicine/peptides": [
     { id: "knee", question: "What does 11 out of 12 mean?" },
     { id: "research", question: "How many people have been studied?" },

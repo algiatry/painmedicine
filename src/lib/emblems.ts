@@ -190,6 +190,9 @@ export const EMBLEMS: Record<string, string> = {
   neuroinflammation: g(
     `<path stroke="${S}" d="M24 24 11 14 5 15m6-1-1-7m14 17 12-12 6 1m-6-1 1-7M24 24l1 13-6 6m6-6 7 4"/><circle fill="${T}" stroke="${S}" cx="24" cy="24" r="6"/><circle stroke="${A}" cx="39" cy="27" r="3"/>`,
   ),
+  mitochondria: g(
+    `<ellipse stroke="${S}" cx="24" cy="24" rx="21" ry="13"/><path stroke="${T}" d="M8 24q4-15 7-2t6 0 6 0 6 0 6 0"/><path stroke="${A}" d="M15 32h4m5 0h4m5-1h2"/>`,
+  ),
   peptides: g(
     `<path stroke="${S}" d="M10 29l9-9m10 8 9-9"/><circle stroke="${T}" cx="8" cy="32" r="5"/><circle stroke="${A}" cx="21" cy="17" r="5"/><path stroke="${S}" d="M24 21l4 6"/><circle stroke="${T}" cx="31" cy="31" r="5"/><circle stroke="${A}" cx="40" cy="15" r="5"/>`,
   ),
