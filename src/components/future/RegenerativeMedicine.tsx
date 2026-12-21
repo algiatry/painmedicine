@@ -53,6 +53,7 @@ export default function RegenerativeMedicine() {
             differ from the preparation tested.</dd>
         </div>
       </dl>
+      <P>Researchers also tested an injection designed to remove aging cells. See the <Link className={link} href="/future-of-pain-medicine/longevity#senolytics">12-week senolytic trial results</Link>.</P>
       <H2 id="quality">Do people get back to the activities they value?</H2>
       <P>
         Pain, daily function and overall quality of life can change independently.

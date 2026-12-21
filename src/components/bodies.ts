@@ -9,6 +9,7 @@ import ThePlaceboEffect from "./science/ThePlaceboEffect";
 import TheNoceboEffect from "./science/TheNoceboEffect";
 import RegenerativeMedicine from "./future/RegenerativeMedicine";
 import Psychedelics from "./future/Psychedelics";
+import Longevity from "./future/Longevity";
 import Peptides from "./future/Peptides";
 import GrowthHormone from "./future/GrowthHormone";
 import ReadingClinicalTrials from "./future/ReadingClinicalTrials";
@@ -95,6 +96,7 @@ export const ARTICLE_BODIES: Record<string, ComponentType> = {
   pipeline: PipelineTracker,
   "regenerative-medicine": RegenerativeMedicine,
   psychedelics: Psychedelics,
+  longevity: Longevity,
   "peptides": Peptides,
   "growth-hormone": GrowthHormone,
   "reading-clinical-trials": ReadingClinicalTrials,

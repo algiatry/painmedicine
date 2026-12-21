@@ -528,6 +528,11 @@ export const HUBS: Hub[] = [
         blurb: "Compare psilocybin and LSD research with ketamine trials. See what changed for pain, sleep and everyday life.",
       },
       {
+        title: "Longevity medicine and chronic pain",
+        href: "/future-of-pain-medicine/longevity",
+        blurb: "Compare changes in pain, movement and quality of life with changes in markers of aging.",
+      },
+      {
         title: "Can BPC-157 or TB-500 relieve pain?",
         href: "/future-of-pain-medicine/peptides",
         blurb: "Look behind the knee pain numbers and see what peptide studies measured in people.",
