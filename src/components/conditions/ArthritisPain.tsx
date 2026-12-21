@@ -289,6 +289,8 @@ export default function ArthritisPain() {
         much.
       </P>
 
+      <P>See why researchers studied <Link className={link} href="/future-of-pain-medicine/glp-1#tirzepatide">tirzepatide alongside psoriatic arthritis treatment</Link> and what improved.</P>
+
       <H2 id="specialist">When to bring in a specialist</H2>
       <P>
         The inflammatory pattern buys a prompt <strong>rheumatology</strong>{" "}

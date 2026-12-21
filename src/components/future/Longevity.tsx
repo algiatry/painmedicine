@@ -45,6 +45,8 @@ export default function Longevity() {
         kidney function and review other medicines before considering it.
       </P>
 
+      <P>Another trial tested <Link className={link} href="/future-of-pain-medicine/glp-1#knee">semaglutide for knee osteoarthritis</Link> in a different group. Neither trial compared the two medicines directly.</P>
+
       <H2 id="aging">Can a biological age test explain my pain?</H2>
       <P>
         Researchers use patterns of chemical marks on DNA to estimate biological

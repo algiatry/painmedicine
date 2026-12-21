@@ -213,6 +213,7 @@ export default function KneeAndHipOsteoarthritis() {
         Check when each group reported its pain and follow the links to the original records.
       </P>
 
+      <P>Compare <Link className={link} href="/future-of-pain-medicine/glp-1#knee">semaglutide and placebo for knee pain</Link> in people with obesity.</P>
       <P>See how much <Link className={link} href="/future-of-pain-medicine/longevity#metformin">metformin changed knee pain and function</Link> compared with placebo.</P>
       <P>Compare <Link className={link} href="/future-of-pain-medicine/regenerative-medicine">PRP, stem cells, exosomes and prolotherapy</Link> with placebo for knee pain and daily function.</P>
       <P>Considering peptides? See why the <Link className={link} href="/future-of-pain-medicine/peptides#knee">BPC-157 knee study</Link> cannot predict your chances of relief.</P>

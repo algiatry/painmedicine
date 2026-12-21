@@ -112,6 +112,13 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "ldn", question: "Does LDN help fibromyalgia?" },
     { id: "goals", question: "How can I judge a claim?" },
   ],
+  "/future-of-pain-medicine/glp-1": [
+    { id: "knee", question: "How much did knee pain improve?" },
+    { id: "weight", question: "Can pain improve without weight loss?" },
+    { id: "tirzepatide", question: "What about inflammatory arthritis?" },
+    { id: "fibromyalgia", question: "Does it help fibromyalgia?" },
+    { id: "safety", question: "Which risks should I discuss?" },
+  ],
   "/future-of-pain-medicine/peptides": [
     { id: "knee", question: "What does 11 out of 12 mean?" },
     { id: "research", question: "How many people have been studied?" },
