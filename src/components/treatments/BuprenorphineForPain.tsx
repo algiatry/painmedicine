@@ -278,6 +278,10 @@ export default function BuprenorphineForPain() {
         found neither harmful nor magical.
       </P>
 
+      <P>
+        If reducing an opioid has been difficult, see <Link className={link} href="/treatments/tapering-opioids#stuck">what to discuss when a taper stalls</Link> with your prescriber.
+      </P>
+
       <H2 id="who">Who clinicians consider it for</H2>
       <P>
         The CDC guideline is specific. It suggests that patients for whom the

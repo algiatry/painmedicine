@@ -153,6 +153,14 @@ export default function TaperingOpioids() {
         the surface.
       </P>
 
+      <H2 id="visit-plan">What should we agree on before a taper?</H2>
+      <ul className="my-5 list-disc space-y-3 ps-6">
+        <li>What do we hope will improve, and how will we track pain, sleep and daily activities?</li>
+        <li>Who should I contact if I have withdrawal symptoms or my pain gets worse?</li>
+        <li>When will we check in, and what would prompt us to slow down or pause?</li>
+      </ul>
+      <P>Bring these questions to your prescriber. Ask for a written plan before changing your dose.</P>
+
       <H2 id="withdrawal">Withdrawal, and what it means</H2>
       <P>
         A body that has adapted to opioids reacts when they are reduced.
