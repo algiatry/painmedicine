@@ -52,6 +52,10 @@ export const EMBLEMS: Record<string, string> = {
       `<path stroke="${T}" d="M18 32c3-4 5-4 8 0s5 4 8 0 5-4 9 0"/>`,
   ),
 
+  "why-does-pain-move-around-my-body": g(
+    `<circle stroke="${T}" cx="10" cy="12" r="5"/><circle stroke="${S}" cx="38" cy="36" r="5"/><path stroke="${T}" d="M15 12h18a6 6 0 0 1 0 12H15a6 6 0 0 0 0 12h12m-5-5 5 5-5 5"/>`,
+  ),
+
   // A 0–10 gauge with the marker sitting at seven.
   "measuring-pain": g(
     `<path stroke="${S}" d="M6 30h36" stroke-width="3.4"/>` +

@@ -364,6 +364,37 @@ export const ARTICLES: Article[] = [
 
   {
     hub: HUB,
+    slug: "why-does-pain-move-around-my-body",
+    title: "Why Does Pain Move Around My Body? Migratory Pain, Possible Causes and When to Seek Help",
+    seoTitle: "Why Does Pain Move Around My Body?",
+    description: "Learn why pain can shift between joints, travel down a leg or affect several areas at once. Compare patterns, warning signs and what to track.",
+    status: "sourced",
+    lastUpdated: "2026-12-22",
+    answer: "Inflammation can flare in different joints at different times. Nerve pain can travel down a limb, and widespread aches can feel strongest in a different spot each day. A useful clue is whether the first area still hurts when the next one starts.",
+    faqs: [
+      { question: "What does migratory joint pain mean?", answer: "Pain settles in one joint as another starts to hurt. Tell your clinician whether swelling follows the same pattern and whether you feel well between episodes." },
+      { question: "Is pain that moves around always fibromyalgia?", answer: "No. Fibromyalgia can cause widespread pain with fatigue and sleep problems. Changing pain locations alone cannot establish a diagnosis. Joint swelling deserves separate assessment." },
+      { question: "Should I keep an appointment if my joint feels better?", answer: "Yes, especially if attacks recur. Bring a timeline of symptoms and any photos of swelling. Seek urgent help today for a hot, swollen, painful joint." },
+    ],
+    references: [
+      { source: "American Family Physician", title: "Diagnostic approach to polyarticular joint pain", url: "https://www.aafp.org/pubs/afp/issues/2003/0915/p1151.html" },
+      { source: "Arthritis UK", title: "Palindromic rheumatism", url: "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/palindromic-rheumatism/" },
+      { source: "CDC", title: "Clinical care and treatment of Lyme arthritis", url: "https://www.cdc.gov/lyme/hcp/clinical-care/lyme-arthritis.html" },
+      { source: "CDC", title: "Clinical guidance for acute rheumatic fever", url: "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/acute-rheumatic-fever.html" },
+      { source: "NHS", title: "Heart attack", url: "https://www.nhs.uk/conditions/heart-attack/" },
+      { source: "NHS", title: "Appendicitis", url: "https://www.nhs.uk/conditions/appendicitis/" },
+      { source: "NHS", title: "Joint pain", url: "https://www.nhs.uk/symptoms/joint-pain/" },
+      { source: "NHS", title: "Sciatica", url: "https://www.nhs.uk/conditions/sciatica/" },
+      { source: "NHS", title: "Fibromyalgia", url: "https://www.nhs.uk/conditions/fibromyalgia/" },
+    ],
+    related: [
+      { title: "Arthritis pain", href: "/conditions/arthritis-pain", blurb: "Compare joint pain and stiffness patterns." },
+      { title: "Pain on one side", href: "/understanding-pain/pain-on-one-side-of-the-body", blurb: "Describe where pain starts and where it travels." },
+      { title: "Morning stiffness", href: "/understanding-pain/why-do-i-wake-up-in-pain", blurb: "Track how long it takes to get moving." },
+    ],
+  },
+  {
+    hub: HUB,
     slug: "measuring-pain",
     title: "How to use the 0–10 pain scale",
     seoTitle: "0–10 Pain Scale Chart and How to Rate Your Pain",

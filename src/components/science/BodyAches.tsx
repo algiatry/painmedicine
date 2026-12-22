@@ -86,6 +86,13 @@ export default function BodyAches() {
         for overlap or interactions.
       </P>
 
+      <P>
+        If the location changes, compare patterns of{" "}
+        <Link className={link} href="/understanding-pain/why-does-pain-move-around-my-body#patterns">
+          aches that shift between different areas
+        </Link>.
+      </P>
+
       <H2 id="visit">When should I make an appointment?</H2>
       <P>
         Contact a clinician if muscle aches last longer than three days,
