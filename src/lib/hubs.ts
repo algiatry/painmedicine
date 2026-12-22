@@ -113,6 +113,11 @@ export const HUBS: Hub[] = [
         href: "/understanding-pain/burning-tingling-pins-and-needles",
       },
       {
+        title: "Why does pain come and go?",
+        blurb: "Compare separate episodes with flare-ups and learn what to track between them.",
+        href: "/understanding-pain/why-does-pain-come-and-go",
+      },
+      {
         title: "Acute vs. chronic pain",
         blurb:
           "Why an injury can still hurt after healing, when to seek care and what recovery can look like.",

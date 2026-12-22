@@ -59,6 +59,13 @@ export default function AcuteVsChronic() {
       </P>
       <TimelineFigure />
 
+      <P>
+        If some days are pain-free, compare{" "}
+        <Link className={link} href="/understanding-pain/why-does-pain-come-and-go">
+          intermittent pain and flare-ups
+        </Link>.
+      </P>
+
       <H2 id="review">When should I get help?</H2>
       <P>
         Ask for an assessment if pain gets worse, changes, disrupts sleep

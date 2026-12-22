@@ -86,6 +86,13 @@ export default function MigratoryPain() {
         </Link>.
       </P>
 
+      <P>
+        If the same spot keeps hurting at different times, see{" "}
+        <Link className={link} href="/understanding-pain/why-does-pain-come-and-go">
+          why pain can come and go
+        </Link>.
+      </P>
+
       <H2 id="track">What should I record for my appointment?</H2>
       <P>
         Book a visit if the pain keeps returning, spreads or interferes
