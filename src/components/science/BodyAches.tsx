@@ -65,6 +65,13 @@ export default function BodyAches() {
         </Link>.
       </P>
 
+      <P>
+        If the first few movements are the hardest, compare{" "}
+        <Link className={link} href="/understanding-pain/why-do-i-wake-up-in-pain#location">
+          morning pain in the heels, back and joints
+        </Link>.
+      </P>
+
       <H2 id="relief">What can help mild body aches at home?</H2>
       <P>
         For mild soreness after activity, take a break from heavy work.

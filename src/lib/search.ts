@@ -49,6 +49,7 @@ export const ALIASES: Record<string, string> = {
   "/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain": "myalgia arthralgia neuropathic pain stiffness tenderness crepitus symptom comparison",
   "/understanding-pain/pain-on-one-side-of-the-body": "left side pain right side pain one sided body pain unilateral pain flank pain whole left side hurts whole right side hurts",
   "/understanding-pain/pain-and-sleep": "why do my legs hurt at night nocturnal leg cramps calf cramps restless legs syndrome RLS why is pain worse at night nighttime pain wakes me up burning feet at night nerve pain at bedtime trouble sleeping sleep problems insomnia CBT-I circadian rhythm",
+  "/understanding-pain/why-do-i-wake-up-in-pain": "morning stiffness stiff joints in the morning waking up sore stiff hands on waking morning back pain heel pain first steps plantar fasciitis",
   "/understanding-pain/central-sensitization": "sensitisation nociplastic amplified pain hypersensitivity pain with normal scan",
   "/conditions": "pain atlas body map body areas",
   "/conditions/low-back-pain": "lower back pain my back hurts backache back ache lumbar spine back pain vs sciatica MRI",

@@ -71,7 +71,7 @@ export function JointsFigure() {
  */
 function PatternsFigure() {
   return (
-    <Figure caption="The day tells the diagnosis. Mechanical (osteoarthritis) pain builds with use and eases with rest, after brief morning stiffness. Inflammatory pain is worst on waking, stiffness lasting an hour or more, and improves as the day moves. The second pattern deserves a prompt appointment.">
+    <Figure caption="Two examples of how joint pain can change during the day. Osteoarthritis often hurts more with use. Inflammatory arthritis can cause prolonged morning stiffness. Patterns overlap, so timing alone cannot establish a diagnosis.">
       <svg
         role="img"
         aria-labelledby="pat-title pat-desc"
@@ -128,7 +128,7 @@ function PatternsFigure() {
         <text x="386" y="222" fontSize="11" fill={FIG.muted}>morning</text>
         <text x="636" y="222" textAnchor="end" fontSize="11" fill={FIG.muted}>evening</text>
         <text x="511" y="244" textAnchor="middle" fontSize="11.5" fill={FIG.signalText}>
-          stiffness: an hour or more – eases with movement
+          stiffness can ease with movement
         </text>
       </svg>
     </Figure>
@@ -155,7 +155,7 @@ export default function ArthritisPain() {
       <KeyTakeaways
         items={[
           <><strong>Osteoarthritis</strong> is a disease of the joint&rsquo;s own tissues; <strong>inflammatory arthritis</strong> is the immune system attacking the joint.</>,
-          <>Mechanical pain <strong>follows use</strong>; inflammatory pain is <strong>worst on waking</strong>, with morning stiffness lasting an hour or more.</>,
+          <>Pain with use can suggest osteoarthritis. <strong>Persistent joint swelling</strong> deserves prompt assessment.</>,
           <>Starting <strong>disease-modifying treatment promptly</strong> prevents most of the destruction that once defined rheumatoid arthritis.</>,
           <>For osteoarthritis, the most strongly recommended treatment is <strong>exercise</strong>.</>,
         ]}
@@ -186,20 +186,18 @@ export default function ArthritisPain() {
       <H2 id="patterns">Which pattern is yours?</H2>
       <PatternsFigure />
       <P>
-        The clock does surprisingly good diagnostic work. Mechanical,
-        osteoarthritic pain <strong>follows use</strong>: stiffest for a few
-        minutes after rest, better once moving, worse after the day&rsquo;s
-        accumulated load, eased by putting the joint up. Inflammatory pain
-        runs the opposite schedule: <strong>worst on waking</strong>, with
-        morning stiffness lasting an hour or more, joints that are visibly
-        swollen and warm, improvement with movement, and often a systemic
-        shadow of fatigue and feeling unwell, because the immune system is
-        running hot everywhere. Distribution helps too: osteoarthritis
-        favors knees, hips, the base of the thumb, and the finger ends;
-        rheumatoid classically takes the knuckles and wrists{" "}
-        <em>symmetrically</em>. No pattern is perfect, but if the right-hand
-        panel above reads like your mornings, that is information with a
-        deadline attached.
+        A knee with osteoarthritis may loosen after a few steps and ache
+        again after a long walk. With rheumatoid arthritis, swollen knuckles
+        and wrists can make it hard to get dressed, often on both sides.
+        Ask for prompt assessment if swelling persists, even if you can
+        move comfortably again by breakfast.
+      </P>
+      <P>
+        Learn how to describe{" "}
+        <Link className={link} href="/understanding-pain/why-do-i-wake-up-in-pain#duration">
+          the duration of morning stiffness
+        </Link>{" "}
+        separately from the pain that may linger.
       </P>
 
       <H2 id="xray-paradox">The X-ray paradox</H2>

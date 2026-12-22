@@ -8,6 +8,7 @@ import AcuteVsChronic from "./science/AcuteVsChronic";
 import MeasuringPain from "./science/MeasuringPain";
 import OneSidedPain from "./science/OneSidedPain";
 import PainAndSleep from "./science/PainAndSleep";
+import MorningPain from "./science/MorningPain";
 import PainAndEmotion from "./science/PainAndEmotion";
 import ThePlaceboEffect from "./science/ThePlaceboEffect";
 import TheNoceboEffect from "./science/TheNoceboEffect";
@@ -103,6 +104,7 @@ export const ARTICLE_BODIES: Record<string, ComponentType> = {
   "measuring-pain": MeasuringPain,
   "pain-on-one-side-of-the-body": OneSidedPain,
   "pain-and-sleep": PainAndSleep,
+  "why-do-i-wake-up-in-pain": MorningPain,
   "pain-and-emotion": PainAndEmotion,
   "the-placebo-effect": ThePlaceboEffect,
   "the-nocebo-effect": TheNoceboEffect,

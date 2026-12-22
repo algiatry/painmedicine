@@ -136,6 +136,11 @@ export const HUBS: Hub[] = [
         href: "/understanding-pain/pain-and-sleep",
       },
       {
+        title: "Why do I wake up in pain?",
+        blurb: "Compare morning stiffness with first-step heel pain and learn what to track as you get moving.",
+        href: "/understanding-pain/why-do-i-wake-up-in-pain",
+      },
+      {
         title: "Pain and emotion",
         blurb:
           "Emotion is in the definition of pain itself. The shared brain circuitry, the fear-avoidance loop, and why brain-targeted care is not an insult.",
