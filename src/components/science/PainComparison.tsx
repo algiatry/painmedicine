@@ -95,6 +95,10 @@ export default function PainComparison() {
         Think of your thighs the day after a long downhill walk. The muscle
         may feel tired, tender to pressure or sore as you lower yourself
         into a chair. A cramp or spasm can feel like a sudden, tight knot.
+        If this wakes you up, compare{" "}
+        <Link className={link} href="/understanding-pain/pain-and-sleep#legs">
+          nighttime leg cramps, restless legs and nerve pain
+        </Link>.
         A strain may start sharply during an activity and leave a localized
         dull ache afterward.
       </P>

@@ -431,6 +431,9 @@ export const ARTICLES: Article[] = [
       },
     ],
     references: [
+      { source: "NHS", title: "Leg cramps", url: "https://www.nhs.uk/conditions/leg-cramps/" },
+      { source: "NHS", title: "Restless legs syndrome", url: "https://www.nhs.uk/conditions/restless-legs-syndrome/" },
+      { source: "NHS", title: "DVT (deep vein thrombosis)", url: "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/" },
       { source: "PubMed", title: "Circadian rhythmicity of pain sensitivity in humans", url: "https://pubmed.ncbi.nlm.nih.gov/36103407/" },
       { source: "PubMed", title: "A Scoping Review of the Diurnal Variation in the Intensity of Neuropathic Pain", url: "https://pubmed.ncbi.nlm.nih.gov/34850188/" },
       { source: "PubMed", title: "Effect of Telephone Cognitive Behavioral Therapy for Insomnia in Older Adults With Osteoarthritis Pain: A Randomized Clinical Trial", url: "https://pubmed.ncbi.nlm.nih.gov/33616613/" },
