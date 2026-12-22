@@ -1786,11 +1786,11 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "antidepressants-and-anticonvulsants",
     title: "Medicines for nerve pain",
-    seoTitle: "Nerve Pain Medicines Compared, From Gabapentin to Duloxetine",
+    seoTitle: "Gabapentin vs. Pregabalin vs. Duloxetine",
     description:
-      "Compare gabapentin, pregabalin, duloxetine and amitriptyline for nerve pain. See what studies found, which side effects matter and when to seek help.",
+      "Compare nerve pain medicines, side effects and study results for duloxetine and pregabalin when gabapentin gives too little relief for diabetic nerve pain.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2026-12-22",
     answer:
       "For many types of nerve pain in adults, a clinician may consider gabapentin, pregabalin, duloxetine or amitriptyline. The choice depends on the cause, your other medicines and which side effects could interfere with daily life. Sciatica and trigeminal neuralgia need separate consideration.",
     faqs: [
@@ -1812,7 +1812,7 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         question: "If the first nerve-pain drug does not help, what next?",
         answer:
-          "Tell your prescriber what changed in your pain, sleep and activities and which side effects you noticed. They may suggest another option and explain how to make the change safely. Stopping suddenly can cause withdrawal symptoms.",
+          "Tell your prescriber what changed in your pain, sleep and activities and which side effects you noticed. For example, in a study of diabetic nerve pain after too little relief with gabapentin, people improved on average after switching to either duloxetine or pregabalin. Ask your prescriber how to make any change safely. Stopping suddenly can cause withdrawal symptoms.",
       },
       {
         question: "Are gabapentinoids a safe swap for opioids?",
@@ -1826,6 +1826,21 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      {
+        source: "NHS Specialist Pharmacy Service",
+        title: "Switching between gabapentin and pregabalin for neuropathic pain",
+        url: "https://www.sps.nhs.uk/articles/switching-between-gabapentin-and-pregabalin-for-neuropathic-pain/",
+      },
+      {
+        source: "Mayo Clinic Proceedings (2011)",
+        title: "Tanenberg et al. Duloxetine, pregabalin and duloxetine plus gabapentin after inadequate relief with gabapentin in diabetic neuropathy",
+        url: "https://pubmed.ncbi.nlm.nih.gov/21719618/",
+      },
+      {
+        source: "The Lancet (2022)",
+        title: "Tesfaye et al. Comparison of three treatment pathways for diabetic peripheral neuropathic pain (OPTION-DM)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/36007534/",
+      },
       {
         source: "NIH / MedlinePlus",
         title: "Gabapentin – drug information and precautions",

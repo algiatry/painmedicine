@@ -257,22 +257,79 @@ export default function AntidepressantsAndAnticonvulsants() {
       </P>
 
       <H2 id="gabapentin-vs-pregabalin">Gabapentin vs. pregabalin for nerve pain</H2>
-      <P>These two medicines act on the same target in the nervous system. Both can cause sleepiness and dizziness. <Link className={link} href="/treatments/pain-medicines-and-kidney-disease#kidney-test">Kidney function</Link> and other medicines, especially opioids, matter when a clinician weighs the risks. Ask what improvement in sleep or daily activities would make treatment worthwhile, and when to reassess it.</P>
-      <P>For a specific example, explore <Link className={link} href="/conditions/diabetic-neuropathy">diabetic nerve pain</Link> and <Link className={link} href="/research-observatory/nerve-pain">how researchers measure relief in nerve pain trials</Link>.</P>
-
-      <H2 id="names">Why the names throw people</H2>
       <P>
-        A prescription for Cymbalta (duloxetine), Neurontin (gabapentin),
-        or Lyrica (pregabalin) after a visit for burning feet or
-        post-shingles pain is mechanism-matching. Duloxetine and the older
-        tricyclics (amitriptyline, nortriptyline) boost serotonin and
-        norepinephrine in the descending pathways the spinal cord uses to
-        dampen pain traffic. Gabapentin and pregabalin bind the
-        alpha-2-delta subunit of voltage-gated calcium channels on
-        overexcited neurons and turn that signaling down. Both effects are
-        independent of mood. The timelines and the reasons for the
-        prescription differ from psychiatric or epilepsy care, even when
-        the tablet is the same.
+        Both can help with pain that lingers after shingles. In the U.S.,
+        pregabalin is also approved for painful diabetic neuropathy. Clinicians
+        sometimes prescribe gabapentin for that condition off-label, meaning
+        the FDA has not approved it for that specific use.
+      </P>
+      <P>
+        <strong>Why do the milligrams look so different?</strong> As the dose
+        increases, pregabalin levels in the blood rise in proportion to the
+        dose. Gabapentin levels rise less predictably. A smaller number on
+        the label does not mean weaker pain relief. Never swap them milligram
+        for milligram. Both can cause sleepiness and dizziness, and your{" "}
+        <Link className={link} href="/treatments/pain-medicines-and-kidney-disease#kidney-test">
+          kidney function
+        </Link>{" "}
+        helps your prescriber decide how much is safe.
+      </P>
+
+      <H2 id="duloxetine-vs-pregabalin">Duloxetine vs. pregabalin after gabapentin</H2>
+      <P>
+        What if your feet still burn despite taking gabapentin? A{" "}
+        <a className={link} href="https://pubmed.ncbi.nlm.nih.gov/21719618/">12-week randomized trial</a>{" "}
+        studied 407 adults with{" "}
+        <Link className={link} href="/conditions/diabetic-neuropathy">diabetic nerve pain</Link>{" "}
+        in that situation. Two groups switched to a single new medicine.
+        A third took duloxetine with gabapentin. Here is how average pain
+        scores changed on a 0 to 10 scale in the two groups that switched.
+      </P>
+      <dl className="my-6 grid gap-4 sm:grid-cols-2">
+        <div className="rounded-xl border border-line bg-surface p-4">
+          <dt className="font-bold text-ink">Duloxetine alone (138 people)</dt>
+          <dd className="mt-2 text-body">
+            <strong>Pain fell by 2.6 points.</strong> Nausea and trouble sleeping
+            were more common than with pregabalin.
+          </dd>
+        </div>
+        <div className="rounded-xl border border-line bg-surface p-4">
+          <dt className="font-bold text-ink">Pregabalin alone (134 people)</dt>
+          <dd className="mt-2 text-body">
+            <strong>Pain fell by 2.1 points.</strong> Swelling in the feet or
+            ankles was more common than with duloxetine.
+          </dd>
+        </div>
+      </dl>
+      <P>
+        The researchers wanted to know whether duloxetine came close enough
+        to pregabalin for pain relief. It met their preset standard. The
+        half-point difference does not establish that duloxetine works better.
+        People knew which medicine they took, and no group continued
+        gabapentin alone.
+      </P>
+      <P>
+        The{" "}
+        <a className={link} href="https://pubmed.ncbi.nlm.nih.gov/36007534/">OPTION-DM trial</a>{" "}
+        asked a different question. Does it matter whether you start with
+        amitriptyline, pregabalin or duloxetine if a clinician can add a
+        second medicine when needed? After 16 weeks, average pain relief
+        was similar across the three plans for diabetic nerve pain.
+        Gabapentin was not tested. Learn{" "}
+        <Link className={link} href="/research-observatory/nerve-pain">
+          how researchers measure nerve pain relief
+        </Link>.
+      </P>
+
+      <H2 id="names">Why prescribe an antidepressant or seizure medicine?</H2>
+      <P>
+        Nerves can keep sending pain signals after an injury or illness.
+        Gabapentin and pregabalin act on the same target in nerve cells,
+        reducing the release of chemical messengers that carry those signals.
+        Duloxetine and amitriptyline help the brain and spinal cord turn down
+        pain signals using two messengers, serotonin and norepinephrine.
+        These medicines can help with pain even if you have never had
+        depression or seizures.
       </P>
       <MechanismsFigure />
 
@@ -368,7 +425,22 @@ export default function AntidepressantsAndAnticonvulsants() {
         the clock at <strong>1-800-662-4357</strong>.
       </P>
 
-      <H2 id="fit">How this sits with everything else</H2>
+      <H2 id="review">What should I track before my follow-up?</H2>
+      <P>
+        Choose one daily goal, such as sleeping through the night or walking
+        to the bus stop. Write down how often pain gets in the way before
+        treatment and after a change. Include side effects. For example,
+        “I wake up once instead of four times, but I feel unsteady walking
+        to the bathroom.”
+      </P>
+      <P>
+        Ask when to review progress and call sooner if side effects interfere
+        with daily life. Avoid driving until you know how the medicine affects
+        you. Ask for a written plan before switching, combining or stopping
+        medicines. Stopping suddenly can cause withdrawal symptoms.
+      </P>
+
+      <H2 id="fit">Where does medication fit in my care?</H2>
       <P>
         These drugs are one corner of the{" "}
         <Link href="/treatments/medications-for-pain" className={link}>

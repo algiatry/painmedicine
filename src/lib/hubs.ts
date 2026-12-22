@@ -241,7 +241,7 @@ export const HUBS: Hub[] = [
       {
         title: "Antidepressants and anticonvulsants for pain",
         blurb:
-          "Gabapentin, pregabalin, duloxetine, and the tricyclics: why the names confuse, where the evidence holds, and where a sciatica trial found nothing.",
+          "Gabapentin vs. pregabalin vs. duloxetine for nerve pain. Compare side effects, see where amitriptyline fits and plan your follow-up.",
         href: "/treatments/antidepressants-and-anticonvulsants",
       },
       {

@@ -38,6 +38,12 @@ export default function PainManagementWithoutOpioids() {
         even though that pain can also feel like burning or electric shocks.
       </P>
 
+      <P>
+        <Link className={link} href="/treatments/antidepressants-and-anticonvulsants">
+          Compare gabapentin, pregabalin and duloxetine for nerve pain
+        </Link>.
+      </P>
+
       <H2 id="evidence">How did nonopioid medicines compare in a trial?</H2>
       <P>
         The <a className={link} href="https://pubmed.ncbi.nlm.nih.gov/29509867/">SPACE trial</a>{" "}

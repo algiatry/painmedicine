@@ -149,6 +149,8 @@ test("everyday questions lead to relevant guides and care navigation", () => {
     ["medicines for nerve pain", "/treatments/antidepressants-and-anticonvulsants"],
     ["nerve pain medication names", "/treatments/antidepressants-and-anticonvulsants"],
     ["gabapentin vs pregabalin", "/treatments/antidepressants-and-anticonvulsants"],
+    ["pregabalin vs duloxetine", "/treatments/antidepressants-and-anticonvulsants"],
+    ["gabapentin vs duloxetine", "/treatments/antidepressants-and-anticonvulsants"],
     ["nerve pain meds", "/treatments/antidepressants-and-anticonvulsants"],
     ["nerve pain trials", "/research-observatory/nerve-pain"],
     ["diabetic foot exam", "/conditions/diabetic-neuropathy"],
