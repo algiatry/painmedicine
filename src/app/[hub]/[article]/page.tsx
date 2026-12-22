@@ -184,6 +184,13 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "flare", question: "What can I do during a flare?" },
     { id: "diary", question: "What should I write down?" },
   ],
+  "/understanding-pain/pain-despite-normal-tests": [
+    { id: "results", question: "What did the test check?" },
+    { id: "causes", question: "Why might pain continue?" },
+    { id: "care", question: "When should I get checked again?" },
+    { id: "testing", question: "Would another test help?" },
+    { id: "visit", question: "What can I ask at my next visit?" },
+  ],
   "/understanding-pain/acute-vs-chronic-pain": [
     { id: "acute", question: "How long does pain last?" },
     { id: "chronic", question: "When does pain become chronic?" },

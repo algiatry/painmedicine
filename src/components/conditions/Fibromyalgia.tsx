@@ -243,6 +243,11 @@ export default function Fibromyalgia() {
         coexist with other conditions, because it often does.
       </P>
 
+      <P>
+        If your results leave you with questions, explore{" "}
+        <Link className={link} href="/understanding-pain/pain-despite-normal-tests">what to ask after normal blood tests</Link>.
+      </P>
+
       <H2 id="treatment">How fibromyalgia is treated today</H2>
       <P>
         Treatment starts with something unusual: <strong>understanding the

@@ -79,6 +79,11 @@ export default function AcuteVsChronic() {
         around the genitals or anus, or new weakness or numbness in both legs.
       </P>
 
+      <P>
+        If your results leave you with questions, explore{" "}
+        <Link className={link} href="/understanding-pain/pain-despite-normal-tests">why pain can continue despite normal tests</Link>.
+      </P>
+
       <H2 id="its-own-disease">What could still be causing pain?</H2>
       <P>
         In <strong>chronic secondary pain</strong>, a condition such as
