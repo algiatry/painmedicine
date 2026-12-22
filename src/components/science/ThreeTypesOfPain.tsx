@@ -82,6 +82,10 @@ export default function ThreeTypesOfPain() {
         real.
       </P>
 
+      <P>
+        <Link className="text-brand underline underline-offset-4" href="/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain#compare">Compare nerve, muscle and joint symptoms side by side</Link>
+      </P>
+
       <H2 id="mixed">Most real pain is a mix</H2>
       <P>
         These categories are a lens, not rigid boxes. Plenty of people have{" "}

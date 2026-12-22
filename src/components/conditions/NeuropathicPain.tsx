@@ -315,6 +315,10 @@ export default function NeuropathicPain() {
 
       <P><Link className={link} href="/treatments/cannabis-and-cannabinoids#evidence">How much nerve pain relief did THC and CBD trials find?</Link></P>
 
+      <P>
+        <Link className={link} href="/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain#nerve">How nerve pain differs from muscle and joint pain</Link>
+      </P>
+
       <H2 id="specialist">When to bring in a specialist</H2>
       <P>
         If nerve pain is still running your nights after a cause hunt and a

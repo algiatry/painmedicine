@@ -44,6 +44,7 @@ export const ALIASES: Record<string, string> = {
   "/understanding-pain/acute-vs-chronic-pain": "how long does pain last why does pain persist after healing healed injury still hurts chronic pain duration neuroplasticity pain memory three months",
   "/understanding-pain/measuring-pain": "numeric rating scale NRS pain score chart faces average worst pain 0 to 10",
   "/understanding-pain/the-placebo-effect": "placebo effect psychology example placebo response sugar pill expectation conditioning pain cream placebo analgesia",
+  "/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain": "myalgia arthralgia neuropathic pain stiffness tenderness crepitus symptom comparison",
   "/understanding-pain/pain-and-sleep": "why is pain worse at night nighttime pain wakes me up burning feet at night nerve pain at bedtime trouble sleeping sleep problems insomnia CBT-I circadian rhythm",
   "/understanding-pain/central-sensitization": "sensitisation nociplastic amplified pain hypersensitivity pain with normal scan",
   "/conditions": "pain atlas body map body areas",
@@ -357,7 +358,8 @@ export function search(entries: PreparedEntry[], query: string, limit = 8): Prep
     if (!matchedAll) continue;
     const title = entry._title.join(" ");
     if (title === phrase) score += 60;
-    else if (title.startsWith(phrase)) score += 30;
+    // Treat the first item in a comparison like any other title match.
+    else if (title.startsWith(phrase) && !title.startsWith(phrase + " vs ")) score += 30;
     else if (title.includes(phrase)) score += 15;
     else if (terms.length > 1) {
       const aliases = entry._aliases.join(" ");
