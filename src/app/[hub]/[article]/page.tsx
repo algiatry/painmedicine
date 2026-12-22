@@ -177,6 +177,14 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "pipeline-stage-board", question: "How far along is each treatment?" },
     { id: "mavatrep", question: "What did mavatrep studies find for knee pain?" },
   ],
+  "/understanding-pain/acute-vs-chronic-pain": [
+    { id: "acute", question: "How long does pain last?" },
+    { id: "chronic", question: "When does pain become chronic?" },
+    { id: "review", question: "When should I get help?" },
+    { id: "why-different", question: "Why does a healed injury still hurt?" },
+    { id: "reprocessing", question: "What did a five-year study find?" },
+    { id: "hope", question: "How can I track recovery?" },
+  ],
   "/understanding-pain/measuring-pain": [
     { id: "pain-scale", question: "How do I choose a number from 0 to 10?" },
     { id: "rating-examples", question: "How do I rate pain that changes during the day?" },

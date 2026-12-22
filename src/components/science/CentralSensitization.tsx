@@ -201,6 +201,10 @@ export default function CentralSensitization() {
         assessment, never replace one.
       </P>
 
+      <P>
+        <Link className={link} href="/understanding-pain/acute-vs-chronic-pain#why-different">Why a healed injury can still hurt</Link>
+      </P>
+
       <H2 id="treatment">Why it changes treatment</H2>
       <P>
         If the amplifier is the problem, treating the sore spot alone has

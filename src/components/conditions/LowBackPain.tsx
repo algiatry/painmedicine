@@ -279,6 +279,10 @@ export default function LowBackPain() {
         for backs like yours.
       </P>
 
+      <P>
+        <Link className={link} href="/understanding-pain/acute-vs-chronic-pain#reprocessing">What a five-year study of pain reprocessing therapy found</Link>
+      </P>
+
       <H2 id="visit-questions">What should I tell my clinician?</H2>
       <P>
         For a routine visit, give an example from your day.

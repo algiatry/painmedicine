@@ -86,6 +86,10 @@ export default function PersistentPostsurgicalPain() {
         pattern.
       </P>
 
+      <P>
+        <Link className={link} href="/understanding-pain/acute-vs-chronic-pain#hope">How to track recovery when pain lasts longer than expected</Link>
+      </P>
+
       <H2 id="risk">Risk is information, not blame</H2>
       <P>
         The most consistent risks include pain before surgery, another chronic
