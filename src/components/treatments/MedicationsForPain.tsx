@@ -88,6 +88,14 @@ export default function MedicationsForPain() {
         and ask a pharmacist to check your full list before combining medicines.
       </P>
 
+      <P>
+        Compare{" "}
+        <Link className={link} href="/treatments/pain-management-without-opioids">
+          nonopioid options for chronic pain
+        </Link>{" "}
+        by condition, including movement, behavioral therapies and medicines.
+      </P>
+
       <H2 id="what-are-pain-medications">What are pain medications?</H2>
       <P>
         Pain medications, also called analgesics, can reduce pain by changing

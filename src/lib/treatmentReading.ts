@@ -11,6 +11,12 @@ export type Focus = keyof typeof focuses;
 type Destination = string | [id: string, heading: string];
 
 export const readingMap: Record<string, Partial<Record<Focus, Destination>>> = {
+  "pain-management-without-opioids": {
+    evidence: ["evidence", "How did nonopioid medicines compare in a trial?"],
+    benefits: ["choices", "Which options fit my kind of pain?"],
+    safety: ["safety", "What risks should I check?"],
+    daily: ["progress", "How will I know whether treatment is helping?"],
+  },
   "medications-for-pain": {
     benefits: "What is a good pain reliever?",
   },

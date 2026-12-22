@@ -306,6 +306,14 @@ export default function ComparingYourOptions() {
         always open.
       </P>
 
+      <P>
+        Compare{" "}
+        <Link className={link} href="/treatments/pain-management-without-opioids">
+          nonopioid options for chronic pain
+        </Link>{" "}
+        by condition, including movement, behavioral therapies and medicines.
+      </P>
+
       <H2 id="complementary">The complementary aisle</H2>
       <P>
         The{" "}
