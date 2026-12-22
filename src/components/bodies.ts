@@ -5,6 +5,7 @@ import Tingling from "./science/Tingling";
 import PainComparison from "./science/PainComparison";
 import ThreeTypesOfPain from "./science/ThreeTypesOfPain";
 import AcuteVsChronic from "./science/AcuteVsChronic";
+import MigratoryPain from "./science/MigratoryPain";
 import MeasuringPain from "./science/MeasuringPain";
 import OneSidedPain from "./science/OneSidedPain";
 import PainAndSleep from "./science/PainAndSleep";
@@ -101,6 +102,7 @@ export const ARTICLE_BODIES: Record<string, ComponentType> = {
   "nerve-pain-vs-muscle-pain-vs-joint-pain": PainComparison,
   "types-of-pain": ThreeTypesOfPain,
   "acute-vs-chronic-pain": AcuteVsChronic,
+  "why-does-pain-move-around-my-body": MigratoryPain,
   "measuring-pain": MeasuringPain,
   "pain-on-one-side-of-the-body": OneSidedPain,
   "pain-and-sleep": PainAndSleep,

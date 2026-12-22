@@ -85,6 +85,13 @@ export default function OneSidedPain() {
         or fainting.
       </P>
 
+      <P>
+        If the location changes, compare patterns of{" "}
+        <Link className={link} href="/understanding-pain/why-does-pain-move-around-my-body#patterns">
+          pain that travels or changes location
+        </Link>.
+      </P>
+
       <H2 id="visit">What details help a clinician?</H2>
       <P>
         Arrange a visit if pain persists, keeps coming back or limits daily

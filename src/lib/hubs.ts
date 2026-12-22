@@ -119,6 +119,11 @@ export const HUBS: Hub[] = [
         href: "/understanding-pain/acute-vs-chronic-pain",
       },
       {
+        title: "Why does pain move around my body?",
+        blurb: "Compare pain that shifts between joints, travels down a limb or affects several areas at once.",
+        href: "/understanding-pain/why-does-pain-move-around-my-body",
+      },
+      {
         title: "Measuring pain",
         blurb:
           "Why the 0-to-10 scale is imperfect, and better ways to describe pain to your clinician.",

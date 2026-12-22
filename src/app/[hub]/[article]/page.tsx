@@ -230,6 +230,13 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "relief", question: "What can I try when I get up?" },
     { id: "track", question: "What should I write down?" },
   ],
+  "/understanding-pain/why-does-pain-move-around-my-body": [
+    { id: "care", question: "When do I need urgent care?" },
+    { id: "patterns", question: "Did the first spot stop hurting?" },
+    { id: "joints", question: "Why does pain shift between joints?" },
+    { id: "other", question: "What if pain travels or feels widespread?" },
+    { id: "track", question: "What should I record?" },
+  ],
   "/understanding-pain/measuring-pain": [
     { id: "pain-scale", question: "How do I choose a number from 0 to 10?" },
     { id: "rating-examples", question: "How do I rate pain that changes during the day?" },

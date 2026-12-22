@@ -6,7 +6,7 @@ export const paths = [
   { question: "What kinds of pain are there?", guides: ["types-of-pain", "pain-on-one-side-of-the-body", "nerve-pain-vs-muscle-pain-vs-joint-pain", "central-sensitization"] },
   { question: "How does sleep affect pain?", guides: ["why-do-i-wake-up-in-pain", "pain-and-sleep", "acute-vs-chronic-pain"] },
   { question: "Can feelings change pain?", guides: ["pain-and-emotion", "attention-and-distraction", "the-placebo-effect", "the-nocebo-effect"] },
-  { question: "How can I describe my pain?", guides: ["why-does-my-body-ache-all-over", "burning-tingling-pins-and-needles", "measuring-pain", "how-pain-works"] },
+  { question: "How can I describe my pain?", guides: ["why-does-my-body-ache-all-over", "burning-tingling-pins-and-needles", "measuring-pain", "why-does-pain-move-around-my-body", "how-pain-works"] },
 ];
 
 export function scienceGuide(slug: string) {

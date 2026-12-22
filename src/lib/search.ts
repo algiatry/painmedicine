@@ -42,6 +42,7 @@ export const ALIASES: Record<string, string> = {
   "/what-is-pain-medicine/your-first-visit": "first appointment what to bring questions to ask my doctor",
   "/understanding-pain": "understanding pain definition meaning",
   "/understanding-pain/acute-vs-chronic-pain": "how long does pain last why does pain persist after healing healed injury still hurts chronic pain duration neuroplasticity pain memory three months",
+  "/understanding-pain/why-does-pain-move-around-my-body": "migratory joint pain moves around body shifting aches traveling pain wandering pain moves from joint to joint palindromic rheumatism",
   "/understanding-pain/measuring-pain": "numeric rating scale NRS pain score chart faces average worst pain 0 to 10",
   "/understanding-pain/the-placebo-effect": "placebo effect psychology example placebo response sugar pill expectation conditioning pain cream placebo analgesia",
   "/understanding-pain/why-does-my-body-ache-all-over": "body aches without fever whole body hurts aching all over sore muscles after exercise flu aches polymyalgia rheumatica",
