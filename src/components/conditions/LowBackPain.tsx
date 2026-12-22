@@ -294,6 +294,14 @@ export default function LowBackPain() {
         "When should we reassess if daily activities are still difficult?",
       ]} />
 
+      <P>
+        <Link className={link} href="/future-of-pain-medicine/neuroinflammation#back-pain">Did targeting neuroinflammation reduce chronic low back pain?</Link>
+      </P>
+
+      <P>
+        <Link className={link} href="/future-of-pain-medicine/epigenetics#yoga">What yoga studies found about DNA marks and back pain</Link>
+      </P>
+
       <H2 id="specialist">When to see a pain specialist</H2>
       <P>
         If back pain is still limiting your life after six to twelve weeks of

@@ -538,6 +538,26 @@ export const HUBS: Hub[] = [
         blurb: "Compare semaglutide and placebo for knee pain. See what tirzepatide studies tell us about joint symptoms.",
       },
       {
+        title: "The gut microbiome and chronic pain",
+        href: "/future-of-pain-medicine/microbiome",
+        blurb: "Compare probiotic and diet studies in migraine and fibromyalgia. Learn what a home gut test can tell you.",
+      },
+      {
+        title: "Neuroinflammation and chronic pain",
+        href: "/future-of-pain-medicine/neuroinflammation",
+        blurb: "Explore the role of microglia and what human trials found for back pain, migraine and fibromyalgia.",
+      },
+      {
+        title: "Mitochondrial dysfunction and chronic pain",
+        href: "/future-of-pain-medicine/mitochondria",
+        blurb: "Compare CoQ10 trials for migraine, fibromyalgia fatigue and diabetic nerve pain.",
+      },
+      {
+        title: "Epigenetics and chronic pain",
+        href: "/future-of-pain-medicine/epigenetics",
+        blurb: "Can DNA marks predict pain after surgery or explain relief from yoga? See what human studies found.",
+      },
+      {
         title: "Can BPC-157 or TB-500 relieve pain?",
         href: "/future-of-pain-medicine/peptides",
         blurb: "Look behind the knee pain numbers and see what peptide studies measured in people.",

@@ -62,6 +62,10 @@ export default function Longevity() {
         came first or whether changing that reading would bring relief.
       </P>
 
+      <P>
+        <Link className={link} href="/future-of-pain-medicine/epigenetics#clocks">Can an epigenetic clock guide pain treatment?</Link>
+      </P>
+
       <H2 id="senolytics">Can removing aging cells relieve arthritis?</H2>
       <P>
         Some damaged cells stop dividing but remain active and release

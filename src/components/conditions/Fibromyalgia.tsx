@@ -289,6 +289,22 @@ export default function Fibromyalgia() {
 
       <P><Link className={link} href="/treatments/cannabis-and-cannabinoids#cbd">How did CBD compare with placebo for fibromyalgia?</Link></P>
 
+      <P>
+        <Link className={link} href="/future-of-pain-medicine/microbiome#fibromyalgia">What probiotic and diet trials found in fibromyalgia</Link>
+      </P>
+
+      <P>
+        <Link className={link} href="/future-of-pain-medicine/neuroinflammation#scans">What PET scans reveal about fatigue and pain in fibromyalgia</Link>
+      </P>
+
+      <P>
+        <Link className={link} href="/future-of-pain-medicine/mitochondria#fatigue">What CoQ10 trials tell us about pain and fatigue</Link>
+      </P>
+
+      <P>
+        <Link className={link} href="/future-of-pain-medicine/epigenetics#fibromyalgia">Can DNA methylation identify fibromyalgia?</Link>
+      </P>
+
       <H2 id="specialist">When to bring in a specialist</H2>
       <P>
         Diagnosis often starts with rheumatology, the mimics live there,
