@@ -222,6 +222,11 @@ export const HUBS: Hub[] = [
     ],
     planned: [
       {
+        title: "Chronic pain management without opioids",
+        blurb: "Compare nonopioid treatments for chronic back pain, knee arthritis and painful diabetic neuropathy.",
+        href: "/treatments/pain-management-without-opioids",
+      },
+      {
         title: "Medications for pain",
         blurb:
           "What pain medications are and the different types of pain relievers – acetaminophen and the NSAIDs, topicals, the nerve-pain medications, opioids, and the first new class in decades, and how to tell which one is right for you.",

@@ -480,6 +480,10 @@ export const EMBLEMS: Record<string, string> = {
       `<circle stroke="${A}" cx="24" cy="34" r="6"/>`,
   ),
 
+  "pain-management-without-opioids": g(
+    `<path stroke="${T}" d="M24 42V25M5 8l19 17L43 8M24 25V5"/><path stroke="${S}" d="M5 18V8h10M18 11l6-6 6 6M33 8h10v10"/>`,
+  ),
+
   // Capsule and tablet over the signal wave they quiet — many tools, one map.
   "medications-for-pain": g(
     `<rect stroke="${T}" x="6" y="10" width="22" height="11" rx="5.5" transform="rotate(-24 17 15.5)"/>` +

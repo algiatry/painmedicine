@@ -314,6 +314,13 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "risks", question: "What can go wrong with a pump?" },
     { id: "fit", question: "How should I plan for refills and alarms?" },
   ],
+  "/treatments/pain-management-without-opioids": [
+    { id: "choices", question: "Which options fit my kind of pain?" },
+    { id: "evidence", question: "What did the SPACE trial find?" },
+    { id: "safety", question: "What risks should I check?" },
+    { id: "current", question: "What if I already take an opioid?" },
+    { id: "progress", question: "How can I track progress?" },
+  ],
   "/treatments/medications-for-pain": [
     { id: "types", question: "Which group does my pain medicine belong to?" },
     { id: "everyday", question: "Which pain relievers reduce inflammation?" },

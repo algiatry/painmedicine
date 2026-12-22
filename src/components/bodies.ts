@@ -44,6 +44,7 @@ import PainClinicsVsPainMedicine from "./specialty/PainClinicsVsPainMedicine";
 import Kratom from "./treatments/Kratom";
 import TaperingOpioids from "./treatments/TaperingOpioids";
 import CannabisAndCannabinoids from "./treatments/CannabisAndCannabinoids";
+import PainManagementWithoutOpioids from "./treatments/PainManagementWithoutOpioids";
 import MedicationsForPain from "./treatments/MedicationsForPain";
 import InterventionalProcedures from "./treatments/InterventionalProcedures";
 import PhysicalBehavioralTherapies from "./treatments/PhysicalBehavioralTherapies";
@@ -147,6 +148,7 @@ export const ARTICLE_BODIES: Record<string, ComponentType> = {
   kratom: Kratom,
   "tapering-opioids": TaperingOpioids,
   "cannabis-and-cannabinoids": CannabisAndCannabinoids,
+  "pain-management-without-opioids": PainManagementWithoutOpioids,
   "medications-for-pain": MedicationsForPain,
   "interventional-procedures": InterventionalProcedures,
   "physical-and-behavioral-therapies": PhysicalBehavioralTherapies,

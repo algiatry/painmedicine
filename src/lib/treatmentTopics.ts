@@ -27,7 +27,7 @@ export const procedures = {
 export const medications = {
   label: "Medications", art: "medication",
   slugs: [
-    "medications-for-pain", "cgrp-and-headache-treatments", "antidepressants-and-anticonvulsants",
+    "pain-management-without-opioids", "medications-for-pain", "cgrp-and-headache-treatments", "antidepressants-and-anticonvulsants",
     "topicals-for-pain", "muscle-relaxants-for-pain", "suzetrigine", "acetaminophen-and-nsaids",
     "medication-organ-safety", "pain-medicines-and-kidney-disease", "pain-medicines-and-liver-disease", "opioid-stewardship", "opioids-for-acute-pain", "ketamine",
     "buprenorphine-for-pain", "tapering-opioids",
@@ -43,7 +43,7 @@ export const approaches = [
 ];
 export const beyondMedication = {
   label: "Beyond medication",
-  slugs: [...movement, "cbt-and-mindfulness-for-pain", "complementary-pain-treatments"],
+  slugs: ["pain-management-without-opioids", ...movement, "cbt-and-mindfulness-for-pain", "complementary-pain-treatments"],
 };
 export const safety = {
   label: "Safety & side effects",

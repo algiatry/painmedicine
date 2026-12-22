@@ -151,6 +151,35 @@ export const TREATMENT_ARTICLES: Article[] = [
 
   {
     hub: HUB,
+    slug: "pain-management-without-opioids",
+    title: "Chronic Pain Management Without Opioids: Options by Condition",
+    seoTitle: "Pain Management Without Opioids",
+    description: "Compare nonopioid options for knee arthritis, back pain and diabetic nerve pain. Learn what trials found, which risks to check and how to track relief.",
+    status: "sourced",
+    lastUpdated: "2026-12-22",
+    answer: "Many adults can manage chronic pain with a combination of movement, physical therapy, behavioral skills and nonopioid medicines. The right options depend on the cause and your health history. If you already take an opioid, talk with your prescriber before making changes.",
+    faqs: [
+      { question: "Can I manage chronic pain without medication?", answer: "Some people can. Exercise tailored to your abilities and cognitive behavioral therapy can help with some types of chronic pain. Ask which options fit your condition and daily goals." },
+      { question: "Is there one best alternative to opioids?", answer: "No. A topical anti-inflammatory may help knee osteoarthritis, while painful diabetic neuropathy may respond to a different class of medicine. Benefits and risks vary." },
+      { question: "Should I stop my opioid when I start another treatment?", answer: "Do not stop suddenly or adjust the dose yourself. Review benefits, risks and possible interactions with your prescriber. If a reduction is appropriate, plan it together." },
+    ],
+    references: [
+      { source: "CDC", title: "Clinical practice guideline for prescribing opioids for pain, 2022", url: "https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm" },
+      { source: "PubMed", title: "Krebs et al. – Effect of opioid vs nonopioid medications on pain-related function (SPACE trial)", url: "https://pubmed.ncbi.nlm.nih.gov/29509867/" },
+      { source: "NICE", title: "Osteoarthritis: exercise and topical anti-inflammatory treatment", url: "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations" },
+      { source: "NICE", title: "Low back pain and sciatica in over 16s", url: "https://www.nice.org.uk/guidance/ng59/chapter/Recommendations" },
+      { source: "NICE", title: "Neuropathic pain in adults: pharmacological management", url: "https://www.nice.org.uk/guidance/cg173/chapter/Recommendations" },
+      { source: "FDA", title: "Gabapentin and pregabalin: serious breathing problems", url: "https://www.fda.gov/safety/medical-product-safety-information/neurontin-gralise-horizant-gabapentin-and-lyrica-lyrica-cr-pregabalin-drug-safety-communication" },
+      { source: "USA.gov", title: "Find substance use treatment", url: "https://www.usa.gov/substance-abuse" },
+    ],
+    related: [
+      { title: "Comparing options", href: "/treatments/comparing-your-options", blurb: "Compare benefits, risks and the strength of the evidence." },
+      { title: "Knee and hip osteoarthritis", href: "/conditions/knee-and-hip-osteoarthritis", blurb: "Explore how exercise and other treatments can support movement." },
+      { title: "Types of pain medication", href: "/treatments/medications-for-pain", blurb: "Compare medication classes and their risks." },
+    ],
+  },
+  {
+    hub: HUB,
     slug: "medications-for-pain",
     title: "Types of pain medication",
     seoTitle: "Types of Pain Relievers and Common Medication Examples",
