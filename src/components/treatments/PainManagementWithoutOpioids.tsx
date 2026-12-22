@@ -19,7 +19,11 @@ export default function PainManagementWithoutOpioids() {
         When medication is needed, a clinician may suggest an anti-inflammatory
         gel such as diclofenac. Ask how a{" "}
         <Link className={link} href="/treatments/topicals-for-pain">topical treatment</Link>{" "}
-        fits with any medicines you already take.
+        fits with any medicines you already take. If you are considering a pill,
+        compare{" "}
+        <Link className={link} href="/treatments/acetaminophen-and-nsaids">
+          ibuprofen, naproxen and acetaminophen
+        </Link> before adding it.
       </P>
       <P>
         <strong>Persistent low back pain.</strong> An exercise program can

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
+import { Figure, H2, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
 
 const link =
@@ -8,44 +8,54 @@ const link =
 export default function AcetaminophenAndNsaids() {
   return (
     <div>
+      <H2 id="compare">Ibuprofen, naproxen or acetaminophen?</H2>
       <P>
-        Acetaminophen and the NSAIDs are the two everyday pain relievers
-        most people already have. They are not interchangeable. One acts
-        mainly in the brain and spinal cord and leaves inflammation
-        largely alone. The other blocks prostaglandin chemistry at the
-        injured tissue and is the better match for a swollen joint or a
-        sprained ankle. Both are ordinary. Both have a body-wide tax
-        when they are stacked, combined, or used for months.
+        Start with the active ingredient on the Drug Facts label. The same
+        brand can sell several formulas. These examples refer to single-ingredient
+        products for adults in the U.S.
       </P>
-      <KeyTakeaways
-        items={[
-          <>
-            <strong>Acetaminophen</strong> (Tylenol, paracetamol) is
-            central, not anti-inflammatory. Its boundary is the liver,
-            especially when it hides in cold and flu combinations.
-          </>,
-          <>
-            <strong>NSAIDs</strong> (ibuprofen, naproxen, aspirin) work
-            at the tissue. Guidelines list them first for many
-            inflammatory pains. Stomach, kidney, and heart are the tax.
-          </>,
-          <>
-            ACP lists NSAIDs among first medication options for{" "}
-            <Link href="/conditions/low-back-pain" className={link}>
-              low back pain
-            </Link>
-            . That is a ranking, not a requirement to take a pill.
-          </>,
-          <>
-            The{" "}
-            <Link href="/treatments/medication-organ-safety" className={link}>
-              organ-safety
-            </Link>{" "}
-            page is the health-history half: liver, kidneys, heart, gut.
-          </>,
-        ]}
-      />
-      <Figure caption="Two jobs. Acetaminophen quiets the central readout. NSAIDs quiet the inflammatory chemistry at the tissue. Pick by mechanism, not by which box is closer.">
+      <dl className="my-6 space-y-3">
+        {[
+          ["Ibuprofen (Advil, Motrin)", "Relieves pain and reduces inflammation. Common uses include menstrual cramps and toothache. It is the shorter-acting of these two NSAIDs."],
+          ["Naproxen sodium (Aleve)", "Also reduces pain and inflammation. Its longer action means more time between doses. Taking ibuprofen while waiting for the next dose can increase the risk of bleeding."],
+          ["Acetaminophen (Tylenol, paracetamol)", "Relieves pain and fever with little effect on swelling. It may be an option for a headache if you need to avoid NSAIDs. Check cold and flu products for the same ingredient."],
+        ].map(([name, description]) => (
+          <div key={name} className="rounded-xl border border-line bg-surface p-4">
+            <dt className="font-bold text-ink">{name}</dt>
+            <dd className="mt-1 text-body">{description}</dd>
+          </div>
+        ))}
+      </dl>
+      <H2 id="ibuprofen-vs-naproxen">Ibuprofen vs. naproxen — which lasts longer?</H2>
+      <P>
+        Naproxen lasts longer. Typical adult over-the-counter labels allow
+        8 to 12 hours between doses of naproxen sodium and 4 to 6 hours for
+        ibuprofen. A longer interval tells you how often a medicine can be
+        taken. It cannot tell you which will relieve more pain.
+      </P>
+      <P>
+        <strong>Do not take ibuprofen and naproxen together.</strong> Both
+        are nonsteroidal anti-inflammatory drugs (NSAIDs). If you already
+        took one and still hurt, tell a pharmacist the product, strength,
+        amount and time before switching or adding anything. Follow your
+        own label for timing and daily limits.
+      </P>
+      <H2 id="sprain">Does swelling mean I need an NSAID?</H2>
+      <P>
+        For a fresh sprain, strain or bruise, acetaminophen may ease pain
+        just as well. A{" "}
+        <a className={link} href="https://pubmed.ncbi.nlm.nih.gov/32797734/">Cochrane review</a>{" "}
+        found no difference in pain between oral NSAIDs and acetaminophen
+        at one to two hours (1,178 participants) or after one to three days
+        (1,232 participants). Most participants were young adults.
+      </P>
+      <P>
+        That comparison measured pain relief. The evidence about swelling
+        was less certain. Results for a new injury may differ from those for{" "}
+        <Link className={link} href="/conditions/arthritis-pain">arthritis</Link>{" "}
+        or ongoing back pain.
+      </P>
+      <Figure caption="Both groups can ease pain. Ibuprofen and naproxen also reduce inflammation.">
         <svg role="img" aria-labelledby="an-title an-desc" viewBox="0 0 700 150" className="mx-auto block h-auto w-full max-w-3xl">
           <title id="an-title">Acetaminophen versus NSAIDs</title>
           <desc id="an-desc">Two panels: acetaminophen acting centrally, NSAIDs acting at injured tissue.</desc>
@@ -59,59 +69,58 @@ export default function AcetaminophenAndNsaids() {
           <text x="522" y="100" textAnchor="middle" fontSize="12" fill={FIG.textMid}>sprain, joint, dental, menstrual</text>
         </svg>
       </Figure>
-      <H2 id="acetaminophen">Acetaminophen, and the stacking trap</H2>
+      <H2 id="acetaminophen">How can I avoid taking acetaminophen twice?</H2>
       <P>
-        Science is still arguing over the exact receptor story.
-        Practically, it reduces fever and pain without much
-        anti-inflammatory punch, which is why a hot, swollen knee often
-        needs an NSAID instead. The FDA&rsquo;s consumer warning is
-        about doubling up: the same molecule sits inside hundreds of
-        combination cold, flu, sleep, and prescription products. Taken
-        together they add up. Unintentional overdose is a leading cause
-        of acute liver failure. A pharmacist asking what else you took
-        this week is doing the real safety work.
+        Suppose you took Tylenol for a headache and now want a nighttime
+        cold medicine. Look under “Active ingredients” on both boxes.
+        If both list acetaminophen, skip the second product and ask a
+        pharmacist for an alternative. Prescription labels may abbreviate
+        acetaminophen as APAP.
       </P>
-      <H2 id="ibuprofen-vs-naproxen">Ibuprofen vs. naproxen</H2>
-      <P>Both are nonsteroidal anti-inflammatory drugs (NSAIDs). Naproxen generally lasts longer. Switching brands can obscure the fact that two products belong to the same group. Taking both can increase the risk of stomach bleeding and kidney injury. Ask a pharmacist to check the active ingredients, especially if you also take aspirin or a blood thinner.</P>
       <P>
-        If you have <Link className={link} href="/treatments/pain-medicines-and-kidney-disease">kidney disease</Link>{" "}
-        or <Link className={link} href="/treatments/pain-medicines-and-liver-disease">liver disease</Link>,
-        use these guides to prepare questions for your pharmacist or clinician.
+        <strong>If you may have taken too much, get help immediately, even
+        if you feel well.</strong> Liver injury can develop before symptoms
+        appear. In the U.S., call Poison Control at{" "}
+        <a className={link} href="tel:18002221222">1-800-222-1222</a>.
+        Elsewhere, contact your local poison center. If someone collapses,
+        has trouble breathing or cannot be awakened, call emergency services.
       </P>
-      <P>Acetaminophen belongs to a different group and has its own liver risks. See <Link className={link} href="/treatments/medication-organ-safety">how pain medicines affect the liver, kidneys, heart and stomach</Link>.</P>
-
-      <H2 id="nsaids">NSAIDs, and why the same chemistry cuts both ways</H2>
+      <H2 id="nsaids">Who should ask before taking a pain reliever?</H2>
       <P>
-        Blocking prostaglandins calms swelling and tenderness. It also
-        thins the stomach&rsquo;s defenses, leans on the kidneys, and
-        has a cardiovascular warning the FDA added in 2015 for the
-        class. Ibuprofen and naproxen are the names people know;
-        aspirin is in the family with its own clotting story; diclofenac
-        gel is the same class through the skin, covered on the{" "}
-        <Link href="/treatments/topicals-for-pain" className={link}>
-          topicals
-        </Link>{" "}
-        page. Blood thinners, prior ulcers, kidney disease, and heart
-        disease are the reasons to ask before making ibuprofen a daily
-        habit.{" "}
-        <Link href="/conditions/arthritis-pain" className={link}>
-          Arthritis
-        </Link>{" "}
-        flares and dental pain are where this mechanism earns its keep.
+        <strong>Before ibuprofen or naproxen,</strong> check with a clinician
+        if you have had an ulcer or stomach bleeding, heart disease, high
+        blood pressure or{" "}
+        <Link className={link} href="/treatments/pain-medicines-and-kidney-disease">kidney disease</Link>.
+        Ask about interactions if you use aspirin, a blood thinner or{" "}
+        <Link className={link} href="/treatments/topicals-for-pain">diclofenac gel</Link>.
+        If you are pregnant, ask before taking any pain medicine. Avoid
+        NSAIDs from 20 weeks of pregnancy onward unless your clinician directs you.
       </P>
-      <H2 id="which">Which one, and for how long</H2>
       <P>
-        Tissue-driven, inflammatory pain: NSAIDs are usually the better
-        mechanistic match, if the rest of the body can tolerate them.
-        Pain without much swelling, or a reason to avoid NSAIDs:
-        acetaminophen is the ordinary alternative. Neither is a
-        nerve-pain drug. Neither is a muscle relaxant. The{" "}
-        <Link href="/treatments/medications-for-pain" className={link}>
-          medications map
-        </Link>{" "}
-        is the wider landscape. Questions: what else already contains
-        acetaminophen, whether the stomach and kidneys have a vote, and
-        whether this is a few days or an open-ended plan.
+        <strong>Before acetaminophen,</strong> ask about safe options if you
+        have{" "}
+        <Link className={link} href="/treatments/pain-medicines-and-liver-disease">liver disease</Link>{" "}
+        or drink three or more alcoholic drinks a day. See{" "}
+        <Link className={link} href="/treatments/medication-organ-safety">
+          how pain medicines affect different organs
+        </Link>.
+      </P>
+      <P>
+        Seek emergency help for chest pain, sudden weakness on one side,
+        vomiting blood or black, tarry stools. These can signal a heart
+        attack, stroke or internal bleeding.
+      </P>
+      <H2 id="which">How long should I use an over-the-counter pain reliever?</H2>
+      <P>
+        Use the lowest effective dose for the shortest time. For adults,
+        stop and contact a clinician if pain worsens or lasts longer than
+        10 days, or sooner if your label says so. If pain keeps returning,
+        ask about the cause and other treatments. For example, staying
+        active as tolerated can help with{" "}
+        <Link className={link} href="/conditions/low-back-pain">low back pain</Link>.
+        Bring a list of all your{" "}
+        <Link className={link} href="/treatments/medications-for-pain">pain medicines</Link>{" "}
+        to the visit.
       </P>
     </div>
   );

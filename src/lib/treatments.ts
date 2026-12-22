@@ -2655,41 +2655,61 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "acetaminophen-and-nsaids",
     title: "Acetaminophen and NSAIDs",
-    seoTitle: "Acetaminophen vs. Ibuprofen and Naproxen for Pain",
+    seoTitle: "Ibuprofen vs. Naproxen vs. Acetaminophen",
     description:
-      "Compare acetaminophen and NSAIDs, learn how to spot duplicate ingredients in cold medicines and see why kidney, heart and stomach history matters.",
+      "Compare Advil, Aleve and Tylenol for pain relief. Learn which lasts longer, what to avoid combining and when to check with a pharmacist.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2026-12-22",
     answer:
-      "Acetaminophen (Tylenol, paracetamol) reduces pain mainly in the brain and spinal cord and is not much of an anti-inflammatory. NSAIDs such as ibuprofen and naproxen block prostaglandin chemistry at injured tissue. Guidelines list NSAIDs among first medication options for many inflammatory pains. Acetaminophen's boundary is the liver, especially when it hides in combination products. NSAIDs tax the stomach, kidneys, and heart.",
+      "Ibuprofen and naproxen reduce pain and inflammation. Naproxen lasts longer. Both are NSAIDs, so taking them together raises the risk of side effects. Acetaminophen eases pain and fever but does little for swelling. Your health history and what you have already taken can guide your choice.",
     faqs: [
       {
         question: "Is Tylenol or ibuprofen better for pain?",
         answer:
-          "It depends on the mechanism. Swelling, sprain, dental, menstrual, and many arthritis flares match NSAIDs. Pain without much inflammation, or a reason to avoid NSAIDs, matches acetaminophen. Neither is a nerve-pain drug.",
+          "For a recent sprain or strain, studies found similar short-term pain relief. Ibuprofen can reduce inflammation but carries stomach, kidney and heart risks. Too much Tylenol can damage the liver.",
       },
       {
         question: "Why do pharmacists ask what else I took?",
         answer:
-          "Acetaminophen sits inside hundreds of combination cold, flu, sleep, and prescription products. Taken together they add up. Unintentional overdose is a leading cause of acute liver failure. The FDA's consumer warning is about doubling up, not about labeled use of a single product.",
+          "Different cold, flu and pain products may contain the same ingredient. Bring the packages or photos of the labels and say how much you took and when.",
       },
       {
         question: "Are NSAIDs hard on the heart?",
         answer:
-          "The FDA added a class cardiovascular warning in 2015. Stomach bleeding and kidney strain are the other long-running cautions. Blood thinners, prior ulcers, kidney disease, and heart disease are reasons to ask before making ibuprofen daily.",
+          "Ibuprofen and naproxen can increase the risk of a heart attack or stroke, even early in treatment. Ask a clinician before using either if you have heart disease.",
       },
       {
-        question: "Can I take both together?",
+        question: "Can I take acetaminophen with ibuprofen or naproxen?",
         answer:
-          "Some acute-pain protocols use both, because they act at different addresses. That is a clinician or pharmacist decision, not a default. Stacking two NSAIDs is a different, worse idea.",
+          "A clinician may recommend acetaminophen with one NSAID for short-term pain. Ask a pharmacist or clinician to check your medicines and explain the schedule first. Do not combine ibuprofen and naproxen.",
       },
       {
         question: "Where do gel and aspirin fit?",
         answer:
-          "Diclofenac gel is an NSAID through the skin, covered on the topicals page. Aspirin is in the NSAID family with an extra clotting story. The organ-safety page is the health-history half for all of them.",
+          "Diclofenac gel and aspirin are both NSAIDs. Check with a pharmacist before adding ibuprofen or naproxen. Keep taking prescribed aspirin as directed unless your clinician tells you to change it.",
       },
     ],
     references: [
+      {
+        source: "Cochrane / PubMed",
+        title: "Jones et al. Oral non-steroidal anti-inflammatory drugs versus other oral analgesic agents for acute soft tissue injury (2020)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/32797734/",
+      },
+      {
+        source: "NIH / MedlinePlus",
+        title: "Ibuprofen – drug information and precautions",
+        url: "https://medlineplus.gov/druginfo/meds/a682159.html",
+      },
+      {
+        source: "NIH / MedlinePlus",
+        title: "Naproxen – drug information and precautions",
+        url: "https://medlineplus.gov/druginfo/meds/a681029.html",
+      },
+      {
+        source: "NIH / MedlinePlus",
+        title: "Acetaminophen – drug information and precautions",
+        url: "https://medlineplus.gov/druginfo/meds/a681004.html",
+      },
       {
         source: "Annals of Internal Medicine / PubMed",
         title:
