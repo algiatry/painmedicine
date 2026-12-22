@@ -177,6 +177,13 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "pipeline-stage-board", question: "How far along is each treatment?" },
     { id: "mavatrep", question: "What did mavatrep studies find for knee pain?" },
   ],
+  "/understanding-pain/why-does-pain-come-and-go": [
+    { id: "urgent", question: "Can pain be urgent even if it stops?" },
+    { id: "between", question: "What happens between episodes?" },
+    { id: "clues", question: "What might explain the timing?" },
+    { id: "flare", question: "What can I do during a flare?" },
+    { id: "diary", question: "What should I write down?" },
+  ],
   "/understanding-pain/acute-vs-chronic-pain": [
     { id: "acute", question: "How long does pain last?" },
     { id: "chronic", question: "When does pain become chronic?" },
