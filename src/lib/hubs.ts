@@ -120,6 +120,11 @@ export const HUBS: Hub[] = [
         href: "/understanding-pain/measuring-pain",
       },
       {
+        title: "Pain on one side of the body",
+        blurb: "Compare pain in one area with symptoms across one side and check urgent warning signs.",
+        href: "/understanding-pain/pain-on-one-side-of-the-body",
+      },
+      {
         title: "Pain and sleep",
         blurb:
           "Why pain can feel worse at night, what to try when it wakes you and when to get help.",

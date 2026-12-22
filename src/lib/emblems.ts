@@ -57,6 +57,9 @@ export const EMBLEMS: Record<string, string> = {
       `<circle cx="31" cy="30" r="4.5" fill="#ffffff" stroke="${A}"/>`,
   ),
 
+  "pain-on-one-side-of-the-body": g(
+    `<circle stroke="${T}" cx="24" cy="8" r="5"/><path stroke="${T}" d="M24 16h-6l-7 16m7-16 1 14-2 14"/><path stroke="${S}" d="M24 16h6l7 16m-7-16-1 14 2 14M24 21v20" />`,
+  ),
   // The cycle running both ways around the night.
   "pain-and-sleep": g(
     `<path stroke="${T}" d="M29.5 13a11.5 11.5 0 1 0 5.5 18.5A13.5 13.5 0 0 1 29.5 13z"/>` +

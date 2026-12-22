@@ -275,6 +275,13 @@ export default function Sciatica() {
         need immediate assessment.
       </P>
 
+      <P>
+        If your symptoms extend beyond one leg, compare{" "}
+        <Link className={link} href="/understanding-pain/pain-on-one-side-of-the-body">
+          other patterns of pain on one side of the body
+        </Link>.
+      </P>
+
       <H2 id="visit-questions">What should I tell my clinician?</H2>
       <P>
         For a routine visit, give an example from your day.
