@@ -21,6 +21,36 @@ const LAST_UPDATED = "2026-08-27";
 export const SPECIALTY_ARTICLES: Article[] = [
   {
     hub: HUB,
+    slug: "what-kind-of-doctor-should-i-see-for-pain",
+    title: "What Kind of Doctor Should I See for Pain? A Guide to Specialists and Referrals",
+    seoTitle: "What Kind of Doctor Should I See for Pain?",
+    description: "Compare pain specialists, neurologists, rheumatologists, physiatrists and orthopedists. Learn where to start and how to ask for a referral.",
+    status: "sourced",
+    lastUpdated: "2026-12-22",
+    answer: "For nonurgent pain with no clear cause, primary care is a good place to start. The right specialist depends on what you need help with, such as identifying a nerve problem, restoring movement or managing persistent pain.",
+    faqs: [
+      { question: "Can I see a pain specialist without a referral?", answer: "It depends on the clinic and your health plan. Ask the office what records it requires and check with your insurer before scheduling." },
+      { question: "Should I see a neurologist or a pain doctor?", answer: "A neurologist can investigate suspected nerve problems. A pain physician can help evaluate and manage ongoing pain. Some neurologists also specialize in pain medicine." },
+      { question: "Is a physiatrist a physical therapist?", answer: "A physiatrist is a physician trained in physical medicine and rehabilitation. They often work with physical therapists and other professionals on a shared plan to improve function." },
+    ],
+    references: [
+      { source: "MedlinePlus", title: "Choosing a primary care provider", url: "https://medlineplus.gov/ency/article/001939.htm" },
+      { source: "ABMS", title: "American Board of Internal Medicine: rheumatology", url: "https://abms.org/member-board/american-board-of-internal-medicine/" },
+      { source: "NHS", title: "Peripheral neuropathy", url: "https://www.nhs.uk/conditions/peripheral-neuropathy/" },
+      { source: "AAPM&R", title: "What is physiatry?", url: "https://www.aapmr.org/about-physiatry/about-physical-medicine-rehabilitation/what-is-physiatry" },
+      { source: "ABMS", title: "American Board of Orthopaedic Surgery", url: "https://abms.org/member-board/american-board-of-orthopaedic-surgery/" },
+      { source: "ABMS", title: "American Board of Anesthesiology: pain medicine", url: "https://abms.org/member-board/american-board-of-anesthesiology/" },
+      { source: "HealthCare.gov", title: "Referral", url: "https://www.healthcare.gov/glossary/referral/" },
+      { source: "HealthCare.gov", title: "Prior authorization", url: "https://www.healthcare.gov/glossary/prior-authorization/" },
+    ],
+    related: [
+      { title: "The pain team", href: "/what-is-pain-medicine/the-pain-team", blurb: "Explore how different professionals work together." },
+      { title: "Choosing a pain clinic", href: "/what-is-pain-medicine/pain-clinics-vs-pain-medicine", blurb: "Compare services and questions to ask." },
+      { title: "Your first visit", href: "/what-is-pain-medicine/your-first-visit", blurb: "Prepare for an appointment." },
+    ],
+  },
+  {
+    hub: HUB,
     slug: "how-pain-physicians-train",
     title: "How pain physicians train",
     seoTitle: "How to Check a Pain Doctor’s Training",

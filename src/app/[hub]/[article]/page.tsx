@@ -184,6 +184,13 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "flare", question: "What can I do during a flare?" },
     { id: "diary", question: "What should I write down?" },
   ],
+  "/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain": [
+    { id: "start", question: "Who should I call first?" },
+    { id: "specialties", question: "Which specialist fits my question?" },
+    { id: "referral", question: "Do I need a referral?" },
+    { id: "request", question: "How do I ask for a referral?" },
+    { id: "waiting", question: "Who handles my care while I wait?" },
+  ],
   "/understanding-pain/pain-despite-normal-tests": [
     { id: "results", question: "What did the test check?" },
     { id: "causes", question: "Why might pain continue?" },

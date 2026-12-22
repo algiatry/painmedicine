@@ -34,6 +34,11 @@ export const HUBS: Hub[] = [
     ],
     planned: [
       {
+        title: "What kind of doctor should I see for pain?",
+        blurb: "Compare specialties, ask for a referral and check coverage before booking.",
+        href: "/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain",
+      },
+      {
         title: "How pain physicians train",
         blurb:
           "The nine-year road: six residency doors, one 12-month accredited fellowship, one shared board exam, and how to verify the credential.",

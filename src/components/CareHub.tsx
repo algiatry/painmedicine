@@ -37,7 +37,7 @@ export default function CareHub({ hub }: { hub: Hub }) {
         <h2 id="what-is-pain-medicine-coverage" className={heading}>Start where you are</h2>
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {hub.planned.map(({ title, href, blurb }) => (
-            <li key={title} className="rounded-xl border border-line bg-surface hover:border-brand">
+            <li key={title} className="first:col-span-full rounded-xl border border-line bg-surface hover:border-brand">
               {href && (
                 <Link href={href} className="group block h-full p-5">
                   <h3 className="text-2xl font-semibold text-ink group-hover:underline">{title} <span aria-hidden="true">→</span></h3>

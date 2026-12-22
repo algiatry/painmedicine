@@ -36,6 +36,7 @@ import PrecisionPainMedicine from "./future/PrecisionPainMedicine";
 import MindAndBrain from "./future/MindAndBrain";
 import ThePainTeam from "./specialty/ThePainTeam";
 import YourFirstVisit from "./specialty/YourFirstVisit";
+import ChoosingDoctor from "./specialty/ChoosingDoctor";
 import HowPainPhysiciansTrain from "./specialty/HowPainPhysiciansTrain";
 import PainClinicsVsPainMedicine from "./specialty/PainClinicsVsPainMedicine";
 import Kratom from "./treatments/Kratom";
@@ -136,6 +137,7 @@ export const ARTICLE_BODIES: Record<string, ComponentType> = {
   "mind-and-brain": MindAndBrain,
   "the-pain-team": ThePainTeam,
   "your-first-visit": YourFirstVisit,
+  "what-kind-of-doctor-should-i-see-for-pain": ChoosingDoctor,
   "how-pain-physicians-train": HowPainPhysiciansTrain,
   "pain-clinics-vs-pain-medicine": PainClinicsVsPainMedicine,
   kratom: Kratom,
