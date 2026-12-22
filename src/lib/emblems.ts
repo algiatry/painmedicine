@@ -184,6 +184,18 @@ export const EMBLEMS: Record<string, string> = {
   "glp-1": g(
     `<path stroke="${S}" d="M6 6v36h36"/><path stroke="${T}" d="M12 12l10 10 8 2 11 12"/><path stroke="${A}" d="M12 12l10 4 9 2 10 6"/>`,
   ),
+  microbiome: g(
+    `<circle stroke="${S}" cx="24" cy="24" r="20"/><path stroke="${T}" d="M14 21q-4-6 2-8t7 5-9 3Zm13 9q0-8 6-6t2 9-8-3Z"/><circle stroke="${A}" cx="18" cy="32" r="3"/><circle stroke="${A}" cx="31" cy="15" r="2"/>`,
+  ),
+  neuroinflammation: g(
+    `<path stroke="${S}" d="M24 24 11 14 5 15m6-1-1-7m14 17 12-12 6 1m-6-1 1-7M24 24l1 13-6 6m6-6 7 4"/><circle fill="${T}" stroke="${S}" cx="24" cy="24" r="6"/><circle stroke="${A}" cx="39" cy="27" r="3"/>`,
+  ),
+  mitochondria: g(
+    `<ellipse stroke="${S}" cx="24" cy="24" rx="21" ry="13"/><path stroke="${T}" d="M8 24q4-15 7-2t6 0 6 0 6 0 6 0"/><path stroke="${A}" d="M15 32h4m5 0h4m5-1h2"/>`,
+  ),
+  epigenetics: g(
+    `<path stroke="${S}" d="M12 4c0 16 24 24 24 40M36 4c0 16-24 24-24 40"/><path stroke="${T}" d="M14 10h20M18 17h12M18 31h12M14 38h20"/><circle fill="${A}" cx="35" cy="10" r="4"/>`,
+  ),
   peptides: g(
     `<path stroke="${S}" d="M10 29l9-9m10 8 9-9"/><circle stroke="${T}" cx="8" cy="32" r="5"/><circle stroke="${A}" cx="21" cy="17" r="5"/><path stroke="${S}" d="M24 21l4 6"/><circle stroke="${T}" cx="31" cy="31" r="5"/><circle stroke="${A}" cx="40" cy="15" r="5"/>`,
   ),

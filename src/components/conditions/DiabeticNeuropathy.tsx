@@ -207,6 +207,14 @@ export default function DiabeticNeuropathy() {
 
       <P>What counts as improvement in a nerve pain study? The <Link href="/future-of-pain-medicine/vx-993" className={link}>VX-993 trial profile</Link> explains how researchers use a week of daily pain scores. You can also <Link href="/research-observatory/nerve-pain" className={link}>compare the studies and their time frames</Link>.</P>
 
+      <P>
+        <Link className={link} href="/future-of-pain-medicine/microbiome#nerve-pain">What gut microbiome research tells us about nerve pain</Link>
+      </P>
+
+      <P>
+        <Link className={link} href="/future-of-pain-medicine/mitochondria#neuropathy">Did adding CoQ10 to pregabalin improve pain and sleep?</Link>
+      </P>
+
       <H2 id="specialist">When to seek specialist care</H2>
       <P>
         Ask for prompt assessment when symptoms progress quickly, affect one
