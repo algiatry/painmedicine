@@ -100,7 +100,7 @@ export const HUBS: Hub[] = [
       {
         title: "Acute vs. chronic pain",
         blurb:
-          "Why the 3-month line matters, and how pain that persists becomes its own condition.",
+          "Why an injury can still hurt after healing, when to seek care and what recovery can look like.",
         href: "/understanding-pain/acute-vs-chronic-pain",
       },
       {

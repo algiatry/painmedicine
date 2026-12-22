@@ -199,52 +199,43 @@ export const ARTICLES: Article[] = [
     hub: HUB,
     slug: "acute-vs-chronic-pain",
     title: "Acute vs. chronic pain",
-    seoTitle: "Acute vs. Chronic Pain and Why It Matters",
-    description:
-      "Learn what the three-month mark means, how the nervous system changes when pain persists and why care may change over time.",
+    seoTitle: "Acute vs. Chronic Pain | Why Pain Persists After Healing",
+    description: "How long does pain last? Learn why a healed injury can still hurt, when to seek care and what a five-year back pain study found about recovery.",
     status: "sourced",
-    lastUpdated: LAST_UPDATED,
+    lastUpdated: "2026-12-22",
     answer:
-      "Acute pain is short-term pain that warns you of injury or illness and usually fades as your body heals. Chronic pain is pain that lasts or keeps returning for more than three months, often past the point where tissue has healed. In 2019 the World Health Organization's ICD-11 recognized chronic pain as a health condition in its own right.",
+      "Acute pain usually eases as an injury or illness improves. Chronic pain lasts or keeps returning for more than three months. Even after tissue heals, nerves and the brain can remain sensitive to movement or touch. Ongoing inflammation or nerve injury can also contribute, and several causes can overlap.",
     faqs: [
       {
-        question: "When does pain officially become “chronic”?",
-        answer:
-          "The widely used line is three months of pain that persists or keeps returning, the threshold adopted by the WHO's ICD-11. It is a practical marker, not a magic switch; the point is that pain lasting this long often behaves differently from fresh injury pain and deserves its own assessment.",
+        question: "How long does pain last after an injury?",
+        answer: "Recovery time depends on the injury and your treatment. Ask which activities should be getting easier and when. If pain worsens or stops you from doing everyday tasks, seek advice before the three-month mark.",
       },
       {
         question: "Does chronic pain mean something is still damaged?",
-        answer:
-          "Not necessarily. Chronic pain can continue after tissue has healed because the nervous system's alarm has become sensitized and keeps signaling. The pain is real; the mechanism has simply shifted from injury toward a change in how the pain system itself is working.",
+        answer: "Sometimes an injury or illness still needs treatment. In other cases, the nervous system stays sensitive after tissues heal. Pain is real in both situations. The duration alone cannot tell you which applies.",
       },
       {
-        question: "Can chronic pain be treated?",
-        answer:
-          "Yes. A complete cure is not always possible, but many people meaningfully reduce their pain and regain function using a combination of approaches: physical, medical, and psychological. A pain specialist can help build a plan. Discuss the options that fit your situation with your own clinician.",
+        question: "Does chronic pain last forever?",
+        answer: "Chronic describes how long pain has lasted so far. Pain can improve, and people may regain sleep, mobility or independence even while some symptoms continue.",
       },
     ],
     references: [
+      { source: "NICE", title: "Chronic pain in over 16s · Assessment, care planning and flare-ups", url: "https://www.nice.org.uk/guidance/ng193/chapter/Recommendations" },
+      { source: "NHS", title: "Back pain · When to get help", url: "https://www.nhs.uk/conditions/back-pain/" },
+      { source: "PubMed", title: "Effect of Pain Reprocessing Therapy vs Placebo and Usual Care for Patients With Chronic Back Pain: A Randomized Clinical Trial", url: "https://pubmed.ncbi.nlm.nih.gov/34586357/" },
+      { source: "PubMed", title: "Pain Reprocessing Therapy vs Placebo and Usual Care for Patients With Chronic Back Pain: 5-Year Follow-Up of a Randomized Clinical Trial", url: "https://pubmed.ncbi.nlm.nih.gov/40736996/" },
       {
         source: "European Pain Federation (EFIC)",
         title: "ICD-11 and Chronic Pain",
         url: "https://europeanpainfederation.eu/icd-11-and-chronic-pain/",
       },
-      {
-        source: "PAIN (journal)",
-        title:
-          "Classification of chronic pain for the ICD-11 (WHO field testing)",
-        url: "https://journals.lww.com/pain/fulltext/2022/02000/classification_of_chronic_pain_for_the.29.aspx",
-      },
+      { source: "PubMed", title: "Classification of chronic pain for the International Classification of Diseases (ICD-11): results of the 2017 international World Health Organization field testing", url: "https://pubmed.ncbi.nlm.nih.gov/33863861/" },
       {
         source: "IASP",
         title: "Everything you wanted to know about central sensitisation",
         url: "https://www.iasp-pain.org/publications/relief-news/article/central-sensitisation/",
       },
-      {
-        source: "NIH / NINDS",
-        title: "Pain – patient information",
-        url: "https://www.ninds.nih.gov/health-information/disorders/pain",
-      },
+      { source: "PubMed", title: "Central sensitization: implications for the diagnosis and treatment of pain", url: "https://pubmed.ncbi.nlm.nih.gov/20961685/" },
     ],
     related: [
       {
