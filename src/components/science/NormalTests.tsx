@@ -73,6 +73,13 @@ export default function NormalTests() {
         New symptoms may change that decision.
       </P>
 
+      <P>
+        If you are considering another opinion, compare{" "}
+        <Link className={link} href="/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain">
+          which specialist might help and how referrals work
+        </Link>.
+      </P>
+
       <H2 id="visit">What can I say at my next appointment?</H2>
       <P>
         Bring the report, a list of treatments you have tried and one example

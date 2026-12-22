@@ -38,6 +38,7 @@ const SECTION: Record<string, string> = {
  * covers – this is a ranking aid, never a promise of content that isn't there.
  */
 export const ALIASES: Record<string, string> = {
+  "/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain": "which doctor for pain what specialist should I see referral pain management referrals neurologist rheumatologist orthopedist physiatrist rehabilitation physician prior authorization",
   "/what-is-pain-medicine": "pain management pain specialist pain clinic",
   "/what-is-pain-medicine/your-first-visit": "first appointment what to bring questions to ask my doctor",
   "/understanding-pain": "understanding pain definition meaning",

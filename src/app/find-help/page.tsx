@@ -110,6 +110,11 @@ export default function FindHelpPage() {
               neurology, or psychiatry. You can verify any doctor&rsquo;s
               certification yourself, for free, at the sources below.
             </p>
+            <p>
+              <Link className={link} href="/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain">
+                What kind of doctor should I see for pain?
+              </Link>
+            </p>
             <Link className={link} href="/what-is-pain-medicine/how-pain-physicians-train">
               How pain physicians train and earn certification
             </Link>
