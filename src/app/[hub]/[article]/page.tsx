@@ -295,7 +295,9 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
   ],
   "/treatments/antidepressants-and-anticonvulsants": [
     { id: "compare", question: "How do four common nerve pain medicines compare?" },
-    { id: "gabapentin-vs-pregabalin", question: "What do gabapentin and pregabalin have in common?" },
+    { id: "gabapentin-vs-pregabalin", question: "How do gabapentin and pregabalin differ?" },
+    { id: "duloxetine-vs-pregabalin", question: "What if gabapentin gives too little relief for diabetic nerve pain?" },
+    { id: "review", question: "What should I track before my follow-up?" },
     { id: "numbers", question: "How much more relief did people get than with placebo?" },
     { id: "risks", question: "Which side effects need urgent help?" },
   ],

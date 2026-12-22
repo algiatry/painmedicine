@@ -176,6 +176,12 @@ export default function DiabeticNeuropathy() {
         <Link className={link} href="/visit-checklist">print the first visit checklist</Link>.
       </P>
 
+      <P>
+        <Link className={link} href="/treatments/antidepressants-and-anticonvulsants#duloxetine-vs-pregabalin">
+          Compare duloxetine and pregabalin after gabapentin gave too little relief
+        </Link>.
+      </P>
+
       <H2 id="refractory">When first-line pain treatment is not enough</H2>
       <P>
         Persistent severe pain deserves a fresh look before simple escalation:

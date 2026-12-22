@@ -26,9 +26,10 @@ export const readingMap: Record<string, Partial<Record<Focus, Destination>>> = {
     safety: "Are gepants safer than triptans if I have heart disease?",
   },
   "antidepressants-and-anticonvulsants": {
-    evidence: ["numbers", "What first-line means in the numbers"],
+    evidence: ["numbers", "How many people get extra relief compared with placebo?"],
     benefits: "Do gabapentin and Lyrica work for every kind of pain?",
-    safety: ["risks", "The risks that do not show up on the bottle"],
+    safety: ["risks", "Which side effects need urgent help?"],
+    daily: ["review", "What should I track before my follow-up?"],
   },
   "topicals-for-pain": {
     evidence: ["gel", "Diclofenac gel, and what the numbers show"],
