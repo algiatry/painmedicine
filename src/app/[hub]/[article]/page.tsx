@@ -143,6 +143,14 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "neuropathy", question: "What about diabetic nerve pain?" },
     { id: "safety", question: "Which interactions matter?" },
   ],
+  "/future-of-pain-medicine/precision-pain-medicine": [
+    { id: "genes", question: "What can CYP2D6 tell me?" },
+    { id: "trials", question: "Did testing improve pain?" },
+    { id: "safety", question: "Which tests flag safety risks?" },
+    { id: "mechanism", question: "Can care improve without DNA testing?" },
+    { id: "biomarkers", question: "Can biomarkers predict recovery?" },
+    { id: "fit", question: "What should I ask before paying?" },
+  ],
   "/future-of-pain-medicine/epigenetics": [
     { id: "marks", question: "What is DNA methylation?" },
     { id: "fibromyalgia", question: "Can a test identify fibromyalgia?" },
