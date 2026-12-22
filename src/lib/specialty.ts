@@ -21,6 +21,37 @@ const LAST_UPDATED = "2026-08-27";
 export const SPECIALTY_ARTICLES: Article[] = [
   {
     hub: HUB,
+    slug: "when-to-see-a-pain-specialist",
+    title: "When Should You See a Pain Management Specialist? Signs It’s Time to Ask for a Referral",
+    seoTitle: "When Should You See a Pain Specialist?",
+    description: "Pain disrupting sleep or work? Learn when to ask for a pain specialist referral, when to seek urgent care and what to ask if advised to wait.",
+    status: "sourced",
+    lastUpdated: "2026-12-22",
+    answer: "Ask about a pain specialist if pain is severe, keeps interrupting daily life or remains hard to manage despite treatment. You can raise the question before three months. New or worsening symptoms may need assessment sooner than a routine referral.",
+    faqs: [
+      { question: "Can I ask for a referral at my first appointment?", answer: "Yes. Describe the severity and impact of your pain. Your clinician can discuss which service might help and whether an assessment or treatment is needed first." },
+      { question: "Do I have to try every treatment first?", answer: "You can discuss a referral while treatment is underway. Ask the clinic and your health plan what documentation they require and whether you need a referral before booking." },
+      { question: "What if my pain changes while I wait?", answer: "Contact your current care team for reassessment. Seek urgent or emergency care for warning signs instead of waiting for the specialist visit." },
+    ],
+    references: [
+      { source: "NICE", title: "Neuropathic pain in adults: specialist referral and clinical reviews", url: "https://www.nice.org.uk/guidance/cg173/chapter/Recommendations" },
+      { source: "NICE", title: "Chronic pain in over 16s: assessment, care planning and flare-ups", url: "https://www.nice.org.uk/guidance/ng193/chapter/Recommendations" },
+      { source: "NICE", title: "Rheumatoid arthritis in adults: referral and diagnosis", url: "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations" },
+      { source: "NHS", title: "How to get NHS help for your pain", url: "https://www.nhs.uk/live-well/pain/how-to-get-nhs-help-for-your-pain/" },
+      { source: "HealthCare.gov", title: "Referral", url: "https://www.healthcare.gov/glossary/referral/" },
+      { source: "NHS", title: "Heart attack", url: "https://www.nhs.uk/conditions/heart-attack/" },
+      { source: "NHS", title: "Symptoms of a stroke", url: "https://www.nhs.uk/conditions/stroke/symptoms/" },
+      { source: "NHS", title: "Back pain", url: "https://www.nhs.uk/conditions/back-pain/" },
+      { source: "NHS", title: "Joint pain", url: "https://www.nhs.uk/symptoms/joint-pain/" },
+    ],
+    related: [
+      { title: "Choosing a specialist", href: "/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain", blurb: "Compare specialties and check referral requirements." },
+      { title: "What a pain doctor does", href: "/what-is-pain-medicine/what-does-a-pain-management-doctor-do", blurb: "See how a specialist can help review a treatment plan." },
+      { title: "Your first visit", href: "/what-is-pain-medicine/your-first-visit", blurb: "Prepare records and questions for your appointment." },
+    ],
+  },
+  {
+    hub: HUB,
     slug: "what-kind-of-doctor-should-i-see-for-pain",
     title: "What Kind of Doctor Should I See for Pain? A Guide to Specialists and Referrals",
     seoTitle: "What Kind of Doctor Should I See for Pain?",

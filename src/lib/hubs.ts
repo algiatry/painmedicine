@@ -34,6 +34,11 @@ export const HUBS: Hub[] = [
     ],
     planned: [
       {
+        title: "When should I see a pain specialist?",
+        blurb: "Decide when to ask about a referral, what needs urgent care and how to plan a follow-up.",
+        href: "/what-is-pain-medicine/when-to-see-a-pain-specialist",
+      },
+      {
         title: "What kind of doctor should I see for pain?",
         blurb: "Compare specialties, ask for a referral and check coverage before booking.",
         href: "/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain",

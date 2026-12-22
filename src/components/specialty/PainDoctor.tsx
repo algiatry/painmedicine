@@ -6,6 +6,13 @@ const link = "font-semibold text-brand-strong underline underline-offset-4";
 export default function PainDoctor() {
   return (
     <div>
+      <P>
+        If you are deciding whether to book a consultation, see{" "}
+        <Link className={link} href="/what-is-pain-medicine/when-to-see-a-pain-specialist">
+          signs it may be time to ask for a referral
+        </Link>.
+      </P>
+
       <H2 id="assessment">How does the doctor assess my pain?</H2>
       <P>
         Imagine you have back and leg pain. You used to walk your child to

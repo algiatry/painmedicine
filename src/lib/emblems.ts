@@ -287,6 +287,10 @@ export const EMBLEMS: Record<string, string> = {
 
   // ——— The specialty ———
 
+  "when-to-see-a-pain-specialist": g(
+    `<path stroke="${T}" d="M5 35V10h31v8M5 18h31M13 5v9M28 5v9M5 35h12"/><circle stroke="${S}" cx="32" cy="32" r="11"/><path stroke="${S}" d="M32 26v6l5 3"/>`,
+  ),
+
   "what-kind-of-doctor-should-i-see-for-pain": g(
     `<path stroke="${T}" d="M24 4v40M6 44h36"/><path stroke="${S}" d="M7 9h29l6 6-6 6H7ZM41 26H12l-6 6 6 6h29Z"/>`,
   ),

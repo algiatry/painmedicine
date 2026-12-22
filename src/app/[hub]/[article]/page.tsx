@@ -191,6 +191,13 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "follow-up", question: "How will we know if the plan works?" },
     { id: "coordination", question: "Who looks after me between visits?" },
   ],
+  "/what-is-pain-medicine/when-to-see-a-pain-specialist": [
+    { id: "urgent", question: "What needs urgent care?" },
+    { id: "timing", question: "Do I have to wait three months?" },
+    { id: "signs", question: "When should I ask about a referral?" },
+    { id: "route", question: "Would a different specialist help?" },
+    { id: "review", question: "What if I’m asked to wait?" },
+  ],
   "/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain": [
     { id: "start", question: "Who should I call first?" },
     { id: "specialties", question: "Which specialist fits my question?" },
