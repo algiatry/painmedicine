@@ -17,8 +17,9 @@ test("guide menus include titled HTML figures alongside SVGs in reading order", 
 });
 
 test("illustrations retain source guide, caption, description and isolated SVG artwork", () => {
-  assert.equal(figures.length, 100);
-  assert.equal(new Set(figures.map(guidePath)).size, 69);
+  assert.equal(figures.length, 101);
+  assert.ok(figures.some(item => item.slug === "why-does-my-skin-hurt-to-touch" && item.title === "Allodynia and hyperalgesia"));
+  assert.equal(new Set(figures.map(guidePath)).size, 70);
   for (const item of figures) {
     assert.ok(ALL_ARTICLES.some((a) => a.slug === item.slug && a.hub === item.hub && a.references.length));
     assert.ok(item.caption && item.description && item.review, item.title);

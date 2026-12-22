@@ -79,7 +79,7 @@ export default function PainComparison() {
         Damage or disease affecting sensory nerves can cause a mix of
         <Link className={link} href="/understanding-pain/burning-tingling-pins-and-needles">burning, pins and needles</Link>, electric jolts and numbness. A sheet
         brushing a foot may hurt even when part of the foot feels numb.
-        Pain from a touch that would usually feel harmless is called <strong>allodynia</strong>.
+        Pain from a touch that would usually feel harmless is called <strong><Link className={link} href="/understanding-pain/why-does-my-skin-hurt-to-touch">allodynia</Link></strong>.
       </P>
       <P>
         Notice where the feeling travels. <Link className={link} href="/conditions/sciatica">Sciatica</Link>{" "}

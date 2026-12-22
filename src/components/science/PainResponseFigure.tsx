@@ -10,8 +10,8 @@ export default function PainResponseFigure() {
       description="A feather touching the skin represents light touch. A starburst represents a painful stimulus. The labels describe how each feels."
       caption="The difference is whether the same stimulus would normally hurt."
       sources={[{
-        label: "How pain works — sources and references",
-        href: "/understanding-pain/how-pain-works#refs-heading",
+        label: "International Association for the Study of Pain terminology",
+        href: "https://www.iasp-pain.org/resources/terminology/",
       }]}
       transcript={
         <ul className="space-y-2">

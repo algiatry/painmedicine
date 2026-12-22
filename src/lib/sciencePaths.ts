@@ -2,7 +2,7 @@ import { ARTICLES } from "./understanding";
 
 export const paths = [
   { question: "How does pain work?", guides: ["how-pain-works", "types-of-pain"] },
-  { question: "Why can pain persist?", guides: ["acute-vs-chronic-pain", "central-sensitization"] },
+  { question: "Why can pain persist?", guides: ["why-does-my-skin-hurt-to-touch", "acute-vs-chronic-pain", "central-sensitization"] },
   { question: "What kinds of pain are there?", guides: ["types-of-pain", "pain-on-one-side-of-the-body", "nerve-pain-vs-muscle-pain-vs-joint-pain", "central-sensitization"] },
   { question: "How does sleep affect pain?", guides: ["pain-and-sleep", "acute-vs-chronic-pain"] },
   { question: "Can feelings change pain?", guides: ["pain-and-emotion", "attention-and-distraction", "the-placebo-effect", "the-nocebo-effect"] },

@@ -47,6 +47,7 @@ export const ALIASES: Record<string, string> = {
   "/understanding-pain/why-does-my-body-ache-all-over": "body aches without fever whole body hurts aching all over sore muscles after exercise flu aches polymyalgia rheumatica",
   "/understanding-pain/burning-tingling-pins-and-needles": "paresthesia pins and needles tingling hands numb fingers burning feet numbness foot falls asleep",
   "/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain": "myalgia arthralgia neuropathic pain stiffness tenderness crepitus symptom comparison",
+  "/understanding-pain/why-does-my-skin-hurt-to-touch": "skin hurts to touch without rash painful light touch scalp tenderness hair hurts clothing hurts sensitive skin allodynia vs hyperalgesia",
   "/understanding-pain/pain-on-one-side-of-the-body": "left side pain right side pain one sided body pain unilateral pain flank pain whole left side hurts whole right side hurts",
   "/understanding-pain/pain-and-sleep": "why do my legs hurt at night nocturnal leg cramps calf cramps restless legs syndrome RLS why is pain worse at night nighttime pain wakes me up burning feet at night nerve pain at bedtime trouble sleeping sleep problems insomnia CBT-I circadian rhythm",
   "/understanding-pain/central-sensitization": "sensitisation nociplastic amplified pain hypersensitivity pain with normal scan",
