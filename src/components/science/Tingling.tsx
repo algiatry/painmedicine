@@ -64,6 +64,13 @@ export default function Tingling() {
         can occur alongside a loss of feeling.
       </P>
 
+      <P>
+        If several areas hurt on the same side, see{" "}
+        <Link className={link} href="/understanding-pain/pain-on-one-side-of-the-body">
+          possible causes of one-sided pain and when to get help
+        </Link>.
+      </P>
+
       <H2 id="protect">How can I protect numb skin?</H2>
       <P>
         Check numb areas for cuts, blisters and burns. If your feet are

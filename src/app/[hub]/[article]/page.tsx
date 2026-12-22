@@ -200,6 +200,13 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "treatment", question: "Which treatments can help?" },
     { id: "care", question: "When should I get medical care?" },
   ],
+  "/understanding-pain/pain-on-one-side-of-the-body": [
+    { id: "emergency", question: "When should I call emergency services?" },
+    { id: "side", question: "Does it matter which side hurts?" },
+    { id: "patterns", question: "What if pain stays in one area?" },
+    { id: "abdomen", question: "What about flank or belly pain?" },
+    { id: "visit", question: "What should I tell a clinician?" },
+  ],
   "/understanding-pain/pain-and-sleep": [
     { id: "night", question: "Why does pain build at night?" },
     { id: "care", question: "When do I need medical care?" },
