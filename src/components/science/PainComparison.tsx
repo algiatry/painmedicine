@@ -77,7 +77,7 @@ export default function PainComparison() {
       <H2 id="nerve">1. Nerve pain (neuropathic pain)</H2>
       <P>
         Damage or disease affecting sensory nerves can cause a mix of
-        burning, pins and needles, electric jolts and numbness. A sheet
+        <Link className={link} href="/understanding-pain/burning-tingling-pins-and-needles">burning, pins and needles</Link>, electric jolts and numbness. A sheet
         brushing a foot may hurt even when part of the foot feels numb.
         Pain from a touch that would usually feel harmless is called <strong>allodynia</strong>.
       </P>

@@ -103,6 +103,11 @@ export const HUBS: Hub[] = [
         href: "/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain",
       },
       {
+        title: "Burning, tingling and pins and needles",
+        blurb: "Learn when a sleeping limb needs a change of position and when numbness needs urgent care.",
+        href: "/understanding-pain/burning-tingling-pins-and-needles",
+      },
+      {
         title: "Acute vs. chronic pain",
         blurb:
           "Why an injury can still hurt after healing, when to seek care and what recovery can look like.",

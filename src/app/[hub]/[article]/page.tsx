@@ -185,6 +185,13 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "reprocessing", question: "What did a five-year study find?" },
     { id: "hope", question: "How can I track recovery?" },
   ],
+  "/understanding-pain/burning-tingling-pins-and-needles": [
+    { id: "emergency", question: "When is numbness an emergency?" },
+    { id: "temporary", question: "Why does a foot fall asleep?" },
+    { id: "patterns", question: "What does the location tell me?" },
+    { id: "protect", question: "How can I protect numb skin?" },
+    { id: "visit", question: "What should I tell my clinician?" },
+  ],
   "/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain": [
     { id: "compare", question: "How do the symptoms compare?" },
     { id: "nerve", question: "What does nerve pain feel like?" },
