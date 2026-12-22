@@ -64,6 +64,9 @@ export const EMBLEMS: Record<string, string> = {
       `<circle cx="31" cy="30" r="4.5" fill="#ffffff" stroke="${A}"/>`,
   ),
 
+  "why-does-my-skin-hurt-to-touch": g(
+    `<path stroke="${T}" d="M4 33h12q8 8 16 0h12M4 40h12q8 6 16 0h12"/><path stroke="${S}" d="M19 5v18a5 5 0 0 0 10 0V5M10 19l4 4m20 0 4-4"/>`,
+  ),
   "pain-on-one-side-of-the-body": g(
     `<circle stroke="${T}" cx="24" cy="8" r="5"/><path stroke="${T}" d="M24 16h-6l-7 16m7-16 1 14-2 14"/><path stroke="${S}" d="M24 16h6l7 16m-7-16-1 14 2 14M24 21v20" />`,
   ),

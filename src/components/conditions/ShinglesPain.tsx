@@ -132,7 +132,7 @@ export default function ShinglesPain() {
         more than 90 days after the rash began, roughly three months. It is
         felt in the same area the rash covered. People describe burning,
         stabbing, or electric jolts, and skin so sensitive that clothing hurts
-        – a symptom called allodynia. The skin can look fully healed while the
+        – a symptom called <Link className={link} href="/understanding-pain/why-does-my-skin-hurt-to-touch">allodynia</Link>. The skin can look fully healed while the
         nerve beneath it is still misfiring. It belongs to the neuropathic
         group in{" "}
         <Link href="/understanding-pain/types-of-pain" className={link}>

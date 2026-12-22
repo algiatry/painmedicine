@@ -207,6 +207,13 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "treatment", question: "Which treatments can help?" },
     { id: "care", question: "When should I get medical care?" },
   ],
+  "/understanding-pain/why-does-my-skin-hurt-to-touch": [
+    { id: "care", question: "When should I get help?" },
+    { id: "touch", question: "Why can a gentle touch hurt?" },
+    { id: "patterns", question: "What might explain the pattern?" },
+    { id: "comfort", question: "How can I make contact more comfortable?" },
+    { id: "visit", question: "What should I tell my clinician?" },
+  ],
   "/understanding-pain/pain-on-one-side-of-the-body": [
     { id: "emergency", question: "When should I call emergency services?" },
     { id: "side", question: "Does it matter which side hurts?" },

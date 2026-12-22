@@ -130,6 +130,11 @@ export const HUBS: Hub[] = [
         href: "/understanding-pain/measuring-pain",
       },
       {
+        title: "Why does my skin hurt to touch?",
+        blurb: "Explore painful light touch, scalp tenderness and skin sensitivity without a rash.",
+        href: "/understanding-pain/why-does-my-skin-hurt-to-touch",
+      },
+      {
         title: "Pain on one side of the body",
         blurb: "Compare pain in one area with symptoms across one side and check urgent warning signs.",
         href: "/understanding-pain/pain-on-one-side-of-the-body",

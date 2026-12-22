@@ -109,7 +109,7 @@ export default function CentralSensitization() {
       <InOutFigure />
       <P>
         Sensitization has recognizable fingerprints. Touch that should not
-        hurt becomes painful, which clinicians call allodynia. Things that
+        hurt becomes painful, which clinicians call <Link className={link} href="/understanding-pain/why-does-my-skin-hurt-to-touch">allodynia</Link>. Things that
         normally hurt a little hurt a lot, and tenderness spreads into
         healthy tissue around the original site. Pain lingers after a
         stimulus ends, and repeated mild stimuli build on each other instead
