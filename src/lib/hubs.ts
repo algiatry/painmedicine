@@ -98,6 +98,11 @@ export const HUBS: Hub[] = [
         href: "/understanding-pain/types-of-pain",
       },
       {
+        title: "Nerve pain vs. muscle pain vs. joint pain",
+        blurb: "Compare burning, tenderness and stiffness, see what may help and learn when to seek care.",
+        href: "/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain",
+      },
+      {
         title: "Acute vs. chronic pain",
         blurb:
           "Why an injury can still hurt after healing, when to seek care and what recovery can look like.",

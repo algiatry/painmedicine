@@ -290,6 +290,10 @@ export default function Sciatica() {
         "What are the benefits and risks of waiting compared with surgery?",
       ]} />
 
+      <P>
+        <Link className={link} href="/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain#compare">How to describe leg pain that feels muscular or travels along a nerve</Link>
+      </P>
+
       <H2 id="specialist">When to bring in a specialist</H2>
       <P>
         If leg pain still limits daily life after four to six weeks of care,

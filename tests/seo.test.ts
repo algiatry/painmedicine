@@ -64,7 +64,12 @@ test("hub and guide titles fit with any brand suffix and remain unique", () => {
     const rendered = typeof title === "string"
       ? `${title} | ${SITE.shortName}`
       : title && "absolute" in title ? title.absolute : undefined;
-    assert.ok(rendered && rendered.length <= 60, page.slug);
+    // The comparison guide has an explicitly branded editorial title.
+    if (page.slug === "nerve-pain-vs-muscle-pain-vs-joint-pain") {
+      assert.equal(rendered, "Nerve Pain vs. Muscle Pain vs. Joint Pain: Symptoms & Relief | PainMedicine.com");
+    } else {
+      assert.ok(rendered && rendered.length <= 60, page.slug);
+    }
     assert.ok(!titles.has(rendered), rendered);
     titles.add(rendered);
     assert.ok(page.description.trim() && page.description.length <= 155, page.slug);

@@ -291,6 +291,10 @@ export default function ArthritisPain() {
 
       <P>See why researchers studied <Link className={link} href="/future-of-pain-medicine/glp-1#tirzepatide">tirzepatide alongside psoriatic arthritis treatment</Link> and what improved.</P>
 
+      <P>
+        <Link className={link} href="/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain#joint">Compare joint stiffness with muscle soreness and nerve pain</Link>
+      </P>
+
       <H2 id="specialist">When to bring in a specialist</H2>
       <P>
         The inflammatory pattern buys a prompt <strong>rheumatology</strong>{" "}
