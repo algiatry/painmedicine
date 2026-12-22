@@ -72,6 +72,10 @@ export const EMBLEMS: Record<string, string> = {
       `<path stroke="${S}" d="M6.7 27.4L4.5 24l-2.2 3.4" fill="none"/>`,
   ),
 
+  "why-do-i-wake-up-in-pain": g(
+    `<path stroke="${T}" d="M3 32h42M9 39h30"/><path stroke="${S}" d="M12 32a12 12 0 0 1 24 0M24 6v7M6 14l5 5m31-5-5 5M4 25l3 1m37-1-3 1"/>`,
+  ),
+
   // Two circles; the lived experience is the overlap.
   "pain-and-emotion": g(
     `<circle stroke="${T}" cx="18.5" cy="24" r="10.5"/>` +

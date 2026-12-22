@@ -223,6 +223,13 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "what-helps", question: "Does CBT-I help with pain?" },
     { id: "diary", question: "What should I track?" },
   ],
+  "/understanding-pain/why-do-i-wake-up-in-pain": [
+    { id: "care", question: "When should I get help today?" },
+    { id: "duration", question: "How long does stiffness last?" },
+    { id: "location", question: "Where do you feel it first?" },
+    { id: "relief", question: "What can I try when I get up?" },
+    { id: "track", question: "What should I write down?" },
+  ],
   "/understanding-pain/measuring-pain": [
     { id: "pain-scale", question: "How do I choose a number from 0 to 10?" },
     { id: "rating-examples", question: "How do I rate pain that changes during the day?" },

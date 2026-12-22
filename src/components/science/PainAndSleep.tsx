@@ -353,6 +353,13 @@ export default function PainAndSleep() {
         describe insomnia relief. They cannot tell you how many people became pain-free.
       </P>
 
+      <P>
+        If the pain starts as you get out of bed, see{" "}
+        <Link className={link} href="/understanding-pain/why-do-i-wake-up-in-pain">
+          why joints can feel stiff in the morning
+        </Link>.
+      </P>
+
       <H2 id="diary">What should I track before my appointment?</H2>
       <P>
         For a few mornings, jot down what you remember without watching
