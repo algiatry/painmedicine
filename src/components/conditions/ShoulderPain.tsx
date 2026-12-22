@@ -434,6 +434,10 @@ export default function ShoulderPain() {
         page follows that work across conditions.
       </P>
 
+      <P>
+        <Link className={link} href="/understanding-pain/pain-and-sleep#tonight">What to try when pain wakes you at night</Link>
+      </P>
+
       <H2 id="specialist">When to see a specialist</H2>
       <P>
         See a clinician sooner for the warning signs above, for pain after

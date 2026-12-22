@@ -44,7 +44,7 @@ export const ALIASES: Record<string, string> = {
   "/understanding-pain/acute-vs-chronic-pain": "how long does pain last why does pain persist after healing healed injury still hurts chronic pain duration neuroplasticity pain memory three months",
   "/understanding-pain/measuring-pain": "numeric rating scale NRS pain score chart faces average worst pain 0 to 10",
   "/understanding-pain/the-placebo-effect": "placebo effect psychology example placebo response sugar pill expectation conditioning pain cream placebo analgesia",
-  "/understanding-pain/pain-and-sleep": "trouble sleeping sleep problems insomnia",
+  "/understanding-pain/pain-and-sleep": "why is pain worse at night nighttime pain wakes me up burning feet at night nerve pain at bedtime trouble sleeping sleep problems insomnia CBT-I circadian rhythm",
   "/understanding-pain/central-sensitization": "sensitisation nociplastic amplified pain hypersensitivity pain with normal scan",
   "/conditions": "pain atlas body map body areas",
   "/conditions/low-back-pain": "lower back pain my back hurts backache back ache lumbar spine back pain vs sciatica MRI",
