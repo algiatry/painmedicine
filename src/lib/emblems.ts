@@ -291,6 +291,10 @@ export const EMBLEMS: Record<string, string> = {
     `<path stroke="${T}" d="M24 4v40M6 44h36"/><path stroke="${S}" d="M7 9h29l6 6-6 6H7ZM41 26H12l-6 6 6 6h29Z"/>`,
   ),
 
+  "what-does-a-pain-management-doctor-do": g(
+    `<path stroke="${T}" d="M8 6H5v12a10 10 0 0 0 20 0V6h-3M15 28v3a10 10 0 0 0 20 0v-7"/><circle stroke="${S}" cx="35" cy="19" r="5"/>`,
+  ),
+
   // The board and the tassel.
   "how-pain-physicians-train": g(
     `<path stroke="${T}" d="M24 8L42 16 24 24 6 16z"/>` +

@@ -184,6 +184,13 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "flare", question: "What can I do during a flare?" },
     { id: "diary", question: "What should I write down?" },
   ],
+  "/what-is-pain-medicine/what-does-a-pain-management-doctor-do": [
+    { id: "assessment", question: "How does the doctor assess my pain?" },
+    { id: "tests", question: "Will I need an MRI or other tests?" },
+    { id: "options", question: "What treatments might we discuss?" },
+    { id: "follow-up", question: "How will we know if the plan works?" },
+    { id: "coordination", question: "Who looks after me between visits?" },
+  ],
   "/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain": [
     { id: "start", question: "Who should I call first?" },
     { id: "specialties", question: "Which specialist fits my question?" },

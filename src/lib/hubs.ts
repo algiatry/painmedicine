@@ -39,6 +39,11 @@ export const HUBS: Hub[] = [
         href: "/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain",
       },
       {
+        title: "What does a pain doctor do?",
+        blurb: "Follow one patient’s goal from the exam through testing, treatment choices and follow-up.",
+        href: "/what-is-pain-medicine/what-does-a-pain-management-doctor-do",
+      },
+      {
         title: "How pain physicians train",
         blurb:
           "The nine-year road: six residency doors, one 12-month accredited fellowship, one shared board exam, and how to verify the credential.",

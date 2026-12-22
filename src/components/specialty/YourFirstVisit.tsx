@@ -180,6 +180,13 @@ export default function YourFirstVisit() {
         into something the team can track over time.
       </P>
 
+      <P>
+        See how a pain doctor{" "}
+        <Link className="text-brand underline underline-offset-2" href="/what-is-pain-medicine/what-does-a-pain-management-doctor-do#tests">
+          decides whether another test could help
+        </Link>.
+      </P>
+
       <H2 id="safety">Safety habits you might notice</H2>
       <P>
         If medications with risks are on the table, a careful clinic follows

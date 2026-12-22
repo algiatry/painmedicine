@@ -53,6 +53,13 @@ export default function ChoosingDoctor() {
         <Link className={link} href="/find-help#certified">check a pain physician’s credentials</Link>.
       </P>
 
+      <P>
+        If you are considering pain medicine, see{" "}
+        <Link className={link} href="/what-is-pain-medicine/what-does-a-pain-management-doctor-do">
+          how a pain doctor evaluates symptoms and plans treatment
+        </Link>.
+      </P>
+
       <H2 id="referral">Do I need a referral?</H2>
       <P>
         In the United States, check with both your health plan and the
