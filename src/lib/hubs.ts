@@ -112,7 +112,7 @@ export const HUBS: Hub[] = [
       {
         title: "Pain and sleep",
         blurb:
-          "The cycle runs both ways, but sleep loss drives pain harder than pain drives sleep loss. What one bad night does, and what helps.",
+          "Why pain can feel worse at night, what to try when it wakes you and when to get help.",
         href: "/understanding-pain/pain-and-sleep",
       },
       {

@@ -215,6 +215,10 @@ export default function DiabeticNeuropathy() {
         <Link className={link} href="/future-of-pain-medicine/mitochondria#neuropathy">Did adding CoQ10 to pregabalin improve pain and sleep?</Link>
       </P>
 
+      <P>
+        <Link className={link} href="/understanding-pain/pain-and-sleep#night">Why burning feet can feel worse at bedtime</Link>
+      </P>
+
       <H2 id="specialist">When to seek specialist care</H2>
       <P>
         Ask for prompt assessment when symptoms progress quickly, affect one

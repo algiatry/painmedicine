@@ -369,36 +369,40 @@ export const ARTICLES: Article[] = [
     hub: HUB,
     slug: "pain-and-sleep",
     title: "Pain and sleep",
-    seoTitle: "Why Poor Sleep Can Make Pain Worse",
-    description:
-      "Explore the two-way link between sleep and pain, how sleep affects pain sensitivity and what researchers have learned about improving sleep.",
+    seoTitle: "Why Is Pain Worse at Night? Causes and Sleep Tips",
+    description: "Learn why nerve pain can flare at bedtime, what to try when pain wakes you, when back pain needs urgent care and how insomnia treatment can help.",
     status: "sourced",
-    lastUpdated: "2026-08-27",
+    lastUpdated: "2026-12-22",
     answer:
-      "Pain and sleep affect each other in both directions, but prospective studies find the sleep-to-pain direction is stronger: poor sleep predicts new and worsening pain more reliably than pain predicts poor sleep. Even one night of bad sleep lowers pain thresholds and weakens the brain's built-in pain-dampening systems, which is why sleep is a core target in modern pain care.",
+      "Pain can feel worse at night because sensitivity changes with your body clock, nerve pain may build through the evening, and even light pressure from bedding can hurt. Pain can interrupt sleep, and a poor night can make you more sensitive to pain the next day.",
     faqs: [
       {
-        question: "Does poor sleep cause pain, or does pain ruin sleep?",
-        answer:
-          "Both – it is a genuine cycle. But when researchers follow people over time, sleep problems predict future pain more strongly and consistently than pain predicts future sleep problems. That is hopeful news: it means sleep is not just a victim of pain. It is a lever you and your care team can work on.",
+        question: "Why do my feet burn more at night?",
+        answer: "Some forms of nerve pain intensify through the day. Even a sheet touching sensitive skin can hurt. New burning, tingling or numbness deserves an assessment, especially if you have diabetes.",
       },
       {
         question: "Can one bad night really make the next day's pain worse?",
-        answer:
-          "Yes. In diary studies, night-to-night dips in sleep quality predicted next-day increases in pain, and quality mattered more than the number of hours slept. In the lab, a single night of sleep deprivation measurably lowered healthy people's pain thresholds and changed how their brains processed pain.",
+        answer: "Yes. People in a laboratory study became more sensitive to painful heat after a sleepless night. In daily life, worse sleep quality also predicted more pain the following day.",
       },
       {
-        question: "Is broken-up sleep as bad as short sleep?",
-        answer:
-          "For pain, it may be worse. In one experiment, sleep interrupted by repeated forced awakenings switched off the body's natural pain-inhibition response and increased spontaneous pain, while sleep that was merely shortened by the same amount did not. Deep, unbroken sleep seems to be what the pain system needs most.",
+        question: "Does pain waking me up mean something is seriously wrong?",
+        answer: "Timing alone cannot tell you the cause. Arrange a check if pain repeatedly wakes you or is getting worse. Back pain with new bladder or bowel problems or numbness around the groin needs emergency care.",
       },
       {
-        question: "Will fixing my insomnia fix my pain?",
-        answer:
-          "Treating insomnia, for example with cognitive behavioral therapy for insomnia (CBT-I) – reliably improves sleep and mood in people with chronic pain. Its direct effect on pain intensity is modest on average, but better sleep restores the systems that regulate pain, and it improves the daily life pain has disrupted. Ask your clinician whether it fits your situation.",
+        question: "Will treating insomnia stop my pain?",
+        answer: "Cognitive behavioral therapy for insomnia (CBT-I) can improve sleep even when pain continues. Its average effect on pain is smaller. Sleep, daytime fatigue and pain are worth tracking separately.",
       },
     ],
     references: [
+      { source: "PubMed", title: "Circadian rhythmicity of pain sensitivity in humans", url: "https://pubmed.ncbi.nlm.nih.gov/36103407/" },
+      { source: "PubMed", title: "A Scoping Review of the Diurnal Variation in the Intensity of Neuropathic Pain", url: "https://pubmed.ncbi.nlm.nih.gov/34850188/" },
+      { source: "PubMed", title: "Effect of Telephone Cognitive Behavioral Therapy for Insomnia in Older Adults With Osteoarthritis Pain: A Randomized Clinical Trial", url: "https://pubmed.ncbi.nlm.nih.gov/33616613/" },
+      { source: "NIDDK", title: "Peripheral neuropathy", url: "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/peripheral-neuropathy" },
+      { source: "NHS", title: "Back pain and when to get help", url: "https://www.nhs.uk/conditions/back-pain/" },
+      { source: "NICE", title: "Spondyloarthritis · Recognition and referral", url: "https://www.nice.org.uk/guidance/ng65/chapter/Recommendations" },
+      { source: "NHLBI", title: "Insomnia treatment", url: "https://www.nhlbi.nih.gov/health/insomnia/treatment" },
+      { source: "NHLBI", title: "Sleep apnea symptoms", url: "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms" },
+      { source: "NHS", title: "Insomnia and sleep habits", url: "https://www.nhs.uk/conditions/insomnia/" },
       {
         source: "J Pain / PMC",
         title:
@@ -439,7 +443,7 @@ export const ARTICLES: Article[] = [
       {
         title: "How pain works",
         href: "/understanding-pain/how-pain-works",
-        blurb: "The pain-dampening systems that sleep loss switches off.",
+        blurb: "How the nervous system can reduce pain signals.",
       },
       {
         title: "Measuring pain",

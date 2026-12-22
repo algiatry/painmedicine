@@ -185,6 +185,14 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "reprocessing", question: "What did a five-year study find?" },
     { id: "hope", question: "How can I track recovery?" },
   ],
+  "/understanding-pain/pain-and-sleep": [
+    { id: "night", question: "Why does pain build at night?" },
+    { id: "care", question: "When do I need medical care?" },
+    { id: "tonight", question: "What can I try tonight?" },
+    { id: "both-ways", question: "Can poor sleep worsen pain?" },
+    { id: "what-helps", question: "Does CBT-I help with pain?" },
+    { id: "diary", question: "What should I track?" },
+  ],
   "/understanding-pain/measuring-pain": [
     { id: "pain-scale", question: "How do I choose a number from 0 to 10?" },
     { id: "rating-examples", question: "How do I rate pain that changes during the day?" },

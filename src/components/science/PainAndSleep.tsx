@@ -4,7 +4,7 @@ import { FIG } from "@/lib/fig";
 
 function CycleFigure() {
   return (
-    <Figure caption="The pain-sleep cycle runs in both directions, but not equally. In prospective studies, poor sleep predicts future pain more strongly than pain predicts poor sleep.">
+    <Figure caption="Pain can disturb sleep. In several long-term studies, poor sleep was an even stronger predictor of later pain.">
       <svg
         role="img"
         aria-labelledby="cycle-title cycle-desc"
@@ -121,7 +121,7 @@ const CONSOLE = [
 
 function ConsoleFigure() {
   return (
-    <Figure caption="What one night of sleep loss does to the pain system: the cortical 'amplifier' turns up while the brain's dampening circuits and the pain-inhibits-pain reflex turn down (Krause 2019; Staffe 2019).">
+    <Figure caption="Laboratory studies found greater sensitivity and weaker pain control after sleep deprivation. The bars illustrate the direction of change only.">
       <svg
         role="img"
         aria-labelledby="console-title console-desc"
@@ -172,136 +172,167 @@ function ConsoleFigure() {
   );
 }
 
+const link = "font-semibold text-brand-strong underline underline-offset-4";
+
 export default function PainAndSleep() {
   return (
     <div>
-      <CycleFigure />
-
-      <P>
-        Anyone who lives with pain knows the loop: pain makes it hard to sleep,
-        and after a rough night everything hurts more. For a long time medicine
-        treated the sleep half of that loop as collateral damage – something to
-        fix after the pain was fixed. The research of the last two decades has
-        turned that picture around.
-      </P>
-
       <KeyTakeaways
         items={[
-          <>
-            Poor sleep predicts chronic pain <strong>more strongly</strong> than
-            pain predicts poor sleep.
-          </>,
-          <>
-            <strong>One night</strong> of sleep loss made healthy adults more
-            sensitive to heat pain.
-          </>,
-          <>
-            Roughly <strong>three out of four</strong> people with chronic
-            non-cancer pain have clinically significant sleep disturbance.
-          </>,
-          <>
-            <strong>CBT-I</strong> reliably improves sleep and mood, though its
-            direct effect on pain intensity is more modest.
-          </>,
+          <>Notice whether pain builds before bed, starts with a change of position or wakes you later.</>,
+          <>You can work on sleep while your care team investigates the pain.</>,
+          <>For ongoing insomnia, ask about <strong>cognitive behavioral therapy for insomnia (CBT-I)</strong>.</>,
         ]}
       />
 
-      <H2 id="both-ways">A two-way street, with a heavier lane</H2>
+      <H2 id="night">Why is pain worse at night?</H2>
       <P>
-        The relationship genuinely runs in both directions. But when researchers
-        follow people over months and years, the two directions are not equal:
-        in a landmark review of the longitudinal evidence, sleep problems
-        predicted the development and worsening of chronic pain{" "}
-        <strong>more strongly and more consistently</strong> than pain predicted
-        sleep problems. Of nine studies that tested both directions, six found
-        the sleep-to-pain path was the stronger one.
+        <strong>Your body clock.</strong> In a{" "}
+        <a className={link} href="https://pubmed.ncbi.nlm.nih.gov/36103407/">controlled laboratory study</a>,
+        sensitivity to pain peaked in the middle of the night and was lowest
+        in the afternoon. Researchers could separate this daily rhythm from
+        the effects of staying awake. Your own symptoms may follow a different
+        schedule.
       </P>
       <P>
-        That asymmetry matters, and it is quietly hopeful. If sleep were only a
-        casualty of pain, there would be nothing to do but wait for the pain to
-        improve. Instead, sleep is upstream – a lever that you and your care
-        team can pull.
+        <strong>Nerve pain.</strong> In eight human studies in a{" "}
+        <a className={link} href="https://pubmed.ncbi.nlm.nih.gov/34850188/">review of nerve pain</a>,
+        pain tended to build during the day and peak in the late evening
+        or early night. With <Link className={link} href="/conditions/diabetic-neuropathy">diabetic neuropathy</Link>,
+        feet may burn or tingle even before you lie down. A sheet brushing
+        your toes can hurt once you get into bed.
+      </P>
+      <P>
+        <strong>Position.</strong> If you feel comfortable reading in a chair
+        but wake when you roll onto a sore{" "}
+        <Link className={link} href="/conditions/shoulder-pain">shoulder</Link>,
+        tell your clinician which position brings on the pain and whether
+        turning over relieves it. That detail can be more useful than the
+        time on the clock.
       </P>
 
-      <H2 id="one-night">What a single night does</H2>
+      <H2 id="care">When should I get medical help?</H2>
+      <P>
+        <strong>Get emergency care now</strong> for back pain with new
+        trouble passing urine, loss of bladder or bowel control, numbness
+        around the genitals or anus, or new weakness or numbness in both legs.
+      </P>
+      <P>
+        <strong>Seek urgent care today</strong> for sudden severe back pain,
+        pain that gets worse quickly, or back pain with fever, chills or
+        feeling generally unwell.
+      </P>
+      <P>
+        <strong>Arrange an appointment</strong> if pain regularly wakes you
+        or <Link className={link} href="/conditions/low-back-pain">back pain</Link>{" "}
+        is worse at night or stays painful at rest. Mention unexplained weight
+        loss. If back pain began before age 45 and has lasted over three
+        months, waking in the second half of the night and feeling better
+        with movement are clues clinicians use when checking for inflammatory
+        back pain. Timing alone cannot confirm it.
+      </P>
+      <P>
+        If someone notices loud snoring, pauses in breathing or gasping,
+        ask about <a className={link} href="https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms">sleep apnea</a>.
+        Pain may be only one reason your sleep keeps breaking up.
+      </P>
+
+      <H2 id="tonight">What can I try tonight?</H2>
+      <ol className="my-5 list-decimal space-y-3 pl-5">
+        <li><strong>Ease pressure.</strong> Try a comfortable position within
+          any movement restrictions from your care team. If sheets hurt your
+          feet, loosen the covers. A bed cradle can lift bedding off sensitive skin.</li>
+        <li><strong>If you feel wide awake,</strong> try quiet reading in
+          dim light. If you can safely get up, move to a chair until you feel
+          sleepy. Keep your path clear and use enough light to avoid a fall.</li>
+        <li><strong>Stick to your medication plan.</strong> Check with your
+          pharmacist or prescriber before taking an extra dose, changing
+          timing or adding a sleep aid.</li>
+        <li><strong>Tomorrow morning,</strong> get up at your usual time.
+          Avoid driving if you feel sleepy.</li>
+      </ol>
+
+      <H2 id="both-ways">Can poor sleep make pain worse the next day?</H2>
+      <CycleFigure />
+      <P>
+        Pain can keep you awake, and a restless night can make familiar pain
+        harder to manage. In six of nine studies that looked at both
+        directions over time, sleep problems predicted later pain more
+        strongly than pain predicted later sleep problems.
+      </P>
+
+      <H2 id="one-night">What can change after one night?</H2>
+      <P>
+        After a night without sleep, healthy volunteers felt pain at lower
+        temperatures during a heat test. In a separate diary study, people
+        tended to report more pain after a night of poorer sleep quality.
+        One rough night does not mean your condition has progressed.
+      </P>
+
+      <H2 id="the-brakes">How does sleep loss affect pain control?</H2>
       <ConsoleFigure />
       <P>
-        You do not need months of insomnia to feel the effect. In a brain-imaging
-        study at UC Berkeley, healthy adults kept awake for one night became
-        measurably more sensitive to heat pain. Their scans showed why: activity
-        in the brain&rsquo;s pain-sensing cortex was{" "}
-        <strong>amplified</strong>, while the deeper regions that normally
-        evaluate and dampen pain signals – the insula and the brain&rsquo;s
-        reward circuitry – went <strong>quiet</strong>. The alarm
-        got louder at the same moment the volume control failed.
-      </P>
-      <P>
-        The same research team followed people&rsquo;s ordinary nights with a
-        diary study and found the everyday version of the effect: night-to-night
-        dips in <strong>sleep quality</strong> predicted next-day increases in
-        pain. How <em>well</em> you slept mattered more than how long.
+        Your <Link className={link} href="/understanding-pain/how-pain-works">nervous system</Link>{" "}
+        can sometimes dampen one painful sensation in response to another.
+        In a laboratory experiment, that effect weakened after 24 hours awake.
+        Repeated stimulation also became more painful. A night of interrupted
+        sleep at home may affect you differently from a full night awake in a lab.
       </P>
 
-      <H2 id="the-brakes">Sleep loss switches off the brakes</H2>
+      <H2 id="how-common">How common is broken sleep with chronic pain?</H2>
       <P>
-        Your nervous system has a built-in pain-dampening reflex: when one part
-        of the body is in pain, the brain can suppress pain signals from
-        elsewhere. Researchers call it conditioned pain modulation, and it is one
-        of the systems described in{" "}
-        <Link
-          href="/understanding-pain/how-pain-works"
-          className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
-        >
-          how pain works
-        </Link>
-        . After 24 hours without sleep, that reflex essentially{" "}
-        <strong>stops working</strong> – in one experiment it was abolished
-        outright, while &ldquo;wind-up&rdquo; (pain building on repeated
-        stimulation) got easier to trigger.
-      </P>
-      <P>
-        The <em>kind</em> of sleep you lose matters too. In an earlier
-        experiment, sleep broken by repeated forced awakenings knocked out the
-        same pain-inhibition system and increased spontaneous pain, while sleep
-        that was merely shortened by the same amount did not. And in a small
-        early study, disrupting only deep slow-wave sleep for three nights
-        lowered pain thresholds and produced the kind of
-        widespread tenderness seen in fibromyalgia. Deep, unbroken sleep appears
-        to be when the pain system resets.
+        Across 12 studies of 3,597 people with chronic non-cancer pain,
+        about three in four reported significant sleep problems on a sleep
+        quality questionnaire. A high score can prompt a conversation about
+        sleep, but it cannot identify what keeps waking you.
       </P>
 
-      <H2 id="how-common">If this is you, you have company</H2>
+      <H2 id="what-helps">Does insomnia treatment help with pain?</H2>
       <P>
-        Sleep problems are not a side note in chronic pain – they are close to
-        universal. A meta-analysis across thousands of patients found that
-        roughly <strong>three out of four</strong> people with chronic
-        non-cancer pain have clinically significant sleep disturbance, and
-        reviews put sleep complaints at 67&ndash;88% across chronic pain
-        disorders. If your pain and your sleep are wrecking each other, you are
-        not doing something wrong. You are experiencing one of the most
-        well-documented cycles in pain science.
+        CBT-I helps you change habits and thoughts that keep you awake.
+        For example, a therapist can help you plan what to do when you
+        start worrying about how little time you have left to sleep.
+        You can ask about CBT-I alongside{" "}
+        <Link className={link} href="/treatments/physical-and-behavioral-therapies">treatment for pain</Link>.
+      </P>
+      <P>
+        A <a className={link} href="https://pubmed.ncbi.nlm.nih.gov/33616613/">randomized trial</a>{" "}
+        enrolled 327 older adults with insomnia and osteoarthritis pain.
+        Among those who answered the sleep questionnaire at one year,
+        the following proportions had scores in the insomnia remission range.
+      </P>
+      <dl className="my-5 space-y-3 rounded-xl border border-line p-4">
+        <div>
+          <dt className="font-semibold">Telephone CBT-I</dt>
+          <dd>67 of 119 people (56%)</dd>
+        </div>
+        <div>
+          <dt className="font-semibold">Education about sleep and osteoarthritis</dt>
+          <dd>33 of 128 people (26%)</dd>
+        </div>
+      </dl>
+      <P>
+        The CBT-I group also reported less fatigue at one year. The early
+        difference in pain between groups had faded by then. These percentages
+        describe insomnia relief. They cannot tell you how many people became pain-free.
       </P>
 
-      <H2 id="what-helps">What the evidence says helps</H2>
+      <H2 id="diary">What should I track before my appointment?</H2>
       <P>
-        Because sleep sits upstream of pain, treating the sleep problem directly
-        has become part of modern pain care. The best-studied approach is{" "}
-        <strong>cognitive behavioral therapy for insomnia (CBT-I)</strong> – a
-        structured, non-drug program that retrains sleep habits and the racing
-        thoughts that fuel insomnia. In people with chronic pain, meta-analyses
-        show it reliably and durably improves sleep and mood; its direct effect
-        on pain intensity is more modest on average. That is worth hearing:
-        better sleep does not make pain disappear on its own. It
-        restores the conditions the pain system needs to regulate itself, and
-        it gives you back the nights.
+        For a few mornings, jot down what you remember without watching
+        the clock overnight. Note when pain began, what woke you, what
+        helped and how you felt the next day. Here is one example.
       </P>
+      <blockquote className="my-4 border-l-2 border-brand pl-4">
+        My feet started burning after dinner. I woke twice when the covers
+        touched my toes. Loosening the sheet helped me fall asleep again.
+        I still felt too tired for my morning walk.
+      </blockquote>
       <P>
-        Basic sleep habits (consistent times, a dark and cool room, caution
-        with late caffeine and screens) are laid out well in the NIH&rsquo;s
-        patient guides. If pain is what keeps waking you, or you suspect a sleep
-        disorder such as sleep apnea, raise it directly with your clinician:
-        sleep is a legitimate treatment target in its own right, not a
-        complaint to apologize for.
+        Bring your notes and medication list. Alongside a{" "}
+        <Link className={link} href="/understanding-pain/measuring-pain">pain score</Link>,
+        choose a goal like waking less often or having enough energy for
+        that walk. Ask when to review progress.
       </P>
     </div>
   );
