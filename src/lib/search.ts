@@ -40,6 +40,7 @@ const SECTION: Record<string, string> = {
 export const ALIASES: Record<string, string> = {
   "/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain": "which doctor for pain what specialist should I see referral pain management referrals neurologist rheumatologist orthopedist physiatrist rehabilitation physician prior authorization",
   "/what-is-pain-medicine/what-does-a-pain-management-doctor-do": "what does a pain doctor do what do pain management doctors do pain specialist tests injections prescriptions refills follow up",
+  "/what-is-pain-medicine/when-to-see-a-pain-specialist": "when should I see a pain specialist when to see a pain management doctor how long to wait referral timing signs need pain clinic",
   "/what-is-pain-medicine": "pain management pain specialist pain clinic",
   "/what-is-pain-medicine/your-first-visit": "first appointment what to bring questions to ask my doctor",
   "/understanding-pain": "understanding pain definition meaning",

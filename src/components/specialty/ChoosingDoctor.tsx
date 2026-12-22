@@ -60,6 +60,13 @@ export default function ChoosingDoctor() {
         </Link>.
       </P>
 
+      <P>
+        Unsure whether to ask now? See{" "}
+        <Link className={link} href="/what-is-pain-medicine/when-to-see-a-pain-specialist">
+          when to discuss a pain specialist referral
+        </Link>.
+      </P>
+
       <H2 id="referral">Do I need a referral?</H2>
       <P>
         In the United States, check with both your health plan and the
