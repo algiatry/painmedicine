@@ -316,6 +316,9 @@ export default function NeuropathicPain() {
       <P><Link className={link} href="/treatments/cannabis-and-cannabinoids#evidence">How much nerve pain relief did THC and CBD trials find?</Link></P>
 
       <P>
+        <Link className={link} href="/understanding-pain/burning-tingling-pins-and-needles">When to seek help for burning, tingling or numbness</Link>
+      </P>
+      <P>
         <Link className={link} href="/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain#nerve">How nerve pain differs from muscle and joint pain</Link>
       </P>
 

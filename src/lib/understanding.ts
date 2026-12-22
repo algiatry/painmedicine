@@ -197,6 +197,36 @@ export const ARTICLES: Article[] = [
 
   {
     hub: HUB,
+    slug: "burning-tingling-pins-and-needles",
+    title: "Burning, Tingling and Pins and Needles: What Your Symptoms Could Mean",
+    seoTitle: "Burning and Tingling: When to Get Help",
+    description: "Why do your hands tingle or your feet burn? Compare brief pins and needles with recurring numbness and learn which symptoms need emergency care.",
+    status: "sourced",
+    lastUpdated: "2026-12-22",
+    answer: "Pins and needles after leaning on an arm often fade within minutes once you shift position. Burning or tingling that persists or keeps coming back deserves a check. Sudden numbness on one side can signal a stroke. Call emergency services immediately, even if it passes.",
+    faqs: [
+      { question: "Does tingling always mean permanent nerve damage?", answer: "No. Brief pressure from sitting or sleeping in one position can cause temporary tingling. Get recurring or persistent symptoms checked." },
+      { question: "Can my feet feel numb and burn at the same time?", answer: "Yes. Affected nerves can send pain signals even as you lose the ability to feel touch or temperature. Check your feet for injuries you might have missed." },
+      { question: "Should I take vitamin B12 for pins and needles?", answer: "Low B12 is one possible cause. A clinician can check for a deficiency and help you choose treatment. Bring your supplement labels to the visit so they can review the doses." },
+    ],
+    references: [
+      { source: "MedlinePlus", title: "Numbness and tingling", url: "https://medlineplus.gov/ency/article/003206.htm" },
+      { source: "NHS", title: "Pins and needles", url: "https://www.nhs.uk/symptoms/pins-and-needles/" },
+      { source: "NHS", title: "Symptoms of a stroke", url: "https://www.nhs.uk/conditions/stroke/symptoms/" },
+      { source: "NHS", title: "Sciatica", url: "https://www.nhs.uk/conditions/sciatica/" },
+      { source: "NHS", title: "Carpal tunnel syndrome", url: "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/" },
+      { source: "NHS", title: "Peripheral neuropathy", url: "https://www.nhs.uk/conditions/peripheral-neuropathy/" },
+      { source: "NIDDK", title: "Diabetes and foot problems", url: "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems" },
+      { source: "NIDDK", title: "Peripheral neuropathy", url: "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/peripheral-neuropathy" },
+    ],
+    related: [
+      { title: "Nerve, muscle or joint pain?", href: "/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain", blurb: "Compare common symptoms and triggers." },
+      { title: "Neuropathic pain", href: "/conditions/neuropathic-pain", blurb: "Explore how clinicians evaluate and treat nerve pain." },
+      { title: "Diabetic neuropathy", href: "/conditions/diabetic-neuropathy", blurb: "Understand changes in foot sensation and screening." },
+    ],
+  },
+  {
+    hub: HUB,
     slug: "nerve-pain-vs-muscle-pain-vs-joint-pain",
     title: "Nerve Pain vs. Muscle Pain vs. Joint Pain: How to Tell the Difference",
     seoTitle: "Nerve Pain vs. Muscle Pain vs. Joint Pain: Symptoms & Relief | PainMedicine.com",
