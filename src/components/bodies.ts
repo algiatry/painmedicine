@@ -1,5 +1,6 @@
 import type { ComponentType } from "react";
 import HowPainWorks from "./science/HowPainWorks";
+import BodyAches from "./science/BodyAches";
 import Tingling from "./science/Tingling";
 import PainComparison from "./science/PainComparison";
 import ThreeTypesOfPain from "./science/ThreeTypesOfPain";
@@ -93,6 +94,7 @@ import ComplementaryPainTreatments from "./treatments/ComplementaryPainTreatment
  */
 export const ARTICLE_BODIES: Record<string, ComponentType> = {
   "how-pain-works": HowPainWorks,
+  "why-does-my-body-ache-all-over": BodyAches,
   "burning-tingling-pins-and-needles": Tingling,
   "nerve-pain-vs-muscle-pain-vs-joint-pain": PainComparison,
   "types-of-pain": ThreeTypesOfPain,

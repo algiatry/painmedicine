@@ -224,6 +224,11 @@ export default function Fibromyalgia() {
         suggests, partially talked out of.
       </P>
 
+      <P>
+        If the aching started recently, compare{" "}
+        <Link className={link} href="/understanding-pain/why-does-my-body-ache-all-over">common causes of body aches and warning signs</Link>.
+      </P>
+
       <H2 id="diagnosis">How it&rsquo;s diagnosed</H2>
       <P>
         The tender-point exam, eleven of eighteen points, belongs to

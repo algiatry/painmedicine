@@ -197,6 +197,35 @@ export const ARTICLES: Article[] = [
 
   {
     hub: HUB,
+    slug: "why-does-my-body-ache-all-over",
+    title: "Why Does My Body Ache All Over? Common Causes, Warning Signs and Relief",
+    seoTitle: "Why Does My Body Ache All Over?",
+    description: "Body aches with or without a fever can have many causes. Compare symptoms after illness, activity or medication changes and learn when to get help.",
+    status: "sourced",
+    lastUpdated: "2026-12-22",
+    answer: "In adults, aches all over can follow a viral illness, unusual physical effort or a change in medication. The timing and other symptoms help narrow down the cause. Severe muscle pain, new weakness or dark brown urine need emergency assessment.",
+    faqs: [
+      { question: "Why do I have body aches without a fever?", answer: "Flu can occur without fever. Unfamiliar activity and medication changes can also leave you sore. Check for warning signs even if your temperature is normal." },
+      { question: "Is aching all over a sign of fibromyalgia?", answer: "It can be, especially with ongoing fatigue and sleep problems. A clinician will look at the duration, distribution and other possible causes of your symptoms." },
+      { question: "Can I take acetaminophen with a cold remedy?", answer: "Check the active ingredients first. Avoid combining products that contain acetaminophen. A pharmacist can help you check both labels." },
+    ],
+    references: [
+      { source: "MedlinePlus", title: "Muscle aches", url: "https://medlineplus.gov/ency/article/003178.htm" },
+      { source: "CDC", title: "Signs and symptoms of flu", url: "https://www.cdc.gov/flu/signs-symptoms/index.html" },
+      { source: "CDC", title: "Signs and symptoms of rhabdomyolysis", url: "https://www.cdc.gov/niosh/rhabdo/signs-symptoms/index.html" },
+      { source: "NHS", title: "Fibromyalgia", url: "https://www.nhs.uk/conditions/fibromyalgia/" },
+      { source: "NHS", title: "Polymyalgia rheumatica", url: "https://www.nhs.uk/conditions/polymyalgia-rheumatica/" },
+      { source: "NHS", title: "Temporal arteritis", url: "https://www.nhs.uk/conditions/temporal-arteritis/" },
+      { source: "FDA", title: "Don’t overuse acetaminophen", url: "https://www.fda.gov/consumers/consumer-updates/dont-overuse-acetaminophen" },
+    ],
+    related: [
+      { title: "Fibromyalgia", href: "/conditions/fibromyalgia", blurb: "Learn how clinicians assess long-lasting widespread pain." },
+      { title: "Pain and sleep", href: "/understanding-pain/pain-and-sleep", blurb: "Explore the connection between poor sleep and pain." },
+      { title: "Measuring pain", href: "/understanding-pain/measuring-pain", blurb: "Describe how symptoms affect your day." },
+    ],
+  },
+  {
+    hub: HUB,
     slug: "burning-tingling-pins-and-needles",
     title: "Burning, Tingling and Pins and Needles: What Your Symptoms Could Mean",
     seoTitle: "Burning and Tingling: When to Get Help",
