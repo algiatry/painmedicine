@@ -302,6 +302,10 @@ export default function LowBackPain() {
         <Link className={link} href="/future-of-pain-medicine/epigenetics#yoga">What yoga studies found about DNA marks and back pain</Link>
       </P>
 
+      <P>
+        <Link className={link} href="/future-of-pain-medicine/precision-pain-medicine#mechanism">How matching back care to disability risk affected daily function</Link>
+      </P>
+
       <H2 id="specialist">When to see a pain specialist</H2>
       <P>
         If back pain is still limiting your life after six to twelve weeks of

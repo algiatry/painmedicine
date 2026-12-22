@@ -98,6 +98,10 @@ export default function Epigenetics() {
         <Link className={link} href="/future-of-pain-medicine/pipeline">pain treatment pipeline</Link>.
       </P>
 
+      <P>
+        <Link className={link} href="/future-of-pain-medicine/precision-pain-medicine#trials">Did using genetic results to guide prescribing improve pain?</Link>
+      </P>
+
       <H2 id="clocks">Would a biological age test help me choose care?</H2>
       <P>
         An epigenetic clock estimates biological age from DNA marks.

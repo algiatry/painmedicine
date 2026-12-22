@@ -602,32 +602,24 @@ export const FUTURE_ARTICLES: Article[] = [
   {
     hub: "future-of-pain-medicine",
     slug: "precision-pain-medicine",
-    title: "Precision pain medicine",
-    seoTitle: "Can Genetic Tests Help Match Pain Treatments to You?",
-    description:
-      "Learn why people respond differently to codeine and how precision pain medicine uses genes, pain mechanisms and emerging biological markers.",
+    title: "Precision medicine and chronic pain",
+    seoTitle: "Precision Medicine for Chronic Pain | Genetic Testing",
+    description: "Can a genetic test help choose pain medicine? See what CYP2D6 trials found, when testing can flag safety risks and how to track daily function.",
     status: "sourced",
-    lastUpdated: "2026-10-04",
-    answer:
-      "Two people with the same pain can need completely different treatments, and get very different results from the same drug. Precision pain medicine uses your biology to guide care: genetic testing that flags who will be harmed or unhelped by a drug like codeine, matching medicines to your specific pain mechanism, and emerging biomarkers – replacing trial-and-error with something closer to a fit.",
+    lastUpdated: "2026-12-21",
+    answer: "Precision pain medicine uses your symptoms, health history and sometimes genetic results to guide care. A test can flag a safety risk with a particular drug. In a large chronic pain trial, giving clinicians genetic guidance changed prescribing very little and produced no clear improvement in pain over usual care.",
     faqs: [
-      {
-        question: "How can the same painkiller help one person and harm another?",
-        answer:
-          "Genetics. The CYP2D6 gene controls how fast your body turns codeine into morphine. “Ultrarapid metabolizers” can produce a dangerous amount very quickly, while “poor metabolizers” get little pain relief at all. The FDA carries a boxed warning about this, and prescribing guidelines advise avoiding codeine and tramadol in those groups.",
-      },
-      {
-        question: "Can I get my “pain genetics” tested?",
-        answer:
-          "Pharmacogenomic testing, for genes like CYP2D6, already exists, and expert guidelines (from the group called CPIC) translate the results into concrete prescribing advice. It is not yet routine for everyone, but it is a real, actionable piece of precision pain care available today.",
-      },
-      {
-        question: "What does “mechanism-based” treatment mean?",
-        answer:
-          "Choosing the treatment to fit the kind of pain you have – nociceptive, neuropathic, or nociplastic, rather than guessing and adjusting. Working out the underlying mechanism points toward what is most likely to help and away from what usually will not.",
-      },
+      { question: "Can a DNA test find the best painkiller for me?", answer: "No single test ranks all pain medicines for you. CYP2D6 results can help a prescriber decide whether to avoid codeine or tramadol. Other medicines you take can also affect how this enzyme works." },
+      { question: "Should I stop taking a medicine if my report flags it?", answer: "Review the full report and your medication list with your prescriber or pharmacist before changing treatment. Ask which result applies to your medicine and what alternatives would be safer." },
+      { question: "Can care be personalized without a genetic test?", answer: "Yes. For example, a clinician can use your symptoms, ability to move and risk of ongoing disability to decide how much support you need for back pain." },
     ],
     references: [
+      { source: "PubMed", title: "CYP2D6-guided opioid therapy improves pain control in CYP2D6 intermediate and poor metabolizers: a pragmatic clinical trial", url: "https://pubmed.ncbi.nlm.nih.gov/30670877/" },
+      { source: "PubMed", title: "CYP2D6-Guided Opioid Therapy for Chronic Pain: A Multi-Center Pragmatic Randomized Controlled Trial", url: "https://pubmed.ncbi.nlm.nih.gov/42878248/" },
+      { source: "PubMed", title: "Clinical Pharmacogenetics Implementation Consortium Guideline for HLA Genotype and Use of Carbamazepine and Oxcarbazepine: 2017 Update", url: "https://pubmed.ncbi.nlm.nih.gov/29392710/" },
+      { source: "PubMed", title: "Comparison of stratified primary care management for low back pain with current best practice (STarT Back): a randomised controlled trial", url: "https://pubmed.ncbi.nlm.nih.gov/21963002/" },
+      { source: "PubMed", title: "Effect of Low Back Pain Risk-Stratification Strategy on Patient Outcomes and Care Processes: the MATCH Randomized Trial in Primary Care", url: "https://pubmed.ncbi.nlm.nih.gov/29790073/" },
+      { source: "PubMed", title: "Next-generation DNA methylation sequencing: loci and regions differentially methylated in adolescents with chronic postsurgical pain", url: "https://pubmed.ncbi.nlm.nih.gov/42602478/" },
       {
         source: "NCBI Bookshelf",
         title: "Codeine Therapy and the CYP2D6 Genotype (Medical Genetics Summaries)",

@@ -232,6 +232,10 @@ export default function TrigeminalNeuralgia() {
         nerves more selectively.
       </P>
 
+      <P>
+        <Link className={link} href="/future-of-pain-medicine/precision-pain-medicine#safety">Genetic screening for serious skin reactions to nerve pain medicines</Link>
+      </P>
+
       <H2 id="specialist">When to see a specialist</H2>
       <P>
         Sudden, shock-like facial pain deserves a medical assessment rather

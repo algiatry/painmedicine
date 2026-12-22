@@ -585,9 +585,9 @@ export const HUBS: Hub[] = [
         href: "/future-of-pain-medicine/biologics-and-gene-therapy",
       },
       {
-        title: "Precision pain medicine",
+        title: "Precision medicine and chronic pain",
         blurb:
-          "How might genetic tests and other biological measurements help match a pain treatment to a person?",
+          "See when genetic tests can flag drug risks and whether personalized care improved pain and function.",
         href: "/future-of-pain-medicine/precision-pain-medicine",
       },
       {
