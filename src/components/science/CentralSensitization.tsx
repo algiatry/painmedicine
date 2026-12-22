@@ -86,6 +86,11 @@ export default function CentralSensitization() {
         ]}
       />
 
+      <P>
+        If your results leave you with questions, explore{" "}
+        <Link className={link} href="/understanding-pain/pain-despite-normal-tests">what a normal scan can tell you about pain</Link>.
+      </P>
+
       <H2 id="what-it-is">Turning up the gain</H2>
       <P>
         Pain signals travel from the body to the spinal cord, where they are

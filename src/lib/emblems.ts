@@ -49,6 +49,10 @@ export const EMBLEMS: Record<string, string> = {
     `<path stroke="${T}" d="M3 35h42"/><path stroke="${S}" d="M3 28h6l4-17 5 17h10l5-12 4 12h8"/>`,
   ),
 
+  "pain-despite-normal-tests": g(
+    `<path stroke="${T}" d="M28 41H7V5h27v13M13 13h15M13 20h9M13 27h5"/><circle stroke="${S}" cx="32" cy="30" r="9"/><path stroke="${S}" d="M39 37l6 6"/>`,
+  ),
+
   // One sharp spike that resolves vs. a wave that keeps going past the mark.
   "acute-vs-chronic-pain": g(
     `<path stroke="${A}" d="M5 32h5l4-19 4 19"/>` +

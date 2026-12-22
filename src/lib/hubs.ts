@@ -118,6 +118,11 @@ export const HUBS: Hub[] = [
         href: "/understanding-pain/why-does-pain-come-and-go",
       },
       {
+        title: "Pain despite normal tests",
+        blurb: "Understand what a blood test or scan can tell you and plan the next conversation with your clinician.",
+        href: "/understanding-pain/pain-despite-normal-tests",
+      },
+      {
         title: "Acute vs. chronic pain",
         blurb:
           "Why an injury can still hurt after healing, when to seek care and what recovery can look like.",
