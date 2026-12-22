@@ -47,8 +47,10 @@ export const readingMap: Record<string, Partial<Record<Focus, Destination>>> = {
     safety: "What are the side effects?",
   },
   "acetaminophen-and-nsaids": {
+    evidence: ["sprain", "Does swelling mean I need an NSAID?"],
     benefits: "Is Tylenol or ibuprofen better for pain?",
     safety: "Are NSAIDs hard on the heart?",
+    daily: ["acetaminophen", "How can I avoid taking acetaminophen twice?"],
   },
   "interventional-procedures": {
     evidence: ["the-map", "The precision map"],

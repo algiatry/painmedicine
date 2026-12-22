@@ -316,6 +316,14 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "risks", question: "What can go wrong with a pump?" },
     { id: "fit", question: "How should I plan for refills and alarms?" },
   ],
+  "/treatments/acetaminophen-and-nsaids": [
+    { id: "compare", question: "How do Advil, Aleve and Tylenol compare?" },
+    { id: "ibuprofen-vs-naproxen", question: "Which lasts longer, ibuprofen or naproxen?" },
+    { id: "sprain", question: "Does swelling mean I need an NSAID?" },
+    { id: "acetaminophen", question: "How can I avoid taking acetaminophen twice?" },
+    { id: "nsaids", question: "Who should ask before taking a pain reliever?" },
+    { id: "which", question: "How long can I treat pain at home?" },
+  ],
   "/treatments/pain-management-without-opioids": [
     { id: "choices", question: "Which options fit my kind of pain?" },
     { id: "evidence", question: "What did the SPACE trial find?" },

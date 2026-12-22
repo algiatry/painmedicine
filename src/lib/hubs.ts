@@ -265,7 +265,7 @@ export const HUBS: Hub[] = [
       {
         title: "Acetaminophen and NSAIDs",
         blurb:
-          "Tylenol versus ibuprofen: central versus tissue, the stacking trap, and why stomach and heart history decide.",
+          "Compare ibuprofen, naproxen and acetaminophen for pain relief, timing and safety. Learn what to check before combining products.",
         href: "/treatments/acetaminophen-and-nsaids",
       },
       {
