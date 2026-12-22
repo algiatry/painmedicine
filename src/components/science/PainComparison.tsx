@@ -106,8 +106,9 @@ export default function PainComparison() {
         A recent change in activity and relief when you rest the muscle
         are useful clues. Gentle heat can soothe lingering tightness.
         After a fresh strain, avoid heat and massage for the first couple
-        of days because they can increase swelling. Widespread aches without
-        a clear trigger deserve a different assessment.
+        of days because they can increase swelling. If you{" "}
+        <Link className={link} href="/understanding-pain/why-does-my-body-ache-all-over">ache all over</Link>,
+        consider recent illness or changes in medication as well.
       </P>
 
       <H2 id="joint">3. Joint pain (arthralgia)</H2>

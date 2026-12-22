@@ -29,6 +29,9 @@ export const EMBLEMS: Record<string, string> = {
       `<circle cx="38" cy="11.5" r="2.2" fill="${A}" stroke-width="0"/>`,
   ),
 
+  "why-does-my-body-ache-all-over": g(
+    `<circle stroke="${T}" cx="24" cy="8" r="5"/><path stroke="${T}" d="M8 27l9-10h14l9 10m-23-10 2 13-5 14m17-27-2 13 5 14"/><path stroke="${S}" d="M6 10l4 3m32-3-4 3M4 36l5-1m35 1-5-1"/>`,
+  ),
   "burning-tingling-pins-and-needles": g(
     `<path stroke="${T}" d="M4 31h8l5-14 6 23 6-18 4 9h11"/><path stroke="${S}" d="M23 4v7M10 8l4 5m22-5-4 5"/>`,
   ),

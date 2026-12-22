@@ -44,6 +44,7 @@ export const ALIASES: Record<string, string> = {
   "/understanding-pain/acute-vs-chronic-pain": "how long does pain last why does pain persist after healing healed injury still hurts chronic pain duration neuroplasticity pain memory three months",
   "/understanding-pain/measuring-pain": "numeric rating scale NRS pain score chart faces average worst pain 0 to 10",
   "/understanding-pain/the-placebo-effect": "placebo effect psychology example placebo response sugar pill expectation conditioning pain cream placebo analgesia",
+  "/understanding-pain/why-does-my-body-ache-all-over": "body aches without fever whole body hurts aching all over sore muscles after exercise flu aches polymyalgia rheumatica",
   "/understanding-pain/burning-tingling-pins-and-needles": "paresthesia pins and needles tingling hands numb fingers burning feet numbness foot falls asleep",
   "/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain": "myalgia arthralgia neuropathic pain stiffness tenderness crepitus symptom comparison",
   "/understanding-pain/pain-on-one-side-of-the-body": "left side pain right side pain one sided body pain unilateral pain flank pain whole left side hurts whole right side hurts",

@@ -185,6 +185,13 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "reprocessing", question: "What did a five-year study find?" },
     { id: "hope", question: "How can I track recovery?" },
   ],
+  "/understanding-pain/why-does-my-body-ache-all-over": [
+    { id: "urgent", question: "When do body aches need urgent care?" },
+    { id: "onset", question: "What changed before the aches started?" },
+    { id: "persistent", question: "What if I wake up stiff?" },
+    { id: "relief", question: "What can help mild aches?" },
+    { id: "visit", question: "When should I make an appointment?" },
+  ],
   "/understanding-pain/burning-tingling-pins-and-needles": [
     { id: "emergency", question: "When is numbness an emergency?" },
     { id: "temporary", question: "Why does a foot fall asleep?" },

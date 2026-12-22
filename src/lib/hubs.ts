@@ -103,6 +103,11 @@ export const HUBS: Hub[] = [
         href: "/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain",
       },
       {
+        title: "Why does my body ache all over?",
+        blurb: "Compare causes of body aches with or without fever and learn when to seek help.",
+        href: "/understanding-pain/why-does-my-body-ache-all-over",
+      },
+      {
         title: "Burning, tingling and pins and needles",
         blurb: "Learn when a sleeping limb needs a change of position and when numbness needs urgent care.",
         href: "/understanding-pain/burning-tingling-pins-and-needles",
