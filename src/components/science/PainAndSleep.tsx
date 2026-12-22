@@ -237,6 +237,42 @@ export default function PainAndSleep() {
         Pain may be only one reason your sleep keeps breaking up.
       </P>
 
+      <H2 id="legs">Why do my legs hurt at night?</H2>
+      <P>
+        <strong>Check for warning signs first.</strong> New pain and swelling in
+        one leg can signal a blood clot. Get urgent medical help today if you
+        suspect a clot, even if the pain feels like a cramp. If you also have
+        chest pain or shortness of breath, call emergency services immediately.
+      </P>
+      <P>
+        Think back to the first thing you noticed when you woke up. Did a
+        muscle tighten suddenly, did you feel an urge to move, or did the
+        sheet hurt your skin?
+      </P>
+      <P>
+        <strong>A tight knot in the calf.</strong> A leg cramp can make it hard
+        to move for a few seconds to several minutes. Gently stretching the
+        cramped muscle may help. The calf can still feel sore the next day.
+      </P>
+      <P>
+        <strong>An urge to move as soon as you settle down.</strong> With
+        restless legs syndrome (RLS), lying still in the evening can bring on
+        tingling or an uncomfortable pulling sensation. Walking may ease it,
+        only for the feeling to return when you lie down again.
+      </P>
+      <P>
+        <strong>Burning feet or painful light touch.</strong> If even a light
+        sheet stings, or your toes also feel numb, ask about{" "}
+        <Link className={link} href="/conditions/neuropathic-pain">nerve pain</Link>.
+        Arrange a check for new symptoms, especially if you have diabetes.
+      </P>
+      <P>
+        These patterns can overlap. If symptoms keep interrupting sleep, tell
+        your clinician how long each episode lasts and what happens when you
+        move. For example, “Walking helps, but the tingling comes back within
+        five minutes of lying down.”
+      </P>
+
       <H2 id="tonight">What can I try tonight?</H2>
       <ol className="my-5 list-decimal space-y-3 pl-5">
         <li><strong>Ease pressure.</strong> Try a comfortable position within

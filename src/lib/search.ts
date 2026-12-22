@@ -45,7 +45,7 @@ export const ALIASES: Record<string, string> = {
   "/understanding-pain/measuring-pain": "numeric rating scale NRS pain score chart faces average worst pain 0 to 10",
   "/understanding-pain/the-placebo-effect": "placebo effect psychology example placebo response sugar pill expectation conditioning pain cream placebo analgesia",
   "/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain": "myalgia arthralgia neuropathic pain stiffness tenderness crepitus symptom comparison",
-  "/understanding-pain/pain-and-sleep": "why is pain worse at night nighttime pain wakes me up burning feet at night nerve pain at bedtime trouble sleeping sleep problems insomnia CBT-I circadian rhythm",
+  "/understanding-pain/pain-and-sleep": "why do my legs hurt at night nocturnal leg cramps calf cramps restless legs syndrome RLS why is pain worse at night nighttime pain wakes me up burning feet at night nerve pain at bedtime trouble sleeping sleep problems insomnia CBT-I circadian rhythm",
   "/understanding-pain/central-sensitization": "sensitisation nociplastic amplified pain hypersensitivity pain with normal scan",
   "/conditions": "pain atlas body map body areas",
   "/conditions/low-back-pain": "lower back pain my back hurts backache back ache lumbar spine back pain vs sciatica MRI",

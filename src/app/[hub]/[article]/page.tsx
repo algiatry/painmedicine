@@ -196,6 +196,7 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
   "/understanding-pain/pain-and-sleep": [
     { id: "night", question: "Why does pain build at night?" },
     { id: "care", question: "When do I need medical care?" },
+    { id: "legs", question: "Why do my legs hurt at night?" },
     { id: "tonight", question: "What can I try tonight?" },
     { id: "both-ways", question: "Can poor sleep worsen pain?" },
     { id: "what-helps", question: "Does CBT-I help with pain?" },
