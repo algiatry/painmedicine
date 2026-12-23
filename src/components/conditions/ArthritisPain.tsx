@@ -139,48 +139,31 @@ export default function ArthritisPain() {
   return (
     <div>
       <P>
-        &ldquo;Arthritis&rdquo; is one of medicine&rsquo;s most misleading
-        words – a single label stretched across more than a hundred joint
-        conditions with different causes, different urgencies, and different
-        treatments. For a person in pain, nearly everything worth knowing
-        comes down to one distinction. <strong>Osteoarthritis</strong>, by
-        far the most common, is a disease of the joint&rsquo;s own tissues.{" "}
-        <strong>Inflammatory arthritis</strong> (rheumatoid arthritis,
-        psoriatic arthritis, gout) is the immune system attacking the
-        joint. One is managed over years; the other is, at its outset, a
-        race. This page is about learning which story your joints are
-        telling.
+        When you make an appointment, describe a task that has become
+        difficult. Do your hands feel too stiff to button a shirt in the
+        morning? Does your knee ache after you walk home? Tell your clinician
+        which joints hurt, when it started and how long stiffness lasts.
       </P>
-
       <KeyTakeaways
         items={[
-          <><strong>Osteoarthritis</strong> is a disease of the joint&rsquo;s own tissues; <strong>inflammatory arthritis</strong> is the immune system attacking the joint.</>,
-          <>Pain with use can suggest osteoarthritis. <strong>Persistent joint swelling</strong> deserves prompt assessment.</>,
-          <>Starting <strong>disease-modifying treatment promptly</strong> prevents most of the destruction that once defined rheumatoid arthritis.</>,
-          <>For osteoarthritis, the most strongly recommended treatment is <strong>exercise</strong>.</>,
+          <>Ask for prompt assessment if <strong>joint swelling persists</strong>.</>,
+          <>Early treatment can help prevent joint damage in <strong>rheumatoid arthritis</strong>.</>,
+          <>For <strong>osteoarthritis</strong>, a physical therapist can help you find exercises that suit your joints.</>,
         ]}
       />
 
-      <H2 id="two-diseases">One word, two diseases</H2>
+      <H2 id="two-diseases">How do different types of arthritis affect a joint?</H2>
       <JointsFigure />
       <P>
-        A healthy joint is a beautifully engineered bearing: bone ends
-        capped in smooth cartilage, wrapped in a capsule whose thin lining, the synovium, makes the lubricating fluid. In{" "}
-        <strong>osteoarthritis</strong>, that whole system changes:
-        cartilage thins, the bone beneath remodels and grows spurs, and the
-        lining runs a low-grade inflammation. Note what that is <em>not</em>:
-        the old &ldquo;wear and tear&rdquo; story of a tread wearing out.
-        Joints are living tissue that responds to load, and osteoarthritis
-        is an active disease process, which is precisely why sensible
-        loading helps rather than harms, as we&rsquo;ll get to. In{" "}
-        <strong>inflammatory arthritis</strong> the primary event is
-        different in kind: the immune system targets the synovium itself,
-        swelling it into an aggressive tissue that can erode cartilage and
-        bone from within. Rheumatoid arthritis is the flagship; psoriatic
-        arthritis travels with skin disease; gout is its own drama – urate
-        crystals precipitating in a joint and igniting one of the most
-        painful acute inflammations in medicine, classically overnight in a
-        big toe.
+        <strong>Osteoarthritis</strong> affects the whole joint. The smooth
+        cartilage covering the ends of bones can thin, the bone underneath
+        can change shape and the lining can become inflamed.
+      </P>
+      <P>
+        In <strong>rheumatoid arthritis</strong>, the immune system attacks
+        the joint lining. In <strong>gout</strong>, tiny urate crystals
+        trigger inflammation. A gout attack can start overnight, often in
+        the big toe. A joint infection can look similar and needs urgent care.
       </P>
 
       <H2 id="patterns">Which pattern is yours?</H2>
@@ -235,6 +218,13 @@ export default function ArthritisPain() {
       </P>
 
       <H2 id="treatment">How arthritis pain is treated today</H2>
+      <P>
+        <Link className={link} href="/treatments/acetaminophen-and-nsaids#compare">
+          How do ibuprofen, naproxen and acetaminophen differ?
+        </Link>{" "}
+        Compare their effects on swelling and the risks to discuss with
+        your pharmacist before choosing a pain reliever.
+      </P>
       <P>
         For <strong>osteoarthritis</strong>, the guideline hierarchy
         surprises almost everyone: the most strongly recommended treatment

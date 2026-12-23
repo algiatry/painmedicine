@@ -20,7 +20,11 @@ export default function HomeHero() {
     <div className={styles.hero}>
       <div className={styles.inner}>
         <p className={styles.label}>Independent &nbsp; / &nbsp; Patient guides</p>
-        <h1 id="home-title">Living<br />with <em>pain.</em></h1>
+        <h1 id="home-title">Understand your pain.{" "}<br /><em>Explore your options.</em></h1>
+        <p className={styles.intro}>
+          Find clear answers about symptoms, compare treatments and explore
+          the research behind them. Bring your questions to your next visit.
+        </p>
         {/* A single decorative sprite gives both groups the same network cost. */}
         <div className={styles.art} ref={art} aria-hidden="true">
           <div data-intent={choice.name}>

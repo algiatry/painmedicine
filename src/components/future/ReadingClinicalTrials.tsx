@@ -29,7 +29,7 @@ export default function ReadingClinicalTrials() {
 
       <H2 id="missing-results">What if the record says “Completed”?</H2>
       <P>Completion describes the study’s status. Results can appear later or in a separate paper. If the only result you can find is a sponsor announcement, check which outcomes it covers and which safety details are missing. A study can finish even if the treatment failed to help.</P>
-      <P>Approval is a separate question. Check the regulator’s decision for the specific condition and population. The <Link className={link} href="/future-of-pain-medicine/pipeline">treatment pipeline</Link> separates approved uses from ongoing research.</P>
+      <P>Approval is a separate question. Check the regulator’s decision for the specific condition and population. <Link className={link} href="/future-of-pain-medicine/pipeline#compare-candidates">Which pain treatments are approved and which are still in trials?</Link></P>
 
       <H2 id="examples">Two questions to try with real studies</H2>
       <P>

@@ -244,9 +244,9 @@ export default function MeasuringPain() {
         If the form takes only one, choose the closest and tell your clinician
         how the pain varied.
       </P>
-      <aside className="my-6 rounded-xl border border-line bg-note p-5">
-        <strong>Track your pain on paper or on screen</strong>
-        <P>Try comparing the same activity over time. “On Monday I stopped halfway up the stairs. On Friday my pain was still 6 out of 10, but I made it to the top.”</P>
+      <aside id="weekly-diary" tabIndex={-1} className="my-6 scroll-mt-[var(--sticky-clearance)] rounded-xl border border-line bg-note p-5">
+        <strong>How can I track pain between appointments?</strong>
+        <P>Use the weekly diary to record pain, sleep and activity. Compare the same task on different days. “On Monday I stopped halfway up the stairs. On Friday my pain was still 6 out of 10, but I made it to the top.”</P>
         <Link className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline" href="/pain-diary">Print a seven-day pain diary →</Link>
         <P>For a quick note, use the online journal. Entries stay in memory and disappear on reload.</P>
         <Link prefetch={false} className="inline-flex min-h-11 items-center font-semibold text-brand-strong underline" href="/pain-toolkit#journal">Open the 0–10 scale and journal →</Link>

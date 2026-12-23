@@ -273,14 +273,14 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn how neuropathic pain can cause burning in numb areas, why symptoms often start in the feet and what treatment options exist.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2026-12-23",
     answer:
-      "Neuropathic pain is pain caused by damage or disease in the nervous system itself – the wiring that normally reports pain becomes the thing generating it. It affects roughly 7–10% of adults, most often from diabetes, shingles, chemotherapy, or nerve injury. It feels different (burning, electric, shooting), behaves differently (numb yet painful), and responds to different treatments than ordinary pain.",
+      "Nerve pain, also called neuropathic pain, can feel like burning, tingling or sudden electric shocks. It happens when disease or damage affects the parts of the nervous system that carry or process sensations. An area can feel numb and still hurt when clothing brushes against it.",
     faqs: [
       {
         question: "What does neuropathic pain feel like?",
         answer:
-          "People reach for electrical and thermal words: burning, shooting, stabbing, electric shocks, pins and needles. Two signatures set it apart from ordinary pain. Allodynia – pain from things that should not hurt at all, like a bedsheet brushing the skin. And the numb-yet-painful paradox: the same territory can be both less sensitive to touch and the site of intense spontaneous pain, because the damaged wiring both loses signal and generates false ones.",
+          "Some people describe burning, shooting pain or pins and needles. Others notice that a light touch hurts, even where their skin feels numb. Tell your clinician where the sensation starts and whether it spreads.",
       },
       {
         question: "What causes neuropathic pain?",
@@ -290,7 +290,7 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         question: "Why do my feet burn at night?",
         answer:
-          "Burning feet, often worst in bed, is the classic voice of peripheral neuropathy, and there is a reason it starts there: the nerves serving the feet are the longest in the body, and nerves that are struggling metabolically tend to fail from their farthest tips backward. That is why symptoms typically begin in the toes and spread upward in a “stocking” pattern, with hands joining later in a “glove” pattern. New or worsening burning feet deserve a clinical evaluation – diabetes screening included.",
+          "Burning feet may be more noticeable in bed. One possible cause is peripheral neuropathy. The longest nerves can be affected first, so symptoms may begin in the toes and spread up the legs, with hands joining later. Ask a clinician about new or worsening symptoms and whether to check for diabetes.",
       },
       {
         question: "Why might ibuprofen do little for nerve pain?",
@@ -519,34 +519,34 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Compare osteoarthritis, rheumatoid arthritis and gout. Learn why X-rays may tell only part of the story and how treatments differ.",
     status: "sourced",
-    lastUpdated: "2026-08-28",
+    lastUpdated: "2026-12-23",
     answer:
-      "Arthritis is an umbrella word for over a hundred joint conditions, but two families cover most of it. Osteoarthritis, the most common by far, is a whole-joint disease of cartilage, bone, and lining, not simple “wear and tear.” Inflammatory arthritis (rheumatoid, psoriatic, gout) is the immune system attacking the joint. Telling them apart matters, because one is managed and the other is a race.",
+      "Arthritis can cause aching, stiffness and swelling in one or more joints. The cause matters because treatments differ. Seek urgent care for a painful joint that feels hot and swollen, or for joint pain with fever, chills or a feeling of being generally unwell.",
     faqs: [
       {
         question: "What is the difference between osteoarthritis and rheumatoid arthritis?",
         answer:
-          "Different diseases sharing a word. Osteoarthritis is a gradual disease of the joint's own tissues – cartilage thins, bone remodels, the lining grumbles, typically in knees, hips, hands, and spine, hurting more with use. Rheumatoid arthritis is autoimmune: the immune system attacks the joint lining itself, classically in the small joints of both hands and feet symmetrically, with long morning stiffness, warm swelling, and whole-body fatigue. The distinction drives everything, including how urgently treatment should start.",
+          "Osteoarthritis often affects the knees, hips, hands, and spine. Pain can increase with use. In rheumatoid arthritis, the immune system attacks the joint lining. The small joints of both hands may feel swollen and stiff in the morning. A clinician can help identify the cause.",
       },
       {
         question: "Is osteoarthritis just wear and tear?",
         answer:
-          "No, and retiring that phrase changes how people treat their joints. Osteoarthritis is an active disease process involving the whole joint: cartilage biology, bone remodeling, and low-grade inflammation of the lining. Joints are living tissue, not brake pads. That is why loading them sensibly through exercise strengthens rather than erodes them, and why guidelines put movement, not rest, at the center of treatment.",
+          "No. Osteoarthritis affects the entire joint. Even when cartilage changes, strengthening the muscles around a joint can improve how it feels and moves.",
       },
       {
         question: "Why doesn't my X-ray match how much I hurt?",
         answer:
-          "Because imaging shows structure and pain is made by the nervous system. The mismatch is well documented in both directions: many people with significant joint changes on X-ray have little pain, and many with real, daily arthritis pain have modest films. Severity on a scan is one input, not a verdict – how your joint feels and functions matters more to treatment decisions than how it photographs.",
+          "An X-ray shows changes in bone and joint space. It cannot measure how much you hurt. Tell your clinician how pain affects your sleep, walking and daily activities, even if the changes on your X-ray look small.",
       },
       {
         question: "Does exercise make arthritis worse?",
         answer:
-          "The evidence says the opposite – exercise is the most strongly recommended treatment for osteoarthritis in major guidelines. Strengthening the muscles around a joint cushions its load, and moving cartilage nourishes it; motion is closer to lotion than to wear. Soreness after starting is common and usually settles as the joint adapts. The practical approach is gradual and guided – a physical therapist can tailor loading to your joint, which is exactly what guidelines suggest.",
+          "Exercise can reduce pain and improve movement in osteoarthritis. A physical therapist can help you start gradually and adjust activities if they make your symptoms worse.",
       },
       {
         question: "When should I see a rheumatologist quickly?",
         answer:
-          "When the inflammatory pattern shows itself: joints that are swollen, warm, and stiff for an hour or more in the morning, especially the small joints of both hands or feet, plus fatigue or feeling generally unwell. Modern rheumatology treats early inflammatory arthritis as a window of opportunity: disease-modifying treatment started promptly can prevent the joint damage that once defined rheumatoid arthritis. Months of watchful waiting is the one move the evidence argues against.",
+          "Ask for prompt assessment if swelling persists or morning stiffness makes everyday tasks difficult, especially in both hands or feet. Early treatment can limit joint damage in rheumatoid arthritis. A hot, swollen, painful joint needs urgent assessment even if you have had arthritis for years.",
       },
     ],
     references: [
@@ -581,6 +581,11 @@ export const CONDITION_ARTICLES: Article[] = [
         source: "NIH / MedlinePlus",
         title: "Arthritis – patient information",
         url: "https://medlineplus.gov/arthritis.html",
+      },
+      {
+        source: "NHS",
+        title: "Joint pain – when to get urgent help",
+        url: "https://www.nhs.uk/symptoms/joint-pain/",
       },
     ],
     related: [

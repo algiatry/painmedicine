@@ -28,7 +28,7 @@ const pathways = new Map<string, Pathway>([
     art: "/clinical/neuron.webp",
     steps: [
       { question: "What are my options?", label: "Explore migraine treatments", href: "/treatments/cgrp-and-headache-treatments" },
-      { question: "What could I track?", label: "Print a weekly headache diary", href: "/headache-diary" },
+      { question: "How often do headaches disrupt my day?", label: "Print a weekly headache diary", href: "/headache-diary" },
     ],
     toolkit: "Keep a temporary pain journal",
   }],
@@ -60,9 +60,11 @@ export default function PatientNextSteps({ path, children }: { path: string; chi
         <div>
           <p className="text-sm font-bold uppercase tracking-widest text-brand-strong">Pain Toolkit</p>
           <h2 id="patient-next-steps" className="my-4 text-3xl font-semibold tracking-tight text-ink lg:text-4xl">Make the most of your visit</h2>
-          <p>Gather your questions, keep track of pain and prepare for a conversation with your clinician.</p>
+          <p>Bring a week of notes to your appointment. Record how pain affects sleep and activity, or track headache days and the medicines you used.</p>
           <div className="my-4 flex flex-wrap items-center gap-x-5 gap-y-2">
             {children}
+            <Link className="py-3 font-semibold text-brand-strong underline underline-offset-4" href="/pain-diary" prefetch={false}>Print a weekly pain diary</Link>
+            <Link className="py-3 font-semibold text-brand-strong underline underline-offset-4" href="/headache-diary" prefetch={false}>Print a headache diary</Link>
             <Link className="py-3 font-semibold text-brand-strong underline underline-offset-4" href="/pain-toolkit" prefetch={false}>Open Pain Toolkit</Link>
           </div>
           <div className="flex flex-wrap gap-x-5 text-base">

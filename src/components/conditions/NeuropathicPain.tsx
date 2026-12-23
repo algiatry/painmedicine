@@ -162,50 +162,36 @@ export default function NeuropathicPain() {
   return (
     <div>
       <P>
-        Every other pain on this site is a report: tissue in trouble, nerves
-        carrying the news. Neuropathic pain is different in kind. It is pain
-        caused by damage or disease in the reporting system itself – the
-        International Association for the Study of Pain defines it as pain
-        from a lesion or disease of the somatosensory nervous system. The
-        messenger has become the message. That single fact explains nearly
-        everything strange about it: why it feels electric, why it strikes
-        without provocation, why a bedsheet can hurt, and why the usual
-        painkillers so often shrug. It is also common: studies put
-        neuropathic pain at roughly <strong>7 to 10% of adults</strong>,
-        making it one of the largest and most under-recognized territories in
-        pain medicine.
+        If the weight of a bedsheet hurts your feet, tell your clinician.
+        Pain from something that would usually feel harmless is called{" "}
+        <strong><GlossaryLink>allodynia</GlossaryLink></strong>. Mention
+        whether it affects one foot or both and whether you also notice
+        numbness or weakness.
       </P>
-
       <KeyTakeaways
         items={[
-          <>Neuropathic pain is caused by damage or disease in the nervous system itself, and affects roughly <strong>7 to 10% of adults</strong>.</>,
-          <>Damaged nerves fire <strong>spontaneously</strong> – which is why a region can be numb and in pain at the same time.</>,
-          <>Peripheral neuropathy classically starts in the <strong>toes and soles</strong> and creeps upward; diabetes is the leading cause of this pattern in the developed world.</>,
+          <>Studies suggest that roughly <strong>7 to 10% of adults</strong> have pain with neuropathic features.</>,
+          <>Some forms of nerve damage begin in the <strong>toes and soles</strong>. Diabetes is one possible cause.</>,
           <>Agree on a <strong>daily activity to track</strong> with your clinician so you can tell whether treatment is helping.</>,
         ]}
       />
 
-      <H2 id="broken-wiring">The wiring becomes the alarm</H2>
+      <H2 id="broken-wiring">How can the same spot feel numb and painful?</H2>
       <WiringFigure />
       <P>
-        A healthy sensory nerve is disciplined: it fires when something
-        happens to it, and otherwise keeps quiet. Injury and disease break
-        that discipline. Damaged fibers accumulate extra sodium channels, the molecular triggers of nerve firing, and begin generating
-        impulses spontaneously, with no stimulus at all. Patches of lost
-        insulation let signals leak and cross-excite neighboring fibers. And
-        the spinal cord, bombarded by this traffic, amplifies: circuits
-        sensitize, and touch fibers that never carried pain get rewired into
-        the alarm. The result is the neuropathic signature – spontaneous
-        burning and electric shocks, <strong><GlossaryLink>allodynia</GlossaryLink></strong> (pain from a
-        light touch), and the paradox that bewilders almost every patient:
-        a region that is <em>numb and in pain at the same time</em>, because
-        the same damage that loses real signal also manufactures false
-        signal. If that paradox describes you, nothing is contradictory
-        about your body; it is the textbook picture of{" "}
+        Damaged nerves may carry fewer signals about ordinary touch.
+        They can also send pain signals even when nothing is touching the
+        skin. Changes in the spinal cord can amplify those signals. A clinician
+        can check your sensation and look for clues that distinguish{" "}
         <Link href="/understanding-pain/types-of-pain" className={link}>
-          neuropathic pain
-        </Link>
-        .
+          different types of pain
+        </Link>.
+      </P>
+      <P>
+        <Link className={link} href="/understanding-pain/pain-and-sleep#night">
+          Why can pain feel worse at night?
+        </Link>{" "}
+        Learn what to try when pain wakes you and when to get help.
       </P>
 
       <H2 id="feet-first">Why feet first</H2>

@@ -82,6 +82,12 @@ export default function MedicationsForPain() {
       </P>
       <MedicineComparison />
       <P>
+        <Link className={link} href="/treatments/pain-medicines-and-kidney-disease">
+          How does kidney disease affect my choice of pain medicine?
+        </Link>{" "}
+        Learn why a pharmacist may ask about your latest kidney test.
+      </P>
+      <P>
         Two products for different symptoms can contain the same ingredient.
         Different ingredients can also carry overlapping risks.{" "}
         <Link className={link} href="/treatments/medication-organ-safety#labels">Practice comparing two Drug Facts labels</Link>{" "}
@@ -196,33 +202,26 @@ export default function MedicationsForPain() {
         <Link href="/treatments/muscle-relaxants-for-pain" className={link}>muscle relaxants and back pain</Link>.
       </P>
 
-      <H2 id="opioids">Opioids: the picture</H2>
+      <H2 id="opioids">When are opioids considered for pain?</H2>
       <P>
-        Morphine-class drugs remain essential for severe acute pain,
-        surgery, cancer pain, and comfort at the end of life. For
-        long-term non-cancer pain the picture is more sobering. The{" "}
-        <Link href="/treatments/opioid-stewardship" className={link}>
-          stewardship
-        </Link>
-        ,{" "}
-        <Link href="/treatments/opioids-for-acute-pain" className={link}>
-          acute-pain evidence
-        </Link>
-        , and{" "}
-        <Link href="/treatments/tapering-opioids" className={link}>
-          tapering
-        </Link>{" "}
-        pages carry that depth. If use has become hard to control, the
+        A clinician may consider opioids for severe pain after surgery,
+        cancer pain or comfort at the end of life. For long-term pain,
+        the benefits and risks can change over time. Read about{" "}
+        <Link href="/treatments/opioids-for-acute-pain" className={link}>short-term relief</Link>,{" "}
+        <Link href="/treatments/opioid-stewardship" className={link}>safer opioid use</Link>{" "}
+        and how a clinician can help with{" "}
+        <Link href="/treatments/tapering-opioids" className={link}>gradual dose reductions</Link>. If use has become hard to control, the
         SAMHSA helpline is 1-800-662-4357.
       </P>
 
-      <H2 id="new-class">The first new class in decades</H2>
+      <H2 id="new-class">How does suzetrigine work?</H2>
       <P>
         In January 2025 the FDA approved{" "}
         <Link href="/treatments/suzetrigine" className={link}>
           suzetrigine (Journavx)
-        </Link>
-        , a NaV1.8 blocker for moderate-to-severe acute pain. The{" "}
+        </Link>{" "}
+        for moderate to severe acute pain in adults. It blocks a channel
+        called NaV1.8 that helps nerves carry pain signals. The{" "}
         <Link href="/future-of-pain-medicine/pipeline" className={link}>
           pipeline
         </Link>{" "}

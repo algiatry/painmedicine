@@ -75,3 +75,27 @@ meets their needs using guide feedback before moving content. If readers reach
 halfway but rarely follow a relevant printable link, test its wording and placement.
 Compare only guides offering a printable. These measures cannot identify which
 visits bounced or establish that someone read or benefited from the guide.
+
+### Measuring the editorial changes
+
+Use the production deployment as day zero. Keep Search Console reports private.
+For the homepage, pain scale, placebo, medication overview and treatment
+pipeline, capture Web clicks, impressions, CTR and position for the 28 complete
+days before the release. Annotate any other edits during that window.
+
+After 28 complete days plus the reporting lag, compare the same URLs and repeat
+after another 28 days. Check matching queries by device where volume allows.
+
+- For the pain chart and placebo guide, check clicks at similar positions.
+- For medications and the pipeline, check whether relevant queries enter
+  the top 20. Check drug searches against dedicated guides as well.
+  Count growth across both pages before concluding a switch helped.
+- For diary and checklist links, use the printable and reading measures above.
+  For the pipeline, check comparison and filter use. Keep patient entries and
+  search text out of analytics.
+- The [artwork pilot](hero-pilot.md) keeps its original assignment and dates.
+  Both variants received the same copy changes. Annotate the deployment
+  in the results and compare variants within the same time periods.
+
+Record changes in search exposure alongside clicks. With several edits shipping
+together, a change in CTR alone cannot establish which wording worked.

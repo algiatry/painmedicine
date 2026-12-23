@@ -421,6 +421,13 @@ export default function PipelineTracker() {
       <Link href="/research-observatory" className="no-print inline-flex min-h-11 items-center text-brand-strong underline">Explore research by condition in the Pain Research Observatory</Link>
       <ResearchReading />
       <H2 id="compare-candidates">Compare candidates</H2>
+      <P>
+        Search by treatment or company, then check the trial stage.
+        To interpret a reported benefit, ask{" "}
+        <Link className="text-brand-strong underline" href="/future-of-pain-medicine/reading-clinical-trials#headline">
+          how many people improved compared with placebo
+        </Link>.
+      </P>
       <PipelineMatrix />
 
       <H2 id="pipeline-stage-board">Development stages</H2>
@@ -493,7 +500,7 @@ export default function PipelineTracker() {
         trial registry, a peer-reviewed journal, or the sponsor&rsquo;s own
         release. Development is fast-moving, so entries are re-checked
         quarterly. Each card is dated with the month its status was last
-        checked. This page was last updated on{" "}
+        checked. The tracker data was last updated on{" "}
         <strong>{formatReviewed(LAST_REVIEWED)}</strong>. For anything you plan
         to act on, confirm the current status on{" "}
         <a

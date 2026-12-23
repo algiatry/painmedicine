@@ -2,15 +2,15 @@ export const SITE = {
   name: "PainMedicine.com",
   shortName: "PainMedicine.com",
   url: "https://painmedicine.com",
-  tagline: "Understand pain. Understand your options.",
+  tagline: "Understand your pain. Explore your options.",
   description:
-    "Patient-first education on pain medicine, covering what the specialty is, how pain works, current treatments, and pain research in development.",
+    "Explore independent guides to pain symptoms, medications and relief options. Compare treatments, print a pain diary and prepare for a specialist visit.",
   /**
    * Entity definition: shown under the homepage hero AND used as the
    * Organization node's JSON-LD description, so the two never drift.
    */
   definition:
-    "Pain medicine is a board-certified medical specialty that diagnoses and treats acute, chronic and cancer-related pain. PainMedicine.com offers independent, patient-first education on the specialty, how pain works, current treatments and pain research in development, built entirely from cited primary sources.",
+    "PainMedicine.com is an independent, ad-free guide to pain medicine for patients and caregivers. We explain symptoms, treatment options and research in plain language and link to the evidence behind each guide.",
   /** Public inbox for reviewer applications and corrections. Empty = not shown. */
   editorialEmail: process.env.EDITORIAL_EMAIL?.trim() ?? "",
 } as const;

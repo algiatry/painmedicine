@@ -157,7 +157,8 @@ export default function ThePlaceboEffect() {
     <div>
       <H2 id="psychology">What is the placebo effect in psychology?</H2>
       <P>
-        Imagine joining a pain study. A researcher applies a cream to your arm
+        Your brain uses what you expect and what you have learned from
+        past treatments to help interpret a sensation. Imagine joining a pain study. A researcher applies a cream to your arm
         before a brief heat test. The heat feels less painful than before.
         Later you learn the cream contained no pain medicine. What might explain
         the relief?
@@ -276,7 +277,7 @@ export default function ThePlaceboEffect() {
         <strong>1-800-662-HELP (4357)</strong>.
       </P>
 
-      <H2 id="honest-placebo">It can work even when you know</H2>
+      <H2 id="honest-placebo">Can a placebo help if you know what it is?</H2>
       <OpenLabelFigure />
       <P>
         In an <strong>open-label</strong> study, participants know they are

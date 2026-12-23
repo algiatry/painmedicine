@@ -22,28 +22,28 @@ const FEATURED = [
   {
     eyebrow: "Prepare for a visit",
     title: "The 0–10 pain scale",
-    blurb: "Use a rating and an everyday example to describe pain to your clinician.",
+    blurb: "How do I rate pain that changes throughout the day? See examples and print a weekly diary.",
     href: "/understanding-pain/measuring-pain",
   },
   {
     eyebrow: "Conditions",
     title: "Migraine",
     blurb:
-      "An inherited neurological disease with a four-phase attack, and the purpose-built drugs that changed its treatment.",
+      "What can happen before a migraine headache? Learn about aura, warning signs and when to seek care.",
     href: "/conditions/migraine",
   },
   {
     eyebrow: "Treatments",
     title: "Medications for pain",
     blurb:
-      "The main types of pain reliever, compared by how they work instead of by “strength.”",
+      "What does my pain medicine do? Look up common names, uses and side effects.",
     href: "/treatments/medications-for-pain",
   },
   {
     eyebrow: "Understanding pain",
     title: "How pain works",
     blurb:
-      "Nociceptors, the spinal “gate,” and why the brain has the final say on how much an injury hurts.",
+      "Why can an injury still hurt after it heals? Follow a pain signal from your skin to your brain.",
     href: "/understanding-pain/how-pain-works",
   },
   {
@@ -64,16 +64,16 @@ const FEATURED = [
 /** The editorial principles, shown as a trust panel beside the mission copy. */
 const PRINCIPLES = [
   {
-    title: "Written from primary sources",
-    body: "Every page is built from the research and guidelines themselves, and cites them.",
+    title: "Sources you can check",
+    body: "Follow the references in a guide to read the studies, guidelines and health agency advice behind it.",
   },
   {
     title: "Clinician review, shown openly",
-    body: "Independent medical review is in progress. Each page states whether it has been reviewed, and by whom.",
+    body: "Each guide shows its review status. We name a clinician only after they sign off.",
   },
   {
     title: "No ads, no sponsorships",
-    body: "Nothing here is for sale. No products, no affiliates, no influence on what we say.",
+    body: "We accept no advertising, sponsorships or affiliate payments.",
   },
   {
     title: "We are not your doctor",
@@ -99,8 +99,8 @@ export default function Home() {
       <section aria-labelledby="research-heading" className="mx-auto grid w-[90%] max-w-[74rem] gap-6 border-y border-line py-9 md:grid-cols-2 md:gap-12">
         <div>
           <p className="text-sm font-bold uppercase tracking-widest text-brand-strong">Pain research</p>
-          <h2 id="research-heading" className="my-3 text-3xl font-semibold tracking-tight text-ink">What’s in development?</h2>
-          <p>Follow a treatment from its first study to an approval decision. Check the dates, evidence and open questions.</p>
+          <h2 id="research-heading" className="my-3 text-3xl font-semibold tracking-tight text-ink">Which pain treatments are still being studied?</h2>
+          <p>Look up a drug or device by name. Check the trial stage, what researchers measured and whether the FDA has approved it for a particular use.</p>
           <Link href="/future-of-pain-medicine/pipeline" className="mt-3 inline-block py-3 font-semibold text-brand-strong underline underline-offset-4">Compare drugs and devices in the pipeline →</Link>
         </div>
         <ul className="divide-y divide-line self-center">
@@ -120,13 +120,13 @@ export default function Home() {
       <section aria-label="Editorial standards" className="mx-auto grid w-[90%] max-w-[74rem] gap-6 border-t border-line py-8 md:grid-cols-2 md:gap-14">
         <div>
           <h2 className="text-2xl font-semibold tracking-tight text-ink">Independent by design</h2>
-          <p className="my-2">No ads or sponsored treatment recommendations.</p>
-          <Link href="/about" className="inline-block py-2 font-semibold text-brand-strong hover:underline">About our editorial policy →</Link>
+          <p className="my-2">Our guides are free to read. We sell no treatments and accept no ads or sponsored recommendations.</p>
+          <Link href="/about#editorial-policy" className="inline-block py-2 font-semibold text-brand-strong hover:underline">About our editorial policy →</Link>
         </div>
         <div>
           <h2 className="text-2xl font-semibold tracking-tight text-ink">How to check a guide</h2>
-          <p className="my-2">Look for sources and review status on each guide.</p>
-          <Link href="/reviewers" className="inline-block py-2 font-semibold text-brand-strong hover:underline">Clinician review in progress →</Link>
+          <p className="my-2">Check the review label below the title. An update date tells you when the text changed. A separate review date records clinician sign-off.</p>
+          <Link href="/reviewers" className="inline-block py-2 font-semibold text-brand-strong hover:underline">How clinical review works →</Link>
         </div>
       </section>
 
@@ -163,23 +163,19 @@ export default function Home() {
             </h2>
             <div className="mt-6 space-y-5 text-muted">
               <p>
-                Pain medicine is a board-certified medical specialty focused
-                on diagnosing and treating pain. Most people living with pain
-                have never been told that it exists, what a pain specialist
-                does, or how to get referred to one. That is where this site
-                begins:{" "}
+                If pain is disrupting your sleep or changing what you can do,
+                you may be wondering who can help. Learn{" "}
                 <Link
                   href="/what-is-pain-medicine"
                   className="font-semibold text-brand hover:underline"
                 >
                   what pain medicine is
                 </Link>{" "}
-                and how the specialty thinks.
+                and what a specialist can do at a first visit.
               </p>
               <p>
-                We are not your doctor. The goal is that you walk into your
-                next appointment knowing what to ask and what to expect from
-                your care. When a term gets in the way, the{" "}
+                Use these guides to decide what to ask your care team.
+                If a term is unfamiliar, the{" "}
                 <Link
                   href="/glossary"
                   className="font-semibold text-brand hover:underline"
