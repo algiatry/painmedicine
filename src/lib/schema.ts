@@ -302,6 +302,7 @@ export function definedTermSet(
   path: string,
   name: string,
   terms: { name: string; description: string; anchor: string }[],
+  license?: string,
 ): JsonLdNode {
   const url = abs(path);
   const setId = `${url}#termset`;
@@ -312,6 +313,7 @@ export function definedTermSet(
     url,
     isPartOf: SITE_REF,
     publisher: ORG_REF,
+    ...(license ? { license } : {}),
     hasDefinedTerm: terms.map((t) => ({
       "@type": "DefinedTerm",
       "@id": `${url}#${t.anchor}`,

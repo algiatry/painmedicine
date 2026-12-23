@@ -37,6 +37,10 @@ Read the full [editorial policy](https://painmedicine.com/about).
 - **Review as a clinician.** Physicians in pain medicine and related specialties, and clinical pharmacists, can read about the [editorial board](https://painmedicine.com/reviewers) and the [reviewer brief](REVIEWER-BRIEF.md).
 - **Write or edit.** Start with the [content rules](CONTENT-TEMPLATE.md) and [page templates](CONTENT-INTAKE.md).
 
+## Reuse
+
+The [glossary](glossary/README.md) is free to share and adapt with credit under [CC BY 4.0](glossary/LICENSE). The rest of this repository is not covered by that license.
+
 ## Run the site locally
 
 The site uses Next.js and needs Node.js 24.

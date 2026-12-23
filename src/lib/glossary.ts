@@ -15,6 +15,12 @@ export type GlossaryTerm = {
 
 export const GLOSSARY: GlossaryTerm[] = terms;
 
+/** Covers the glossary text only. The full license is in glossary/LICENSE. */
+export const GLOSSARY_LICENSE = {
+  name: "CC BY 4.0",
+  url: "https://creativecommons.org/licenses/by/4.0/",
+} as const;
+
 /** The term's file in the open glossary: its sources and version history. */
 export function termSourceUrl(slug: string): string {
   return `https://github.com/algiatry/painmedicine/blob/main/glossary/${slug}.md`;

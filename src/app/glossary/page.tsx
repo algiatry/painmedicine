@@ -3,7 +3,7 @@ import PainResponseFigure from "@/components/science/PainResponseFigure";
 import JsonLd from "@/components/JsonLd";
 import { definedTermSet, jsonLdGraph } from "@/lib/schema";
 import { pageMetadata } from "@/lib/metadata";
-import { GLOSSARY, termSlug } from "@/lib/glossary";
+import { GLOSSARY, GLOSSARY_LICENSE, termSlug } from "@/lib/glossary";
 
 export const metadata = pageMetadata({
   title: "Pain Terms Explained in Plain Language",
@@ -22,6 +22,7 @@ export default function GlossaryPage() {
             "Pain Medicine Glossary",
             // anchor = the id GlossaryExplorer renders on each <details>.
             GLOSSARY.map((t) => ({ name: t.term, description: t.definition, anchor: termSlug(t.term) })),
+            GLOSSARY_LICENSE.url,
           ),
         )}
       />
@@ -38,7 +39,15 @@ export default function GlossaryPage() {
           open glossary
         </a>
         , with its sources and a record of what changed. Corrections are welcome
-        there.
+        there. You may copy and adapt the definitions, with credit, under{" "}
+        <a
+          href={GLOSSARY_LICENSE.url}
+          rel="license noreferrer"
+          className="text-brand-strong underline underline-offset-4"
+        >
+          {GLOSSARY_LICENSE.name}
+        </a>
+        .
       </p>
     </article>
   );
