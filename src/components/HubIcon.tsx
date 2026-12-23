@@ -25,14 +25,15 @@ const ICONS: Record<string, ReactNode> = {
   // Understanding: the settling signal, contained — pain made legible.
   "/understanding-pain": (
     <>
-      <circle cx="12" cy="12" r="8.5" />
-      <path d="M6.8 12.6l1.9-3.4 2.4 5.2 2-4 1.4 2.2h2.7" />
+      <path d="M2 12c5 0 4-7 9-7s4 14 11 14M2 12c5 0 4 7 9 7s4-14 11-14" />
+      <circle cx="2" cy="12" r="1.4" fill="currentColor" stroke="none" />
     </>
   ),
   // Treatments: parallel options, including non-medication care.
   "/treatments": (
     <>
-      <path d="M4 12h4m0 0 5-6h7M8 12h12M8 12l5 6h7" />
+      <path d="M2 12h16M6 12c6 0 4-7 10-7h2M6 12c6 0 4 7 10 7h2" />
+      {[5, 12, 19].map(y => <circle key={y} cx="20" cy={y} r="1.8" />)}
     </>
   ),
   // Conditions: concentric rings around a site — where it hurts.
@@ -41,6 +42,13 @@ const ICONS: Record<string, ReactNode> = {
       <circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none" />
       <circle cx="12" cy="12" r="5" />
       <circle cx="12" cy="12" r="8.7" />
+    </>
+  ),
+  // A lens for studies in the research observatory.
+  "/research-observatory": (
+    <>
+      <circle cx="10" cy="10" r="7.5" />
+      <path d="m15.5 15.5 6 6M6 11l3-3 2.5 2.5L14 8" />
     </>
   ),
   // The future: a rising trajectory.

@@ -103,25 +103,26 @@ export function KeyTakeaways({ items }: { items: ReactNode[] }) {
   return (
     <aside
       aria-label="Key takeaways"
-      className="my-8 rounded-xl bg-paper px-4 py-5 sm:px-6"
+      className="my-9 rounded-2xl border border-note-line bg-note px-5 py-5 sm:px-7 sm:py-6"
     >
-      <p className="text-base font-semibold text-brand-strong">
+      <p className="font-serif text-[1.25em] font-semibold leading-tight tracking-tight text-note-ink">
         Key takeaways
       </p>
-      <ul className="mt-3 space-y-3">
+      <ul className="mt-4 divide-y divide-note-line">
         {items.map((item, i) => (
-          <li key={i} className="flex gap-3 text-body">
+          <li key={i} className="flex gap-3 py-3 leading-relaxed text-body first:pt-0 last:pb-0">
             <svg
               aria-hidden="true"
-              viewBox="0 0 20 20"
-              className="mt-1 size-4 shrink-0 text-brand"
-              fill="currentColor"
+              viewBox="0 0 24 24"
+              className="mt-[.25em] size-[1.1em] shrink-0 text-brand"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+              strokeLinejoin="round"
             >
-              <path
-                fillRule="evenodd"
-                d="M16.7 5.3a1 1 0 0 1 0 1.4l-7.5 7.5a1 1 0 0 1-1.4 0l-3.5-3.5a1 1 0 1 1 1.4-1.4l2.8 2.8 6.8-6.8a1 1 0 0 1 1.4 0Z"
-                clipRule="evenodd"
-              />
+              <circle cx="12" cy="12" r="10" />
+              <path d="m7.5 12 3 3 6-6" />
             </svg>
             <span>{item}</span>
           </li>
