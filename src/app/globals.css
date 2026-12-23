@@ -226,7 +226,10 @@ body {
 /* Quiet elevation and hover feedback for linked panels. */
 .card-lift {
   box-shadow: var(--shadow-card);
-  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card-lift { transition: border-color 150ms ease, box-shadow 150ms ease; }
 }
 
 .card-lift:is(:hover, :focus-visible) {

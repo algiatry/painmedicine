@@ -1,7 +1,7 @@
 "use client";
 
 import { track } from "@vercel/analytics";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 type Heading = { id: string; text: string };
 
@@ -28,6 +28,7 @@ export default function ArticleToc({
   engagementArticle?: "interventional-procedures" | "pipeline";
 }) {
   const [headings, setHeadings] = useState<Heading[]>([]);
+  const rail = useRef<HTMLElement>(null);
   const [activeId, setActiveId] = useState<string>("");
 
   useEffect(() => {
@@ -88,6 +89,20 @@ export default function ArticleToc({
     };
   }, [variant]);
 
+  // Keep the chapter marker in view without moving the article or taking
+  // focus away from someone exploring the contents with a keyboard.
+  useEffect(() => {
+    const nav = rail.current;
+    if (!nav || nav.contains(document.activeElement)) return;
+    const active = nav.querySelector('[aria-current="location"]');
+    if (!active) return;
+    const bounds = nav.getBoundingClientRect();
+    const item = active.getBoundingClientRect();
+    if (item.top < bounds.top || item.bottom > bounds.bottom) {
+      nav.scrollTop += item.top - bounds.top - (bounds.height - item.height) / 2;
+    }
+  }, [activeId]);
+
   if (variant === "inline") {
     return (
       <select
@@ -129,9 +144,9 @@ export default function ArticleToc({
                 });
               }}
               aria-current={active ? "location" : undefined}
-              className={`flex min-h-11 items-center border-s-2 px-3 py-2 ${
+              className={`flex min-h-11 items-center rounded-e-lg border-s-[3px] px-3 py-2 ${
                 active
-                  ? "border-brand bg-note font-semibold text-brand-strong"
+                  ? "border-brand bg-note font-bold text-brand-strong"
                   : "border-line text-muted hover:bg-paper hover:text-brand-strong"
               }`}
             >
@@ -144,7 +159,7 @@ export default function ArticleToc({
   );
 
   return (
-    <nav aria-label="On this page" className="guide-rail sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto overscroll-contain p-1">
+    <nav ref={rail} aria-label="On this page" className="guide-rail sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto overscroll-contain p-1">
       <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-brand-strong">
         In this guide
       </p>

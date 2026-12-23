@@ -235,7 +235,7 @@ export default function Home() {
               >
                 <Link
                   href={item.href}
-                  className="group block h-full rounded-2xl hover:bg-note focus-visible:bg-note"
+                  className="group card-lift block h-full rounded-2xl hover:bg-note focus-visible:bg-note"
                 >
                   <Image alt="" unoptimized width={380} height={160}
                     src={guideCover({ hub: item.href.split("/")[1], slug: item.href.split("/")[2] })}
