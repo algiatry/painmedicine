@@ -9,7 +9,7 @@ Algiatry builds patient-first, evidence-graded knowledge hubs for pain medicine.
 | | |
 |---|---|
 | [**painmedicine**](https://github.com/algiatry/painmedicine) | The specialty, how pain works, the treatments that exist today, and the science shaping tomorrow's relief. → [painmedicine.com](https://painmedicine.com) |
-| [**The open glossary**](glossary/README.md) | Pain terms in plain language, one file each, with sources and version history. |
+| [**The open glossary**](glossary/README.md) | Pain terms in plain language, one file each, with sources and version history. Free to reuse under [CC BY 4.0](glossary/LICENSE); the rest of this repository is not. |
 
 ## How we work
 

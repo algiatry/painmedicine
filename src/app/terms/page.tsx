@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SITE } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
+import { GLOSSARY_LICENSE } from "@/lib/glossary";
 
 export const metadata = pageMetadata({
   title: "Terms of Use for Pain Education Materials",
@@ -9,7 +10,7 @@ export const metadata = pageMetadata({
   path: "/terms",
 });
 
-const LAST_UPDATED = "August 30, 2026";
+const LAST_UPDATED = "December 23, 2026";
 
 export default function TermsPage() {
   return (
@@ -69,6 +70,25 @@ export default function TermsPage() {
           <li>
             Automated scraping that burdens the service, or reuse of the
             content to present it as medical advice, is not permitted.
+          </li>
+          <li>
+            The{" "}
+            <Link href="/glossary" className="underline hover:text-brand">
+              glossary
+            </Link>{" "}
+            definitions are an exception. You may copy, share, and adapt them,
+            including commercially, under{" "}
+            <a
+              href={GLOSSARY_LICENSE.url}
+              rel="license noreferrer"
+              className="underline hover:text-brand"
+            >
+              {GLOSSARY_LICENSE.name}
+            </a>
+            . Credit {SITE.name}, link to the license, and say what you
+            changed. The limits above on republishing and reusing content do
+            not apply to them. The license does not cover figures, our name or
+            logo, or any other page.
           </li>
         </ul>
       </section>

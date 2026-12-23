@@ -27,7 +27,7 @@ const STATIC_PAGES: { path: string; lastModified: string }[] = [
   { path: "/glossary", lastModified: "2026-12-23" },
   { path: "/reviewers", lastModified: "2026-12-20" },
   { path: "/privacy", lastModified: "2026-12-20" },
-  { path: "/terms", lastModified: "2026-08-30" },
+  { path: "/terms", lastModified: "2026-12-23" },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

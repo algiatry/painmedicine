@@ -23,6 +23,20 @@ Found an error, a clearer wording or a better source? [Open an issue](https://gi
 4. Add a row at the top of the version history that says what changed and why.
 5. Run `npm run glossary` to update the site's copy and the index below.
 
+By contributing, you agree to release your change under the license below, and confirm that you have the right to.
+
+## License
+
+The text in this folder is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may copy, share, translate and adapt it, including commercially. Give credit, link to the license and say what you changed. You may not suggest that we endorse you or your version.
+
+A credit line you can copy:
+
+> From the open glossary by [PainMedicine.com](https://painmedicine.com/glossary), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Not yet reviewed by a clinician.
+
+If you changed the text, add "Adapted from the original."
+
+The license covers this folder only. It does not cover the rest of this repository, the rest of the site, our name and logo, or the sources we cite. The full text is in [LICENSE](LICENSE).
+
 ## Terms
 
 <!-- index:start -->
