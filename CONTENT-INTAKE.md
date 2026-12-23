@@ -100,6 +100,12 @@ signed off) may carry a byline and publish as clinical guidance.
 7. **Opioid pages:** stewardship framing, CDC-guideline alignment, SAMHSA
    helpline inline, never "how to obtain."
 
+### Test or procedure page
+
+For a page about one test, injection or device procedure, use
+`docs/procedure-page-template.md`. It adds what happens, what the result means
+and what to ask.
+
 ---
 
 ## 4. Reviewer workflow & sign-off
