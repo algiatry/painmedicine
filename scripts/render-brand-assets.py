@@ -17,9 +17,6 @@ ROOT = Path(__file__).resolve().parents[1]
 TEAL = (0, 103, 98, 255)
 LINES = "#ffffff"
 POINT = "#b8eadc"
-PAPER = (244, 248, 247, 255)
-INK = (15, 23, 42, 255)
-MUTED = (71, 85, 105, 255)
 
 # 32×32 tile space — identical to src/lib/brand.ts
 STROKE_32 = 2.9
@@ -108,29 +105,6 @@ def save_ico(path: Path, master: Image.Image) -> None:
     master.save(path, format="ICO", sizes=[(16, 16), (32, 32), (48, 48)])
 
 
-def render_og_preview(path: Path) -> None:
-    """Static stand-in of the share card for the brand board (not production)."""
-    W, H = 1200, 630
-    img = Image.new("RGB", (W, H), PAPER[:3])
-    d = ImageDraw.Draw(img)
-    d.rectangle((0, 0, W, 10), fill=TEAL[:3])
-    small = tile(52)
-    img.paste(small, (72, 72), small)
-    large = tile(320)
-    img.paste(large, (1200 - 72 - 320, (H - 320) // 2), large)
-    from PIL import ImageFont
-
-    fonts = ROOT / "src/assets/og"
-    font_name = ImageFont.truetype(fonts / "SourceSans3-SemiBold.ttf", 30)
-    font_hero = ImageFont.truetype(fonts / "SourceSans3-Bold.ttf", 52)
-    font_dom = ImageFont.truetype(fonts / "SourceSans3-Regular.ttf", 22)
-    d.text((140, 80), "PainMedicine.com", font=font_name, fill=INK[:3])
-    d.text((72, 390), "Understand pain.", font=font_hero, fill=INK[:3])
-    d.text((72, 454), "Understand your options.", font=font_hero, fill=INK[:3])
-    d.text((72, 540), "painmedicine.com", font=font_dom, fill=MUTED[:3])
-    img.save(path, "PNG", optimize=True)
-
-
 def main() -> None:
     brand = ROOT / "brand"
     public = ROOT / "public"
@@ -166,7 +140,13 @@ def main() -> None:
     down(maskable, 400).save(public_brand / "social.png", "PNG", optimize=True)
     down(master, 1024).save(brand / "mark-1024.png", "PNG", optimize=True)
     save_ico(app / "favicon.ico", master)
-    render_og_preview(brand / "og-preview.png")
+    # Use the exact Next.js output so the board and social previews match.
+    card = ROOT / ".next/server/app/opengraph-image.body"
+    if card.is_file():
+        for name in ("og-preview.png", "og-production.png"):
+            (brand / name).write_bytes(card.read_bytes())
+    else:
+        print("Run npm run build first to refresh the homepage share card.")
 
     print("rendered:")
     for p in [
@@ -179,7 +159,6 @@ def main() -> None:
         public_brand / "mark.svg",
         public_brand / "social.png",
         brand / "mark.svg",
-        brand / "og-preview.png",
     ]:
         print(f"  {p.relative_to(ROOT)}  {p.stat().st_size} bytes")
 

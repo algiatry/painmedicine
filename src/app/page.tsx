@@ -235,15 +235,20 @@ export default function Home() {
               >
                 <Link
                   href={item.href}
-                  className="group block h-full"
+                  className="group block h-full rounded-2xl hover:bg-note focus-visible:bg-note"
                 >
                   <Image alt="" unoptimized width={380} height={160}
                     src={guideCover({ hub: item.href.split("/")[1], slug: item.href.split("/")[2] })}
                     className="h-32 w-full rounded-t-2xl object-cover sm:h-40" />
                   <div className="p-4 sm:p-5">
-                    <span className="text-xs font-semibold uppercase tracking-wider text-brand">
-                      {item.eyebrow}
-                    </span>
+                    <div className="flex items-center justify-between gap-3">
+                      <span className="text-xs font-semibold uppercase tracking-wider text-brand">
+                        {item.eyebrow}
+                      </span>
+                      <span aria-hidden="true" className="grid size-8 shrink-0 place-items-center rounded-full bg-note text-xl leading-none text-brand-strong group-hover:bg-brand-strong group-hover:text-surface group-focus-visible:bg-brand-strong group-focus-visible:text-surface">
+                        →
+                      </span>
+                    </div>
                     <span className="mt-1 block font-serif text-xl leading-tight font-semibold text-ink group-hover:text-brand">
                       {item.title}
                     </span>
@@ -251,12 +256,6 @@ export default function Home() {
                       {item.blurb}
                     </span>
                   </div>
-                  <span
-                    aria-hidden="true"
-                    className="shrink-0 text-sm text-muted transition-transform group-hover:translate-x-0.5 group-hover:text-brand"
-                  >
-                    →
-                  </span>
                 </Link>
               </li>
             ))}

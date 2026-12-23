@@ -20,7 +20,7 @@ export const OG_CONTENT_TYPE = "image/png";
 
 const FONT_DIR = join(process.cwd(), "src", "assets", "og");
 
-async function loadFonts() {
+export async function loadFonts() {
   const [regular, semibold, bold] = await Promise.all([
     readFile(join(FONT_DIR, "SourceSans3-Regular.ttf")),
     readFile(join(FONT_DIR, "SourceSans3-SemiBold.ttf")),

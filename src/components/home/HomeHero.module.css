@@ -135,7 +135,16 @@
 }
 
 .links a span { color: #b4f6df; }
-.search { margin-top: 0.5rem; }
+.search { margin-top: 1rem; }
+.search > :is(button, a) {
+  border: 1px solid #b4f6df80;
+  border-radius: 2rem;
+  padding-inline: 1rem;
+  color: #b4f6df;
+  font-weight: 600;
+  outline-color: #fffdee;
+}
+.search > :is(button, a):hover { background: #ffffff12; }
 .search > a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 
 @media (scripting: enabled) {
