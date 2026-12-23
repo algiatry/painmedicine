@@ -4,6 +4,7 @@ import { flushSync } from "react-dom";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { termSourceUrl } from "@/lib/glossary";
 import { browse, entries, relatedTerms, topics } from "@/lib/glossaryBrowse";
 
 const letters = [...new Set(entries.map(item => item.term[0]))];
@@ -129,6 +130,7 @@ export default function GlossaryExplorer({ comparison }: { comparison: ReactNode
                     <a key={item.id} href={"#" + item.id} className="rounded-3xl border px-4 py-3 text-sm hover:underline">{item.term}</a>
                   ))}
                 </div>
+                <a href={termSourceUrl(id)} rel="noreferrer" className="mt-2 inline-flex min-h-11 items-center text-sm underline underline-offset-4">Sources and version history<span className="sr-only"> for {term}, on GitHub</span></a>
               </details>
             </div>
           ))}

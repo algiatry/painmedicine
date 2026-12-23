@@ -22,6 +22,7 @@ import { ALL_ARTICLES } from "../src/lib/articles";
 import type { PageMeta } from "../src/lib/schema";
 import { defaultReviewDue, getReviewer, isEditorialDate } from "../src/lib/reviewers";
 import { ALIASES as SEARCH_ALIASES } from "../src/lib/search";
+import { readGlossary } from "./glossary";
 
 const REPO = path.resolve(__dirname, "..");
 const COMPONENT_DIRS = ["science", "future", "specialty", "conditions", "treatments"].map(
@@ -341,6 +342,11 @@ function sourceFiles(dir: string): string[] {
     if (e.isDirectory()) return sourceFiles(full);
     return /\.tsx?$/.test(e.name) ? [full] : [];
   });
+}
+for (const { slug, definition, guide } of readGlossary()) {
+  const page = `glossary/${slug}.md`;
+  scanText(page, definition, "definition");
+  if (guide && !routes.has(guide)) err(page, `guide ${guide} is not a page on the site`);
 }
 for (const key of Object.keys(SEARCH_ALIASES))
   if (!routes.has(key)) err("src/lib/search.ts", `search alias for ${key}, which is not a page on the site`);

@@ -29,7 +29,16 @@ export default function GlossaryPage() {
       <p className="mx-auto max-w-3xl px-6 py-10 text-sm text-subtle">
         Definitions here are educational and simplified. They are not a
         substitute for a conversation with a qualified clinician about your own
-        situation.
+        situation. Every term is a file in our{" "}
+        <a
+          href="https://github.com/algiatry/painmedicine/tree/main/glossary"
+          rel="noreferrer"
+          className="text-brand-strong underline underline-offset-4"
+        >
+          open glossary
+        </a>
+        , with its sources and a record of what changed. Corrections are welcome
+        there.
       </p>
     </article>
   );
