@@ -52,6 +52,12 @@ test("FAQPage mirrors the visible Q&A verbatim", () => {
   );
 });
 
+test("a term set names its license only when it has one", () => {
+  const url = "https://creativecommons.org/licenses/by/4.0/";
+  assert.equal(definedTermSet("/glossary", "Glossary", [], url).license, url);
+  assert.ok(!("license" in definedTermSet("/glossary", "Glossary", [])));
+});
+
 test("glossary DefinedTerm @ids match the on-page anchors", () => {
   const set = definedTermSet(
     "/glossary",
