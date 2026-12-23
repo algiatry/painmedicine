@@ -21,12 +21,14 @@ export default function ReviewByline({
   status,
   review,
   lastUpdated,
+  publishedAt,
   hub,
   referencesHref,
 }: {
   status: ReviewStatus;
   review?: PageReview;
   lastUpdated: string;
+  publishedAt?: string;
   /** Owning hub slug – sets the default re-review cadence. */
   hub?: string;
   referencesHref?: string;
@@ -40,6 +42,9 @@ export default function ReviewByline({
 
   const details = (
     <p>
+      {publishedAt && (
+        <>First published <time dateTime={publishedAt}>{formatDate(publishedAt)}</time> · </>
+      )}
       {updated} · <Link href="/reviewers#review-status" prefetch={false} className="font-medium text-brand-strong underline underline-offset-2">
         What the review labels mean
       </Link>
@@ -61,7 +66,7 @@ export default function ReviewByline({
           {" — "}<strong><time dateTime={review.reviewedAt}>{formatDate(review.reviewedAt)}</time></strong>
           </TrustBadge>
         </p>
-        {review.note && <p className="text-muted">In review: {review.note}</p>}
+        {review.note && <p className="text-muted">Review note — {review.note}</p>}
         {details}
         <p>
           Next review by <time dateTime={due}>{formatDate(due)}</time>

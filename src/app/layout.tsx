@@ -26,10 +26,10 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: `Pain Causes, Treatments and Research | ${SITE.shortName}`,
+    default: `Pain Medicine, Treatments and Relief Options | ${SITE.shortName}`,
     template: `%s | ${SITE.shortName}`,
   },
-  description: "Understand why pain persists, compare treatment options and prepare for a specialist visit with independent patient guides backed by cited sources.",
+  description: SITE.description,
   openGraph: OG_BASE,
   twitter: {
     card: "summary_large_image",

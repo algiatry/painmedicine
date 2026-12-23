@@ -186,7 +186,10 @@ export default function AcuteVsChronic() {
         to your next visit. If progress stalls, discuss whether the cause
         needs another look or whether a different mix of{" "}
         <Link className={link} href="/treatments/physical-and-behavioral-therapies">physical and behavioral therapies</Link>{" "}
-        could help you reach your goal.
+        could help you reach your goal.{" "}
+        <Link className={link} href="/what-is-pain-medicine/when-to-see-a-pain-specialist">
+          When should I see a pain specialist?
+        </Link>
       </P>
     </div>
   );

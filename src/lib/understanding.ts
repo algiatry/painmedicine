@@ -460,13 +460,13 @@ export const ARTICLES: Article[] = [
     hub: HUB,
     slug: "measuring-pain",
     title: "How to use the 0–10 pain scale",
-    seoTitle: "0–10 Pain Scale Chart and How to Rate Your Pain",
+    seoTitle: "0–10 Pain Scale Chart With Examples and Printable Diary",
     description:
-      "Use a 0–10 pain chart to rate pain now, on average and at its worst. See examples for a clinic visit and print a seven-day pain diary.",
+      "See how to rate pain at rest, during activity and at its worst. Print a seven-day diary to share changes in pain, sleep and movement at your next visit.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2026-12-23",
     answer:
-      "On a 0–10 pain scale, 0 means no pain and 10 means the worst pain you can imagine. Choose the number that fits your experience. A score is most useful when you compare it with your own earlier ratings and describe what changed in your day, such as how far you could walk.",
+      "On a 0–10 pain scale, 0 means no pain and 10 means the worst pain you can imagine. Choose a number for a specific moment or time period. Add an example of what you could do. “It was a 6 on the stairs, and I had to stop halfway” tells your clinician more than a number alone.",
     faqs: [
       {
         question: "What does a 5 out of 10 mean on the pain scale?",
@@ -857,13 +857,13 @@ export const ARTICLES: Article[] = [
     hub: HUB,
     slug: "the-placebo-effect",
     title: "What is the placebo effect?",
-    seoTitle: "What Is the Placebo Effect? Psychology and Pain Examples",
+    seoTitle: "What Is the Placebo Effect? A Psychology Example",
     description:
-      "How does the placebo effect work? Explore expectation and conditioning through a pain cream example and see what a placebo group can tell us.",
+      "Can a cream with no pain medicine change how much you hurt? See how expectations and learned associations can affect pain and how researchers test this.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2026-12-23",
     answer:
-      "The placebo effect is a change in symptoms linked to the experience of receiving treatment. Expectations and past experiences can influence how the brain processes pain. For example, a familiar treatment routine may bring some relief even when the pill contains no active medicine. The pain and the relief can both be real.",
+      "The placebo effect is a change in symptoms that comes from the experience of receiving treatment. In psychology, expectation and learning help explain it. For example, if a cream has eased pain before, a similar cream without the active ingredient may also bring real relief.",
     faqs: [
       {
         question: "Can the placebo effect happen with an active pain medicine?",

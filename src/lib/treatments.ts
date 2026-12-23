@@ -182,13 +182,13 @@ export const TREATMENT_ARTICLES: Article[] = [
     hub: HUB,
     slug: "medications-for-pain",
     title: "Types of pain medication",
-    seoTitle: "Types of Pain Relievers and Common Medication Examples",
+    seoTitle: "Pain Relievers Explained | Types, Uses and Side Effects",
     description:
-      "Look up pain medicines by name or use. Compare eight groups, see which reduce inflammation and check common risks before talking with a pharmacist.",
+      "Look up a medicine. Compare eight groups of pain relievers, what they treat, common risks and which ingredients to check before combining products.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2026-12-23",
     answer:
-      "Pain relievers, also called analgesics, work in different ways. Ibuprofen reduces inflammation, while medicines such as gabapentin can help some people with nerve pain. The choice depends on the cause of pain, other medicines and health risks. Use the examples below to prepare questions for a clinician or pharmacist.",
+      "Pain relievers, also called analgesics, work in different ways. Ibuprofen can ease pain and reduce inflammation. Gabapentin can help with some kinds of nerve pain. To compare your options, start with the cause of your pain, the active ingredient on the label and the medicines you already take.",
     faqs: [
       {
         question: "What are pain medications?",

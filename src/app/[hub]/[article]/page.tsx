@@ -56,6 +56,18 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
     { id: "surgery", question: "What can decompression surgery change?" },
     { id: "visit-questions", question: "How can I describe my walking limits?" },
   ],
+  "/conditions/neuropathic-pain": [
+    { id: "prompt-care", question: "When should I get medical help?" },
+    { id: "broken-wiring", question: "How can numb skin hurt?" },
+    { id: "feet-first", question: "Why do symptoms often start in the feet?" },
+    { id: "treatment", question: "What can help nerve pain?" },
+  ],
+  "/conditions/arthritis-pain": [
+    { id: "patterns", question: "What should I notice about stiffness and swelling?" },
+    { id: "two-diseases", question: "How do osteoarthritis, rheumatoid arthritis and gout differ?" },
+    { id: "xray-paradox", question: "Why doesn’t my X-ray explain my pain?" },
+    { id: "treatment", question: "Which treatments can help?" },
+  ],
   "/conditions/migraine": [
     { id: "diagnosis", question: "When is a headache or possible aura an emergency?" },
     { id: "phases", question: "What happens during a migraine attack?" },
@@ -282,6 +294,7 @@ const sectionShortcuts: Record<string, { id: string; question: string }[]> = {
   "/understanding-pain/measuring-pain": [
     { id: "pain-scale", question: "How do I choose a number from 0 to 10?" },
     { id: "rating-examples", question: "How do I rate pain that changes during the day?" },
+    { id: "weekly-diary", question: "Where can I print a weekly pain diary?" },
     { id: "describe-better", question: "What should I tell my clinician besides the number?" },
     { id: "tools", question: "What other scales do clinicians use?" },
   ],
@@ -467,6 +480,7 @@ export default async function ArticlePage({
                 status={a.status}
                 review={a.review}
                 lastUpdated={a.lastUpdated}
+                publishedAt={a.publishedAt}
                 hub={a.hub}
                 referencesHref="#refs-heading"
               />
@@ -486,7 +500,7 @@ export default async function ArticlePage({
         </aside>
         <div className="mx-auto min-w-0 w-full max-w-[var(--editorial-measure)]">
           <div className="mb-3 flex flex-wrap items-center gap-x-4">
-            <span className="guide-label">At a glance</span>
+            <span className="guide-label">The short answer</span>
             <span className="guide-estimate text-sm text-subtle" />
           </div>
           <p id="guide-summary" tabIndex={-1} className="scroll-mt-[var(--sticky-clearance)] guide-answer editorial-reading text-body">{a.answer}</p>
@@ -574,6 +588,11 @@ export default async function ArticlePage({
             >
               References
             </h2>
+            <p className="mt-2 text-base text-muted">
+              <Link className="font-semibold text-brand-strong underline underline-offset-4" href="/about#editorial-policy">
+                How we choose sources and review guides
+              </Link>
+            </p>
             <details open className="mt-3 border-y border-line">
               <summary className="min-h-11 cursor-pointer py-2.5 font-semibold text-brand-strong">
                 Source list ({a.references.length})

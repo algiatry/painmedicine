@@ -21,19 +21,18 @@ export default function AboutPage() {
 
       <section className="space-y-4">
         <p className="text-lg text-body">
-          {SITE.name} is an independent educational resource for people seeking
-          to understand pain and the medical specialty devoted to treating it.
-          Our goal is simple: give people in pain clear, honest,
-          evidence-grounded information so they can have better conversations
-          with their own clinicians.
+          {SITE.name} helps patients and caregivers understand pain and explore
+          options with their care team. We explain what researchers found,
+          who took part and where the evidence is still uncertain.
         </p>
         <p className="text-body">
-          We are not a clinic, we do not sell treatments, and we do not offer
-          medical advice.
+          Our guides provide general education. A clinician who knows your
+          history can help you decide which options fit your situation.
+          We sell no treatments and accept no advertising.
         </p>
       </section>
 
-      <section className="space-y-4">
+      <section id="editorial-policy" className="scroll-mt-[var(--sticky-clearance)] space-y-4">
         <h2 className="text-2xl sm:text-[1.75rem] font-bold tracking-tight text-ink">
           Editorial policy
         </h2>
@@ -41,16 +40,19 @@ export default function AboutPage() {
           <li>
             <strong>Medical review.</strong> Look below the title for the
             review notice. A guide marked “Not yet medically reviewed” cites
-            primary sources and is awaiting independent review. “In editorial
+            sources and awaits independent review. “In editorial
             review” means the page offers general orientation only. After
             sign-off, we show the reviewer’s name, credentials and review date.
-            The last update date tells you when the page changed.
+            “Last updated” records an editorial change. We show “First published”
+            when the original date is confirmed. Only a separate medical review
+            date indicates clinician sign-off.
           </li>
           <li>
-            <strong>Primary sources.</strong> Clinical claims cite primary and
-            authoritative sources – peer-reviewed research, government health
-            agencies, FDA labeling, and professional society guidelines – with
-            visible reference lists.
+            <strong>Choosing sources.</strong> For approved uses and warnings,
+            we check FDA labeling and government health resources. For
+            treatment benefits and harms, we look at clinical trials,
+            systematic reviews and professional guidelines. Follow the
+            references in each guide to check the evidence yourself.
           </li>
           <li>
             <strong>No recommendations.</strong> We describe and compare
@@ -58,9 +60,12 @@ export default function AboutPage() {
             a specific treatment, drug, or dose for any individual.
           </li>
           <li>
-            <strong>Update discipline.</strong> Every guide carries a
-            last-updated date. Fast-moving topics, including our future-of-pain-medicine
-            coverage, are re-reviewed on a set schedule.
+            <strong>Research updates.</strong> An early study can leave important
+            questions about benefits and risks unanswered. The{" "}
+            <Link className="text-brand underline underline-offset-2" href="/future-of-pain-medicine/pipeline#method">
+              treatment tracker
+            </Link>{" "}
+            shows when we last checked the status of each drug or device.
           </li>
           <li>
             <strong>Independence.</strong> Content is not sponsored by drug or

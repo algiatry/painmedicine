@@ -14,13 +14,13 @@ export const FUTURE_ARTICLES: Article[] = [
     hub: "future-of-pain-medicine",
     slug: "pipeline",
     title: "The pain treatment pipeline",
-    seoTitle: "New Pain Medicines and Devices in Development",
+    seoTitle: "New Pain Medicines and Devices in Clinical Trials",
     description:
-      "Track pain treatments including suzetrigine and VX-993 by company, trial phase and approval status. See how each drug or device works.",
+      "Compare pain treatments by trial stage and FDA status. See what researchers are testing with VX-993 and which use of suzetrigine the FDA approved.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2026-12-23",
     answer:
-      "Compare pain medicines and devices by company, condition and trial stage. Vertex’s suzetrigine (VX-548, Journavx) has FDA approval for moderate to severe acute pain in adults. VX-993 is a separate investigational drug. An approval applies only to the uses on the label.",
+      "A trial tests whether a treatment helps a particular group of people. An FDA approval specifies who can use it and for what purpose. For example, suzetrigine (Journavx) is approved for moderate to severe acute pain in adults. VX-993 is a different drug still under study.",
     faqs: [
       {
         question: "Is cebranopadol FDA approved?",
