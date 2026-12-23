@@ -451,13 +451,13 @@ export default async function ArticlePage({
                 Illustrations <span aria-hidden="true">↓</span>
               </a>
               {a.related.length > 0 && (
-                <a className="inline-flex min-h-11 items-center hover:underline" href="#related-heading">
+                <a className="hover:underline" href="#related-heading">
                   Related guides <span aria-hidden="true">↓</span>
                 </a>
               )}
               {a.references.length > 0 && (
                 <a className="hover:underline" href="#refs-heading">
-                  {a.references.length} {a.references.length === 1 ? "reference" : "references"}
+                  {a.references.length} {a.references.length === 1 ? "reference" : "references"} <span aria-hidden="true">↓</span>
                 </a>
               )}
             </div>
