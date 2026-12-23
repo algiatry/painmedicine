@@ -148,8 +148,9 @@ directions, and into the review queue the day it ships.
 ## 8. Not now
 
 - **Redesign, new brand assets, or animation work.**
-- **A CMS or Markdown pipeline.** Typed records plus the lint still work at
-  53 pages.
+- **A CMS or Markdown pipeline for articles.** Typed records plus the lint
+  still work at 53 pages. Glossary terms are the one exception: they live in
+  `glossary/*.md`.
 - **Internationalization / non-US help lines.**
 - **Newsletter, comments, accounts.**
 

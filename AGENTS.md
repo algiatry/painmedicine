@@ -25,6 +25,13 @@ before you push — run `npm run lint`, `npm test` and `npm run build`, and reso
 high/critical `npm audit` finding (bump the dependency; don't silence it).
 Don't weaken the audit gate or skip/disable a failing check to get green.
 
+# Glossary
+
+Each term is one file in `glossary/`, with its sources and version history.
+Edit the Markdown, add a version row, then run `npm run glossary`. Don't edit
+`src/lib/glossaryTerms.json` or the index in `glossary/README.md` by hand;
+`npm test` fails when they are out of date.
+
 # Reference check (monthly, not part of verify)
 
 `.github/workflows/reference-check.yml` runs `npm run check:refs`

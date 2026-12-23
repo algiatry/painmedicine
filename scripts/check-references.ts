@@ -10,6 +10,7 @@
  *
  *   npm run check:refs               # full run
  *   npm run check:refs -- --only=conditions/low-back-pain
+ *   npm run check:refs -- --only=glossary
  *
  * How each kind of link is checked:
  *   - PubMed / PMC   NCBI E-utilities (the HTML pages sit behind a consent
@@ -39,6 +40,7 @@ import { fileURLToPath } from "node:url";
 import { ALL_ARTICLES } from "../src/lib/articles";
 import { researchTopics, studySource } from "../src/lib/researchTopics";
 import { CANDIDATES } from "../src/lib/pipeline";
+import { readGlossary } from "./glossary";
 
 export type Cite = { url: string; label: string; pages: Set<string> };
 export type Verdict = "OK" | "DEAD" | "MISMATCH" | "UNVERIFIED";
@@ -74,6 +76,9 @@ for (const a of ALL_ARTICLES) {
   if (only && page !== `/${only.replace(/^\//, "")}`) continue;
   for (const r of a.references) add(r.url, r.title, page);
 }
+if (!only || only.replace(/^\//, "") === "glossary")
+  for (const file of readGlossary())
+    for (const s of file.sources) add(s.url, s.label, `/glossary#${file.slug}`);
 if (!only || only.replace(/^\//, "") === "future-of-pain-medicine/pipeline")
   for (const c of CANDIDATES) {
     add(c.source.url, `${c.name} – ${c.source.label}`, "/future-of-pain-medicine/pipeline");
