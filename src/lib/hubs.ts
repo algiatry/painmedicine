@@ -229,7 +229,7 @@ export const HUBS: Hub[] = [
       {
         title: "Medications for pain",
         blurb:
-          "What pain medications are and the different types of pain relievers – acetaminophen and the NSAIDs, topicals, the nerve-pain medications, opioids, and the first new class in decades, and how to tell which one is right for you.",
+          "What pain medications are and the different types of pain relievers – acetaminophen and the NSAIDs, topicals, the nerve-pain medications, opioids, and the first new class in decades, plus questions to ask your clinician.",
         href: "/treatments/medications-for-pain",
       },
       {

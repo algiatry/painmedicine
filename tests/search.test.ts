@@ -168,6 +168,8 @@ test("everyday questions lead to relevant guides and care navigation", () => {
     ["pain management", "/what-is-pain-medicine"],
     ["where do I start", "/reading-paths"],
     ["guide library", "/search#directory"],
+    ["editorial board", "/reviewers"],
+    ["medical review", "/reviewers"],
     ["reading paths", "/reading-paths"],
     ["migraine diary", "/headache-diary"],
     ["printable headache tracker", "/headache-diary"],

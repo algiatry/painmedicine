@@ -1,166 +1,112 @@
-# PainMedicine.com — Next Steps
+# PainMedicine.com: next steps
 
-> **Purpose.** A prioritized worklist for the site as of 2026-11-14, written
-> from the state of `main`. Pair it with `CONTENT-INTAKE.md` (the standard),
-> `REVIEWER-BRIEF.md` (recruitment), and `CONTENT-TEMPLATE.md` (gating
-> rules). Re-cut it as items close.
+> A prioritized worklist, re-cut on 2026-12-24. Pair it with
+> `CONTENT-INTAKE.md` (the standard), `CONTENT-TEMPLATE.md` (publication rules)
+> and `REVIEWER-BRIEF.md` (the reviewer role).
+>
+> Current counts are not repeated here because they go stale. For review
+> status by page, run `npm run review:packet -- --queue`. The live total is on
+> [/reviewers](https://painmedicine.com/reviewers#review-status).
 
----
+## The order
 
-## 1. Where the site stands
+1. Open a contact route.
+2. Land the first medical reviewer.
+3. Read the search data.
+4. Improve the content that exists.
 
-| Signal | State |
-|---|---|
-| Content | 53 articles: 21 condition guides, 13 treatment pages, 10 understanding-pain explainers, 5 future-of-pain-medicine pages, 4 specialty pages |
-| Review status | **0 / 53 reviewed.** `REVIEWERS` is empty; every page publishes as `sourced` with the "not yet medically reviewed" notice |
-| Contact route | `SITE.editorialEmail` is empty. `/reviewers` cannot take applications, and the "Report a correction" links stay hidden until it is set |
-| CI | `verify` (audit, lint, build) is a required check on `main`; Dependabot is on |
-| Citations | `npm run check:refs` runs monthly and on demand. Last full run: 0 dead, 0 mismatched |
-| Content lint | 0 errors, 0 warnings. Enforces the cross-link triangle, that every internal link resolves, and per-page caps on house-style tics (spaced en dashes, "honest", "actually") |
-| Search | Header search over articles, hubs, and glossary; runs in the browser |
-| Search data | No Search Console or Bing report has been run; `reports/` does not exist |
-| Tests | `npm test` covers the pure logic (search ranking, citation title matcher) via `node:test`; content lint covers the rest |
+**On hold:** new articles and the directory. See [On hold](#on-hold).
 
-The site is built and its citations are checked. What it lacks is the one
-thing every page is waiting for: a named reviewer.
+## 1. Contact route
 
----
+`EDITORIAL_EMAIL` is not set in production, so `/reviewers` cannot take
+applications and corrections go to public GitHub issues.
 
-## 2. Priority 1 — Land the first medical reviewer
+1. Choose an inbox that already receives mail and that someone reads.
+2. Set `EDITORIAL_EMAIL` in the Vercel production environment and redeploy.
+   Do not write the address into the code.
+3. Check that `/reviewers` shows the address and that a correction link on a
+   guide opens an email.
+4. Say who publishes the site and disclose any relationships. A reviewer will
+   look for this before applying.
 
-Still the largest trust and ranking lever, and still entirely off-repo.
+## 2. First medical reviewer
 
-1. **Set `SITE.editorialEmail`** in `src/lib/site.ts` to a monitored inbox.
-   This one line opens `/reviewers` to applications and switches on the
-   "Report a correction" link on every article and on `/about`.
-2. **Have the one-page letter of agreement** from `REVIEWER-BRIEF.md` looked
-   at by counsel.
-3. **Send `REVIEWER-EMAIL.md`** to 10–20 candidates.
-4. **Pre-build the launch-set packets** (`npm run review:packet -- <hub>/<slug>`)
-   so a "yes" can be answered the same day.
-5. **On sign-off:** add the profile to `src/lib/reviewers.ts`, run
-   `review:apply`, lint, deploy, then `npm run indexnow`.
-6. **Second reviewer (PharmD)** for the medication pages. That set is now
-   larger: `medications-for-pain`, `medication-organ-safety`,
-   `opioid-stewardship`, `opioids-for-acute-pain`, `tapering-opioids`,
-   `buprenorphine-for-pain`, `ketamine`, `kratom`,
-   `cannabis-and-cannabinoids`.
+No page is medically reviewed and `REVIEWERS` is empty. This is what every
+page is waiting for.
 
-**Review these first.** The November pages carried open questions recorded
-in PRs #40 and #41. The four below were worked through against primary
-sources on 2026-11-20; a reviewer should still confirm them:
+1. Have the letter of agreement ready. The boundaries section of
+   `REVIEWER-BRIEF.md` lists what it covers.
+2. Send the message in `REVIEWER-EMAIL.md`.
+3. Build packets for the launch set (`src/lib/launchSet.ts`) with
+   `npm run review:packet -- <hub>/<slug>`, so a "yes" can be answered the
+   same day.
+4. On sign-off, add the profile to `src/lib/reviewers.ts`, run
+   `npm run review:apply`, lint, deploy, then run `npm run indexnow`.
+5. Look for a second reviewer, a PharmD, for the medication pages.
 
-- `tapering-opioids` quotes the CDC's "about 10% a month or slower"
-  benchmark. **Kept** — it is accurately attributed to the 2022 guideline
-  (PMC9639433) and already framed as a clinician benchmark, not a schedule.
-- `trigeminal-neuralgia` omitted genetic testing before carbamazepine.
-  **Added** a note on HLA-B\*15:02 screening and the Stevens-Johnson risk,
-  cited to the CPIC guideline (PMID 29392710). The EAN guideline already on
-  the page does not cover it.
-- `shingles-pain` **now** anchors the postherpetic-neuralgia definition to
-  the CDC's "more than 90 days after rash onset" and states the proportion
-  who develop it (CDC: about 10–18%), cited to the CDC Clinical Features
-  page.
-- `cannabis-and-cannabinoids` **now** covers federal scheduling: still
-  Schedule I, with the 2024 proposal to move it to Schedule III not
-  finalized as of 2026 (Federal Register 91 FR 22777). Fast-moving — recheck
-  at the next reference sweep.
+**Ask the reviewer to confirm these.** They were checked against primary
+sources in November 2026 and still need a clinician's judgment:
 
----
+- `tapering-opioids` quotes the CDC benchmark of about 10% a month or slower,
+  framed as a clinician benchmark and not a schedule.
+- `trigeminal-neuralgia` mentions HLA-B\*15:02 screening before carbamazepine,
+  cited to the CPIC guideline.
+- `shingles-pain` defines postherpetic neuralgia as pain more than 90 days
+  after rash onset, cited to the CDC.
+- `cannabis-and-cannabinoids` describes federal scheduling, which can change
+  quickly. Recheck it at each reference sweep.
 
-## 3. Priority 2 — Measure before writing more
+**After the first byline**
 
-The site has grown from 41 to 53 pages with no search data behind the
-choices. Close the loop before the next wave.
+- Add reviewer photos and NPI numbers. The `Reviewer` type supports both.
+- Add a "what changed in review" note (`review.note`) to each reviewed page.
+- Revisit the "Medical review" labels if "Editorial board" becomes accurate.
 
-1. **Search Console.** Follow the setup comment in `scripts/gsc-report.mjs`,
-   then `npm run gsc -- --days=90`.
-2. **Bing Webmaster.** Keep the daily Search Performance Overview CSV
-   outside the keyword inbox. Run `python3 scripts/bing-overview.py path/to/export.csv`
-   to compare consecutive 28-day and 7-day windows ending on the last date
-   in the export. Match those dates in Search Console and report each search
-   engine separately. Review page and query exports before attributing changes
-   to a guide. For Keyword Research CSVs, use `reports/bing/inbox/` and
-   `npm run bing`.
-3. **`npm run indexnow` after every content deploy.** Twelve pages have
-   shipped since September; confirm it was run for them.
-4. **One dated report a month** in `reports/`, read before choosing the
-   next page.
+## 3. Search data
 
----
+Read this before choosing any content work. `docs/seo-reporting.md` has the
+method. Reports are private and ignored by Git, so this file does not record
+their results.
 
-## 4. Priority 3 — Keep the citations honest
+1. Run `npm run seo:report` around the seventh of each month for Search
+   Console.
+2. For Bing, run `python3 scripts/bing-overview.py path/to/export.csv` on the
+   Search Performance Overview export. Put Keyword Research CSVs in
+   `reports/bing/inbox/` and run `npm run bing`. Report each search engine
+   separately.
+3. Run `npm run indexnow` after each content deploy.
+4. Read the homepage artwork pilot after it ends on 2027-01-31. Do not change
+   the homepage hero or layout before then.
 
-- **Read the monthly reference-check issue.** Dead or mismatched citations
-  fail the run and open one GitHub issue.
-- **About 25 links cannot be checked by script** (IASP, CDC, JAMA, investor
-  pages refuse automated requests). Open them by hand once a quarter.
-- **Three citations point at archive.org copies** because FDA and ABMS
-  removed the originals. Replace them if the agencies republish.
-- **The pipeline tracker promises quarterly updates.** Entries are current
-  to 2026-11 except Evoke (2026-08) and Tanezumab (2021-12, discontinued).
-  Next sweep due February 2027.
+## 4. Existing content
 
----
+Let the search data set the order.
 
-## 5. Priority 4 — Next content wave (after §3 has data)
+- **Citations.** Read the monthly reference check
+  (`.github/workflows/reference-check.yml`). It opens a GitHub issue when a
+  citation is dead or mismatched. Some publishers refuse automated requests,
+  so open those links by hand once a quarter.
+- **Archived sources.** Three citations point at archive.org copies because
+  FDA and ABMS moved or removed the originals. Replace them if the agencies
+  republish.
+- **Pipeline tracker.** It is updated quarterly. `LAST_REVIEWED` in
+  `src/lib/pipeline.ts` holds the last sweep.
+- **Existing guides.** Improve pages that readers already find before adding
+  new ones.
 
-Let the search reports reorder this list.
+## On hold
 
-**Conditions**
-- Carpal tunnel and entrapment neuropathies.
-- Pain in older adults; pain in pregnancy.
-- Hand osteoarthritis, if joint-specific queries justify a third joint page.
+- **New articles.** Restart when a first reviewer is in place and the search
+  data shows a gap. Ideas so far: carpal tunnel and other nerve entrapments,
+  pain in older adults, pain in pregnancy and hand osteoarthritis.
+- **The directory.** No clinician directory for now.
 
-**Treatments**
-- Spinal cord stimulation as its own page (now split between
-  `interventional-procedures` and `future/neuromodulation`).
-- Acupuncture, TENS, and complementary approaches.
+## Not planned
 
-Every new page: template in `CONTENT-INTAKE.md` §3, at least three primary
-sources, every figure taken from a source read while drafting,
-`npm run check:refs -- --only=<hub>/<slug>` clean, links in all three
-directions, and into the review queue the day it ships.
-
----
-
-## 6. Priority 5 — Trust surface polish (after the first byline)
-
-- Reviewer profiles with photos and NPI numbers; the `Reviewer` type
-  supports both.
-- A "what changed in review" note (`review.note`) on every reviewed page.
-- Link the editorial board and policy from each article's byline.
-
----
-
-## 7. Small engineering items
-
-- **Tests for the pure logic.** Done: `npm test` runs `node:test` suites for
-  `search()` ranking in `src/lib/search.ts` and the `looksLike`/`words` title
-  matcher in `scripts/check-references.ts`, the two pieces easiest to break
-  silently. `npm test` runs in the `verify` CI job between lint and build.
-- **Search analytics.** Nothing records what people search for and fail to
-  find. The privacy policy states that search terms never leave the
-  device, so any logging would need that page changed first.
-
----
-
-## 8. Not now
-
-- **Redesign, new brand assets, or animation work.**
-- **A CMS or Markdown pipeline for articles.** Typed records plus the lint
-  still work at 53 pages. Glossary terms are the one exception: they live in
-  `glossary/*.md`.
-- **Internationalization / non-US help lines.**
-- **Newsletter, comments, accounts.**
-
----
-
-## 9. The order, in one glance
-
-1. Set `editorialEmail`; send the reviewer email; pre-build the packets.
-2. Wire Search Console and Bing; run IndexNow; one report a month.
-3. Read the monthly reference-check issue; hand-check the blocked links
-   quarterly.
-4. Write the next content wave in the order the data says.
-5. Polish the trust surface once the first byline is live.
+- Redesigns, new brand assets or animation.
+- A CMS for articles. Glossary terms already live in `glossary/*.md`.
+- Help lines outside the US, and translation.
+- Newsletter, comments or accounts.
+- Logging what people search for. The privacy policy would need to change
+  first.

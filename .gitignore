@@ -54,3 +54,6 @@ reports/review/
 # Generated from the article components before dev and build
 /src/generated/
 /public/clinical/avif/
+
+# private reviewer recruitment notes (pay, sourcing, verification)
+/reviewer-private.md

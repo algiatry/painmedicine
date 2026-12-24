@@ -92,7 +92,7 @@ export default async function ReviewerPage({
           </h1>
           <p className="text-lg text-body">{r.headline}</p>
           <p className="text-sm text-subtle">
-            On the board since {formatDate(r.joinedAt)}
+            Medical reviewer since {formatDate(r.joinedAt)}
           </p>
         </div>
       </header>

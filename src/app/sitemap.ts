@@ -25,7 +25,7 @@ const STATIC_PAGES: { path: string; lastModified: string }[] = [
   { path: "/pain-diary", lastModified: "2026-12-20" },
   { path: "/visit-checklist", lastModified: "2026-12-20" },
   { path: "/glossary", lastModified: "2026-12-23" },
-  { path: "/reviewers", lastModified: "2026-12-20" },
+  { path: "/reviewers", lastModified: "2026-12-24" },
   { path: "/privacy", lastModified: "2026-12-20" },
   { path: "/terms", lastModified: "2026-12-23" },
 ];

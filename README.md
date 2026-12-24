@@ -34,7 +34,7 @@ Read the full [editorial policy](https://painmedicine.com/about).
 ## Help improve a guide
 
 - **Report an error.** [Open an issue](https://github.com/algiatry/painmedicine/issues/new) with the page address and a source if you have one. Issues are public, so leave out personal and medical details.
-- **Review as a clinician.** Physicians in pain medicine and related specialties, and clinical pharmacists, can read about the [editorial board](https://painmedicine.com/reviewers) and the [reviewer brief](REVIEWER-BRIEF.md).
+- **Review as a clinician.** Physicians in pain medicine and related specialties, and clinical pharmacists, can read about [medical review](https://painmedicine.com/reviewers) and the [reviewer brief](REVIEWER-BRIEF.md).
 - **Write or edit.** Start with the [content rules](CONTENT-TEMPLATE.md) and [page templates](CONTENT-INTAKE.md).
 
 ## Reuse
