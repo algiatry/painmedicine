@@ -4,17 +4,30 @@ import { SITE } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
 import { REVIEWERS } from "@/lib/reviewers";
 import { ALL_ARTICLES } from "@/lib/articles";
+import { launchArticles } from "@/lib/launchSet";
 import { HUBS } from "@/lib/hubs";
 import { observatory } from "@/lib/observatory";
 import { researchTopics } from "@/lib/researchTopics";
 import { type PageMeta, breadcrumbList, jsonLdGraph, verifiedReviewer } from "@/lib/schema";
 
 export const metadata = pageMetadata({
-  title: "Medical Review Process and Editorial Board",
+  title: "Medical Review Process and How to Join",
   description:
-    "See the checklist for medical review, how to identify a signed review and what clinicians need to join the editorial board.",
+    "See the checklist for medical review, how to identify a signed review and how clinicians can apply to review our guides.",
   path: "/reviewers",
 });
+
+const link = "text-brand underline underline-offset-2";
+
+/** From application to byline. */
+const STEPS = [
+  ["You apply.", "Tell us your specialty, your certifying board and any conflicts of interest."],
+  ["We verify.", "We check your license and board certification in public registries."],
+  ["We agree on terms.", "Scope, pay and how you will be named are set out in writing before any work starts."],
+  ["You review.", "Each page arrives with its sources and the checklist below. We revise until you are comfortable with it."],
+  ["You sign off.", "You complete a short attestation and consent to be named."],
+  ["We publish.", "The page shows your name, credentials and review date, linked to your public profile."],
+];
 
 /** The public version of the reviewer checklist (CONTENT-INTAKE.md §5). */
 const CHECKLIST = [
@@ -31,6 +44,7 @@ const CHECKLIST = [
 export default function ReviewersPage() {
   const pages: PageMeta[] = [...ALL_ARTICLES, ...HUBS, observatory, ...researchTopics];
   const reviewedCount = pages.filter((a) => verifiedReviewer(a.status, a.review)).length;
+  const launch = launchArticles();
 
   return (
     <article className="editorial-shell space-y-10">
@@ -38,12 +52,12 @@ export default function ReviewersPage() {
         data={jsonLdGraph(
           breadcrumbList([
             { name: "Home", path: "/" },
-            { name: "Editorial board", path: "/reviewers" },
+            { name: "Medical review", path: "/reviewers" },
           ]),
           REVIEWERS.length > 0 && {
             "@type": "ItemList",
             "@id": `${SITE.url}/reviewers#board`,
-            name: `${SITE.name} editorial board`,
+            name: `${SITE.name} medical reviewers`,
             // Each Person is declared on its own profile page; reference it.
             itemListElement: REVIEWERS.map((r, i) => ({
               "@type": "ListItem",
@@ -56,7 +70,7 @@ export default function ReviewersPage() {
 
       <header className="editorial-header space-y-4">
         <p className="text-sm font-semibold uppercase tracking-widest text-brand">
-          Editorial board
+          Medical review
         </p>
         <h1 className="editorial-title">
           How medical review works
@@ -65,6 +79,12 @@ export default function ReviewersPage() {
           Look below a guide&rsquo;s title to see whether a clinician has signed off.
           You can check the evidence yourself by following the references in a guide
           or opening the study records in the research observatory.
+        </p>
+        <p className="text-body">
+          Are you a clinician?{" "}
+          <a href="#join" className="font-semibold text-brand-strong underline underline-offset-2">
+            See what reviewing involves
+          </a>
         </p>
       </header>
 
@@ -98,18 +118,11 @@ export default function ReviewersPage() {
         </p>
       </section>
 
-      <section aria-labelledby="board-heading" className="space-y-5">
-        <h2 id="board-heading" className="text-2xl sm:text-[1.75rem] font-bold tracking-tight text-ink">
-          Medical reviewers
-        </h2>
-        {REVIEWERS.length === 0 ? (
-          <div className="rounded-md border border-line bg-well px-5 py-4 text-body">
-            <p>
-              We are recruiting clinicians. We verify credentials before
-              publishing a reviewer&rsquo;s profile.
-            </p>
-          </div>
-        ) : (
+      {REVIEWERS.length > 0 && (
+        <section aria-labelledby="board-heading" className="space-y-5">
+          <h2 id="board-heading" className="text-2xl sm:text-[1.75rem] font-bold tracking-tight text-ink">
+            Medical reviewers
+          </h2>
           <ul className="grid gap-4 sm:grid-cols-2">
             {REVIEWERS.map((r) => (
               <li
@@ -126,7 +139,80 @@ export default function ReviewersPage() {
               </li>
             ))}
           </ul>
+        </section>
+      )}
+
+      <section id="join" aria-labelledby="join-heading" className="scroll-mt-[var(--sticky-clearance)] space-y-4 text-body">
+        <h2 id="join-heading" className="text-2xl sm:text-[1.75rem] font-bold tracking-tight text-ink">
+          Join as a medical reviewer
+        </h2>
+        <p>
+          {REVIEWERS.length === 0 && "We do not have a medical reviewer yet. "}
+          We are recruiting board-certified physicians in pain medicine,
+          anesthesiology, physical medicine and rehabilitation, neurology and
+          closely related specialties, plus clinical pharmacists for medication
+          pages.
+        </p>
+        <ul className="list-disc pl-6 space-y-2">
+          <li>
+            <strong>The work.</strong> You check drafted, cited guides for
+            accuracy. You do not write from scratch, and you never give
+            individual medical advice.
+          </li>
+          <li>
+            <strong>The time.</strong> A page typically takes 30 to 60 minutes.
+            The work is remote and on your own schedule.
+          </li>
+          <li>
+            <strong>The terms.</strong> The work is paid. Terms are agreed in
+            writing before it starts.
+          </li>
+          <li>
+            <strong>What we publish.</strong> A profile with your credentials,
+            affiliations, public registry links and disclosures, and a byline
+            with the review date on every page you approve. Nothing else
+            without your consent.
+          </li>
+        </ul>
+        {SITE.editorialEmail ? (
+          <p>
+            Write to{" "}
+            <a href={`mailto:${SITE.editorialEmail}`} className={link}>
+              {SITE.editorialEmail}
+            </a>{" "}
+            with your specialty and certifying board. We reply with the
+            reviewer brief and a first page to look at.
+          </p>
+        ) : (
+          <p className="rounded-md border border-line bg-well px-5 py-4">
+            Applications are not open yet. We are setting up a contact address
+            and will post it here.
+          </p>
         )}
+
+        <h3 className="pt-2 text-xl font-semibold text-ink">From application to byline</h3>
+        <ol className="list-decimal pl-6 space-y-2">
+          {STEPS.map(([step, detail]) => (
+            <li key={step}>
+              <strong>{step}</strong> {detail}
+            </li>
+          ))}
+        </ol>
+
+        <h3 className="pt-2 text-xl font-semibold text-ink">The first {launch.length} pages</h3>
+        <p>
+          Review starts with these guides. One reviewer can cover them all, or a
+          physician and a pharmacist can share them.
+        </p>
+        <ul className="grid gap-x-8 sm:grid-cols-2">
+          {launch.map((a) => (
+            <li key={a.slug}>
+              <Link href={`/${a.hub}/${a.slug}`} prefetch={false} className={`${link} block w-fit py-2.5`}>
+                {a.title}
+              </Link>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section aria-labelledby="standard-heading" className="space-y-4">
@@ -155,58 +241,6 @@ export default function ReviewersPage() {
           withdraw their name from any page at any time, which returns it to
           &ldquo;not yet medically reviewed.&rdquo;
         </p>
-      </section>
-
-      <section aria-labelledby="join-heading" className="space-y-4">
-        <h2 id="join-heading" className="text-2xl sm:text-[1.75rem] font-bold tracking-tight text-ink">
-          Join the board
-        </h2>
-        <p className="text-body">
-          We are recruiting board-certified physicians in pain medicine,
-          anesthesiology, physical medicine and rehabilitation, neurology, and
-          closely related specialties, plus clinical pharmacists for medication
-          pages. The work is remote, asynchronous, flexible, and paid. You
-          review pre-drafted, pre-cited educational content; you do not write
-          from scratch and you never give individual medical advice.
-        </p>
-        <ul className="list-disc pl-6 space-y-2 text-body">
-          <li>
-            <strong>What you get.</strong> A public profile here with your
-            credentials, affiliations, and verified identity links, and a
-            byline on every page you approve.
-          </li>
-          <li>
-            <strong>What we verify.</strong> Board certification and licensure
-            through public registries before any name is published.
-          </li>
-          <li>
-            <strong>What we publish.</strong> Your name, credential line
-            exactly as you specify it, review dates, and any disclosures you
-            make. Nothing else without your consent.
-          </li>
-        </ul>
-        {SITE.editorialEmail ? (
-          <p className="text-body">
-            Write to{" "}
-            <a
-              href={`mailto:${SITE.editorialEmail}`}
-              className="text-brand underline underline-offset-2"
-            >
-              {SITE.editorialEmail}
-            </a>{" "}
-            with your specialty and certifying board. We reply with the
-            reviewer brief and a first page to look at.
-          </p>
-        ) : (
-          <p className="text-body">
-            See{" "}
-            <Link href="/about" className="text-brand underline underline-offset-2">
-              About &amp; editorial policy
-            </Link>{" "}
-            for the standard behind the site. A contact route for applications
-            is being set up.
-          </p>
-        )}
       </section>
     </article>
   );

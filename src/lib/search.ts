@@ -284,10 +284,11 @@ export function buildSearchIndex(): SearchEntry[] {
       body: "sources review corrections funding independence",
     },
     {
-      title: "Editorial board",
+      title: "Medical review",
       href: "/reviewers",
       section: "Page",
-      summary: "How medical review works, what reviewers check and how to join the board.",
+      summary: "How medical review works, what reviewers check and how to join.",
+      aliases: "editorial board medical reviewers",
       body: "reviewers physicians credentials medically reviewed",
     },
   ];

@@ -76,13 +76,13 @@ export default function AboutPage() {
 
       <section className="space-y-4">
         <h2 className="text-2xl sm:text-[1.75rem] font-bold tracking-tight text-ink">
-          Join the editorial board
+          Become a medical reviewer
         </h2>
         <p className="text-body">
           We invite qualified clinicians to review guides against their cited
           sources. Reviewers who sign off on a guide have a public profile on our{" "}
           <Link href="/reviewers" className="text-brand underline underline-offset-2">
-            editorial board
+            medical review page
           </Link>
           . Positions are open, paid, remote, and asynchronous. Reviewers
           assess pre-drafted, pre-cited educational content against a written
@@ -110,7 +110,7 @@ export default function AboutPage() {
         <p className="text-body">
           Interested? See the{" "}
           <Link href="/reviewers" className="text-brand underline underline-offset-2">
-            editorial board page
+            medical review page
           </Link>{" "}
           for the standard we review against and how to get in touch.
         </p>

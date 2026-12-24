@@ -9,7 +9,7 @@
  * Nothing below is fabricated: the array stays empty until a credentialed
  * reviewer has completed the attestation in CONTENT-INTAKE.md §6 and
  * consented to publication. Fill in every field from their own attestation
- * and verification (NPI / ABMS lookup – REVIEWER-BRIEF.md "Before you engage").
+ * and from checks against public registries (NPI, ABMS, state license boards).
  */
 
 export type Reviewer = {
@@ -38,7 +38,7 @@ export type Reviewer = {
   disclosures: string;
   /** Optional headshot under /public, e.g. "/reviewers/jane-doe.jpg". */
   photo?: string;
-  /** ISO date the reviewer joined the editorial board. */
+  /** ISO date the reviewer joined as a medical reviewer. */
   joinedAt: string;
 };
 

@@ -92,7 +92,7 @@ export default function ConditionsHub({ hub }: { hub: Hub }) {
           <p>Our editorial policy explains how we choose sources, review guides and handle corrections.</p>
           <div className="mt-3 flex flex-wrap gap-x-6 font-semibold text-brand-strong underline underline-offset-4">
             <Link prefetch={false} href="/about" className="py-2">Editorial policy</Link>
-            <Link prefetch={false} href="/reviewers" className="py-2">Editorial board</Link>
+            <Link prefetch={false} href="/reviewers" className="py-2">Medical review</Link>
           </div>
         </div>
         <div className="editorial-reading space-y-4">

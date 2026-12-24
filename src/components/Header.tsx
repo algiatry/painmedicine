@@ -70,7 +70,7 @@ export default function Header() {
               </span>
             </button>
             {[
-              ["/illustrations", "Illustration library"],
+              ["/find-help", "Find help"],
               ["/conditions", "Conditions"],
               ["/treatments", "Treatments"],
               ["/pain-relief-today", "Relief today"],
