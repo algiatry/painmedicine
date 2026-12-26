@@ -2501,7 +2501,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     status: "sourced",
     lastUpdated: "2026-12-26",
     answer:
-      "Suzetrigine (Journavx) blocks the NaV1.8 sodium channel on peripheral pain nerves. The FDA approved it in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Phase 2 and 3 surgical-pain trials beat placebo. Headache and nausea were common. Diabetic nerve pain uses are still in studies.",
+      "Suzetrigine (Journavx) blocks the NaV1.8 sodium channel on peripheral pain nerves. The FDA approved it in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Phase 2 and 3 surgical-pain trials beat placebo. Itching, muscle spasms and rash were more common than with placebo. Diabetic nerve pain uses are still in studies.",
     faqs: [
       {
         question: "What is Journavx?",
@@ -2521,7 +2521,7 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         question: "What are the side effects?",
         answer:
-          "Headache, nausea, constipation, and dizziness were common in the acute-pain trials. It is still a new class. Unusual symptoms should go back to the prescriber.",
+          "In the label's surgery trials, itching, muscle spasms, rash and a raised muscle enzyme on blood tests were more common than with placebo. Nausea or vomiting was less common than with placebo. It is still a new class. Unusual symptoms should go back to the prescriber.",
       },
       {
         question: "Is this the same as the pipeline page?",
@@ -2568,9 +2568,9 @@ export const TREATMENT_ARTICLES: Article[] = [
           option: "Suzetrigine (Journavx)",
           mechanism: "Blocks the NaV1.8 sodium channel on peripheral pain nerves.",
           onset: "Half of patients noticed some relief within 34 minutes in one surgery trial and 60 minutes in another. Meaningful relief typically took about 2 hours and 4 hours.",
-          tradeoffs: "Headache, nausea, constipation and dizziness were common in the acute-pain trials.",
+          tradeoffs: "Itching, muscle spasms, rash and a raised muscle enzyme on blood tests were more common than with placebo.",
           organ: "The label says to avoid it with severe liver disease or very low kidney function (eGFR below 15). Moderate liver disease can raise the risk of side effects.",
-          interactions: "Can interact with other medicines.",
+          interactions: "Must not be taken with strong CYP3A inhibitors, which raise its levels. Avoid grapefruit. Some hormonal birth control may not work as well.",
           status: {
             label: "FDA-approved for moderate-to-severe acute pain in adults (January 2025).",
             source: { label: "FDA announcement", url: "https://www.fda.gov/news-events/press-announcements/fda-approves-novel-non-opioid-treatment-moderate-severe-acute-pain" },

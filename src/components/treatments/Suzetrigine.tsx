@@ -34,7 +34,8 @@ export default function Suzetrigine({ article }: { article: Article }) {
           </>,
           <>
             Phase 3 trials after bunionectomy and abdominoplasty beat
-            placebo on pain scores. Headache and nausea were common.
+            placebo on pain scores. Itching, muscle spasms and rash were
+            more common than with placebo.
           </>,
           <>
             Chronic uses, including diabetic nerve pain, are{" "}
@@ -89,8 +90,7 @@ export default function Suzetrigine({ article }: { article: Article }) {
         </Link>
         , is a research question. Using
         suzetrigine as a long-term nerve-pain tablet is using it off
-        the approved map. Side effects in the acute trials included
-        headache, nausea, constipation, and dizziness.
+        the approved map.
       </P>
       <P>
         Looking for another Vertex medicine? The{" "}
@@ -98,6 +98,42 @@ export default function Suzetrigine({ article }: { article: Article }) {
         covers a separate investigational drug and explains what its diabetic
         nerve pain study measures.
       </P>
+      <H2 id="safety">Side effects and interactions</H2>
+      <P>
+        In the label&rsquo;s surgery trials, itching, muscle spasms, rash
+        and a raised muscle enzyme on blood tests were more common with
+        suzetrigine than with placebo. Nausea or vomiting was less common
+        than with placebo.
+      </P>
+      <P>
+        Tell your prescriber and pharmacist about everything you take. The{" "}
+        <a className={link} href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0976da4-1d20-4517-945c-b60ed2f41c12" rel="noreferrer">
+          FDA label
+        </a>{" "}
+        includes these warnings:
+      </P>
+      <ul className="my-4 list-disc space-y-2 ps-6 text-body">
+        <li>
+          <strong>Strong CYP3A inhibitors.</strong> These medicines raise
+          suzetrigine levels and must not be taken with it. Moderate inhibitors
+          raise them too, so ask a pharmacist to check your list.
+        </li>
+        <li>
+          <strong>Grapefruit.</strong> Avoid food and drinks that contain it
+          during treatment.
+        </li>
+        <li>
+          <strong>Hormonal birth control.</strong> Some types may not work as
+          well. Unless the progestin is levonorgestrel or norethindrone, the
+          label advises adding a nonhormonal method, such as condoms, or
+          switching to another form. This applies during treatment and for 28
+          days afterward.
+        </li>
+        <li>
+          <strong>Other medicines.</strong> Some can make suzetrigine work
+          less well, and it can weaken some others.
+        </li>
+      </ul>
       <H2 id="fit">How this sits</H2>
       <P>
         Questions for a clinician: is the pain acute, is this on the

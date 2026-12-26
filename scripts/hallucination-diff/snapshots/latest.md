@@ -187,11 +187,11 @@ Ask:
 
 Our answer:
 
-> Suzetrigine (Journavx) blocks the NaV1.8 sodium channel on peripheral pain nerves. The FDA approved it in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Phase 2 and 3 surgical-pain trials beat placebo. Headache and nausea were common. Diabetic nerve pain uses are still in studies.
+> Suzetrigine (Journavx) blocks the NaV1.8 sodium channel on peripheral pain nerves. The FDA approved it in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Phase 2 and 3 surgical-pain trials beat placebo. Itching, muscle spasms and rash were more common than with placebo. Diabetic nerve pain uses are still in studies.
 
 > No. The FDA approved suzetrigine in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Vertex has described Phase 3 diabetic-neuropathy studies as ongoing. Until the label changes, those uses are research, not the approved job.
 
-- **Suzetrigine (Journavx)**: FDA-approved for moderate-to-severe acute pain in adults (January 2025). Cautions: The label says to avoid it with severe liver disease or very low kidney function (eGFR below 15). Moderate liver disease can raise the risk of side effects. Can interact with other medicines.
+- **Suzetrigine (Journavx)**: FDA-approved for moderate-to-severe acute pain in adults (January 2025). Cautions: The label says to avoid it with severe liver disease or very low kidney function (eGFR below 15). Moderate liver disease can raise the risk of side effects. Must not be taken with strong CYP3A inhibitors, which raise its levels. Avoid grapefruit. Some hormonal birth control may not work as well.
 - **VX-993**: Not FDA-approved. In Phase 2 for diabetic nerve pain. Development as a stand-alone acute pain treatment stopped. Cautions: TODO: verify
 - **Cebranopadol**: Not FDA-approved. Two Phase 3 surgical pain trials are complete. The company announced a US application on November 9, 2026. Cautions: TODO: verify
 
