@@ -1,4 +1,5 @@
 import { candidate, observatory, topics } from "./observatory";
+import { medicalTrial } from "./schema";
 
 export type Study = {
   name: string;
@@ -116,4 +117,15 @@ export function studySource(study: Study) {
     title: `${studyTitle(study)} · ClinicalTrials.gov · ${study.id}`,
     url: "https://clinicaltrials.gov/study/" + study.id,
   };
+}
+
+/** One MedicalTrial per study card, using only what the card shows. */
+export function trialNodes(page: (typeof researchTopics)[number]) {
+  return page.studies.map(study => medicalTrial(page.path, {
+    ...study,
+    title: studyTitle(study),
+    subject: study.name,
+    condition: page.topic.name,
+    url: studySource(study).url,
+  }));
 }

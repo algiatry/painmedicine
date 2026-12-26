@@ -65,8 +65,9 @@ export type PageMeta = {
 /* Structured data (JSON-LD)                                           */
 /*                                                                    */
 /* Every page emits ONE <JsonLd> holding a single @graph (see         */
-/* jsonLdGraph). The Organization and WebSite nodes are declared only */
-/* on the homepage; every other node points at them by @id.           */
+/* jsonLdGraph). The homepage declares the full Organization and      */
+/* WebSite. Medical pages repeat a short Organization node so author  */
+/* and publisher resolve without fetching another page.               */
 /* ------------------------------------------------------------------ */
 
 export const ORGANIZATION_ID = `${SITE.url}/#organization`;
@@ -87,17 +88,24 @@ export function jsonLdGraph(...nodes: (JsonLdNode | false | null | undefined)[])
   };
 }
 
-/** The site's publisher. Declared once, on the homepage. */
-export function organization(): JsonLdNode {
+/** The publisher as shown on every page: name, logo and editorial policy link. */
+export function publisher(): JsonLdNode {
   return {
     "@type": "Organization",
     "@id": ORGANIZATION_ID,
     name: SITE.name,
     url: SITE.url,
-    description: SITE.definition,
     logo: `${SITE.url}/icon-512.png`,
+    publishingPrinciples: `${SITE.url}/about#editorial-policy`,
+  };
+}
+
+/** Full node for the homepage, where SITE.definition is rendered. */
+export function organization(): JsonLdNode {
+  return {
+    ...publisher(),
+    description: SITE.definition,
     image: `${SITE.url}/opengraph-image`,
-    publishingPrinciples: `${SITE.url}/about`,
   };
 }
 
@@ -165,6 +173,84 @@ export function aboutFor(hub: string, name: string, isHubPage = false) {
   return { "@type": type, name };
 }
 
+/**
+ * What a guide is about when its hub alone gives the wrong type. Every string
+ * here must be visible on that guide (scripts/check-rendered.py verifies it).
+ * Leave approval status out unless the guide states it with a source.
+ */
+type EntityFacts = {
+  "@type": "Drug" | "MedicalCondition";
+  name: string;
+  proprietaryName?: string;
+  alternateName?: string;
+  legalStatus?: string;
+};
+
+const GUIDE_ENTITIES: Record<string, EntityFacts> = {
+  "/treatments/suzetrigine": {
+    "@type": "Drug", name: "Suzetrigine", proprietaryName: "Journavx", alternateName: "VX-548",
+  },
+  "/treatments/ketamine": { "@type": "Drug", name: "Ketamine" },
+  "/treatments/buprenorphine-for-pain": { "@type": "Drug", name: "Buprenorphine" },
+  "/future-of-pain-medicine/vx-993": { "@type": "Drug", name: "VX-993" },
+  "/future-of-pain-medicine/cebranopadol": { "@type": "Drug", name: "Cebranopadol" },
+  "/treatments/piriformis-syndrome": { "@type": "MedicalCondition", name: "Piriformis syndrome" },
+};
+
+/** Guides about reading or comparing evidence, rather than about one therapy. */
+const TOPIC_GUIDES = new Set([
+  "/future-of-pain-medicine/reading-clinical-trials",
+  "/future-of-pain-medicine/pipeline",
+  "/treatments/comparing-your-options",
+]);
+
+/**
+ * The page's main entity, or undefined for guides about pain in general
+ * (those keep a plain `about`). Pair with medicalWebPage({ mainEntity }).
+ */
+export function guideEntity(hub: string, slug: string, title: string): JsonLdNode | undefined {
+  const path = `/${hub}/${slug}`;
+  const id = `${abs(path)}#entity`;
+  const facts = GUIDE_ENTITIES[path];
+  if (facts) return { "@id": id, ...facts };
+  if (TOPIC_GUIDES.has(path)) return undefined;
+  if (hub === "conditions") return { "@type": "MedicalCondition", "@id": id, name: title };
+  if (hub === "treatments") return { "@type": "MedicalTherapy", "@id": id, name: title };
+  return undefined;
+}
+
+export type TrialRecord = {
+  id: string;
+  title: string;
+  subject: string;
+  condition: string;
+  phase: string;
+  status: "Completed" | "Suspended" | "Recruiting" | "Active, not recruiting";
+  question: string;
+  url: string;
+};
+
+/**
+ * One registry record. schema.org has no trial phase property, so the phase
+ * goes in disambiguatingDescription; `code` is its documented home for a
+ * ClinicalTrials.gov identifier.
+ */
+export function medicalTrial(path: string, trial: TrialRecord): JsonLdNode {
+  return {
+    "@type": "MedicalTrial",
+    "@id": `${abs(path)}#${trial.id}`,
+    name: trial.title,
+    description: trial.question,
+    disambiguatingDescription: `Phase ${trial.phase}`,
+    code: { "@type": "MedicalCode", codeValue: trial.id, codingSystem: "ClinicalTrials.gov" },
+    status: `https://schema.org/${trial.status === "Active, not recruiting" ? "ActiveNotRecruiting" : trial.status}`,
+    healthCondition: { "@type": "MedicalCondition", name: trial.condition },
+    studySubject: { "@type": "MedicalEntity", name: trial.subject },
+    url: `${abs(path)}#${trial.id}`,
+    sameAs: trial.url,
+  };
+}
+
 export type CitationSource = { title: string; url: string; source?: string };
 
 export function medicalWebPage(meta: {
@@ -177,6 +263,8 @@ export function medicalWebPage(meta: {
   review?: PageReview;
   status: ReviewStatus;
   about?: JsonLdNode | { "@type": string; name: string };
+  /** Nodes in the same graph that this page is mainly about. */
+  mainEntity?: JsonLdNode[];
   citations?: CitationSource[];
   /** Emit `breadcrumb` → `${url}#breadcrumb` (pair with breadcrumbList). */
   breadcrumb?: boolean;
@@ -202,6 +290,9 @@ export function medicalWebPage(meta: {
     publisher: ORG_REF,
     specialty: PAIN_MEDICINE_SPECIALTY,
     ...(meta.about ? { about: meta.about } : {}),
+    ...(meta.mainEntity?.length
+      ? { mainEntity: meta.mainEntity.map(refTo), ...(meta.about ? {} : { about: meta.mainEntity.map(refTo) }) }
+      : {}),
     ...(meta.breadcrumb ? { breadcrumb: { "@id": `${url}#breadcrumb` } } : {}),
     ...(meta.citations?.length
       ? {
@@ -213,7 +304,7 @@ export function medicalWebPage(meta: {
         }
       : {}),
     ...(meta.review && profile
-      ? { reviewedBy: personJsonLd(profile), lastReviewed: meta.review.reviewedAt }
+      ? { reviewedBy: { "@id": personId(profile) }, lastReviewed: meta.review.reviewedAt }
       : {}),
   };
 }
@@ -242,24 +333,59 @@ export function article(meta: {
   };
 }
 
-/** schema.org Person for a reviewer profile (reviewedBy + /reviewers/[slug]). */
-export function personJsonLd(r: Reviewer): JsonLdNode {
+/**
+ * The complete graph for a medical page. Every template and test builds its
+ * JSON-LD here, so the reviewer node appears exactly when the byline does.
+ */
+export function medicalPageGraph(
+  page: Omit<Parameters<typeof medicalWebPage>[0], "mainEntity" | "breadcrumb">,
+  { trail, entities = [], faqs = [], extra }: {
+    trail?: { name: string; path: string }[];
+    entities?: JsonLdNode[];
+    faqs?: { question: string; answer: string }[];
+    extra?: JsonLdNode | false;
+  } = {},
+) {
+  const reviewer = verifiedReviewer(page.status, page.review);
+  return jsonLdGraph(
+    medicalWebPage({ ...page, mainEntity: entities, breadcrumb: Boolean(trail) }),
+    publisher(),
+    ...entities,
+    reviewer && reviewerNode(reviewer),
+    trail && breadcrumbList(trail),
+    faqs.length > 0 && faqPage(page.path, faqs),
+    extra,
+  );
+}
+
+const refTo = (node: JsonLdNode) => ({ "@id": node["@id"] });
+const personId = (r: Reviewer) => `${SITE.url}/reviewers/${r.slug}#person`;
+
+/** Who reviewed a guide. The bio, photo and NPI stay on the profile that shows them. */
+export function reviewerNode(r: Reviewer): JsonLdNode {
   return {
     "@type": "Person",
-    "@id": `${SITE.url}/reviewers/${r.slug}#person`,
+    "@id": personId(r),
     name: r.name,
     honorificSuffix: r.credentials,
-    jobTitle: r.headline,
-    description: r.bio[0],
     url: `${SITE.url}/reviewers/${r.slug}`,
-    ...(r.photo ? { image: `${SITE.url}${r.photo}` } : {}),
     ...(r.affiliations?.length
       ? { affiliation: r.affiliations.map((name) => ({ "@type": "Organization", name })) }
       : {}),
+    ...(r.sameAs.length ? { sameAs: r.sameAs } : {}),
+  };
+}
+
+/** Full schema.org Person for the profile page, /reviewers/[slug]. */
+export function personJsonLd(r: Reviewer): JsonLdNode {
+  return {
+    ...reviewerNode(r),
+    jobTitle: r.headline,
+    ...(r.bio.length ? { description: r.bio[0] } : {}),
+    ...(r.photo ? { image: `${SITE.url}${r.photo}` } : {}),
     ...(r.npi
       ? { identifier: { "@type": "PropertyValue", propertyID: "NPI", value: r.npi } }
       : {}),
-    sameAs: r.sameAs,
   };
 }
 

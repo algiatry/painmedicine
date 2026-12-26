@@ -9,7 +9,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import ReviewByline from "@/components/ReviewByline";
-import { aboutFor, breadcrumbList, faqPage, jsonLdGraph, medicalWebPage } from "@/lib/schema";
+import { aboutFor, medicalPageGraph } from "@/lib/schema";
 import { HUBS, getHub } from "@/lib/hubs";
 import { pageMetadata } from "@/lib/metadata";
 import ArticleEmblem from "@/components/ArticleEmblem";
@@ -54,21 +54,19 @@ export default async function HubPage({
   // fallback template) and the future hub's visible TreatmentAccess list.
   const metadata = (
     <JsonLd
-      data={jsonLdGraph(
-        medicalWebPage({
-          title: hub.heading,
-          description: hub.description,
-          path: `/${hub.slug}`,
-          lastUpdated: hub.lastUpdated,
-          publishedAt: hub.publishedAt,
-          review: hub.review,
-          status: hub.status,
-          about: aboutFor(hub.slug, hub.heading, true),
-          breadcrumb: true,
-        }),
-        breadcrumbList([{ name: "Home", path: "/" }, { name: hub.title, path: `/${hub.slug}` }]),
-        questions.length > 0 && faqPage(`/${hub.slug}`, questions.map(({ question, answer }) => ({ question, answer }))),
-      )}
+      data={medicalPageGraph({
+        title: hub.heading,
+        description: hub.description,
+        path: `/${hub.slug}`,
+        lastUpdated: hub.lastUpdated,
+        publishedAt: hub.publishedAt,
+        review: hub.review,
+        status: hub.status,
+        about: aboutFor(hub.slug, hub.heading, true),
+      }, {
+        trail: [{ name: "Home", path: "/" }, { name: hub.title, path: `/${hub.slug}` }],
+        faqs: questions.map(({ question, answer }) => ({ question, answer })),
+      })}
     />
   );
 

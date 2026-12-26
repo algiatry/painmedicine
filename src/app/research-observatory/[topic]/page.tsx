@@ -7,8 +7,8 @@ import JsonLd from "@/components/JsonLd";
 import ReviewByline, { formatDate } from "@/components/ReviewByline";
 import { pageMetadata } from "@/lib/metadata";
 import { observatory } from "@/lib/observatory";
-import { researchTopics, studySource, studyTitle } from "@/lib/researchTopics";
-import { breadcrumbList, jsonLdGraph, medicalWebPage } from "@/lib/schema";
+import { researchTopics, studySource, studyTitle, trialNodes } from "@/lib/researchTopics";
+import { medicalPageGraph } from "@/lib/schema";
 
 export const dynamicParams = false;
 
@@ -35,9 +35,9 @@ export default async function ResearchPage(props: Props) {
   const posted = page.studies.filter(study => study.hasResults).length;
   return (
     <article className="editorial-shell space-y-7 wrap-anywhere">
-      <JsonLd data={jsonLdGraph(
-        medicalWebPage({ ...page, breadcrumb: true, citations: page.studies.map(studySource) }),
-        breadcrumbList(trail),
+      <JsonLd data={medicalPageGraph(
+        { ...page, citations: page.studies.map(studySource) },
+        { trail, entities: trialNodes(page) },
       )} />
       <Breadcrumbs trail={trail} />
       <header className="flex flex-col items-start gap-5 sm:flex-row sm:items-center">

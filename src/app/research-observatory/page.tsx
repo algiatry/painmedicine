@@ -4,7 +4,7 @@ import JsonLd from "@/components/JsonLd";
 import ReviewByline, { formatDate } from "@/components/ReviewByline";
 import { pageMetadata } from "@/lib/metadata";
 import { candidate, digest, observatory } from "@/lib/observatory";
-import { aboutFor, jsonLdGraph, medicalWebPage } from "@/lib/schema";
+import { aboutFor, medicalPageGraph } from "@/lib/schema";
 import Explorer from "./Explorer";
 
 const meta = { ...observatory, path: "/" + observatory.slug };
@@ -15,7 +15,7 @@ export default function ObservatoryPage() {
   const monthLabel = new Intl.DateTimeFormat("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
   return (
     <article className="wrap-anywhere text-body">
-      <JsonLd data={jsonLdGraph(medicalWebPage({ ...meta, about: aboutFor("future-of-pain-medicine", "", true) }))} />
+      <JsonLd data={medicalPageGraph({ ...meta, about: aboutFor("future-of-pain-medicine", "", true) })} />
       <Explorer>
         <div className="flex flex-wrap items-center justify-between gap-3">
           <ReviewByline referencesHref="#archive" status={meta.status} lastUpdated={meta.lastUpdated} />
