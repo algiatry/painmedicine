@@ -17,10 +17,8 @@ import JsonLd from "@/components/JsonLd";
 import ReviewByline from "@/components/ReviewByline";
 import {
   aboutFor,
-  breadcrumbList,
-  faqPage,
-  jsonLdGraph,
-  medicalWebPage,
+  guideEntity,
+  medicalPageGraph,
 } from "@/lib/schema";
 import { pipelineDataset } from "@/components/future/PipelineTracker";
 import { getHub } from "@/lib/hubs";
@@ -416,29 +414,29 @@ export default async function ArticlePage({
     shortcuts.unshift(...shortcuts.splice(priority, 1));
   }
 
+  const entity = guideEntity(a.hub, a.slug, a.title);
   const trail = breadcrumbTrail({ segments: [a.hub, a.slug], currentLabel: a.title });
 
   return (
     <article data-toc-root className="clinical-guide pb-14">
       <JsonLd
-        data={jsonLdGraph(
-          medicalWebPage({
-            title: a.title,
-            description: a.description,
-            path: articlePath,
-            lastUpdated: a.lastUpdated,
-            publishedAt: a.publishedAt,
-            review: a.review,
-            status: a.status,
-            about: aboutFor(a.hub, a.title),
-            citations: a.references,
-            breadcrumb: true,
-          }),
-          breadcrumbList(trail),
+        data={medicalPageGraph({
+          title: a.title,
+          description: a.description,
+          path: articlePath,
+          lastUpdated: a.lastUpdated,
+          publishedAt: a.publishedAt,
+          review: a.review,
+          status: a.status,
+          about: entity ? undefined : aboutFor(a.hub, a.title, true),
+          citations: a.references,
+        }, {
+          trail,
+          entities: entity ? [entity] : [],
           // Same array the visible FAQ section below maps over.
-          a.faqs.length > 0 && faqPage(articlePath, a.faqs),
-          a.hub === "future-of-pain-medicine" && a.slug === "pipeline" && pipelineDataset(),
-        )}
+          faqs: a.faqs,
+          extra: a.hub === "future-of-pain-medicine" && a.slug === "pipeline" && pipelineDataset(),
+        })}
       />
 
       <header className="guide-hero">
@@ -532,7 +530,7 @@ export default async function ArticlePage({
 
           {Body && (
             <div className="guide-copy editorial-reading mt-6 sm:mt-10">
-              <Body />
+              <Body article={a} />
             </div>
           )}
 

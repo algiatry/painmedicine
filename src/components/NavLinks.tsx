@@ -17,7 +17,6 @@ const groups = [
   {
     title: "Explore relief", art: "pathway",
     links: [
-      ["Pain relief today", "/pain-relief-today"],
       ["Treatments · Compare options", "/treatments"],
       ["Pain by situation", "/pain-relief-by-situation"],
       ["Research Observatory", "/research-observatory"],
@@ -31,7 +30,6 @@ const groups = [
       ["Pain Toolkit", "/pain-toolkit"],
       ["Your first visit", "/what-is-pain-medicine/your-first-visit"],
       ["Visit checklist", "/visit-checklist"],
-      ["Reading paths", "/reading-paths"],
     ],
   },
 ] as const;

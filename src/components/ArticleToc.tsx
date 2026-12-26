@@ -1,6 +1,6 @@
 "use client";
 
-import { track } from "@vercel/analytics";
+import { trackEvent } from "@/lib/analytics";
 import { useEffect, useRef, useState } from "react";
 
 type Heading = { id: string; text: string };
@@ -113,7 +113,7 @@ export default function ArticleToc({
           const target = document.getElementById(id);
           if (!target) return;
           onJump?.(id);
-          if (engagementArticle) track("article_section_jump", { article: engagementArticle, section: id, variant });
+          if (engagementArticle) trackEvent("article_section_jump", { article: engagementArticle, section: id, variant });
           target.tabIndex = -1;
           target.focus({ preventScroll: true });
           target.scrollIntoView();
@@ -137,7 +137,7 @@ export default function ArticleToc({
               href={`#${h.id}`}
               onClick={() => {
                 if (!engagementArticle) return;
-                track("article_section_jump", {
+                trackEvent("article_section_jump", {
                   article: engagementArticle,
                   section: h.id,
                   variant,

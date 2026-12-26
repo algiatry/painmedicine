@@ -1,6 +1,9 @@
 import Link from "next/link";
 import { Figure, H2, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
+import type { Article } from "@/lib/understanding";
 
 const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
@@ -224,7 +227,7 @@ function FitFigure() {
   );
 }
 
-export default function AntidepressantsAndAnticonvulsants() {
+export default function AntidepressantsAndAnticonvulsants({ article }: { article: Article }) {
   return (
     <div>
       <H2 id="compare">Four medicines for nerve pain compared</H2>
@@ -234,34 +237,23 @@ export default function AntidepressantsAndAnticonvulsants() {
         Bring your medicine list to a clinician or pharmacist and ask which
         risks matter in your situation.
       </P>
-      <dl className="my-6 grid gap-4 sm:grid-cols-2">
-        {[
-          ["Gabapentin (Neurontin)", "A seizure medicine that can cause dizziness and sleepiness.", "Could my kidney function or other medicines change the risks?"],
-          ["Pregabalin (Lyrica)", "A seizure medicine that can cause dizziness and swelling in the feet or ankles.", "What should I do if I notice swelling?"],
-          ["Duloxetine (Cymbalta)", "An antidepressant called an SNRI. It can cause nausea and changes in blood pressure.", "How will we check my blood pressure?"],
-          ["Amitriptyline", "A tricyclic antidepressant that can cause dry mouth, constipation and drowsiness.", "Could this affect my balance or alertness the next day?"],
-        ].map(([name, description, question]) => (
-          <div key={name} className="rounded-xl border border-line bg-surface p-4">
-            <dt className="font-bold text-ink">{name}</dt>
-            <dd className="mt-2 text-body">
-              {description}
-              <span className="mt-3 block font-medium">{question}</span>
-            </dd>
-          </div>
-        ))}
-      </dl>
+      <EvidenceTable table={article.evidenceTable} />
+      <P>Questions you could ask about each one:</P>
+      <ul className="my-4 list-disc space-y-2 ps-6 text-body">
+        <li><strong>Gabapentin.</strong> Could my kidney function or other medicines change the risks?</li>
+        <li><strong>Pregabalin.</strong> What should I do if I notice swelling?</li>
+        <li><strong>Duloxetine.</strong> How will we check my blood pressure?</li>
+        <li><strong>Amitriptyline.</strong> Could this affect my balance or alertness the next day?</li>
+      </ul>
       <P>
         <strong>Breathing warning.</strong> Gabapentin and pregabalin can slow
         breathing, particularly with opioids or other sedating medicines.{" "}
         <a href="#risks" className={link}>Check the emergency warning signs</a>.
       </P>
 
-      <H2 id="gabapentin-vs-pregabalin">Gabapentin vs. pregabalin for nerve pain</H2>
+      <AnswerFirst blocks={article.answerFirst} id="gabapentin-vs-pregabalin" />
       <P>
-        Both can help with pain that lingers after shingles. In the U.S.,
-        pregabalin is also approved for painful diabetic neuropathy. Clinicians
-        sometimes prescribe gabapentin for that condition off-label, meaning
-        the FDA has not approved it for that specific use.
+        Off-label means the FDA has not approved a medicine for that specific use.
       </P>
       <P>
         <strong>Why do the milligrams look so different?</strong> As the dose

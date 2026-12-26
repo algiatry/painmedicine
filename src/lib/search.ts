@@ -181,19 +181,11 @@ export function buildSearchIndex(): SearchEntry[] {
 
   const pages = [
     {
-      title: "Pain relief today",
-      href: "/pain-relief-today",
-      section: "Page",
-      summary: "Find self-care, flare, sleep and urgent care guides.",
-      aliases: "I need relief now flare up sleep tonight",
-      body: "simple view night mode",
-    },
-    {
       title: "Pain relief by situation",
       href: "/pain-relief-by-situation",
       section: "Page",
-      summary: "Choose a concern, find guides and print questions for a clinician.",
-      aliases: "pain keeping me awake treatment hasn’t helped alternatives to surgery questions for my doctor",
+      summary: "Choose a concern or a goal, find guides and print questions for a clinician.",
+      aliases: "I need relief now pain relief today flare up sleep tonight reading paths where do I start getting started guides by goal pain keeping me awake treatment hasn’t helped alternatives to surgery questions for my doctor",
       body: "sleep medication specialist appointment new worsening pain",
     },
     ...researchTopics.map(topic => ({
@@ -235,14 +227,6 @@ export function buildSearchIndex(): SearchEntry[] {
       section: "Page",
       summary: "Browse conditions, treatments and research by topic.",
       aliases: "all guides guide library directory",
-      body: "",
-    },
-    {
-      title: "Reading paths by goal",
-      href: "/reading-paths",
-      section: "Page",
-      summary: "Explore daily life, medicine safety, treatment options, clinical trials and preparing for a visit.",
-      aliases: "where do I start getting started guides by goal",
       body: "",
     },
     {

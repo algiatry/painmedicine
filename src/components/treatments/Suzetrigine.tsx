@@ -1,11 +1,14 @@
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
+import type { Article } from "@/lib/understanding";
 
 const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
 
-export default function Suzetrigine() {
+export default function Suzetrigine({ article }: { article: Article }) {
   return (
     <div>
       <P>
@@ -55,6 +58,7 @@ export default function Suzetrigine() {
           <text x="584" y="82" textAnchor="middle" fontSize="12" fill={FIG.textMid}>not this drug&apos;s job</text>
         </svg>
       </Figure>
+      <EvidenceTable table={article.evidenceTable} />
       <H2 id="trials">What the acute-pain trials showed</H2>
       <P>
         Jones and colleagues reported Phase 2 data in the New England
@@ -77,14 +81,13 @@ export default function Suzetrigine() {
       <P>In the <Link className={link} href="/research-observatory/pain-after-surgery">surgical pain trial comparison</Link>, follow the registry records for abdominal and bunion surgery. Both studies measured changes in pain over 48 hours. The separate{" "}
         <Link className={link} href="/future-of-pain-medicine/cebranopadol">cebranopadol trials</Link>{" "}
         used different starting times for counting pain ratings.</P>
-      <H2 id="not-chronic">What it is not</H2>
+      <AnswerFirst blocks={article.answerFirst} id="not-chronic" />
       <P>
         Chronic pain, including{" "}
         <Link href="/conditions/diabetic-neuropathy" className={link}>
           painful diabetic neuropathy
         </Link>
-        , is a research question. Vertex has described Phase 3
-        neuropathy studies as ongoing. Until a label changes, using
+        , is a research question. Using
         suzetrigine as a long-term nerve-pain tablet is using it off
         the approved map. Side effects in the acute trials included
         headache, nausea, constipation, and dizziness.

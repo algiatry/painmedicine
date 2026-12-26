@@ -3,8 +3,8 @@ import assert from "node:assert/strict";
 import { situations } from "../src/lib/situations";
 import { buildSearchIndex, prepare, search } from "../src/lib/search";
 
-test("all six situations provide distinct printable questions and internal routes", () => {
-  assert.equal(new Set(situations.map(item => item.id)).size, 6);
+test("every situation provide distinct printable questions and internal routes", () => {
+  assert.equal(new Set(situations.map(item => item.id)).size, situations.length);
   const questions = situations.flatMap(item => item.questions);
   assert.equal(new Set(questions).size, questions.length);
   for (const item of situations) {

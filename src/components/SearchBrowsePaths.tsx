@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 const paths = [
-  { href: "/reading-paths", label: "Guides by goal", art: "/clinical/medicine.webp" },
+  { href: "/pain-relief-by-situation#goals", label: "Guides by goal", art: "/clinical/medicine.webp" },
   { href: "/conditions", label: "Conditions A–Z", art: "/clinical/spine.webp" },
   { href: "/treatments", label: "Treatment options", art: "/clinical/therapy.webp" },
   { href: "/what-is-pain-medicine/your-first-visit", label: "Your first visit" },

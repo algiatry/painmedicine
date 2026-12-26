@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ConversionTracker from "@/components/ConversionTracker";
 import PrintButton from "@/components/PrintButton";
 import { pageMetadata } from "@/lib/metadata";
 import styles from "./diary.module.css";
@@ -19,6 +20,7 @@ export default function PainDiary() {
         <div className="no-print space-y-3">
           <p>Print a blank copy to fill in by hand. You can also choose “Save as PDF” in the print dialog. Keep completed copies somewhere private.</p>
           <PrintButton />
+          <ConversionTracker diary="pain" />
           <noscript>Use your browser’s Print command to print or save this sheet.</noscript>
           <p>Tracking headaches? <Link className={link} href="/headache-diary">Print a headache diary</Link>.</p>
           <p>Prefer to type? <Link className={link} href="/pain-toolkit#journal">Open the temporary pain journal</Link>.</p>

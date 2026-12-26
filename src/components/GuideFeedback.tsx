@@ -1,6 +1,6 @@
 "use client";
 
-import { track } from "@vercel/analytics";
+import { trackEvent } from "@/lib/analytics";
 import { useState } from "react";
 
 export default function GuideFeedback() {
@@ -13,7 +13,7 @@ export default function GuideFeedback() {
           <button key={answer} type="button" className="min-h-11 rounded-full border border-brand px-6 font-semibold text-brand-strong hover:underline"
             onClick={() => {
               setAnswered(true);
-              track(answer === "Yes" ? "guide_helpful" : "guide_unhelpful");
+              trackEvent(answer === "Yes" ? "guide_helpful" : "guide_unhelpful");
             }}>{answer}</button>
         ))}
       </div>}

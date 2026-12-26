@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { isEditorialDate } from "../src/lib/reviewers";
 import { GLOSSARY, termSlug } from "../src/lib/glossary";
-import robots from "../src/app/robots";
+import { CRAWLER_GROUPS, renderRobots } from "../src/lib/crawlers";
 import sitemap from "../src/app/sitemap";
 import { ALL_ARTICLES } from "../src/lib/articles";
 import { HUBS } from "../src/lib/hubs";
@@ -80,7 +80,6 @@ test("every guide is discoverable and sitemap dates match editorial records", ()
   const entries = sitemap();
   const dates = new Map(entries.map(({ url, lastModified }) => [url, lastModified]));
   assert.equal(entries.length, dates.size);
-  assert.equal(robots().sitemap, SITE.url + "/sitemap.xml");
   assert.ok(dates.has(SITE.url + "/search"));
   assert.ok(!entries.some(({ url }) => url.startsWith(SITE.url + "/search?")));
   for (const hub of HUBS) {
@@ -110,6 +109,20 @@ test("glossary anchors are unique and nonempty", () => {
   assert.equal(new Set(anchors).size, anchors.length);
 });
 
-test("public sitemap pages remain crawlable under the shared robots rule", () => {
-  assert.deepEqual(robots().rules, { userAgent: "*", allow: "/" });
+test("robots.txt lists each crawler once and never blocks search or citation", () => {
+  const text = renderRobots();
+  assert.ok(text.includes(`\nSitemap: ${SITE.url}/sitemap.xml\n`));
+  assert.match(text, /User-agent: \*\nAllow: \/\n/);
+  const agents = CRAWLER_GROUPS.flatMap(group => [...group.agents]);
+  assert.equal(new Set(agents).size, agents.length);
+  for (const agent of agents) assert.ok(text.includes(`User-agent: ${agent}\n`), agent);
+  for (const group of CRAWLER_GROUPS.slice(0, 2)) assert.ok(group.allow, group.name);
+});
+
+test("turning off training blocks only the training group", () => {
+  const text = renderRobots(CRAWLER_GROUPS.map(g => ({ ...g, allow: g.name !== "AI model training" })));
+  assert.equal(text.match(/^Disallow: \/$/gm)?.length, 1);
+  const training = text.split("\n\n").find(block => block.includes("GPTBot"))!;
+  assert.match(training, /Disallow: \/$/);
+  assert.ok(!training.includes("OAI-SearchBot"));
 });

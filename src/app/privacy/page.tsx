@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   path: "/privacy",
 });
 
-const LAST_UPDATED = "December 20, 2026";
+const LAST_UPDATED = "December 26, 2026";
 
 export default function PrivacyPage() {
   return (
@@ -35,11 +35,6 @@ export default function PrivacyPage() {
           leaving. Printed or downloaded copies remain outside the toolkit.
         </p>
         <p>
-          Pain Relief Today keeps choices and your reading list in page memory.
-          They are never added to the URL or sent to analytics. Reloading clears
-          the list. Printed copies and PDFs are outside this page’s control.
-        </p>
-        <p>
           Pain relief by situation keeps choices and visit questions in page memory.
           They are never added to the URL or sent to analytics. Clear your questions
           before leaving a shared device. Reloading clears them. Printed copies
@@ -62,8 +57,8 @@ export default function PrivacyPage() {
             Analytics, a cookieless measurement tool. It counts page views and
             general traffic patterns (page visited, country, device type,
             referrer) without cookies, without cross-site tracking, and without
-            building a profile of you. We exclude the toolkit and both relief
-            tools from analytics and remove search terms and URL fragments.
+            building a profile of you. We exclude the toolkit and the
+            situation picker from analytics and remove search terms and URL fragments.
           </li>
           <li>
             <strong>Guide use.</strong> We count active reading time milestones,
@@ -75,6 +70,20 @@ export default function PrivacyPage() {
             count views and whether a guide link was clicked. These events omit
             the topic and destination. We send no journal entries,
             ratings of pain, form text or selected medication names in these events.
+          </li>
+          <li>
+            <strong>Source links.</strong> When you follow a link from a guide to
+            an outside source, we record that site’s domain (such as
+            pubmed.ncbi.nlm.nih.gov) and which guide you were reading. We do not
+            record the full address or anything that identifies you.
+          </li>
+          <li>
+            <strong>How visits arrive.</strong> We count visits that come from AI
+            assistants and search engines, by name. While the page stays open, we
+            also note whether a visit that printed a diary or used the visit
+            checklist came from an AI assistant, a search engine or elsewhere. We
+            record which blank diary was printed, never what you checked or wrote.
+            Nothing is stored in your browser for this.
           </li>
           <li>
             <strong>Homepage artwork pilot.</strong> For 45 days starting December 17, 2026,

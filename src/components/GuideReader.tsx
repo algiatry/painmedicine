@@ -1,8 +1,9 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { track } from "@vercel/analytics";
+import { trackEvent } from "@/lib/analytics";
 import { guideMetrics } from "@/lib/guideMetrics";
+import { citationProps } from "@/lib/referral";
 import ArticleToc from "./ArticleToc";
 import ReadingControls from "./ReadingControls";
 
@@ -44,7 +45,7 @@ export default function GuideReader({ engagementArticle }: {
     const chapters = article.querySelectorAll("h2[id]").length;
     estimate.textContent = `${Math.max(1, Math.ceil(words / 220))} min read · ${chapters} sections`;
 
-    const metrics = guideMetrics(name => track(name));
+    const metrics = guideMetrics(name => trackEvent(name));
     const path = location.pathname;
     const visible = () => !document.hidden && location.pathname === path;
     let activeUntil = 0;
@@ -60,6 +61,9 @@ export default function GuideReader({ engagementArticle }: {
       if (anchor.origin === location.origin) metrics.resource(anchor.pathname);
       if (anchor.closest("[data-quick-questions]")) metrics.action("guide_shortcut_used");
       if (anchor.closest('[aria-labelledby="refs-heading"]')) metrics.action("reference_click");
+      const citation = anchor.closest('[aria-labelledby="refs-heading"], .guide-copy')
+        && citationProps(anchor.href, location.origin, path);
+      if (citation) trackEvent("outbound_citation_click", citation);
       if (anchor.closest('[aria-labelledby="related-heading"] ul')) metrics.action("related_guide_click");
       if (anchor.closest(".guide-copy table")) metrics.action("comparison_used");
     }

@@ -103,6 +103,21 @@ content use curly double quotes (“like this”), not straight single quotes.
 5. **Reviewer byline block** (or in-review notice)
 6. **Last-updated date** (`lastUpdated`; see *Publish & update dates*)
 
+### Optional structured blocks
+
+Set these on the typed article record (types in `src/lib/evidence.ts`), then
+render them from the guide's component. `treatments/suzetrigine` and
+`treatments/antidepressants-and-anticonvulsants` are working examples.
+
+- `answerFirst`: a question heading with a 40–60 word answer directly below,
+  rendered with `<AnswerFirst>`. List wording the answer must never lose, such
+  as "not approved", in `requiredQualifiers`. Lint warns outside 40–70 words
+  and fails when a required qualifier is missing.
+- `evidenceTable`: mechanism, onset and tradeoffs, organ and interaction
+  cautions, and FDA or trial status with its source, rendered with
+  `<EvidenceTable>`. Use `null` for anything not checked against a source. The
+  page shows "Not yet verified" and lint lists the gap. Never guess a value.
+
 ## Condition page template
 
 what it is → why it hurts (mechanism, patient-level) → **prognosis register

@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { RETIRED_HUBS } from "./src/lib/redirects";
 
 // Content Security Policy.
 // - Next.js hydration + JSON-LD blocks are inline scripts, so 'unsafe-inline' is
@@ -48,6 +49,10 @@ const nextConfig: NextConfig = {
     // No remote images are used; keep the optimizer closed to third-party hosts.
     remotePatterns: [],
     dangerouslyAllowSVG: false,
+  },
+  async redirects() {
+    // statusCode instead of `permanent`, which would send a 308.
+    return RETIRED_HUBS.map(hub => ({ ...hub, statusCode: 301 as const }));
   },
   async rewrites() {
     return {

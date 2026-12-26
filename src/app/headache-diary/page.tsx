@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ConversionTracker from "@/components/ConversionTracker";
 import PrintButton from "@/components/PrintButton";
 import { pageMetadata } from "@/lib/metadata";
 import styles from "../pain-diary/diary.module.css";
@@ -19,6 +20,7 @@ export default function HeadacheDiary() {
         <div className="no-print space-y-3">
           <p>Print one sheet per week to fill in by hand. You can also save a blank PDF from the print dialog. Keep completed sheets private.</p>
           <PrintButton />
+          <ConversionTracker diary="headache" />
           <noscript>Use your browser’s Print command to print or save this sheet.</noscript>
           <p>Read about <Link className={link} href="/conditions/migraine#diagnosis">emergency headache symptoms</Link> before tracking a new or unusual headache.</p>
         </div>

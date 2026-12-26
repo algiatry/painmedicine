@@ -1,6 +1,6 @@
 "use client";
 
-import { track } from "@vercel/analytics";
+import { trackEvent } from "@/lib/analytics";
 import { useEffect, useRef, type ReactNode } from "react";
 
 // Search results and the directory share the same redacted analytics URL.
@@ -18,7 +18,7 @@ export default function DirectoryLinks({ children }: { children: ReactNode }) {
       observer.disconnect();
       if (!document.hidden && !viewed.current) {
         viewed.current = true;
-        track("directory_viewed");
+        trackEvent("directory_viewed");
       }
     }
     if (!window.va) observer.observe(document.head, { childList: true });
@@ -35,7 +35,7 @@ export default function DirectoryLinks({ children }: { children: ReactNode }) {
       if (followed.current || !(event.target instanceof Element)) return;
       if (event.target.closest("a[data-directory-guide]")) {
         followed.current = true;
-        track("directory_guide_click");
+        trackEvent("directory_guide_click");
       }
     }}>
       {children}

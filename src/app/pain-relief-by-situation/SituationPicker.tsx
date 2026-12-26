@@ -19,7 +19,7 @@ function Arrow() {
 function Icon({ item }: { item: Situation }) {
   return (
     <span className={styles.icon}>
-      <ClinicalIcon name={item.id === "visit" ? "plan" : item.id} className="size-6" />
+      <ClinicalIcon name={item.id === "visit" ? "plan" : item.id === "flare" ? "visit" : item.id} className="size-6" />
     </span>
   );
 }
@@ -42,7 +42,7 @@ function Guides({ item }: { item: Situation }) {
   );
 }
 
-export default function SituationPicker({ children }: { children: ReactNode }) {
+export default function SituationPicker({ children, goals }: { children: ReactNode; goals: ReactNode }) {
   const [active, setActive] = useState<Situation | null>(null);
   const [questions, setQuestions] = useState<string[]>([]);
   const [confirming, setConfirming] = useState(false);
@@ -155,6 +155,7 @@ export default function SituationPicker({ children }: { children: ReactNode }) {
                   </details>
                 ))}
               </div>
+              {goals}
             </>
           )}
           <div className="mt-7 flex flex-wrap items-center justify-between gap-5 rounded-xl bg-note p-6">
@@ -164,7 +165,6 @@ export default function SituationPicker({ children }: { children: ReactNode }) {
                 : "Browse by condition or find the words to describe your pain."}</p>
             </div>
             <div className="flex flex-wrap gap-3">
-              {!active && <Link prefetch={false} href="/pain-relief-today" className={secondary}>Pain relief today <Arrow /></Link>}
               {!active && <Link prefetch={false} href="/conditions" className={secondary}>Conditions <Arrow /></Link>}
               <Link prefetch={false} href="/pain-toolkit" className={primary}>Pain Toolkit <Arrow /></Link>
             </div>

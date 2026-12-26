@@ -73,7 +73,7 @@ export default function Header() {
               ["/find-help", "Find help"],
               ["/conditions", "Conditions"],
               ["/treatments", "Treatments"],
-              ["/pain-relief-today", "Relief today"],
+              ["/pain-relief-by-situation", "Pain by situation"],
             ].map(([href, label]) => (
               <Link key={href} href={href} prefetch={false}
                 aria-current={pathname === href ? "page" : pathname.startsWith(href + "/") ? "location" : undefined}

@@ -37,6 +37,8 @@ class Page(HTMLParser):
         self.descriptions = []
         self.canonicals = []
         self.schema = []
+        self.visible = []
+        self.hidden = None
         self.documents = 0
         self.review = None
         self.in_head = False
@@ -49,6 +51,8 @@ class Page(HTMLParser):
         if tag == "head":
             self.in_head = True
         a = dict(attrs)
+        if tag in {"script", "style"}:
+            self.hidden = tag
         if tag == "html":
             self.lang = a.get("lang", "")
         if tag == "main":
@@ -102,10 +106,14 @@ class Page(HTMLParser):
             self.text = []
 
     def handle_data(self, data):
+        if self.hidden is None and not self.in_head:
+            self.visible.append(data)
         if self.capture:
             self.text.append(data)
 
     def handle_endtag(self, tag):
+        if tag == self.hidden:
+            self.hidden = None
         if tag == "article":
             self.in_guide = False
         if tag == "head":
@@ -124,6 +132,34 @@ class Page(HTMLParser):
                 self.documents += 1
                 self.schema.extend(graph)
             self.capture = None
+
+
+def squash(text):
+    return " ".join(text.split())
+
+
+def unrendered_schema(page):
+    """Structured data that a reader of the page could not find on it."""
+    text = squash("".join(page.visible))
+    claims = []
+    for node in page.schema:
+        kind = node.get("@type")
+        if kind == "FAQPage":
+            for q in node["mainEntity"]:
+                claims += [q["name"], q["acceptedAnswer"]["text"]]
+        elif kind in {"Drug", "MedicalCondition", "MedicalTherapy"}:
+            claims += [value for key, value in node.items() if not key.startswith("@")]
+        elif kind == "MedicalTrial":
+            claims += [node["name"], node["description"], node["disambiguatingDescription"], node["code"]["codeValue"]]
+        elif kind == "Person":
+            claims += [node["name"], node["honorificSuffix"]]
+        elif kind == "BreadcrumbList":
+            claims += [item["name"] for item in node["itemListElement"]]
+        elif kind == "MedicalWebPage":
+            claims += [work["name"] for work in node.get("citation", [])]
+            missing = {work["url"] for work in node.get("citation", [])} - set(page.links)
+            claims += sorted(missing)
+    return [claim for claim in claims if squash(claim) not in text]
 
 
 def home_distances(outgoing):
@@ -327,6 +363,8 @@ def check():
             for key in ("lastReviewed", "reviewedBy"):
                 if (key in node) != (page.review == "reviewed"):
                     errors.append(f"{path} {key} disagrees with byline")
+        for claim in unrendered_schema(page):
+            errors.append(f"{path} structured data is not visible on the page: {claim[:120]}")
         faqs = [n for n in page.schema if n.get("@type") == "FAQPage"]
         has_questions = any(i.endswith("-faq") for i in page.ids) or bool(
             {"faq-heading", "treatment-access"} & page.ids

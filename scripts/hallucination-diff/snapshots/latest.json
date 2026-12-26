@@ -1,0 +1,504 @@
+{
+  "guides": [
+    {
+      "id": "/future-of-pain-medicine/vx-993",
+      "url": "https://painmedicine.com/future-of-pain-medicine/vx-993",
+      "title": "VX-993 and diabetic nerve pain",
+      "lastUpdated": "2026-12-20",
+      "reviewStatus": "sourced",
+      "summary": "VX-993 is an experimental medicine that targets a channel on nerves that carry pain signals. Vertex stopped pursuing it on its own for acute pain. A separate Phase 2 trial is studying painful diabetic neuropathy. As of December 20, 2026, the trial registry has no results posted for that study.",
+      "answerFirst": [],
+      "evidenceTable": [],
+      "statusQuestions": [
+        {
+          "question": "Is VX-993 FDA approved?",
+          "answer": "As of December 20, 2026, VX-993 remains investigational in the US. The FDA approval of suzetrigine applies to a different medicine."
+        }
+      ]
+    },
+    {
+      "id": "/future-of-pain-medicine/cebranopadol",
+      "url": "https://painmedicine.com/future-of-pain-medicine/cebranopadol",
+      "title": "Cebranopadol for acute pain",
+      "lastUpdated": "2026-12-20",
+      "reviewStatus": "sourced",
+      "summary": "Cebranopadol is an investigational pain medicine that acts on two receptors, including the mu-opioid receptor. On November 9, 2026, Adneuris announced a US application for moderate to severe acute pain in adults. As of December 20, 2026, we found no FDA approval for this medicine.",
+      "answerFirst": [],
+      "evidenceTable": [],
+      "statusQuestions": [
+        {
+          "question": "Is cebranopadol FDA approved?",
+          "answer": "No US approval was identified in our December 20, 2026 check. The sponsor reported submitting an application. The FDA still has to evaluate the evidence before it can authorize marketing."
+        }
+      ]
+    },
+    {
+      "id": "/future-of-pain-medicine/neuromodulation",
+      "url": "https://painmedicine.com/future-of-pain-medicine/neuromodulation",
+      "title": "Neuromodulation for pain",
+      "lastUpdated": "2026-12-21",
+      "reviewStatus": "sourced",
+      "summary": "Neuromodulation uses electrical or magnetic pulses to change how the nervous system processes pain. Some people with diabetic nerve pain or complex regional pain syndrome get substantial relief. For low back pain, a six-month placebo comparison found little benefit. The diagnosis, device and comparison treatment all matter.",
+      "answerFirst": [],
+      "evidenceTable": [],
+      "statusQuestions": []
+    },
+    {
+      "id": "/treatments/spinal-cord-stimulation",
+      "url": "https://painmedicine.com/treatments/spinal-cord-stimulation",
+      "title": "Spinal cord stimulation",
+      "lastUpdated": "2026-11-25",
+      "reviewStatus": "sourced",
+      "summary": "A spinal cord stimulator is a small implanted device that delivers mild electrical pulses to the spinal cord, changing how pain signals are processed before they reach the brain. Its most distinctive feature is unusual in medicine: before anything is implanted, you wear a temporary trial for about a week to test whether it helps you.",
+      "answerFirst": [],
+      "evidenceTable": [],
+      "statusQuestions": []
+    },
+    {
+      "id": "/treatments/ketamine",
+      "url": "https://painmedicine.com/treatments/ketamine",
+      "title": "Ketamine",
+      "lastUpdated": "2026-10-04",
+      "reviewStatus": "sourced",
+      "summary": "Ketamine is a surgical anesthetic, approved since 1970, that blocks NMDA receptors – the docking sites that help pain signals grow louder in the spinal cord. Monitored IV infusions can bring short-term relief in some neuropathic and CRPS pain, but long-term evidence is weak and it is not FDA-approved for pain. At-home lozenges carry the same effects without anyone watching.",
+      "answerFirst": [],
+      "evidenceTable": [],
+      "statusQuestions": []
+    },
+    {
+      "id": "/treatments/buprenorphine-for-pain",
+      "url": "https://painmedicine.com/treatments/buprenorphine-for-pain",
+      "title": "Buprenorphine for chronic pain",
+      "lastUpdated": "2026-10-04",
+      "reviewStatus": "sourced",
+      "summary": "Buprenorphine is an opioid that only partly switches on the mu-opioid receptor, so its effect on breathing reaches a ceiling that morphine and oxycodone lack. It is FDA-approved for pain in its own patch and buccal-film products, separate from the addiction formulations. In a 2025 randomized trial, people on high-dose opioids offered a switch cut their dose about 40 percent with slightly less pain, but so did those not offered it.",
+      "answerFirst": [],
+      "evidenceTable": [],
+      "statusQuestions": []
+    },
+    {
+      "id": "/treatments/cgrp-and-headache-treatments",
+      "url": "https://painmedicine.com/treatments/cgrp-and-headache-treatments",
+      "title": "CGRP therapies and headache medications",
+      "lastUpdated": "2026-12-20",
+      "reviewStatus": "sourced",
+      "summary": "Migraine medicines have two main goals. Acute treatments relieve symptoms during an attack. Preventive treatments aim to reduce the number of migraine days over time. Some medicines, including rimegepant, have evidence for both uses in adults.",
+      "answerFirst": [],
+      "evidenceTable": [],
+      "statusQuestions": []
+    },
+    {
+      "id": "/treatments/antidepressants-and-anticonvulsants",
+      "url": "https://painmedicine.com/treatments/antidepressants-and-anticonvulsants",
+      "title": "Medicines for nerve pain",
+      "lastUpdated": "2026-12-26",
+      "reviewStatus": "sourced",
+      "summary": "For many types of nerve pain in adults, a clinician may consider gabapentin, pregabalin, duloxetine or amitriptyline. The choice depends on the cause, your other medicines and which side effects could interfere with daily life. Sciatica and trigeminal neuralgia need separate consideration.",
+      "answerFirst": [
+        {
+          "id": "gabapentin-vs-pregabalin",
+          "question": "How do gabapentin and pregabalin differ for nerve pain?",
+          "answer": "Both can help with pain that lingers after shingles. In the U.S., pregabalin is also approved for painful diabetic neuropathy. Clinicians sometimes prescribe gabapentin for that condition off-label. Both can cause sleepiness and dizziness, and both can slow breathing, particularly with opioids or other sedating medicines. Never swap them milligram for milligram.",
+          "requiredQualifiers": [
+            "off-label",
+            "slow breathing",
+            "milligram for milligram"
+          ]
+        }
+      ],
+      "evidenceTable": [
+        {
+          "option": "Gabapentin (Neurontin)",
+          "mechanism": "A seizure medicine that reduces the release of chemical messengers carrying pain signals.",
+          "onset": null,
+          "tradeoffs": "Can cause dizziness and sleepiness.",
+          "organ": "Kidney function helps the prescriber decide how much is safe.",
+          "interactions": "Can slow breathing, particularly with opioids or other sedating medicines.",
+          "status": {
+            "label": "Prescribed off-label for painful diabetic neuropathy.",
+            "source": {
+              "label": "MedlinePlus: gabapentin",
+              "url": "https://medlineplus.gov/druginfo/meds/a694007.html"
+            }
+          }
+        },
+        {
+          "option": "Pregabalin (Lyrica)",
+          "mechanism": "A seizure medicine that acts on the same target as gabapentin.",
+          "onset": null,
+          "tradeoffs": "Can cause dizziness and swelling in the feet or ankles.",
+          "organ": "Kidney function helps the prescriber decide how much is safe.",
+          "interactions": "Can slow breathing, particularly with opioids or other sedating medicines.",
+          "status": {
+            "label": "FDA-approved for painful diabetic neuropathy.",
+            "source": {
+              "label": "MedlinePlus: pregabalin",
+              "url": "https://medlineplus.gov/druginfo/meds/a605045.html"
+            }
+          }
+        },
+        {
+          "option": "Duloxetine (Cymbalta)",
+          "mechanism": "An antidepressant called an SNRI. It helps the brain and spinal cord turn down pain signals using serotonin and norepinephrine.",
+          "onset": null,
+          "tradeoffs": "Can cause nausea and changes in blood pressure.",
+          "organ": null,
+          "interactions": "Can interact with other medicines.",
+          "status": {
+            "label": "Fibromyalgia and diabetic nerve pain are labeled uses in the United States.",
+            "source": {
+              "label": "MedlinePlus: duloxetine",
+              "url": "https://medlineplus.gov/druginfo/meds/a604030.html"
+            }
+          }
+        },
+        {
+          "option": "Amitriptyline",
+          "mechanism": "A tricyclic antidepressant that helps the brain and spinal cord turn down pain signals using serotonin and norepinephrine.",
+          "onset": null,
+          "tradeoffs": "Can cause dry mouth, constipation and drowsiness.",
+          "organ": null,
+          "interactions": "Can interact with other medicines.",
+          "status": null
+        }
+      ],
+      "statusQuestions": []
+    },
+    {
+      "id": "/treatments/suzetrigine",
+      "url": "https://painmedicine.com/treatments/suzetrigine",
+      "title": "Suzetrigine (Journavx)",
+      "lastUpdated": "2026-12-26",
+      "reviewStatus": "sourced",
+      "summary": "Suzetrigine (Journavx) blocks the NaV1.8 sodium channel on peripheral pain nerves. The FDA approved it in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Phase 2 and 3 surgical-pain trials beat placebo. Headache and nausea were common. Diabetic nerve pain uses are still in studies.",
+      "answerFirst": [
+        {
+          "id": "not-chronic",
+          "question": "Is suzetrigine approved for chronic pain?",
+          "answer": "No. The FDA approved suzetrigine in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Vertex has described Phase 3 diabetic-neuropathy studies as ongoing. Until the label changes, those uses are research, not the approved job.",
+          "requiredQualifiers": [
+            "acute pain",
+            "not approved for chronic pain",
+            "Phase 3"
+          ]
+        }
+      ],
+      "evidenceTable": [
+        {
+          "option": "Suzetrigine (Journavx)",
+          "mechanism": "Blocks the NaV1.8 sodium channel on peripheral pain nerves.",
+          "onset": null,
+          "tradeoffs": "Headache, nausea, constipation and dizziness were common in the acute-pain trials.",
+          "organ": null,
+          "interactions": "Can interact with other medicines.",
+          "status": {
+            "label": "FDA-approved for moderate-to-severe acute pain in adults (January 2025).",
+            "source": {
+              "label": "FDA announcement",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-novel-non-opioid-treatment-moderate-severe-acute-pain"
+            },
+            "trials": [
+              "NCT05558410",
+              "NCT05553366"
+            ]
+          }
+        },
+        {
+          "option": "VX-993",
+          "mechanism": "Aims to block the same NaV1.8 channel.",
+          "onset": null,
+          "tradeoffs": null,
+          "organ": null,
+          "interactions": null,
+          "status": {
+            "label": "Not FDA-approved. In Phase 2 for diabetic nerve pain. Development as a stand-alone acute pain treatment stopped.",
+            "source": {
+              "label": "Vertex update, November 2, 2026",
+              "url": "https://news.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results"
+            },
+            "trials": [
+              "NCT06619860"
+            ]
+          }
+        },
+        {
+          "option": "Cebranopadol",
+          "mechanism": "Activates the nociceptin (NOP) and mu-opioid receptors.",
+          "onset": null,
+          "tradeoffs": "Investigators reported nausea, vomiting and dizziness.",
+          "organ": null,
+          "interactions": null,
+          "status": {
+            "label": "Not FDA-approved. Two Phase 3 surgical pain trials are complete. The company announced a US application on November 9, 2026.",
+            "source": {
+              "label": "Company announcement",
+              "url": "https://www.biospace.com/press-releases/adneuris-therapeutics-reaches-key-regulatory-milestone-with-fda-submission-of-new-drug-application-for-cebranopadol-in-moderate-to-severe-acute-pain"
+            },
+            "trials": [
+              "NCT06545097",
+              "NCT06423703"
+            ]
+          }
+        }
+      ],
+      "statusQuestions": [
+        {
+          "question": "Is it approved for chronic pain or neuropathy?",
+          "answer": "No. The label is acute pain. Vertex has described Phase 3 diabetic-neuropathy studies as ongoing. Until the label changes, those uses are research, not the approved job."
+        }
+      ]
+    },
+    {
+      "id": "/treatments/intrathecal-pumps",
+      "url": "https://painmedicine.com/treatments/intrathecal-pumps",
+      "title": "Intrathecal pumps",
+      "lastUpdated": "2026-12-20",
+      "reviewStatus": "sourced",
+      "summary": "An intrathecal pump delivers medicine through a catheter into the spinal fluid so a small dose can act at the cord. The best evidence is in cancer pain that outruns pills. Morphine-class drugs and ziconotide are the labeled options. Infection, catheter failure, and granuloma are the hardware risks. If use of these medicines has become hard to control, the SAMHSA helpline is 1-800-662-4357.",
+      "answerFirst": [],
+      "evidenceTable": [],
+      "statusQuestions": []
+    }
+  ],
+  "pipeline": [
+    {
+      "id": "Suzetrigine",
+      "code": "VX-548 · Journavx",
+      "phase": "Approved",
+      "indication": "Moderate-to-severe acute pain",
+      "note": "FDA-approved for moderate-to-severe acute pain (January 2025). Chronic-pain uses are not approved. On 2 November 2026 Vertex said both Phase 3 diabetic-neuropathy studies are on track to finish enrollment by the end of 2026, with results in mid-2027. A lumbosacral radiculopathy program has also been described as ongoing; that update did not mention it. Vertex said that, as of August 2026, JOURNAVX was the most prescribed branded oral pain medicine in the U.S. Real-world data presented at the November 2026 AAHKS meeting found that, among total-knee-replacement patients, those given suzetrigine were more often discharged without an opioid prescription, and 70% never filled one in the 30 days after surgery. Earlier 2026 reports describe it inside opioid-free recovery plans after keyhole surgery.",
+      "updated": "2026-12",
+      "source": {
+        "label": "Vertex – third-quarter 2026 results (2 Nov 2026)",
+        "url": "https://news.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results"
+      }
+    },
+    {
+      "id": "Rimegepant",
+      "code": "Nurtec ODT",
+      "phase": "Approved",
+      "indication": "Migraine attacks with or without aura and prevention of episodic migraine in adults",
+      "note": "US prescribing information covers both uses in adults. The studies used different treatment schedules and outcomes. Ask about interactions, especially with other prescriptions.",
+      "updated": "2026-12",
+      "source": {
+        "label": "Nurtec ODT US prescribing information, sections 1 and 14",
+        "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=19036"
+      }
+    },
+    {
+      "id": "Evoke closed-loop SCS",
+      "code": "ECAP-controlled SCS",
+      "phase": "Approved",
+      "indication": "Chronic intractable trunk & limb pain",
+      "note": "FDA-approved 2022. Represents the shift from fixed-output devices toward feedback-controlled neuromodulation.",
+      "updated": "2026-12",
+      "source": {
+        "label": "Saluda Medical – FDA approval of Evoke",
+        "url": "https://www.saludamedical.com/press-releases/saluda-medical-receives-fda-approval-for-the-evoke-spinal-cord-stimulation-system-to-treat-chronic-intractable/"
+      }
+    },
+    {
+      "id": "Cebranopadol",
+      "phase": "Phase 3",
+      "indication": "Moderate-to-severe acute pain",
+      "note": "Not approved. Adneuris submitted a New Drug Application on 9 November 2026 for moderate-to-severe acute pain in adults. The FDA has about 60 days to decide whether to accept the file. Phase 3 trials ALLEVIATE-1 and ALLEVIATE-2 met their primary endpoints. It still engages the µ-opioid receptor, so it is opioid-adjacent, not opioid-free.",
+      "updated": "2026-12",
+      "source": {
+        "label": "Adneuris – NDA submission for cebranopadol (9 Nov 2026)",
+        "url": "https://www.biospace.com/press-releases/adneuris-therapeutics-reaches-key-regulatory-milestone-with-fda-submission-of-new-drug-application-for-cebranopadol-in-moderate-to-severe-acute-pain"
+      }
+    },
+    {
+      "id": "Resiniferatoxin",
+      "code": "RTX",
+      "phase": "Phase 3",
+      "studyStatus": "Study completed",
+      "indication": "Knee osteoarthritis pain",
+      "note": "Grünenthal’s Phase 3 knee osteoarthritis study NCT05449132 is listed as completed. Study completion does not establish efficacy or approval.",
+      "updated": "2026-12",
+      "source": {
+        "label": "ClinicalTrials.gov – RTX knee OA Phase 3 (NCT05449132)",
+        "url": "https://clinicaltrials.gov/study/NCT05449132"
+      }
+    },
+    {
+      "id": "Pilavapadin",
+      "code": "LX9211",
+      "phase": "Phase 2",
+      "indication": "Diabetic peripheral neuropathic pain",
+      "note": "Holds FDA Fast Track designation. On 5 November 2026 Lexicon said the FDA has raised no objections to Phase 3 (two 12-week studies of 10 mg versus placebo) and described those studies as the plan, not as started.",
+      "updated": "2026-12",
+      "source": {
+        "label": "Lexicon – third-quarter 2026 results (5 Nov 2026)",
+        "url": "https://investors.lexpharma.com/news-releases/news-release-details/lexicon-pharmaceuticals-reports-third-quarter-2026-financial/"
+      }
+    },
+    {
+      "id": "LEVI-04",
+      "phase": "Phase 2",
+      "indication": "Knee osteoarthritis pain",
+      "note": "Phase 2 results were published in The Lancet in March 2026. In early 2026 the FDA accepted Levicept's IND. The company says it is preparing further clinical development and has no studies open to new patients.",
+      "updated": "2026-12",
+      "source": {
+        "label": "Levicept – LEVI-04 trials and IND status",
+        "url": "https://levicept.com/trials/"
+      }
+    },
+    {
+      "id": "VX-993",
+      "phase": "Phase 2",
+      "indication": "Diabetic neuropathy (acute-pain arm halted)",
+      "note": "Not advancing as an acute-pain monotherapy after the August 2025 Phase 2 miss. The diabetic-neuropathy program continues: on 2 November 2026 Vertex said the Phase 2 study is on track to finish enrollment by the end of 2026, with results in mid-2027.",
+      "updated": "2026-12",
+      "source": {
+        "label": "Vertex – third-quarter 2026 results (2 Nov 2026)",
+        "url": "https://news.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results"
+      }
+    },
+    {
+      "id": "Halneuron",
+      "code": "Tetrodotoxin (TTX)",
+      "phase": "Phase 2",
+      "indication": "Chemotherapy-induced neuropathic pain",
+      "note": "Not approved. On 23 November 2026 Dogwood said its Phase 2b study met the primary endpoint: 23.3% of patients reached at least a 50% cut in pain versus 9.2% on placebo (p=0.003), with a 4.2% discontinuation rate matching placebo. There is no FDA-approved therapy for chemotherapy-induced neuropathic pain, so a positive mid-stage result is notable; it still needs a pivotal Phase 3 trial.",
+      "updated": "2026-12",
+      "source": {
+        "label": "Dogwood Therapeutics – Halneuron Phase 2b CINP topline (23 Nov 2026)",
+        "url": "https://www.globenewswire.com/news-release/2026/11/23/3408242/0/en/dogwood-therapeutics-announces-halneuron-meets-primary-endpoint-with-statistically-significant-pain-reduction-vs-placebo-in-phase-2b-study-of-chemotherapy-induced-neuropathic-pain.html"
+      }
+    },
+    {
+      "id": "ST-503",
+      "phase": "Phase 1",
+      "studyStatus": "Phase 1/2 study suspended",
+      "indication": "Idiopathic small fiber neuropathy",
+      "note": "The November 3, 2026 registry update lists the Phase 1/2 STAND study as suspended while Sangamo seeks a new sponsor. The earlier auction announcement does not establish a completed sale.",
+      "updated": "2026-12",
+      "source": {
+        "label": "Sangamo – ST-503 sale-process update (13 Oct 2026)",
+        "url": "https://investor.sangamo.com/news-releases/news-release-details/sangamo-therapeutics-launches-auction-process-clinical-stage"
+      }
+    },
+    {
+      "id": "Tanezumab",
+      "phase": "Discontinued",
+      "indication": "Osteoarthritis & chronic low back pain",
+      "note": "Discontinued. Its failure reframed the whole anti-NGF class, and is the backdrop against which newer neurotrophin drugs like LEVI-04 are measured.",
+      "updated": "2026-12",
+      "source": {
+        "label": "FierceBiotech – Lilly & Pfizer halt tanezumab",
+        "url": "https://www.fiercebiotech.com/biotech/lilly-pfizer-stop-development-osteoarthritis-drug-after-fda-rejection-extending-bleak-run"
+      }
+    }
+  ],
+  "trials": [
+    {
+      "id": "NCT06203002",
+      "title": "Pilavapadin",
+      "phase": "2",
+      "status": "Completed",
+      "registryUpdated": "2025-10-10",
+      "hasResults": false,
+      "url": "https://clinicaltrials.gov/study/NCT06203002"
+    },
+    {
+      "id": "NCT06619860",
+      "title": "VX-993",
+      "phase": "2",
+      "status": "Recruiting",
+      "registryUpdated": "2026-06-01",
+      "hasResults": false,
+      "url": "https://clinicaltrials.gov/study/NCT06619860"
+    },
+    {
+      "id": "NCT06848348",
+      "title": "Halneuron",
+      "phase": "2",
+      "status": "Active, not recruiting",
+      "registryUpdated": "2026-09-16",
+      "hasResults": false,
+      "url": "https://clinicaltrials.gov/study/NCT06848348"
+    },
+    {
+      "id": "NCT06980948",
+      "title": "ST-503",
+      "phase": "1/2",
+      "status": "Suspended",
+      "registryUpdated": "2026-11-03",
+      "hasResults": false,
+      "url": "https://clinicaltrials.gov/study/NCT06980948"
+    },
+    {
+      "id": "NCT05449132",
+      "title": "Resiniferatoxin",
+      "phase": "3",
+      "status": "Completed",
+      "registryUpdated": "2026-03-18",
+      "hasResults": true,
+      "url": "https://clinicaltrials.gov/study/NCT05449132"
+    },
+    {
+      "id": "NCT05618782",
+      "title": "LEVI-04",
+      "phase": "2",
+      "status": "Completed",
+      "registryUpdated": "2025-11-20",
+      "hasResults": true,
+      "url": "https://clinicaltrials.gov/study/NCT05618782"
+    },
+    {
+      "id": "NCT03461757",
+      "title": "Rimegepant · Treating an attack",
+      "phase": "3",
+      "status": "Completed",
+      "registryUpdated": "2023-02-16",
+      "hasResults": true,
+      "url": "https://clinicaltrials.gov/study/NCT03461757"
+    },
+    {
+      "id": "NCT03732638",
+      "title": "Rimegepant · Preventing attacks",
+      "phase": "2/3",
+      "status": "Completed",
+      "registryUpdated": "2024-06-07",
+      "hasResults": true,
+      "url": "https://clinicaltrials.gov/study/NCT03732638"
+    },
+    {
+      "id": "NCT05558410",
+      "title": "Suzetrigine · Abdominal surgery",
+      "phase": "3",
+      "status": "Completed",
+      "registryUpdated": "2025-07-01",
+      "hasResults": true,
+      "url": "https://clinicaltrials.gov/study/NCT05558410"
+    },
+    {
+      "id": "NCT06545097",
+      "title": "Cebranopadol · Abdominal surgery",
+      "phase": "3",
+      "status": "Completed",
+      "registryUpdated": "2026-01-22",
+      "hasResults": false,
+      "url": "https://clinicaltrials.gov/study/NCT06545097"
+    },
+    {
+      "id": "NCT05553366",
+      "title": "Suzetrigine · Bunion surgery",
+      "phase": "3",
+      "status": "Completed",
+      "registryUpdated": "2025-08-01",
+      "hasResults": true,
+      "url": "https://clinicaltrials.gov/study/NCT05553366"
+    },
+    {
+      "id": "NCT06423703",
+      "title": "Cebranopadol · Bunion surgery",
+      "phase": "3",
+      "status": "Completed",
+      "registryUpdated": "2026-01-26",
+      "hasResults": false,
+      "url": "https://clinicaltrials.gov/study/NCT06423703"
+    }
+  ]
+}

@@ -1790,7 +1790,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Compare nerve pain medicines, side effects and study results for duloxetine and pregabalin when gabapentin gives too little relief for diabetic nerve pain.",
     status: "sourced",
-    lastUpdated: "2026-12-22",
+    lastUpdated: "2026-12-26",
     answer:
       "For many types of nerve pain in adults, a clinician may consider gabapentin, pregabalin, duloxetine or amitriptyline. The choice depends on the cause, your other medicines and which side effects could interfere with daily life. Sciatica and trigeminal neuralgia need separate consideration.",
     faqs: [
@@ -1902,6 +1902,66 @@ export const TREATMENT_ARTICLES: Article[] = [
         url: "https://www.fda.gov/safety/medical-product-safety-information/neurontin-gralise-horizant-gabapentin-and-lyrica-lyrica-cr-pregabalin-drug-safety-communication",
       },
     ],
+    answerFirst: [
+      {
+        id: "gabapentin-vs-pregabalin",
+        question: "How do gabapentin and pregabalin differ for nerve pain?",
+        answer:
+          "Both can help with pain that lingers after shingles. In the U.S., pregabalin is also approved for painful diabetic neuropathy. Clinicians sometimes prescribe gabapentin for that condition off-label. Both can cause sleepiness and dizziness, and both can slow breathing, particularly with opioids or other sedating medicines. Never swap them milligram for milligram.",
+        requiredQualifiers: ["off-label", "slow breathing", "milligram for milligram"],
+      },
+    ],
+    evidenceTable: {
+      id: "evidence",
+      caption: "Four medicines for nerve pain: effects, cautions and US status",
+      rows: [
+        {
+          option: "Gabapentin (Neurontin)",
+          mechanism: "A seizure medicine that reduces the release of chemical messengers carrying pain signals.",
+          onset: null,
+          tradeoffs: "Can cause dizziness and sleepiness.",
+          organ: "Kidney function helps the prescriber decide how much is safe.",
+          interactions: "Can slow breathing, particularly with opioids or other sedating medicines.",
+          status: {
+            label: "Prescribed off-label for painful diabetic neuropathy.",
+            source: { label: "MedlinePlus: gabapentin", url: "https://medlineplus.gov/druginfo/meds/a694007.html" },
+          },
+        },
+        {
+          option: "Pregabalin (Lyrica)",
+          mechanism: "A seizure medicine that acts on the same target as gabapentin.",
+          onset: null,
+          tradeoffs: "Can cause dizziness and swelling in the feet or ankles.",
+          organ: "Kidney function helps the prescriber decide how much is safe.",
+          interactions: "Can slow breathing, particularly with opioids or other sedating medicines.",
+          status: {
+            label: "FDA-approved for painful diabetic neuropathy.",
+            source: { label: "MedlinePlus: pregabalin", url: "https://medlineplus.gov/druginfo/meds/a605045.html" },
+          },
+        },
+        {
+          option: "Duloxetine (Cymbalta)",
+          mechanism: "An antidepressant called an SNRI. It helps the brain and spinal cord turn down pain signals using serotonin and norepinephrine.",
+          onset: null,
+          tradeoffs: "Can cause nausea and changes in blood pressure.",
+          organ: null,
+          interactions: "Can interact with other medicines.",
+          status: {
+            label: "Fibromyalgia and diabetic nerve pain are labeled uses in the United States.",
+            source: { label: "MedlinePlus: duloxetine", url: "https://medlineplus.gov/druginfo/meds/a604030.html" },
+          },
+        },
+        {
+          option: "Amitriptyline",
+          mechanism: "A tricyclic antidepressant that helps the brain and spinal cord turn down pain signals using serotonin and norepinephrine.",
+          onset: null,
+          tradeoffs: "Can cause dry mouth, constipation and drowsiness.",
+          organ: null,
+          interactions: "Can interact with other medicines.",
+          status: null,
+        },
+      ],
+    },
     related: [
       {
         title: "Neuropathic pain",
@@ -2416,7 +2476,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Find out how suzetrigine blocks NaV1.8, what its approval covers and which questions about chronic pain are still under study.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2026-12-26",
     answer:
       "Suzetrigine (Journavx) blocks the NaV1.8 sodium channel on peripheral pain nerves. The FDA approved it in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Phase 2 and 3 surgical-pain trials beat placebo. Headache and nausea were common. Diabetic nerve pain uses are still in studies.",
     faqs: [
@@ -2463,6 +2523,60 @@ export const TREATMENT_ARTICLES: Article[] = [
         url: "https://news.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results",
       },
     ],
+    answerFirst: [
+      {
+        id: "not-chronic",
+        question: "Is suzetrigine approved for chronic pain?",
+        answer:
+          "No. The FDA approved suzetrigine in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Vertex has described Phase 3 diabetic-neuropathy studies as ongoing. Until the label changes, those uses are research, not the approved job.",
+        requiredQualifiers: ["acute pain", "not approved for chronic pain", "Phase 3"],
+      },
+    ],
+    evidenceTable: {
+      id: "evidence",
+      caption: "Suzetrigine and two pain medicines still under study",
+      rows: [
+        {
+          option: "Suzetrigine (Journavx)",
+          mechanism: "Blocks the NaV1.8 sodium channel on peripheral pain nerves.",
+          onset: null,
+          tradeoffs: "Headache, nausea, constipation and dizziness were common in the acute-pain trials.",
+          organ: null,
+          interactions: "Can interact with other medicines.",
+          status: {
+            label: "FDA-approved for moderate-to-severe acute pain in adults (January 2025).",
+            source: { label: "FDA announcement", url: "https://www.fda.gov/news-events/press-announcements/fda-approves-novel-non-opioid-treatment-moderate-severe-acute-pain" },
+            trials: ["NCT05558410", "NCT05553366"],
+          },
+        },
+        {
+          option: "VX-993",
+          mechanism: "Aims to block the same NaV1.8 channel.",
+          onset: null,
+          tradeoffs: null,
+          organ: null,
+          interactions: null,
+          status: {
+            label: "Not FDA-approved. In Phase 2 for diabetic nerve pain. Development as a stand-alone acute pain treatment stopped.",
+            source: { label: "Vertex update, November 2, 2026", url: "https://news.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results" },
+            trials: ["NCT06619860"],
+          },
+        },
+        {
+          option: "Cebranopadol",
+          mechanism: "Activates the nociceptin (NOP) and mu-opioid receptors.",
+          onset: null,
+          tradeoffs: "Investigators reported nausea, vomiting and dizziness.",
+          organ: null,
+          interactions: null,
+          status: {
+            label: "Not FDA-approved. Two Phase 3 surgical pain trials are complete. The company announced a US application on November 9, 2026.",
+            source: { label: "Company announcement", url: "https://www.biospace.com/press-releases/adneuris-therapeutics-reaches-key-regulatory-milestone-with-fda-submission-of-new-drug-application-for-cebranopadol-in-moderate-to-severe-acute-pain" },
+            trials: ["NCT06545097", "NCT06423703"],
+          },
+        },
+      ],
+    },
     related: [
       {
         title: "Medications for pain",

@@ -19,6 +19,7 @@ import * as fs from "node:fs";
 import * as path from "node:path";
 import { HUBS } from "../src/lib/hubs";
 import { ALL_ARTICLES } from "../src/lib/articles";
+import { answerProblems, unverifiedFields } from "../src/lib/evidence";
 import type { PageMeta } from "../src/lib/schema";
 import { defaultReviewDue, getReviewer, isEditorialDate } from "../src/lib/reviewers";
 import { ALIASES as SEARCH_ALIASES } from "../src/lib/search";
@@ -272,6 +273,20 @@ for (const a of ALL_ARTICLES) {
   for (const r of a.references ?? [])
     if (!/^https:\/\//.test(r.url)) err(page, `reference URL not https: ${r.url}`);
 
+  // Optional structured blocks (see src/lib/evidence.ts)
+  for (const block of a.answerFirst ?? []) {
+    const { length, missing } = answerProblems(block);
+    if (length) warn(page, `answerFirst #${block.id} is ${length} words — aim for 40–60, 70 at most`);
+    if (missing.length) err(page, `answerFirst #${block.id} dropped a required qualifier: ${missing.join("; ")}`);
+  }
+  for (const row of a.evidenceTable?.rows ?? []) {
+    const fields = unverifiedFields(row);
+    if (fields.length) warn(page, `TODO: verify evidence table, ${row.option}: ${fields.join(", ")}`);
+    if (row.status && !/^https:\/\//.test(row.status.source.url)) err(page, `${row.option} status has no https source`);
+    for (const trial of row.status?.trials ?? [])
+      if (!/^NCT\d{8}$/.test(trial)) err(page, `${row.option} has an invalid trial id: ${trial}`);
+  }
+
   const typedText = allStrings(a).join("\n");
   const prose = proseFor(a.slug);
   scanText(page, typedText, "typed record");
@@ -329,7 +344,7 @@ for (const a of ALL_ARTICLES) {
 
 // -- internal links: every site-relative href in content and components must
 // resolve to a page that exists, so a renamed slug cannot leave a dead link.
-const STATIC_ROUTES = ["/", "/about", "/reading-paths", "/illustrations", "/pain-toolkit", "/pain-relief-by-situation", "/pain-relief-today", "/research-observatory", "/visit-checklist", "/headache-diary", "/pain-diary", "/find-help", "/glossary", "/medical-disclaimer", "/privacy", "/reviewers", "/search", "/terms", "/llms.txt"];
+const STATIC_ROUTES = ["/", "/about", "/illustrations", "/pain-toolkit", "/pain-relief-by-situation", "/research-observatory", "/visit-checklist", "/headache-diary", "/pain-diary", "/find-help", "/glossary", "/medical-disclaimer", "/privacy", "/reviewers", "/search", "/terms", "/llms.txt"];
 const routes = new Set<string>([
   ...STATIC_ROUTES,
   ...researchTopics.map(topic => topic.path),

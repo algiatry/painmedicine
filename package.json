@@ -17,6 +17,7 @@
     "glossary": "tsx scripts/glossary.ts",
     "check:refs": "tsx scripts/check-references.ts",
     "check:studies": "tsx scripts/check-studies.ts",
+    "snapshot:answers": "tsx scripts/hallucination-diff/export.ts",
     "gsc": "node scripts/gsc-report.mjs",
     "seo:report": "python3 scripts/check-rendered.py && node scripts/gsc-report.mjs --monthly",
     "bing": "node scripts/bing-keywords.mjs",
