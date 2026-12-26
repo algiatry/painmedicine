@@ -1901,6 +1901,26 @@ export const TREATMENT_ARTICLES: Article[] = [
           "Neurontin, Gralise, Horizant (gabapentin) and Lyrica, Lyrica CR (pregabalin): Drug Safety Communication – serious breathing difficulties with respiratory risk factors (2019)",
         url: "https://www.fda.gov/safety/medical-product-safety-information/neurontin-gralise-horizant-gabapentin-and-lyrica-lyrica-cr-pregabalin-drug-safety-communication",
       },
+      {
+        source: "FDA label via DailyMed",
+        title: "Neurontin (gabapentin) prescribing information",
+        url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97935fd9-1d4a-43b6-a5d9-de994591187b",
+      },
+      {
+        source: "FDA label via DailyMed",
+        title: "Lyrica (pregabalin) prescribing information",
+        url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d4734e7d-5079-455e-8ff5-8f4539c998a9",
+      },
+      {
+        source: "FDA label via DailyMed",
+        title: "Duloxetine delayed-release capsules prescribing information",
+        url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=829a4f51-c882-4b64-81f3-abfb03a52ebe",
+      },
+      {
+        source: "FDA label via DailyMed",
+        title: "Amitriptyline hydrochloride tablets prescribing information",
+        url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8085a37f-3c76-4f74-aab3-9a929a7eb1c2",
+      },
     ],
     answerFirst: [
       {
@@ -1918,7 +1938,7 @@ export const TREATMENT_ARTICLES: Article[] = [
         {
           option: "Gabapentin (Neurontin)",
           mechanism: "A seizure medicine that reduces the release of chemical messengers carrying pain signals.",
-          onset: null,
+          onset: "In the label's trials for pain after shingles, average pain scores were lower by the first week.",
           tradeoffs: "Can cause dizziness and sleepiness.",
           organ: "Kidney function helps the prescriber decide how much is safe.",
           interactions: "Can slow breathing, particularly with opioids or other sedating medicines.",
@@ -1930,7 +1950,7 @@ export const TREATMENT_ARTICLES: Article[] = [
         {
           option: "Pregabalin (Lyrica)",
           mechanism: "A seizure medicine that acts on the same target as gabapentin.",
-          onset: null,
+          onset: "In the label's nerve pain trials, some people had less pain as early as the first week.",
           tradeoffs: "Can cause dizziness and swelling in the feet or ankles.",
           organ: "Kidney function helps the prescriber decide how much is safe.",
           interactions: "Can slow breathing, particularly with opioids or other sedating medicines.",
@@ -1942,9 +1962,9 @@ export const TREATMENT_ARTICLES: Article[] = [
         {
           option: "Duloxetine (Cymbalta)",
           mechanism: "An antidepressant called an SNRI. It helps the brain and spinal cord turn down pain signals using serotonin and norepinephrine.",
-          onset: null,
+          onset: "In the label's diabetic nerve pain trials, some people had less pain as early as the first week.",
           tradeoffs: "Can cause nausea and changes in blood pressure.",
-          organ: null,
+          organ: "The label says to avoid it with chronic liver disease, cirrhosis, heavy alcohol use or severe kidney disease.",
           interactions: "Can interact with other medicines.",
           status: {
             label: "Fibromyalgia and diabetic nerve pain are labeled uses in the United States.",
@@ -1954,11 +1974,14 @@ export const TREATMENT_ARTICLES: Article[] = [
         {
           option: "Amitriptyline",
           mechanism: "A tricyclic antidepressant that helps the brain and spinal cord turn down pain signals using serotonin and norepinephrine.",
-          onset: null,
+          onset: "The label gives no timing for pain. For depression, the full effect can take up to 30 days.",
           tradeoffs: "Can cause dry mouth, constipation and drowsiness.",
-          organ: null,
+          organ: "The label urges caution with liver problems and close monitoring with heart disease. It is not recommended right after a heart attack.",
           interactions: "Can interact with other medicines.",
-          status: null,
+          status: {
+            label: "Labeled for depression. Use for nerve pain is off-label.",
+            source: { label: "FDA label via DailyMed", url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8085a37f-3c76-4f74-aab3-9a929a7eb1c2" },
+          },
         },
       ],
     },
@@ -2522,6 +2545,11 @@ export const TREATMENT_ARTICLES: Article[] = [
         title: "Third-quarter 2026 results – JOURNAVX and VX-993 (2 Nov 2026)",
         url: "https://news.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results",
       },
+      {
+        source: "FDA label via DailyMed",
+        title: "Journavx (suzetrigine) prescribing information",
+        url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0976da4-1d20-4517-945c-b60ed2f41c12",
+      },
     ],
     answerFirst: [
       {
@@ -2539,9 +2567,9 @@ export const TREATMENT_ARTICLES: Article[] = [
         {
           option: "Suzetrigine (Journavx)",
           mechanism: "Blocks the NaV1.8 sodium channel on peripheral pain nerves.",
-          onset: null,
+          onset: "Half of patients noticed some relief within 34 minutes in one surgery trial and 60 minutes in another. Meaningful relief typically took about 2 hours and 4 hours.",
           tradeoffs: "Headache, nausea, constipation and dizziness were common in the acute-pain trials.",
-          organ: null,
+          organ: "The label says to avoid it with severe liver disease or very low kidney function (eGFR below 15). Moderate liver disease can raise the risk of side effects.",
           interactions: "Can interact with other medicines.",
           status: {
             label: "FDA-approved for moderate-to-severe acute pain in adults (January 2025).",
