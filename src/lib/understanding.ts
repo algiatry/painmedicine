@@ -1,3 +1,4 @@
+import type { AnswerBlock, EvidenceTable } from "./evidence";
 import type { PageMeta } from "./schema";
 
 /**
@@ -32,6 +33,10 @@ export type Article = PageMeta & {
   answer: string;
   faqs: { question: string; answer: string }[];
   references: Reference[];
+  /** Question headings answered in place. Render each with <AnswerFirst>. */
+  answerFirst?: AnswerBlock[];
+  /** Structured comparison. Render it with <EvidenceTable>. */
+  evidenceTable?: EvidenceTable;
   /** Cross-links to sibling pages (the science → science/treatment triangle). */
   related: { title: string; href: string; blurb: string }[];
 };

@@ -112,9 +112,11 @@ export function findRegisteredStudy(input: string) {
   }
 }
 
+export const registryLabel = (study: Study) => `ClinicalTrials.gov · ${study.id}`;
+
 export function studySource(study: Study) {
   return {
-    title: `${studyTitle(study)} · ClinicalTrials.gov · ${study.id}`,
+    title: `${studyTitle(study)} · ${registryLabel(study)}`,
     url: "https://clinicaltrials.gov/study/" + study.id,
   };
 }

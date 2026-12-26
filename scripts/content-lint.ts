@@ -19,6 +19,7 @@ import * as fs from "node:fs";
 import * as path from "node:path";
 import { HUBS } from "../src/lib/hubs";
 import { ALL_ARTICLES } from "../src/lib/articles";
+import { answerProblems, unverifiedFields } from "../src/lib/evidence";
 import type { PageMeta } from "../src/lib/schema";
 import { defaultReviewDue, getReviewer, isEditorialDate } from "../src/lib/reviewers";
 import { ALIASES as SEARCH_ALIASES } from "../src/lib/search";
@@ -271,6 +272,20 @@ for (const a of ALL_ARTICLES) {
     err(page, `needs ≥3 primary/authoritative references (has ${a.references?.length ?? 0})`);
   for (const r of a.references ?? [])
     if (!/^https:\/\//.test(r.url)) err(page, `reference URL not https: ${r.url}`);
+
+  // Optional structured blocks (see src/lib/evidence.ts)
+  for (const block of a.answerFirst ?? []) {
+    const { length, missing } = answerProblems(block);
+    if (length) warn(page, `answerFirst #${block.id} is ${length} words — aim for 40–60, 70 at most`);
+    if (missing.length) err(page, `answerFirst #${block.id} dropped a required qualifier: ${missing.join("; ")}`);
+  }
+  for (const row of a.evidenceTable?.rows ?? []) {
+    const fields = unverifiedFields(row);
+    if (fields.length) warn(page, `TODO: verify evidence table, ${row.option}: ${fields.join(", ")}`);
+    if (row.status && !/^https:\/\//.test(row.status.source.url)) err(page, `${row.option} status has no https source`);
+    for (const trial of row.status?.trials ?? [])
+      if (!/^NCT\d{8}$/.test(trial)) err(page, `${row.option} has an invalid trial id: ${trial}`);
+  }
 
   const typedText = allStrings(a).join("\n");
   const prose = proseFor(a.slug);

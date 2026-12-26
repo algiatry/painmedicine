@@ -530,7 +530,7 @@ export default async function ArticlePage({
 
           {Body && (
             <div className="guide-copy editorial-reading mt-6 sm:mt-10">
-              <Body />
+              <Body article={a} />
             </div>
           )}
 

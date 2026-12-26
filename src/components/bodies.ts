@@ -1,4 +1,5 @@
 import type { ComponentType } from "react";
+import type { Article } from "@/lib/understanding";
 import HowPainWorks from "./science/HowPainWorks";
 import BodyAches from "./science/BodyAches";
 import Tingling from "./science/Tingling";
@@ -102,7 +103,7 @@ import ComplementaryPainTreatments from "./treatments/ComplementaryPainTreatment
  * Keep the keys in sync with the slugs in the content modules
  * (src/lib/understanding.ts, src/lib/future.ts). Slugs are unique site-wide.
  */
-export const ARTICLE_BODIES: Record<string, ComponentType> = {
+export const ARTICLE_BODIES: Record<string, ComponentType<{ article: Article }>> = {
   "how-pain-works": HowPainWorks,
   "why-does-my-body-ache-all-over": BodyAches,
   "burning-tingling-pins-and-needles": Tingling,

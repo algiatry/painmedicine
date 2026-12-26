@@ -183,12 +183,15 @@ type EntityFacts = {
   name: string;
   proprietaryName?: string;
   alternateName?: string;
+  mechanismOfAction?: string;
   legalStatus?: string;
 };
 
 const GUIDE_ENTITIES: Record<string, EntityFacts> = {
   "/treatments/suzetrigine": {
     "@type": "Drug", name: "Suzetrigine", proprietaryName: "Journavx", alternateName: "VX-548",
+    mechanismOfAction: "Blocks the NaV1.8 sodium channel on peripheral pain nerves.",
+    legalStatus: "FDA-approved for moderate-to-severe acute pain in adults (January 2025).",
   },
   "/treatments/ketamine": { "@type": "Drug", name: "Ketamine" },
   "/treatments/buprenorphine-for-pain": { "@type": "Drug", name: "Buprenorphine" },

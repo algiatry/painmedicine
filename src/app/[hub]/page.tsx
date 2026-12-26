@@ -64,7 +64,8 @@ export default async function HubPage({
         status: hub.status,
         about: aboutFor(hub.slug, hub.heading, true),
       }, {
-        trail: [{ name: "Home", path: "/" }, { name: hub.title, path: `/${hub.slug}` }],
+        // ResearchHub shows the short navigation label in its breadcrumb.
+        trail: [{ name: "Home", path: "/" }, { name: isFutureHub ? "Future of pain medicine" : hub.title, path: `/${hub.slug}` }],
         faqs: questions.map(({ question, answer }) => ({ question, answer })),
       })}
     />

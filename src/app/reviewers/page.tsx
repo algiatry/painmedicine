@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Breadcrumbs, { breadcrumbTrail } from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
 import { SITE } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
@@ -45,15 +46,13 @@ export default function ReviewersPage() {
   const pages: PageMeta[] = [...ALL_ARTICLES, ...HUBS, observatory, ...researchTopics];
   const reviewedCount = pages.filter((a) => verifiedReviewer(a.status, a.review)).length;
   const launch = launchArticles();
+  const trail = breadcrumbTrail({ segments: ["reviewers"], currentLabel: "Medical review" });
 
   return (
     <article className="editorial-shell space-y-10">
       <JsonLd
         data={jsonLdGraph(
-          breadcrumbList([
-            { name: "Home", path: "/" },
-            { name: "Medical review", path: "/reviewers" },
-          ]),
+          breadcrumbList(trail),
           REVIEWERS.length > 0 && {
             "@type": "ItemList",
             "@id": `${SITE.url}/reviewers#board`,
@@ -68,10 +67,8 @@ export default function ReviewersPage() {
         )}
       />
 
+      <Breadcrumbs trail={trail} />
       <header className="editorial-header space-y-4">
-        <p className="text-sm font-semibold uppercase tracking-widest text-brand">
-          Medical review
-        </p>
         <h1 className="editorial-title">
           How medical review works
         </h1>

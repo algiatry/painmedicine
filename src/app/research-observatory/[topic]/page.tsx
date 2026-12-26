@@ -7,7 +7,7 @@ import JsonLd from "@/components/JsonLd";
 import ReviewByline, { formatDate } from "@/components/ReviewByline";
 import { pageMetadata } from "@/lib/metadata";
 import { observatory } from "@/lib/observatory";
-import { researchTopics, studySource, studyTitle, trialNodes } from "@/lib/researchTopics";
+import { registryLabel, researchTopics, studySource, studyTitle, trialNodes } from "@/lib/researchTopics";
 import { medicalPageGraph } from "@/lib/schema";
 
 export const dynamicParams = false;
@@ -36,7 +36,7 @@ export default async function ResearchPage(props: Props) {
   return (
     <article className="editorial-shell space-y-7 wrap-anywhere">
       <JsonLd data={medicalPageGraph(
-        { ...page, citations: page.studies.map(studySource) },
+        { ...page, citations: page.studies.map(study => ({ title: registryLabel(study), url: studySource(study).url })) },
         { trail, entities: trialNodes(page) },
       )} />
       <Breadcrumbs trail={trail} />
@@ -74,7 +74,7 @@ export default async function ResearchPage(props: Props) {
                 ))}
               </dl>
               <ResearchProfileLink name={study.name} />
-              <a className={link} href={source.url} rel="noreferrer">ClinicalTrials.gov · {study.id}</a>
+              <a className={link} href={source.url} rel="noreferrer">{registryLabel(study)}</a>
             </section>
           );
         })}

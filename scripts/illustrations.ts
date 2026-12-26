@@ -39,7 +39,7 @@ export function buildIllustrations(menus: Record<string, string[]> = {}): Illust
   for (const article of ALL_ARTICLES) {
     const { slug, hub } = article;
     if (!(hub in categories)) throw new Error("Unknown figure category " + hub);
-    const body = renderToStaticMarkup(createElement(ARTICLE_BODIES[slug]));
+    const body = renderToStaticMarkup(createElement(ARTICLE_BODIES[slug], { article }));
     for (const [figure] of body.matchAll(/<figure\b[^>]*>[\s\S]*?<\/figure>/g)) {
       const svg = figure.match(/<svg\b[^>]*>[\s\S]*?<\/svg>/)?.[0];
       const caption = figure.match(/<figcaption\b[^>]*>([\s\S]*?)<\/figcaption>/)?.[1];
