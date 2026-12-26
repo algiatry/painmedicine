@@ -21,10 +21,10 @@ export default function EvidenceTable({ table }: { table?: Table }) {
   return (
     <div className="my-6">
       <div role="region" aria-labelledby={id} tabIndex={0} className="overflow-x-auto rounded-xl border border-line bg-surface">
-        <table data-evidence-table="" className="w-full min-w-[54rem] text-left text-base">
-          <caption id={id} className="p-4 text-left font-semibold text-ink">{caption}</caption>
+        <table data-evidence-table="" className="w-full min-w-[60rem] text-left text-base [overflow-wrap:normal]">
+          <caption id={id} className="p-4 text-left font-semibold text-ink"><span className="sticky left-4 inline-block max-w-[70vw]">{caption}</span></caption>
           <thead className="bg-note text-note-ink">
-            <tr>{COLUMNS.map(label => <th key={label} scope="col" className="p-3 align-bottom">{label}</th>)}</tr>
+            <tr>{COLUMNS.map(label => <th key={label} scope="col" className="p-3 align-bottom not-first:min-w-40">{label}</th>)}</tr>
           </thead>
           <tbody>
             {rows.map(row => (
