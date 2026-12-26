@@ -1,5 +1,5 @@
 export type Situation = {
-  id: "sleep" | "medicines" | "progress" | "visit" | "surgery" | "care";
+  id: "flare" | "sleep" | "medicines" | "progress" | "visit" | "surgery" | "care";
   title: string;
   label: string;
   intro: string;
@@ -8,6 +8,34 @@ export type Situation = {
 };
 
 export const situations: Situation[] = [
+  {
+    id: "flare",
+    title: "I’m having a flare",
+    label: "A pain flare",
+    intro: "If this feels different from your usual pain, start with the urgent care guide. For a familiar flare, explore pacing or put what’s changed into words.",
+    guides: [
+      {
+        title: "When to get urgent care",
+        summary: "Check the warning signs in the Pain Atlas.",
+        href: "/conditions#urgent-care",
+      },
+      {
+        title: "Pacing on a difficult day",
+        summary: "Read about balancing activity and rest.",
+        href: "/treatments/pacing-for-pain",
+      },
+      {
+        title: "Describe changes in pain",
+        summary: "Find words to describe what feels different.",
+        href: "/understanding-pain/measuring-pain",
+      },
+    ],
+    questions: [
+      "What should my plan be when a flare starts?",
+      "Which changes during a flare should I report to you?",
+      "How should I adjust my activities during and after a flare?",
+    ],
+  },
   {
     id: "sleep",
     title: "Pain is keeping me awake",

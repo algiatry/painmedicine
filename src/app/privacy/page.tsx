@@ -35,11 +35,6 @@ export default function PrivacyPage() {
           leaving. Printed or downloaded copies remain outside the toolkit.
         </p>
         <p>
-          Pain Relief Today keeps choices and your reading list in page memory.
-          They are never added to the URL or sent to analytics. Reloading clears
-          the list. Printed copies and PDFs are outside this page’s control.
-        </p>
-        <p>
           Pain relief by situation keeps choices and visit questions in page memory.
           They are never added to the URL or sent to analytics. Clear your questions
           before leaving a shared device. Reloading clears them. Printed copies
@@ -62,8 +57,8 @@ export default function PrivacyPage() {
             Analytics, a cookieless measurement tool. It counts page views and
             general traffic patterns (page visited, country, device type,
             referrer) without cookies, without cross-site tracking, and without
-            building a profile of you. We exclude the toolkit and both relief
-            tools from analytics and remove search terms and URL fragments.
+            building a profile of you. We exclude the toolkit and the
+            situation picker from analytics and remove search terms and URL fragments.
           </li>
           <li>
             <strong>Guide use.</strong> We count active reading time milestones,

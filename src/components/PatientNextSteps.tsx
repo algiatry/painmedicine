@@ -11,7 +11,7 @@ const pathways = new Map<string, Pathway>([
   ["/", {
     art: "/clinical/visit.webp",
     steps: [
-      { question: "Where do I start?", label: "Choose a reading path by goal", href: "/reading-paths" },
+      { question: "Where do I start?", label: "Choose a reading path by goal", href: "/pain-relief-by-situation#goals" },
       { question: "How can I find care?", label: "Check a specialist’s credentials", href: "/find-help#certified" },
     ],
     toolkit: "Save guides and plan a visit",

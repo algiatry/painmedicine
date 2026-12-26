@@ -4,7 +4,7 @@ import { ALL_ARTICLES } from "../src/lib/articles";
 import { areas, homeGoals, treatmentLinks } from "../src/lib/homePaths";
 import { regions } from "../src/lib/conditionRegions";
 import sitemap from "../src/app/sitemap";
-import { choices } from "../src/app/pain-relief-today/choices";
+import { choices } from "../src/lib/reliefChoices";
 
 test("homepage body-area previews lead to Atlas condition guides", () => {
   for (const [, slug] of areas) {

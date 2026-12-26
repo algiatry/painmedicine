@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { choices } from "@/app/pain-relief-today/choices";
+import { choices } from "@/lib/reliefChoices";
 import ClinicalIcon from "../ClinicalIcon";
 import DialogLink from "./DialogLink";
 import { areas, treatmentLinks } from "@/lib/homePaths";
@@ -40,9 +40,6 @@ function Relief() {
           ))}
         </details>
       ))}
-      <Link href="/pain-relief-today" prefetch={false} className={row}>
-        Pain relief today →
-      </Link>
       <Link href="/pain-relief-by-situation" prefetch={false} className={row}>
         Pain by situation →
       </Link>
@@ -192,9 +189,9 @@ export default function Pathways() {
     >
       <DialogLink
         className={action}
-        href="/pain-relief-today"
+        href="/pain-relief-by-situation"
         title="What do you need right now?"
-        label={shortcut("progress", "Relief today", "Find a starting point")}
+        label={shortcut("progress", "Pain by situation", "Find a starting point")}
       >
         <Relief />
       </DialogLink>

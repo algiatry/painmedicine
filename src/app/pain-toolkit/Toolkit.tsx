@@ -133,7 +133,7 @@ export default function Toolkit({ options }: { options: Guide[] }) {
                 {path.steps.map(readingRow)}
               </div>
             ))}
-            <GuideLink href="/reading-paths" label="Explore all reading paths" />
+            <GuideLink href="/pain-relief-by-situation#goals" label="Explore all reading paths" />
           </>}
           {active === "Saved guides" && <>
             <h2 className={title}>Your reading list</h2>
