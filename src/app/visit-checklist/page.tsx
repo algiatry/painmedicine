@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
 import { VISIT_ITEMS, VISIT_QUESTIONS } from "@/lib/visit-questions";
+import ConversionTracker from "@/components/ConversionTracker";
 import PrintButton from "@/components/PrintButton";
 import styles from "./checklist.module.css";
 
@@ -23,6 +24,7 @@ export default function VisitChecklist() {
             and use the space on the printed sheet for notes.
           </p>
           <PrintButton />
+          <ConversionTracker checklist />
           <p>Want to track the week before your visit? <Link className="text-brand-strong underline" href="/pain-diary">Print a pain diary</Link> or a <Link className="text-brand-strong underline" href="/headache-diary">headache diary</Link>.</p>
           <noscript>Use your browser’s Print command to print or save this sheet.</noscript>
           <p className="text-sm text-subtle">

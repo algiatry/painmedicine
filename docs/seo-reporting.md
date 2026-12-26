@@ -57,6 +57,10 @@ Keep a release log with the production deployment date and commit. Separate the 
 | study_example_used | A reader activated a disclosure in the three-group placebo example. The question and open state are omitted. |
 | comparison_used | A link in an article comparison table was activated. |
 | guide_print_requested | The browser began a print operation. Completion is unknown. |
+| outbound_citation_click | A link from a guide's text or source list to another site. Properties: `domain` and `guide`. Clicks can repeat. |
+| ai_referral, search_referral | One per page load arriving from a known AI assistant or search engine. Property: `engine`. Google AI Overviews and AI Mode send a google.com referrer and count as search. Many AI apps send no referrer at all, so treat this as a minimum. |
+| diary_download | A blank diary was sent to print or PDF, once per page load. Properties: `diary` and `channel` (ai, search or other). Completion is unknown. |
+| checklist_used | The first checkbox change or print on the visit checklist, once per page load. Property: `channel`. Items are never sent. |
 | guide_helpful, guide_unhelpful | Optional response to whether a guide answered the question. Report both counts with any percentage. |
 | pipeline_filter_change, pipeline_candidate_expand | Filter type or expansion only. Selected values and candidate names are excluded. These interactions can repeat. |
 
