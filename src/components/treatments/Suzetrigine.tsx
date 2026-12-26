@@ -104,6 +104,11 @@ export default function Suzetrigine({ article }: { article: Article }) {
         hospital or pharmacy list, and what is the plan after a few
         days. The class is new. The job is still a window.
       </P>
+      <P>
+        If opioid or other substance use has become hard to control, the
+        SAMHSA National Helpline is free, confidential, and open around
+        the clock at <strong>1-800-662-4357</strong>.
+      </P>
     </div>
   );
 }
