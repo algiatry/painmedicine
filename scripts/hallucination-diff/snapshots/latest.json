@@ -110,7 +110,7 @@
         {
           "option": "Gabapentin (Neurontin)",
           "mechanism": "A seizure medicine that reduces the release of chemical messengers carrying pain signals.",
-          "onset": null,
+          "onset": "In the label's trials for pain after shingles, average pain scores were lower by the first week.",
           "tradeoffs": "Can cause dizziness and sleepiness.",
           "organ": "Kidney function helps the prescriber decide how much is safe.",
           "interactions": "Can slow breathing, particularly with opioids or other sedating medicines.",
@@ -125,7 +125,7 @@
         {
           "option": "Pregabalin (Lyrica)",
           "mechanism": "A seizure medicine that acts on the same target as gabapentin.",
-          "onset": null,
+          "onset": "In the label's nerve pain trials, some people had less pain as early as the first week.",
           "tradeoffs": "Can cause dizziness and swelling in the feet or ankles.",
           "organ": "Kidney function helps the prescriber decide how much is safe.",
           "interactions": "Can slow breathing, particularly with opioids or other sedating medicines.",
@@ -140,9 +140,9 @@
         {
           "option": "Duloxetine (Cymbalta)",
           "mechanism": "An antidepressant called an SNRI. It helps the brain and spinal cord turn down pain signals using serotonin and norepinephrine.",
-          "onset": null,
+          "onset": "In the label's diabetic nerve pain trials, some people had less pain as early as the first week.",
           "tradeoffs": "Can cause nausea and changes in blood pressure.",
-          "organ": null,
+          "organ": "The label says to avoid it with chronic liver disease, cirrhosis, heavy alcohol use or severe kidney disease.",
           "interactions": "Can interact with other medicines.",
           "status": {
             "label": "Fibromyalgia and diabetic nerve pain are labeled uses in the United States.",
@@ -155,11 +155,17 @@
         {
           "option": "Amitriptyline",
           "mechanism": "A tricyclic antidepressant that helps the brain and spinal cord turn down pain signals using serotonin and norepinephrine.",
-          "onset": null,
+          "onset": "The label gives no timing for pain. For depression, the full effect can take up to 30 days.",
           "tradeoffs": "Can cause dry mouth, constipation and drowsiness.",
-          "organ": null,
+          "organ": "The label urges caution with liver problems and close monitoring with heart disease. It is not recommended right after a heart attack.",
           "interactions": "Can interact with other medicines.",
-          "status": null
+          "status": {
+            "label": "Labeled for depression. Use for nerve pain is off-label.",
+            "source": {
+              "label": "FDA label via DailyMed",
+              "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8085a37f-3c76-4f74-aab3-9a929a7eb1c2"
+            }
+          }
         }
       ],
       "statusQuestions": []
@@ -170,7 +176,7 @@
       "title": "Suzetrigine (Journavx)",
       "lastUpdated": "2026-12-26",
       "reviewStatus": "sourced",
-      "summary": "Suzetrigine (Journavx) blocks the NaV1.8 sodium channel on peripheral pain nerves. The FDA approved it in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Phase 2 and 3 surgical-pain trials beat placebo. Headache and nausea were common. Diabetic nerve pain uses are still in studies.",
+      "summary": "Suzetrigine (Journavx) blocks the NaV1.8 sodium channel on peripheral pain nerves. The FDA approved it in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Phase 2 and 3 surgical-pain trials beat placebo. Itching, muscle spasms and rash were more common than with placebo. Diabetic nerve pain uses are still in studies.",
       "answerFirst": [
         {
           "id": "not-chronic",
@@ -187,10 +193,10 @@
         {
           "option": "Suzetrigine (Journavx)",
           "mechanism": "Blocks the NaV1.8 sodium channel on peripheral pain nerves.",
-          "onset": null,
-          "tradeoffs": "Headache, nausea, constipation and dizziness were common in the acute-pain trials.",
-          "organ": null,
-          "interactions": "Can interact with other medicines.",
+          "onset": "Half of patients noticed some relief within 34 minutes in one surgery trial and 60 minutes in another. Meaningful relief typically took about 2 hours and 4 hours.",
+          "tradeoffs": "Itching, muscle spasms, rash and a raised muscle enzyme on blood tests were more common than with placebo.",
+          "organ": "The label says to avoid it with severe liver disease or very low kidney function (eGFR below 15). Moderate liver disease can raise the risk of side effects.",
+          "interactions": "Must not be taken with strong CYP3A inhibitors, which raise its levels. Avoid grapefruit. Some hormonal birth control may not work as well.",
           "status": {
             "label": "FDA-approved for moderate-to-severe acute pain in adults (January 2025).",
             "source": {

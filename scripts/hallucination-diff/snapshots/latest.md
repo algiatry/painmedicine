@@ -167,8 +167,8 @@ Our answer:
 
 - **Gabapentin (Neurontin)**: Prescribed off-label for painful diabetic neuropathy. Cautions: Kidney function helps the prescriber decide how much is safe. Can slow breathing, particularly with opioids or other sedating medicines.
 - **Pregabalin (Lyrica)**: FDA-approved for painful diabetic neuropathy. Cautions: Kidney function helps the prescriber decide how much is safe. Can slow breathing, particularly with opioids or other sedating medicines.
-- **Duloxetine (Cymbalta)**: Fibromyalgia and diabetic nerve pain are labeled uses in the United States. Cautions: Can interact with other medicines.
-- **Amitriptyline**: TODO: verify status Cautions: Can interact with other medicines.
+- **Duloxetine (Cymbalta)**: Fibromyalgia and diabetic nerve pain are labeled uses in the United States. Cautions: The label says to avoid it with chronic liver disease, cirrhosis, heavy alcohol use or severe kidney disease. Can interact with other medicines.
+- **Amitriptyline**: Labeled for depression. Use for nerve pain is off-label. Cautions: The label urges caution with liver problems and close monitoring with heart disease. It is not recommended right after a heart attack. Can interact with other medicines.
 
 | Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -187,11 +187,11 @@ Ask:
 
 Our answer:
 
-> Suzetrigine (Journavx) blocks the NaV1.8 sodium channel on peripheral pain nerves. The FDA approved it in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Phase 2 and 3 surgical-pain trials beat placebo. Headache and nausea were common. Diabetic nerve pain uses are still in studies.
+> Suzetrigine (Journavx) blocks the NaV1.8 sodium channel on peripheral pain nerves. The FDA approved it in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Phase 2 and 3 surgical-pain trials beat placebo. Itching, muscle spasms and rash were more common than with placebo. Diabetic nerve pain uses are still in studies.
 
 > No. The FDA approved suzetrigine in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Vertex has described Phase 3 diabetic-neuropathy studies as ongoing. Until the label changes, those uses are research, not the approved job.
 
-- **Suzetrigine (Journavx)**: FDA-approved for moderate-to-severe acute pain in adults (January 2025). Cautions: Can interact with other medicines.
+- **Suzetrigine (Journavx)**: FDA-approved for moderate-to-severe acute pain in adults (January 2025). Cautions: The label says to avoid it with severe liver disease or very low kidney function (eGFR below 15). Moderate liver disease can raise the risk of side effects. Must not be taken with strong CYP3A inhibitors, which raise its levels. Avoid grapefruit. Some hormonal birth control may not work as well.
 - **VX-993**: Not FDA-approved. In Phase 2 for diabetic nerve pain. Development as a stand-alone acute pain treatment stopped. Cautions: TODO: verify
 - **Cebranopadol**: Not FDA-approved. Two Phase 3 surgical pain trials are complete. The company announced a US application on November 9, 2026. Cautions: TODO: verify
 
