@@ -147,7 +147,7 @@ function Posture({ layer }: { layer: string }) {
                   stroke={i ? FIG.nerveDark : FIG.signalText}/>
               </g>
             </g>
-            <path d={i ? "M-1 119 L-46 158 V213" : "M-18 118 L-46 158 V213"} fill="none" stroke={FIG.muted} strokeDasharray="3 4"/>
+            <path d={i ? "M-6 120 L-46 158 V213" : "M-18 118 L-46 158 V213"} fill="none" stroke={FIG.muted} strokeDasharray="3 4"/>
             <rect x="-70" y="214" width="140" height="51" rx="9" fill={ink.paper} stroke={ink.light}/>
             {[-1, 1].map(side => (
               <g key={side} transform={`translate(${side * (i ? 24 : 9)} 239) scale(${side} 1)`}>
@@ -225,7 +225,7 @@ function DiscChart({ layer }: { layer: string }) {
       </g>
       {[0, 50, 100].map(value => (
         <g key={value} transform={`translate(${125 + 2 * value} 0)`}>
-          <path d={value === 50 ? "M0 78 V100 M0 122 V145 M0 167 V256" : "M0 78 V256"} stroke={ink.light} strokeDasharray={value ? "2 4" : undefined}/>
+          <path d={value === 50 ? "M0 76 V82 M0 118 V126 M0 163 V171 M0 208 V216 M0 253 V261" : "M0 78 V256"} stroke={ink.light} strokeDasharray={value ? "2 4" : undefined}/>
           <text y="71" fontSize="13" textAnchor="middle" fill={FIG.textMid}>{value}%</text>
         </g>
       ))}
