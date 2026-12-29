@@ -1,9 +1,10 @@
+import sharp from "sharp";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { ARTICLE_BODIES } from "../src/components/bodies";
 import { ALL_ARTICLES } from "../src/lib/articles";
-import { categories, collections, type Illustration } from "../src/lib/illustrations";
+import { categories, collections, figureImage, type Illustration } from "../src/lib/illustrations";
 import { reviewLabel } from "../src/lib/search";
 
 // Self-contained SVG images isolate local SVG ids and keep the light figure
@@ -82,7 +83,7 @@ export function buildIllustrations(menus: Record<string, string[]> = {}): Illust
   return figures;
 }
 
-if (require.main === module) {
+async function generate() {
   const menus: Record<string, string[]> = {};
   const items = buildIllustrations(menus);
   const guides = [...new Set(items.map((item) => item.slug))];
@@ -90,5 +91,15 @@ if (require.main === module) {
   writeFileSync("src/generated/figureMenus.json", JSON.stringify(menus));
   writeFileSync("src/generated/illustrations.json", JSON.stringify(items));
   writeFileSync("src/generated/illustratedGuides.json", JSON.stringify(guides));
+  // Provide a public, crawlable image for each page and social card.
+  // Process sequentially to keep peak memory bounded during prebuild.
+  mkdirSync("public/illustrations", { recursive: true });
+  for (const item of items) {
+    const svg = Buffer.from(item.image.split(",")[1], "base64");
+    await sharp(svg, { density: 288 }).resize(1440)
+      .flatten({ background: "#f0f5fa" }).png().toFile("public" + figureImage(item));
+  }
   console.log(`Indexed ${items.length} figures from ${guides.length} guides`);
 }
+
+if (require.main === module) void generate();

@@ -1,3 +1,4 @@
+import slugs from "./figureSlugs.json";
 import type { Region } from "./conditionRegions";
 
 export const categories = {
@@ -112,4 +113,20 @@ export function guideAnchor(slug: string) {
 
 export function guideFromHash(items: Illustration[], hash: string) {
   return items.find((item) => hash === "#" + guideAnchor(item.slug));
+}
+
+// Published paths survive changes to ordering and copy. When renaming a
+// figure, update its title key in figureSlugs.json and keep the slug.
+export const figureSlugs: Readonly<Record<string, string>> = slugs;
+
+export function figurePath(item: Pick<Illustration, "title">) {
+  const slug = figureSlugs[item.title];
+  if (!slug || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) {
+    throw new Error("Missing or invalid figure slug for " + item.title);
+  }
+  return "/illustrations/" + slug;
+}
+
+export function figureImage(item: Pick<Illustration, "title">) {
+  return figurePath(item) + ".png";
 }

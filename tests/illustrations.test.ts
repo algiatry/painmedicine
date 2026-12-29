@@ -3,7 +3,7 @@ import sharp from "sharp";
 import { test } from "node:test";
 import { buildIllustrations } from "../scripts/illustrations";
 import { regions } from "../src/lib/conditionRegions";
-import { galleryTopics, filterFigures, guideAnchor, guideFromHash, fromRegion, collections, guidePath, matchesFigure } from "../src/lib/illustrations";
+import { figurePath, figureImage, figureSlugs, galleryTopics, filterFigures, guideAnchor, guideFromHash, fromRegion, collections, guidePath, matchesFigure } from "../src/lib/illustrations";
 import { ALL_ARTICLES } from "../src/lib/articles";
 
 const menus: Record<string, string[]> = {};
@@ -213,4 +213,16 @@ test("gallery topic counts reflect the current subset and preserve sort order", 
     assert.deepEqual(next.topics, topics);
   }
   assert.ok(galleryTopics([], "").topics.every(topic => topic.count === 0));
+});
+
+test("every published illustration has one stable page and public image", () => {
+  assert.deepEqual(Object.keys(figureSlugs).sort(), figures.map(item => item.title).sort());
+  assert.equal(new Set(figures.map(figurePath)).size, figures.length);
+  assert.equal(figurePath({ title: "The trigeminal nerve in migraine" }),
+    "/illustrations/the-trigeminal-nerve-in-migraine");
+  for (const item of figures) {
+    assert.match(figurePath(item), /^\/illustrations\/[a-z0-9]+(-[a-z0-9]+)*$/);
+    assert.equal(figureImage(item), figurePath(item) + ".png");
+  }
+  assert.throws(() => figurePath({ title: "Unknown figure" }));
 });

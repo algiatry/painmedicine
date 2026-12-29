@@ -10,6 +10,7 @@ import {
   galleryTopics,
   categories,
   collections,
+  figurePath,
   guidePath,
   type Illustration,
 } from "@/lib/illustrations";
@@ -321,7 +322,9 @@ export default function Gallery({ items }: { items: Illustration[] }) {
                   {categories[item.hub]}
                   <span className="text-sm font-normal normal-case tracking-normal text-muted">{item.review}</span>
                 </p>
-                <h3 className="font-serif text-[1.375rem] lg:text-[1.625rem] leading-tight font-semibold tracking-tight text-ink">{item.title}</h3>
+                <h3 className="font-serif text-[1.375rem] lg:text-[1.625rem] leading-tight font-semibold tracking-tight text-ink">
+                  <Link href={figurePath(item)} prefetch={false} className="hover:underline underline-offset-4">{item.title}</Link>
+                </h3>
                 {wide && <p>{item.caption}</p>}
                 <div className="mt-auto flex items-center justify-between gap-2 border-t border-line pt-2 text-base">
                   <Link

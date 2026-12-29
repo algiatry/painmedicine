@@ -1,3 +1,4 @@
+import CopyLink from "./CopyLink";
 import { PlateControls } from "@/components/science/PlateControls";
 import { NervePlate, plateFor, plates } from "@/components/science/NervePlate";
 import { MigrainePlate, layers, migraineTitle, type Layer } from "@/components/science/MigrainePlate";
@@ -6,7 +7,7 @@ import styles from "./Viewer.module.css";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { categories, guidePath, type Illustration } from "@/lib/illustrations";
+import { categories, figurePath, guidePath, type Illustration } from "@/lib/illustrations";
 
 const button =
   "inline-flex min-h-11 min-w-11 items-center justify-center gap-1.5 rounded-lg px-2 font-semibold hover:bg-note aria-pressed:bg-note disabled:opacity-40 sm:px-3";
@@ -244,6 +245,7 @@ export default function Viewer({
               >
                 Read guide →
               </Link>
+              <CopyLink key={item.title} path={figurePath(item)} />
               <button className={button + " border border-edge"} aria-pressed={kept} onClick={() => toggle(item.title)}>
                 {kept ? "Saved ✓" : "Save"}
               </button>

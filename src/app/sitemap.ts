@@ -1,3 +1,4 @@
+import { figureSlugs, figurePath, figureImage } from "@/lib/illustrations";
 import { researchTopics } from "@/lib/researchTopics";
 import { observatory } from "@/lib/observatory";
 import type { MetadataRoute } from "next";
@@ -11,7 +12,7 @@ import { REVIEWERS } from "@/lib/reviewers";
 const STATIC_PAGES: { path: string; lastModified: string }[] = [
   { path: "", lastModified: "2026-12-23" },
   { path: "/pain-relief-by-situation", lastModified: "2026-12-26" },
-  { path: "/illustrations", lastModified: "2026-12-16" },
+  { path: "/illustrations", lastModified: "2026-12-29" },
   { path: "/search", lastModified: "2026-12-20" },
   { path: "/about", lastModified: "2026-12-23" },
   { path: "/medical-disclaimer", lastModified: "2026-11-15" },
@@ -58,5 +59,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5,
   }));
 
-  return [...staticEntries, ...hubEntries, ...articleEntries, ...reviewerEntries];
+  const figures = Object.keys(figureSlugs).map(title => ({
+    url: SITE.url + figurePath({ title }),
+    lastModified: new Date("2026-12-29"),
+    images: [SITE.url + figureImage({ title })],
+  }));
+
+  return [...staticEntries, ...figures, ...hubEntries, ...articleEntries, ...reviewerEntries];
 }
