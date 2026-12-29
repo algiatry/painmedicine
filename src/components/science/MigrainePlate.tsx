@@ -3,7 +3,7 @@
 import { useId, useState } from "react";
 import { PlateControls } from "./PlateControls";
 import { HeadProfile } from "../anatomy/HeadProfile";
-import { Leader, NerveTrace } from "../anatomy/Engraving";
+import { engraving as ink, Leader, NerveTrace } from "../anatomy/Engraving";
 import { FIG } from "@/lib/fig";
 
 export const migraineTitle = "The trigeminal nerve in migraine";
@@ -60,12 +60,26 @@ export function MigrainePlate({ layer }: { layer: Layer }) {
         <path d="M276 201 H292" stroke={FIG.nerveDark} strokeWidth="3"/>
         <text x="300" y="206">Branch</text>
       </g>
-      <rect x="6" y="230" width="368" height="66" rx="9" fill={FIG.white} stroke={layer === "CGRP" ? FIG.nerveDark : FIG.line}/>
-      <g fill="none" stroke={FIG.nerveDark} strokeWidth="2">
-        <path d="M19 276 H92 M19 282 H92" stroke={FIG.line}/>
-        <path d="M49 287 V277 Q38 271 41 258 H47 Q54 272 61 258 H67 Q70 271 59 277 V287" fill={FIG.nerveTint}/>
-        <circle cx="54" cy="254" r="7" fill={FIG.nerveDark}/>
-        <path d="M54 236 V242 M51 239 L54 242 L57 239" strokeWidth="1.5"/>
+      <rect x="6" y="230" width="368" height="66" rx="9" fill={ink.paper}
+        stroke={layer === "CGRP" ? FIG.nerveDark : ink.light}/>
+      <g transform="translate(54 264)" fill="none" strokeWidth="1.4">
+        {/* Schematic membrane and binding pocket, separate from the face map. */}
+        <path d="M-39 5 H39 V17 H-39 Z" fill={ink.shade}/>
+        {[-35, -27, -19, 19, 27, 35].map(x => (
+          <g key={x} transform={`translate(${x} 0)`} stroke={ink.contour}>
+            <path d="M-1 7 V10 M1 7 V10 M-1 15 V12 M1 15 V12"/>
+            <circle cy="5" r="2.4" fill={ink.paper}/>
+            <circle cy="17" r="2.4" fill={ink.paper}/>
+          </g>
+        ))}
+        <path d="M-10 23 Q-8 10 -15 1 Q-21 -10 -12 -13 Q-9 -13 -7 -7
+          Q0 1 7 -7 Q11 -17 16 -12 Q20 -7 14 2 Q8 10 10 23
+          Q5 27 1 22 Q-4 27 -10 23 Z" fill={FIG.nerveTint} stroke={FIG.nerveDark} strokeWidth="2"/>
+        <path d="M-13 -6 Q-5 3 -5 20 M13 -6 Q5 3 5 20 M0 3 V19" stroke={FIG.nerve}/>
+        <path d="M-7 -14 Q-9 -20 -2 -19 Q5 -23 7 -16 Q10 -10 2 -7 Q-5 -6 -7 -14Z"
+          fill={FIG.nerveDark} stroke={FIG.nerveDark}/>
+        <path d="M-4 -16 Q-1 -18 2 -16" stroke={FIG.nerveTint}/>
+        <path d="M0 -29 V-23 M-3 -26 L0 -23 L3 -26" stroke={FIG.nerveDark}/>
       </g>
       <text x="107" y="257" fontSize="16" fontWeight="bold" fill={FIG.ink}>CGRP binds to a receptor</text>
       <text x="107" y="279" fontSize="14" fill={FIG.text}>This can help carry a pain signal.</text>

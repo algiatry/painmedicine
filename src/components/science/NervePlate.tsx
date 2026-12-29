@@ -2,7 +2,7 @@
 
 import { useId, useState } from "react";
 import { FIG } from "@/lib/fig";
-import { Leader, NerveTrace } from "../anatomy/Engraving";
+import { engraving as ink, Hatching, Leader, NerveTrace } from "../anatomy/Engraving";
 import { BodyBack, BodyFront } from "../anatomy/BodyOutline";
 import { PlateControls } from "./PlateControls";
 
@@ -79,7 +79,13 @@ function SciaticPath({ layer }: { layer: string }) {
     <>
       <g transform="translate(105 6) scale(.63)">
         <BodyBack>
-          <path d="M110 94 V190" stroke={FIG.line} strokeWidth="7" strokeDasharray="5 4"/>
+          <g stroke={ink.contour} strokeWidth="1.2" fill={ink.paper}>
+            <path d="M104 94 Q108 141 100 185 L110 200 L120 185 Q112 141 116 94" fill={ink.shade}/>
+            {Array.from({ length: 10 }, (_, i) => (
+              <path key={i} transform={`translate(110 ${98 + 9 * i}) scale(${.8 + i * .045} 1)`}
+                d="M-6 -3 Q0 -1 6 -3 L7 2 L2 3 L0 5 L-2 3 L-7 2Z"/>
+            ))}
+          </g>
           <g opacity={emphasis(layer, "Path")} className="print:opacity-100">
             <NerveTrace d="M106 190 C99 207 93 219 93 242 L88 324 L85 410 M88 324 L81 356"
               width={6}/>
@@ -95,7 +101,7 @@ function SciaticPath({ layer }: { layer: string }) {
         <Leader tone="nerve" d="M164 158 L106 124 H13"/>
         <Leader tone="pain" d="M166 215 L228 195 H367"/>
         <path d="M169 141 Q170 153 168 179 L165 243" stroke={FIG.signalText}
-          strokeWidth="4" strokeDasharray="5 7" opacity={emphasis(layer,"Pain")} className="print:opacity-100"/>
+          strokeWidth="3.5" strokeDasharray="5 7" opacity={emphasis(layer,"Pain")} className="print:opacity-100"/>
       </g>
       <g fontWeight="bold" fill={FIG.signalTextDark}>
         <text x="236" y="76">Nerve root</text>
@@ -120,25 +126,39 @@ function Posture({ layer }: { layer: string }) {
         <g key={name} transform={`translate(${95 + i * 190} 0)`} textAnchor="middle">
           <text y="24" fontWeight="bold">{i ? "Leaning forward" : "Standing upright"}</text>
           <g opacity={emphasis(layer, name)} className="print:opacity-100">
-            <g stroke={FIG.muted} strokeWidth="2" fill={FIG.white}>
-              <path d="M-13 134 L-7 176 L-11 199 H16 Q18 194 6 191 L10 137 Z"/>
+            <g stroke={ink.edge} strokeWidth="1.65" fill={ink.paper}>
+              <path d="M-14 134 Q-16 145 -8 163 C-15 175 -7 182 -9 198
+                L17 198 Q20 196 12 193 L2 189 L6 163 Q12 142 10 134Z"/>
+              <path d="M-9 142 Q-6 155 -4 163 Q-9 172 -5 183 M-2 167 L-4 187
+                M1 157 Q7 161 3 165" stroke={ink.contour} strokeWidth="1" fill="none"/>
               <g transform={i ? "rotate(32 0 133)" : undefined}>
-                <path d="M-12 143 Q-21 137 -14 114 Q-10 104 -17 84 Q-20 68 -6 64 L-5 54 H7 V64 Q21 79 15 98 L12 140 Z"/>
-                <path d={i ? "M-4 77 L12 102 L33 120" : "M-4 77 L2 104 L12 133"} fill="none" strokeWidth="7"/>
-                <path d="M-6 58 C-21 35 13 25 14 46 L18 52 H14 L12 60 L3 61 Z"/>
-                <path d="M-11 80 Q-6 100 -11 124" fill="none" stroke={FIG.nerveDark} strokeWidth="4" strokeDasharray="3 4"/>
-                <circle cx="-10" cy="118" r="8" fill={i ? FIG.nerveTint : FIG.signalTint} stroke={i ? FIG.nerveDark : FIG.signalText}/>
+                <path d="M-14 141 Q-22 136 -15 119 Q-10 105 -17 86
+                  Q-21 70 -8 64 L-6 54 H6 V64 Q23 78 14 98
+                  Q12 111 15 120 L10 136 Q1 142 -14 141Z"/>
+                <path d="M-6 58 C-20 43 -8 30 6 36 Q14 38 13 47
+                  L17 51 L14 52 L12 59 L4 59 L2 62"/>
+                <path d="M8 46 h4 M-3 48 q-5 -3 -2 4 M-11 70 Q4 61 11 79
+                  M-13 130 Q-6 124 3 129" stroke={ink.contour} strokeWidth="1" fill="none"/>
+                <path d={i ? "M-5 79 Q-4 72 3 74 L16 97 L35 111 Q40 119 33 118 L10 103Z"
+                  : "M-4 79 Q-4 70 4 74 L8 102 L15 131 L12 138 L8 131 L0 104Z"} fill={ink.shade}/>
+                <path d="M-12 77 Q-6 100 -11 124" fill="none" stroke={FIG.nerveDark}
+                  strokeWidth="3.5" strokeDasharray="2 4"/>
+                <circle cx="-10" cy="118" r="7" fill={i ? FIG.nerveTint : FIG.signalTint}
+                  stroke={i ? FIG.nerveDark : FIG.signalText}/>
               </g>
             </g>
             <path d={i ? "M-1 119 L-46 158 V213" : "M-18 118 L-46 158 V213"} fill="none" stroke={FIG.muted} strokeDasharray="3 4"/>
-            <rect x="-70" y="214" width="140" height="51" rx="12" fill={FIG.white} stroke={FIG.line}/>
+            <rect x="-70" y="214" width="140" height="51" rx="9" fill={ink.paper} stroke={ink.light}/>
             {[-1, 1].map(side => (
-              <rect key={side} x={side < 0 ? -65 : i ? 25 : 10} y="219" width={i ? 40 : 55}
-                height="41" rx="9" fill={FIG.soft} stroke={FIG.faint}/>
+              <g key={side} transform={`translate(${side * (i ? 24 : 9)} 239) scale(${side} 1)`}>
+                <path d="M7 -20 H39 Q33 -8 40 0 Q33 9 39 20 H7 Q-4 4 7 -20Z"
+                  fill={ink.shade} stroke={ink.edge} strokeWidth="1.3"/>
+                <path d="M10 -16 Q1 0 10 16 M15 -16 Q7 0 15 16" fill="none" stroke={ink.contour}/>
+                <Hatching x={17} y={-12} width={15} height={24}/>
+              </g>
             ))}
             {[-5, 0, 5].map(x => (
-              <path key={x} d={`M${x * 2} 219 Q${i ? x * 2 : x * .5} 239 ${x * 2} 260`}
-                fill="none" stroke={FIG.nerveDark} strokeWidth="3"/>
+              <NerveTrace key={x} d={`M${x * 2} 219 Q${i ? x * 2 : x * .5} 239 ${x * 2} 260`} width={3}/>
             ))}
           </g>
           <text y="286" fontSize="14" fill={i ? FIG.nerveDark : FIG.signalTextDark}>
@@ -158,12 +178,18 @@ function NerveFiber({ layer }: { layer: string }) {
         <g key={name} transform={`translate(0 ${i * 150})`}>
           <text x="18" y="26" fontWeight="bold">{i ? "Damaged nerve fiber" : "Healthy nerve fiber"}</text>
           <g opacity={emphasis(layer, name)} className="print:opacity-100">
-            <path d="M20 75 H359" stroke={FIG.nerveDark} strokeWidth="5"/>
+            <NerveTrace d="M20 75 H359" width={5}/>
             {[30, 85, 140, 195, 250, 305].map((x) =>
               i && (x === 140 || x === 250) ? null : (
-                <g key={x}>
-                  <rect x={x} y="62" width="45" height="26" rx="12" fill={FIG.nerveTint} stroke={FIG.nerveDark} strokeWidth="1.6"/>
-                  <path d={`M${x+7} 75 h31`} stroke={FIG.nerveDark} strokeWidth="3"/>
+                <g key={x} transform={`translate(${x} 75)`}>
+                  <path d="M5 -12 Q22 -15 40 -12 C47 -10 47 10 40 12
+                    Q22 15 5 12 C-2 10 -2 -10 5 -12Z"
+                    fill={FIG.nerveGround} stroke={FIG.nerveDark} strokeWidth="1.6"/>
+                  <path d="M5 3 Q21 6 40 3 L39 11 Q21 14 5 11Z" fill={FIG.nerveTint}/>
+                  <path d="M5 -8 Q23 -11 40 -8 M5 8 Q22 11 40 8" fill="none" stroke={FIG.nerve}/>
+                  <ellipse cx="39" rx="5.5" ry="11.5" fill={FIG.nerveTint} stroke={FIG.nerveDark}/>
+                  <ellipse cx="39" rx="3" ry="7.5" fill={ink.paper} stroke={FIG.nerve}/>
+                  <path d="M0 0 H45" stroke={FIG.nerveDark} strokeWidth="3"/>
                 </g>
               )
             )}
@@ -171,7 +197,7 @@ function NerveFiber({ layer }: { layer: string }) {
               <path key={x} d={`M${x-15} 64 l8 -10 7 7 5 -24 6 24 7 -8`}
                 stroke={FIG.signalText} strokeWidth="3" fill="none"/>
             )) : <path d="M158 45 H222 L214 39 M222 45 L214 51" fill="none" stroke={FIG.nerveDark} strokeWidth="2.5"/>}
-            <path d={i ? "M162 82 V103 H19" : "M54 90 V103 H19"} fill="none" stroke={FIG.muted}/>
+            <Leader d={i ? "M162 82 V103 H19" : "M54 90 V103 H19"} tone={i ? "pain" : "nerve"}/>
           </g>
           <text x="18" y="124" fontSize="14" fill={i ? FIG.signalTextDark : FIG.nerveDark}>
             {i ? "Insulation loss and possible extra signals" : "Myelin insulates the nerve fiber"}
@@ -194,11 +220,12 @@ function DiscChart({ layer }: { layer: string }) {
         <rect x="12" y="38" width="15" height="10" rx="2" fill={FIG.nerveDark}/>
         <text x="33" y="48">Any shrinkage</text>
         <rect x="157" y="38" width="15" height="10" rx="2" fill={FIG.ink}/>
+        <Hatching x={159} y={39} width={11} height={8} color={ink.paper}/>
         <text x="178" y="48">Complete disappearance</text>
       </g>
       {[0, 50, 100].map(value => (
         <g key={value} transform={`translate(${125 + 2 * value} 0)`}>
-          <path d="M0 78 V256" stroke={FIG.line}/>
+          <path d={value === 50 ? "M0 78 V100 M0 122 V145 M0 167 V256" : "M0 78 V256"} stroke={ink.light} strokeDasharray={value ? "2 4" : undefined}/>
           <text y="71" fontSize="13" textAnchor="middle" fill={FIG.textMid}>{value}%</text>
         </g>
       ))}
@@ -213,6 +240,7 @@ function DiscChart({ layer }: { layer: string }) {
             {gone === null ? <text x="131" y="32" fontSize="13" fill={FIG.textMid}>Not in abstract</text> : (
               <>
                 <rect x="125" y="20" width={2 * gone} height="12" rx="2" fill={FIG.ink}/>
+                <Hatching x={127} y={21} width={2 * gone - 4} height={10} color={ink.paper}/>
                 <text x={131 + 2 * gone} y="32" fontSize="14">{gone}%</text>
               </>
             )}
@@ -232,7 +260,14 @@ function SymptomMap({ spread = false, hands = false }: { spread?: boolean; hands
         <g key={String(right)} transform={right ? "translate(220 0) scale(-1 1)" : undefined}>
           <path d="M77 418 L68 431 Q66 437 74 438 L87 439 Q94 439 93 431 L92 418 Z"
             strokeWidth="2.5" fill={FIG.signalTint} stroke={FIG.signalText}/>
-          {spread && <path d="M85 411 L87 340" strokeWidth="15" stroke={FIG.signalDark} opacity=".75"/>}
+          {spread && (
+            <g>
+              <path d="M78 418 C82 389 69 367 77 338 Q88 333 99 338 C103 365 91 389 92 418Z"
+                fill={FIG.signal} fillOpacity=".32" stroke={FIG.signalText} strokeWidth="1.8"/>
+              <path d="M77 353 l20 -8 M77 366 l20 -8 M79 378 l16 -7 M80 390 l12 -5 M80 401 l11 -5 M80 412 l11 -5"
+                fill="none" stroke={FIG.signalText} strokeWidth="1.7"/>
+            </g>
+          )}
           {(hands || spread) && (
             <ellipse cx="46" cy="253" rx="17" ry="20" fill={spread ? FIG.signal : "none"} fillOpacity=".28"
               stroke={FIG.signalText} strokeDasharray={hands ? "5 6" : undefined} strokeWidth="3"/>
@@ -268,8 +303,13 @@ function Diabetes({ layer }: { layer: string }) {
       <text x="166" y="25" fontWeight="bold">Hands may follow</text>
       <text x="166" y="46" fontSize="14" fill={FIG.text}>Dashed rings mark a</text>
       <text x="166" y="64" fontSize="14" fill={FIG.text}>possible later pattern.</text>
-      <g transform="translate(168 89)" stroke={FIG.muted} strokeWidth="1.5" fill={FIG.white}>
+      <g transform="translate(168 89)" stroke={ink.edge} strokeWidth="1.5" fill={ink.paper}>
         <path d="M8 40 C4 18 51 16 55 34 C63 59 43 66 48 88 C58 120 19 127 16 103 C13 82 21 77 8 40 Z"/>
+        <path d="M11 44 Q25 78 19 97 Q20 111 32 113 Q24 99 30 78 Q34 60 11 44Z"
+          stroke="none" fill={ink.shade}/>
+        <path d="M14 32 Q21 24 31 28 M15 46 Q33 56 51 46 M19 55 Q30 61 28 75
+          M46 55 Q36 72 44 84 M20 86 Q31 78 42 85 M20 108 Q28 117 41 111"
+          stroke={ink.contour} strokeWidth="1" fill="none"/>
         {[[10,12,9],[27,8,6],[40,9,5],[51,13,4],[60,19,4]].map(([x,y,r]) =>
           <circle key={x} cx={x} cy={y} r={r}/>)}
         <g opacity={emphasis(layer,"Burning")} className="print:opacity-100" stroke={FIG.signalText} fill="none">
