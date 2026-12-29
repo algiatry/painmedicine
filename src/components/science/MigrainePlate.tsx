@@ -21,7 +21,7 @@ export function MigrainePlate({ layer }: { layer: Layer }) {
   const id = useId();
   const focus = (name: Layer) => layer === "Overview" || layer === name ? 1 : 0.2;
   return (
-    <svg viewBox="0 0 380 302" role="img" aria-labelledby={id + "-title"}
+    <svg viewBox="0 0 380 302" role="img" data-clinical-plate="" aria-labelledby={id + "-title"}
       aria-describedby={id + "-desc"} className="block h-full w-full" fontFamily="Arial, sans-serif"
       strokeLinejoin="round" strokeLinecap="round">
       <title id={id + "-title"}>{migraineTitle}</title>

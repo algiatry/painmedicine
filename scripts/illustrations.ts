@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { ARTICLE_BODIES } from "../src/components/bodies";
@@ -9,21 +9,23 @@ import { reviewLabel } from "../src/lib/search";
 // Self-contained SVG images isolate local SVG ids and keep the light figure
 // palette even in dark mode. No requests identify a figure being viewed.
 const styles = `
-svg { color:#115e59; font-family:Arial,sans-serif; --surface:#fdfcfa }
+svg { color:#115e59; --surface:#fdfcfa }
 .diagram-label { fill:#1c1e21 }
 .diagram-detail { fill:#4b525a }
-.diagram-rule { stroke:#e5e4df }
+.diagram-rule { stroke:#b7c1bf }
 .medical-mark,.medical-rule,.medical-medallion {
   stroke:currentColor; fill:none; stroke-width:1.75; stroke-linecap:round;
   stroke-linejoin:round; vector-effect:non-scaling-stroke
 }
 .medical-medallion { fill:var(--surface) }
-.medical-label { fill:#1c1e21; font-size:19px; font-weight:650 }
-.medical-detail { fill:#2d3136; font-size:17px }
+.medical-label { fill:#1c1e21 }
+.medical-detail { fill:#2d3136 }
 [data-graphic-tone=nociceptive] { color:#744422 }
 [data-graphic-tone=neuropathic] { color:#344d75 }
 [data-graphic-tone=nociplastic] { color:#574168 }
 [data-graphic-tone=study] { color:#414e60 }
+[data-graphic-tone=interventional],[data-graphic-tone=review] { color:#155450 }
+${readFileSync("src/app/figure-type.css", "utf8")}
 `;
 
 // Only parse our own Figure and JournalFigure markup. Keep React's escaped
@@ -56,7 +58,8 @@ export function buildIllustrations(menus: Record<string, string[]> = {}): Illust
       }
       const links = /<a [^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g;
       const path = `/${hub}/${slug}`;
-      const image = svg.replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" ')
+      const plate = svg.includes("data-clinical-plate=") ? svg : svg.replace("<svg ", '<svg data-clinical-plate="" ');
+      const image = plate.replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" ')
         .replace(">", `><style>${styles}</style>`);
       figures.push({
         title: text(title), description: text(description),

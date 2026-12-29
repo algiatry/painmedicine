@@ -335,7 +335,7 @@ export function NervePlate({ kind, layer }: { kind: Kind; layer: string }) {
   const id = useId();
   const Drawing = drawings[kind];
   return (
-    <svg viewBox="0 0 380 306" role="img" aria-labelledby={id + "-title"} aria-describedby={id + "-desc"}
+    <svg viewBox="0 0 380 306" role="img" data-clinical-plate="" aria-labelledby={id + "-title"} aria-describedby={id + "-desc"}
       className="block h-full w-full" fontFamily="Arial, sans-serif" fontSize="16" fill={FIG.ink}
       strokeLinecap="round" strokeLinejoin="round">
       <title id={id + "-title"}>{plates[kind].title}</title>

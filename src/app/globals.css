@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./figure-type.css";
 
 @layer base {
   h1,
@@ -612,8 +613,8 @@ html[data-text-size="large"] {
 }
 
 .medical-medallion { fill: var(--surface); }
-.medical-label { fill: var(--ink); font-size: 19px; font-weight: 650; }
-.medical-detail { fill: var(--body); font-size: 17px; }
+.medical-label { fill: var(--ink); }
+.medical-detail { fill: var(--body); }
 
 @media (forced-colors: active) {
   .medical-figure .journal-plate svg {
