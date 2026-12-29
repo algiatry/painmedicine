@@ -6,8 +6,8 @@ import { guideCover } from "@/lib/guideCover";
 import { guideAnchor } from "@/lib/illustrations";
 import Image from "next/image";
 import Link from "next/link";
-import { useRef, useState, useSyncExternalStore, type ReactNode } from "react";
-import { regions, type Region } from "@/lib/conditionRegions";
+import { useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
+import { atlasAnchor, atlasRegion, regions, type Region } from "@/lib/conditionRegions";
 
 import styles from "./PainAtlas.module.css";
 
@@ -20,6 +20,7 @@ export type AtlasGuide = {
   review?: string;
   treatments: { title: string; href: string }[];
   figure: ReactNode;
+  illustrations: { title: string; href: string; image: string }[];
 };
 
 function Illustration({ guide }: { guide: AtlasGuide }) {
@@ -82,7 +83,32 @@ function Illustration({ guide }: { guide: AtlasGuide }) {
   );
 }
 
-function Results({ guides, area }: { guides: AtlasGuide[]; area: Region | null }) {
+function RegionalFigures({ guides }: { guides: AtlasGuide[] }) {
+  return (
+    <div className={styles.gallery}>
+      <p className="text-sm">These illustrations come from guides that discuss this area.</p>
+      {guides.map(guide => (
+        <section key={guide.slug}>
+          <h3><Link prefetch={false} href={guide.href}>{guide.title} →</Link></h3>
+          <p className="mb-2 text-sm">{guide.review}</p>
+          {guide.illustrations.map(figure => (
+            <Link key={figure.href} className={styles.thumbnail} prefetch={false} href={figure.href}>
+              <Image unoptimized width={100} height={80} src={figure.image} alt="" />
+              <span>{figure.title}</span>
+            </Link>
+          ))}
+        </section>
+      ))}
+    </div>
+  );
+}
+
+function Results({ guides, area, showFigures, changeView }: {
+  guides: AtlasGuide[];
+  area: Region | null;
+  showFigures: boolean;
+  changeView: (active: boolean) => void;
+}) {
   const [query, setQuery] = useState("");
   const [selected, select] = useState<AtlasGuide>();
   const heading = useRef<HTMLHeadingElement>(null);
@@ -91,26 +117,35 @@ function Results({ guides, area }: { guides: AtlasGuide[]; area: Region | null }
     ? area.slugs.map((slug) => guides.find((guide) => guide.slug === slug)!)
     : guides.filter((g) => (g.title + " " + g.slug.replaceAll("-", " ")).toLowerCase().includes(term));
   const feature = selected ?? list.find((guide) => guide.slug === area?.featured);
+  const count = list.reduce((sum, guide) => sum + guide.illustrations.length, 0);
   const title = area?.label ?? "All conditions A–Z";
 
   return (
     <section className={styles.results} id="atlas-results" tabIndex={-1} aria-labelledby="atlas-heading">
-      {feature && (
-        <Image
-          unoptimized
-          src={guideCover({ hub: "conditions", slug: feature.slug })}
-          width={380}
-          height={150}
-          alt=""
-          className={styles.cover}
-        />
-      )}
       <div className={styles.body}>
         <p className={styles.kicker} role="status">
           <span className="sr-only">{title} · </span>
           {list.length} {list.length === 1 ? "condition guide" : "condition guides"}
+          {area && <> · {count} {count === 1 ? "illustration" : "illustrations"}</>}
         </p>
         <h2 id="atlas-heading">{title}</h2>
+        {area && (
+          <div role="group" aria-label="Explore this area" className={styles.views}>
+            <button aria-pressed={!showFigures} onClick={() => changeView(false)}>Guides</button>
+            <button aria-pressed={showFigures} onClick={() => changeView(true)}>Illustrations</button>
+          </div>
+        )}
+        {feature && !showFigures && (
+          <Image
+            unoptimized
+            src={guideCover({ hub: "conditions", slug: feature.slug })}
+            width={380}
+            height={150}
+            alt=""
+            className={styles.cover}
+          />
+        )}
+        {showFigures && <RegionalFigures guides={list} />}
         {!area && (
           <input
             type="search"
@@ -125,7 +160,7 @@ function Results({ guides, area }: { guides: AtlasGuide[]; area: Region | null }
           />
         )}
         {!list.length && <p>No matches. Try a shorter name.</p>}
-        <div className={styles.options} role="group" aria-label="Choose a guide">
+        <div hidden={showFigures} className={styles.options} role="group" aria-label="Choose a guide">
           {list.map((guide) => (
             <button
               key={guide.slug}
@@ -141,7 +176,7 @@ function Results({ guides, area }: { guides: AtlasGuide[]; area: Region | null }
             </button>
           ))}
         </div>
-        {feature && (
+        {feature && !showFigures && (
           <div>
             <div aria-live="polite" aria-atomic="true">
               <h3 tabIndex={-1} ref={heading} className="mt-4 scroll-mt-28 font-semibold">
@@ -269,7 +304,7 @@ function MapPanel({
         Compare front and back
       </button>
       <a className="lg:hidden" href="#atlas-results">
-        {area.label} · View guides ↓
+        {area.label} · View results ↓
       </a>
       <dialog ref={dialog} className={styles.modal} aria-labelledby="map-heading">
         <div className={styles.dialogBar}>
@@ -323,7 +358,37 @@ export default function PainAtlas({ guides }: { guides: AtlasGuide[] }) {
     () => false,
   );
   const night = override ?? dark;
+  const [illustrated, setIllustrated] = useState(false);
+  useEffect(() => {
+    function followArea() {
+      const target = atlasRegion(window.location.hash);
+      if (!target) return;
+      setArea(target);
+      setSide(target.front ? "front" : "back");
+      setIllustrated(true);
+      requestAnimationFrame(() => {
+        const panel = document.getElementById("atlas-results");
+        panel?.focus({ preventScroll: true });
+        panel?.scrollIntoView({ block: "start" });
+      });
+    }
+    const frame = requestAnimationFrame(followArea);
+    window.addEventListener("hashchange", followArea);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("hashchange", followArea);
+    };
+  }, []);
+
+  function clearAreaLink() {
+    if (atlasRegion(window.location.hash)) {
+      window.history.replaceState(window.history.state, "", window.location.pathname + window.location.search);
+    }
+  }
+
   function choose(region: Region | null) {
+    clearAreaLink();
+    if (!region) setIllustrated(false);
     setArea(region);
     if (region?.back && !region.front) setSide("back");
   }
@@ -361,6 +426,7 @@ export default function PainAtlas({ guides }: { guides: AtlasGuide[] }) {
                 <button
                   className={styles.row}
                   key={region.label}
+                  id={atlasAnchor(region)}
                   aria-pressed={area === region}
                   onClick={() => choose(region)}
                 >
@@ -392,7 +458,12 @@ export default function PainAtlas({ guides }: { guides: AtlasGuide[] }) {
             </button>
           </section>
           {!simple && area && <MapPanel area={area} side={side} setSide={setSide} choose={choose} />}
-          <Results key={area?.label ?? "all"} area={area} guides={guides} />
+          <Results key={area?.label ?? "all"} area={area} guides={guides}
+            showFigures={!!area && illustrated}
+            changeView={active => {
+              clearAreaLink();
+              setIllustrated(active);
+            }} />
         </div>
       </div>
     </div>

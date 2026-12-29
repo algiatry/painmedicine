@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { regions } from "@/lib/conditionRegions";
+import { atlasAnchor, regions } from "@/lib/conditionRegions";
 import {
   guideFromHash,
   filterFigures,
@@ -245,7 +245,15 @@ export default function Gallery({ items }: { items: Illustration[] }) {
           ))}
         </div>
       </dialog>
-      {region && <p className="mt-3 text-muted">Body areas include only condition guides covering that area.</p>}
+      {region && (
+        <p className="mt-3 text-muted">
+          Showing illustrations from condition guides covering this area.{" "}
+          <Link href={`/conditions#${atlasAnchor(region)}`} prefetch={false}
+            className="inline-block py-2 font-semibold text-brand-strong underline underline-offset-4">
+            Explore {region.label.toLowerCase()} in the Pain Atlas →
+          </Link>
+        </p>
+      )}
       <div className="my-3 flex flex-wrap items-center justify-between gap-x-2 gap-y-1 sm:my-4">
         <h2 ref={heading} tabIndex={-1} className="scroll-mt-24 text-xl sm:text-3xl font-semibold tracking-tight text-ink">
           {guide

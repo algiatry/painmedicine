@@ -1,3 +1,4 @@
+import { atlasAnchor, regions } from "@/lib/conditionRegions";
 import "../handout.css";
 import PrintHandout from "../PrintHandout";
 import Image from "next/image";
@@ -47,6 +48,7 @@ export default async function FigurePage(props: Props) {
   const item = await resolveFigure(props);
   const path = figurePath(item);
   const guide = guidePath(item);
+  const areas = regions.filter(region => item.hub === "conditions" && region.slugs.includes(item.slug));
   const { question, steps, index, related } = learningPath(items, item);
   const trail = [
     { name: "Home", path: "/" },
@@ -161,6 +163,18 @@ export default async function FigurePage(props: Props) {
         {related.map(entry => (
           <div key={entry.title}><Link href={figurePath(entry)} prefetch={false} className={link}>{entry.title}</Link></div>
         ))}
+        {areas.length > 0 && (
+          <div className="mt-4 mb-2">
+            <h2 className="text-2xl font-semibold text-ink">Explore the Pain Atlas</h2>
+            <div className="flex flex-wrap gap-x-5">
+              {areas.map(region => (
+                <Link key={region.label} href={`/conditions#${atlasAnchor(region)}`} prefetch={false} className={link}>
+                  {region.label} →
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
         <Link href="/illustrations" prefetch={false} className={link}>Browse all illustrations →</Link>
       </nav>
     </article>

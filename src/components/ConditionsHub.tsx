@@ -1,3 +1,4 @@
+import { figurePath, figureImage } from "@/lib/illustrations";
 import figures from "@/generated/illustrations.json";
 import { CONDITION_ARTICLES } from "@/lib/conditions";
 import { reviewLabel } from "@/lib/search";
@@ -35,6 +36,9 @@ export default function ConditionsHub({ hub }: { hub: Hub }) {
       review: reviewLabel(guide),
       treatments: guide.related.filter((item) => item.href.startsWith("/treatments/"))
         .map(({ title, href }) => ({ title, href })),
+      illustrations: figures
+        .filter(item => item.hub === "conditions" && item.slug === slug)
+        .map(item => ({ title: item.title, href: figurePath(item), image: figureImage(item) })),
       figure: Figure ? <Figure /> : null,
     }];
   }).sort((a, b) => a.title.localeCompare(b.title, "en"));
