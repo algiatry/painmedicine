@@ -1,9 +1,10 @@
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
 import figures from "@/generated/illustrations.json";
-import { categories, figureImage, figurePath, figureSlugs, guidePath, type Illustration } from "@/lib/illustrations";
+import { categories, figureImage, figurePath, figureSlugs, guidePath, learningPath, type Illustration } from "@/lib/illustrations";
 import { pageMetadata } from "@/lib/metadata";
 import { breadcrumbList, jsonLdGraph } from "@/lib/schema";
 import { SITE } from "@/lib/site";
@@ -44,7 +45,7 @@ export default async function FigurePage(props: Props) {
   const item = await resolveFigure(props);
   const path = figurePath(item);
   const guide = guidePath(item);
-  const related = items.filter(entry => entry.slug === item.slug && entry.title !== item.title);
+  const { question, steps, index, related } = learningPath(items, item);
   const trail = [
     { name: "Home", path: "/" },
     { name: "Illustration library", path: "/illustrations" },
@@ -93,6 +94,45 @@ export default async function FigurePage(props: Props) {
           </div>
         </figcaption>
       </figure>
+      <nav aria-label="Illustrated learning path" className="mt-10 border-t border-line pt-6">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <p className="text-sm font-semibold text-brand-strong">Learning path · Step {index + 1} of {steps.length}</p>
+          <div className="flex gap-5">
+            {index > 0 && <Link prefetch={false} className={link} href={figurePath(steps[index - 1])}>← Previous step</Link>}
+            {index + 1 < steps.length
+              ? <Link prefetch={false} className={link} href={figurePath(steps[index + 1])}>Next step →</Link>
+              : <Link prefetch={false} className={link} href={figurePath(steps[0])}>Back to start</Link>}
+          </div>
+        </div>
+        <h2 className="mt-2 mb-5 text-2xl font-semibold text-ink sm:text-3xl">{question}</h2>
+        <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-[repeat(auto-fit,minmax(12rem,1fr))]">
+          {steps.map((step, position) => {
+            const current = position === index;
+            const content = (
+              <>
+                <Image unoptimized src={figureImage(step)} width={180} height={132} alt=""
+                  className="h-20 w-20 rounded-md bg-plate object-contain sm:h-36 sm:w-full" />
+                <span className="min-w-0">
+                  <span className="block text-sm font-semibold text-brand-strong">
+                    Step {position + 1}{current && " · You are here"}
+                  </span>
+                  <span className="mt-1 block font-serif text-lg leading-snug font-semibold text-ink group-hover:underline">
+                    {step.title}
+                  </span>
+                </span>
+              </>
+            );
+            const card = "flex h-full items-center gap-3 rounded-lg border p-3 sm:flex-col sm:items-start";
+            return (
+              <li key={step.title} className="min-w-0">
+                {current
+                  ? <div className={card + " border-brand bg-note"} aria-current="step">{content}</div>
+                  : <Link href={figurePath(step)} prefetch={false} className={card + " group border-line hover:border-brand"}>{content}</Link>}
+              </li>
+            );
+          })}
+        </ol>
+      </nav>
       <nav aria-label="Explore illustrations" className="mt-8 border-t border-line pt-4">
         {related.length > 0 && <h2 className="text-2xl font-semibold text-ink">More from this guide</h2>}
         {related.map(entry => (

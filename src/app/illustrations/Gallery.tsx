@@ -166,11 +166,11 @@ export default function Gallery({ items }: { items: Illustration[] }) {
               <option key={area.label}>{area.label}</option>
             ))}
           </select>
-          <button className={control} aria-haspopup="dialog" onClick={() => picker.current?.showModal()}>
-            <ClinicalIcon name="layers" /> Collections
+          <button className={control + " max-lg:hidden"} aria-haspopup="dialog" onClick={() => picker.current?.showModal()}>
+            <ClinicalIcon name="layers" /> Learning paths
           </button>
           <button
-            className={control}
+            className={control + " col-span-full lg:col-auto"}
             aria-pressed={onlySaved}
             onClick={() => {
               setOnlySaved(!onlySaved);
@@ -209,14 +209,18 @@ export default function Gallery({ items }: { items: Illustration[] }) {
           Interactive only
         </button>
       </div>
+      <button className={control + " atlas-tools mt-3 w-full lg:hidden"} aria-haspopup="dialog"
+        onClick={() => picker.current?.showModal()}>
+        <ClinicalIcon name="layers" /> Browse {collections.length} learning paths
+      </button>
       <dialog
         ref={picker}
         aria-labelledby="collection-title"
-        className="m-auto w-[94%] max-w-3xl rounded-lg bg-surface p-5 text-ink backdrop:bg-slate-950/70"
+        className="m-auto max-h-[90dvh] w-[94%] max-w-3xl overflow-y-auto overscroll-contain rounded-lg bg-surface px-4 pb-4 text-ink backdrop:bg-slate-950/70"
       >
-        <div className="mb-4 flex items-center justify-between gap-2">
+        <div className="sticky top-0 z-10 mb-3 flex items-center justify-between gap-2 border-b border-line bg-surface py-3">
           <h2 id="collection-title" className="text-2xl font-semibold">
-            Guided collections
+            Learning paths
           </h2>
           <button className={control} onClick={() => picker.current?.close()}>
             Close ×
@@ -227,15 +231,16 @@ export default function Gallery({ items }: { items: Illustration[] }) {
             <button
               key={series.question}
               aria-pressed={series === collection}
-              className={control + " flex-col items-start p-4 text-left"}
+              className="flex min-h-11 flex-col items-start justify-between gap-2 rounded-lg border border-edge p-4 text-left text-brand-strong hover:bg-note aria-pressed:bg-note"
               onClick={() => {
                 picker.current?.close();
                 reset();
                 setCollection(series);
+                requestAnimationFrame(() => heading.current?.scrollIntoView({ block: "start" }));
               }}
             >
               <span className="font-serif text-xl text-ink">{series.question}</span>
-              {series.titles.length} illustrations →
+              <span className="text-sm font-semibold">{series.titles.length} steps →</span>
             </button>
           ))}
         </div>
@@ -268,6 +273,12 @@ export default function Gallery({ items }: { items: Illustration[] }) {
           <LayoutSwitch list={list} change={setList} />
         </div>
       </div>
+      {collection && (
+        <Link prefetch={false} className="mb-5 inline-flex min-h-11 items-center font-semibold text-brand-strong underline underline-offset-4"
+          href={figurePath({ title: collection.titles[0] })}>
+          Start the full path · {collection.titles.length} steps →
+        </Link>
+      )}
       {!cards.length && (
         <p className="rounded-xl bg-paper p-5">
           {onlySaved && !saved.length
