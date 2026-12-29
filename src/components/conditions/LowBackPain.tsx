@@ -40,7 +40,8 @@ export function GeneratorsFigure() {
         ))}
       </g>
       <g className="diagram-label" fontSize="16" fontWeight="600">
-        <text x="180" y="53">Muscles &amp; ligaments</text>
+        <text x="180" y="43">Muscles &amp;</text>
+        <text x="180" y="61">ligaments</text>
         <text x="180" y="85">Disc</text>
         <text x="180" y="147">Facet joint</text>
         <text x="180" y="205">Nerve root</text>

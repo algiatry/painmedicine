@@ -15,6 +15,8 @@ import {
 import { LayoutSwitch } from "@/components/LibraryTools";
 import ClinicalIcon from "@/components/ClinicalIcon";
 import SearchIcon from "@/components/SearchIcon";
+import { plateFor } from "@/components/science/NervePlate";
+import { migraineTitle } from "@/components/science/MigrainePlate";
 import Viewer from "./Viewer";
 
 const control =
@@ -27,6 +29,7 @@ const featured = [
 ];
 
 export default function Gallery({ items }: { items: Illustration[] }) {
+  const [filtersOpen, setFiltersOpen] = useState(false);
   const [list, setList] = useState(false);
   const [alphabetical, setAlphabetical] = useState(false);
   const picker = useRef<HTMLDialogElement>(null);
@@ -51,6 +54,10 @@ export default function Gallery({ items }: { items: Illustration[] }) {
           ...featured.map((title) => byTitle.get(title)!),
           ...items.filter((item) => !featured.includes(item.title)),
         ];
+  // Use the default catalogue order even while filtering or sorting.
+  const numbers = new Map([...new Set([...featured, ...byTitle.keys()])].map((title, i) =>
+    [title, String(i + 1).padStart(3, "0")] as const));
+  const filterCount = [filter, selectedArea, collection, onlySaved].filter(Boolean).length;
   const results = filterFigures(pool, {
     region,
     topic: filter,
@@ -66,6 +73,7 @@ export default function Gallery({ items }: { items: Illustration[] }) {
       const match = guideFromHash(items, window.location.hash);
       setGuide(match);
       if (!match) return;
+      setFiltersOpen(false);
       setQuery("");
       setCollection(undefined);
       setLimit(12);
@@ -89,6 +97,7 @@ export default function Gallery({ items }: { items: Illustration[] }) {
       setGuide(undefined);
       window.history.replaceState(window.history.state, "", window.location.pathname + window.location.search);
     }
+    setFiltersOpen(false);
     setQuery("");
     setCollection(undefined);
     setFilter("");
@@ -105,14 +114,14 @@ export default function Gallery({ items }: { items: Illustration[] }) {
 
   return (
     <section className="mb-7 wrap-anywhere">
-      <div className="atlas-tools relative mx-2 -mt-4 grid grid-cols-2 gap-2 rounded-lg border border-line bg-surface p-3 text-base shadow-sm sm:mx-4 lg:grid-cols-[2fr_1fr_1fr_auto_auto]">
-        <label className="col-span-2 flex min-h-12 items-center gap-2 rounded-md border border-edge px-3 lg:col-span-1">
+      <div className="atlas-tools relative mx-1 -mt-3 grid grid-cols-[minmax(0,1fr)_auto] gap-2 rounded-lg border border-line bg-surface p-2 sm:-mt-4 sm:p-3 text-base shadow-sm sm:mx-4 lg:grid-cols-[2fr_1fr_1fr_auto_auto]">
+        <label className="flex min-w-0 min-h-11 items-center gap-2 rounded-md border border-edge px-2">
           <SearchIcon className="size-5 shrink-0" />
           <input
             type="search"
             autoComplete="off"
             aria-label="Search illustrations"
-            placeholder="Search by topic or guide"
+            placeholder="Search illustrations"
             className="min-h-11 w-full min-w-0"
             value={query}
             onChange={(e) => {
@@ -121,49 +130,61 @@ export default function Gallery({ items }: { items: Illustration[] }) {
             }}
           />
         </label>
-        <select
-          aria-label="Filter by topic"
-          className={control}
-          value={filter}
-          onChange={(e) => {
-            setFilter(e.target.value);
-            setLimit(12);
-          }}
-        >
-          <option value="">All topics</option>
-          {Object.entries(categories).map(([key, label]) => (
-            <option key={key} value={key}>
-              {label}
-            </option>
-          ))}
-        </select>
-        <select
-          aria-label="Body area"
-          className={control}
-          value={selectedArea}
-          onChange={(e) => {
-            setArea(e.target.value);
-            setLimit(12);
-          }}
-        >
-          <option value="">All body areas</option>
-          {regions.map((area) => (
-            <option key={area.label}>{area.label}</option>
-          ))}
-        </select>
-        <button className={control} aria-haspopup="dialog" onClick={() => picker.current?.showModal()}>
-          <ClinicalIcon name="layers" /> Collections
-        </button>
         <button
-          className={control}
-          aria-pressed={onlySaved}
-          onClick={() => {
-            setOnlySaved(!onlySaved);
-            setLimit(12);
-          }}
+          className={control + " px-3 lg:hidden"}
+          aria-expanded={filtersOpen}
+          aria-controls="illustration-filters"
+          onClick={() => setFiltersOpen(!filtersOpen)}
         >
-          <ClinicalIcon name="save" filled={onlySaved} /> Saved ({saved.length})
+          Filters{filterCount > 0 && ` (${filterCount})`}
+          <span aria-hidden="true">{filtersOpen ? "−" : "+"}</span>
         </button>
+        <div id="illustration-filters"
+          className={`col-span-full grid-cols-2 gap-2 lg:contents ${filtersOpen ? "grid" : "hidden"}`}>
+          <select
+            aria-label="Filter by topic"
+            className={control}
+            value={filter}
+            onChange={(e) => {
+              setFilter(e.target.value);
+              setLimit(12);
+            }}
+          >
+            <option value="">All topics</option>
+            {Object.entries(categories).map(([key, label]) => (
+              <option key={key} value={key}>
+                {label}
+              </option>
+            ))}
+          </select>
+          <select
+            aria-label="Body area"
+            className={control}
+            value={selectedArea}
+            onChange={(e) => {
+              setArea(e.target.value);
+              setLimit(12);
+            }}
+          >
+            <option value="">All body areas</option>
+            {regions.map((area) => (
+              <option key={area.label}>{area.label}</option>
+            ))}
+          </select>
+          <button className={control} aria-haspopup="dialog" onClick={() => picker.current?.showModal()}>
+            <ClinicalIcon name="layers" /> Collections
+          </button>
+          <button
+            className={control}
+            aria-pressed={onlySaved}
+            onClick={() => {
+              setOnlySaved(!onlySaved);
+              setLimit(12);
+            }}
+          >
+            <ClinicalIcon name="save" filled={onlySaved} /> Saved ({saved.length})
+          </button>
+        </div>
       </div>
       <dialog
         ref={picker}
@@ -197,8 +218,8 @@ export default function Gallery({ items }: { items: Illustration[] }) {
         </div>
       </dialog>
       {region && <p className="mt-3 text-muted">Body areas include only condition guides covering that area.</p>}
-      <div className="my-5 flex flex-wrap items-center justify-between gap-2">
-        <h2 ref={heading} tabIndex={-1} className="scroll-mt-24 text-3xl font-semibold tracking-tight text-ink">
+      <div className="my-3 flex flex-wrap items-center justify-between gap-x-2 gap-y-1 sm:my-4">
+        <h2 ref={heading} tabIndex={-1} className="scroll-mt-24 text-xl sm:text-3xl font-semibold tracking-tight text-ink">
           {guide
             ? `Illustrations from ${guide.guide}`
             : (collection?.question ?? (onlySaved ? "Saved illustrations" : ""))}
@@ -206,7 +227,7 @@ export default function Gallery({ items }: { items: Illustration[] }) {
             {results.length} {results.length === 1 ? "illustration" : "illustrations"}
           </span>
         </h2>
-        <div className="atlas-tools flex flex-wrap items-center gap-2 text-base">
+        <div className="atlas-tools flex flex-wrap items-center gap-1 text-sm sm:gap-2 sm:text-base">
           {(query || filter || region || collection || guide || onlySaved) && (
             <button className="min-h-11 font-semibold text-brand-strong underline" onClick={reset}>
               {guide ? "Browse all illustrations" : "Reset filters"}
@@ -214,7 +235,7 @@ export default function Gallery({ items }: { items: Illustration[] }) {
           )}
           <select
             aria-label="Sort illustrations"
-            className="min-h-11 bg-surface"
+            className="min-h-11 bg-transparent text-ink"
             value={alphabetical ? "az" : "featured"}
             onChange={(e) => setAlphabetical(e.target.value === "az")}
           >
@@ -233,30 +254,35 @@ export default function Gallery({ items }: { items: Illustration[] }) {
       )}
       <div ref={grid} className={list ? "grid gap-4" : "grid gap-4 sm:grid-cols-2 lg:grid-cols-3"}>
         {cards.map((item, index) => {
+          const interactive = item.title === migraineTitle || !!plateFor(item.title);
           const wide = list || results.length === 1;
           const open = () => setViewer({ list: results, index: index });
           const kept = saved.includes(item.title);
           return (
             <article
               key={item.title}
-              className={`overflow-hidden rounded-lg border border-line bg-surface ${wide ? "col-span-full grid items-center md:grid-cols-[1fr_2fr]" : "flex flex-col"}`}
+              className={`overflow-hidden rounded-lg border border-line bg-surface ${wide ? "col-span-full grid items-center md:grid-cols-[2fr_3fr]" : "flex flex-col"}`}
             >
               <button
-                className="atlas-tools relative block w-full cursor-zoom-in bg-plate p-4 focus-visible:-outline-offset-4"
-                aria-label={`View ${item.title}`}
+                className="atlas-tools group block w-full cursor-zoom-in bg-plate px-2 pb-2 focus-visible:-outline-offset-4"
+                aria-label={`View ${item.title}${interactive ? ", interactive" : ""}`}
                 onClick={open}
               >
+                <span className="flex items-center gap-2 px-1 py-1 text-xs font-semibold text-[#315363]">
+                  <span className="font-mono tracking-wide">FIG. {numbers.get(item.title)}</span>
+                  {interactive && <span className="text-[#00645b]">Interactive</span>}
+                  <span className="ml-auto rounded bg-white/40 p-1 text-[#005d59] group-hover:bg-white group-focus-visible:bg-white">
+                    <ClinicalIcon name="expand" />
+                  </span>
+                </span>
                 <Image
                   unoptimized
                   src={item.image}
                   width={640}
                   height={330}
                   alt=""
-                  className={`w-full object-contain ${wide ? "h-60 md:h-80" : "h-60"}`}
+                  className={`w-full object-contain ${wide ? "h-64 md:h-80" : "h-64 sm:h-72"}`}
                 />
-                <span className="absolute top-3 right-3 rounded bg-white p-2 text-[#005d59]">
-                  <ClinicalIcon name="expand" />
-                </span>
               </button>
               <noscript>
                 <Image
@@ -268,13 +294,13 @@ export default function Gallery({ items }: { items: Illustration[] }) {
                   className="h-auto w-full bg-plate p-3"
                 />
               </noscript>
-              <div className="flex flex-1 flex-col gap-3 p-5">
-                <p className="text-xs font-bold uppercase tracking-widest text-brand-strong">
+              <div className="flex flex-1 flex-col gap-2 px-4 pt-4 pb-3">
+                <p className="flex flex-wrap items-baseline gap-x-2 text-xs font-bold uppercase tracking-widest text-brand-strong">
                   {categories[item.hub]}
+                  <span className="text-sm font-normal normal-case tracking-normal text-muted">{item.review}</span>
                 </p>
-                <h3 className="text-2xl font-semibold tracking-tight text-ink">{item.title}</h3>
+                <h3 className="text-[1.375rem] leading-tight font-semibold tracking-tight text-ink">{item.title}</h3>
                 {wide && <p>{item.caption}</p>}
-                <p className="text-sm text-muted">{item.review}</p>
                 <div className="mt-auto flex items-center justify-between gap-2 border-t border-line pt-2 text-base">
                   <Link
                     href={guidePath(item)}
