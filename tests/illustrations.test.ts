@@ -3,7 +3,7 @@ import sharp from "sharp";
 import { test } from "node:test";
 import { buildIllustrations } from "../scripts/illustrations";
 import { regions } from "../src/lib/conditionRegions";
-import { figurePath, figureImage, figureSlugs, galleryTopics, filterFigures, guideAnchor, guideFromHash, fromRegion, collections, guidePath, matchesFigure } from "../src/lib/illustrations";
+import { learningPath, figurePath, figureImage, figureSlugs, galleryTopics, filterFigures, guideAnchor, guideFromHash, fromRegion, collections, guidePath, matchesFigure } from "../src/lib/illustrations";
 import { ALL_ARTICLES } from "../src/lib/articles";
 
 const menus: Record<string, string[]> = {};
@@ -225,4 +225,19 @@ test("every published illustration has one stable page and public image", () => 
     assert.equal(figureImage(item), figurePath(item) + ".png");
   }
   assert.throws(() => figurePath({ title: "Unknown figure" }));
+});
+
+test("each figure belongs to one ordered path with distinct links and no duplicate guide suggestions", () => {
+  const titles = collections.flatMap(series => series.titles);
+  assert.deepEqual(titles.sort(), figures.map(item => item.title).sort());
+  assert.equal(new Set(collections.map(series => series.question)).size, collections.length);
+  for (const item of figures) {
+    const { steps, index, related } = learningPath(figures, item);
+    assert.ok(steps.length >= 3 && steps.length <= 5);
+    assert.equal(steps[index], item);
+    assert.deepEqual(related, figures.filter(entry => entry.slug === item.slug && !steps.includes(entry)));
+    for (const step of steps) {
+      assert.deepEqual(learningPath(figures, step).steps, steps);
+    }
+  }
 });

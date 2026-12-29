@@ -234,6 +234,8 @@ def discovery(pages, errors):
     for path in rows:
         if not counts[path]:
             errors.append(f"{path} has no internal referring page")
+        elif path.startswith("/illustrations/") and len(inbound[path] - {"/illustrations"}) < 2:
+            errors.append(f"{path} needs at least two incoming links outside the gallery")
         elif counts[path] == 1 and pages[path].review:
             errors.append(f"{path} has only one referring page — add a relevant second path")
         report.append(f"| `{path}` | {counts[path]} | {distances.get(path, 'unreachable')} |")
