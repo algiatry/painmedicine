@@ -10,7 +10,7 @@ const link =
 export function PathFigure() {
   return (
     <Figure caption="A lower back nerve root can become irritated or compressed. Pain may travel through the buttock and down one leg, sometimes below the knee."
-      source={{ label: "Guide references", href: "#refs-heading" }}>
+      source={{ label: "Guide references", href: "/conditions/sciatica#refs-heading" }}>
       <NerveGuide kind="sciatica" />
     </Figure>
   );

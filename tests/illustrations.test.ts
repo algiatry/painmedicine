@@ -97,6 +97,6 @@ test("nerve plates retain their keys and text equivalents outside the guide", ()
     const svg = Buffer.from(item.image.split(",")[1], "base64").toString();
     assert.ok(svg.includes(">" + label + "</text>"), title);
     assert.ok(item.legend.includes(explanation), title);
-    assert.ok(item.sources.some(source => source.href.endsWith("#refs-heading")), title);
+    assert.ok(item.sources.some(source => source.href === guidePath(item) + "#refs-heading"), title);
   }
 });

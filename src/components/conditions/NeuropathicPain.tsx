@@ -11,7 +11,7 @@ const link =
 export function WiringFigure() {
   return (
     <Figure caption="A damaged nerve can send pain signals without a new injury. This example shows disrupted insulation around a nerve fiber, one of several possible changes in neuropathic pain."
-      source={{ label: "Guide references", href: "#refs-heading" }}>
+      source={{ label: "Guide references", href: "/conditions/neuropathic-pain#refs-heading" }}>
       <NerveGuide kind="neuropathy" />
     </Figure>
   );

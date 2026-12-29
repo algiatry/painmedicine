@@ -9,7 +9,7 @@ const link =
 export function PostureFigure() {
   return (
     <Figure caption="With lumbar spinal stenosis, standing or walking can bring on leg symptoms. Sitting or leaning forward may create more room for nerves and ease symptoms."
-      source={{ label: "Guide references", href: "#refs-heading" }}>
+      source={{ label: "Guide references", href: "/conditions/spinal-stenosis#refs-heading" }}>
       <NerveGuide kind="stenosis" />
     </Figure>
   );
