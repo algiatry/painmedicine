@@ -1,10 +1,12 @@
+import "../handout.css";
+import PrintHandout from "../PrintHandout";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
 import figures from "@/generated/illustrations.json";
-import { categories, figureImage, figurePath, figureSlugs, guidePath, learningPath, type Illustration } from "@/lib/illustrations";
+import { categories, figureDownload, figureImage, figurePath, figureSlugs, guidePath, learningPath, type Illustration } from "@/lib/illustrations";
 import { pageMetadata } from "@/lib/metadata";
 import { breadcrumbList, jsonLdGraph } from "@/lib/schema";
 import { SITE } from "@/lib/site";
@@ -64,28 +66,37 @@ export default async function FigurePage(props: Props) {
   });
   const link = "inline-block py-2 font-semibold text-brand-strong underline underline-offset-4";
   return (
-    <article className="mx-auto max-w-6xl px-4 py-6 text-body wrap-anywhere sm:px-6 sm:pb-14">
+    <article className="figure-sheet mx-auto max-w-6xl px-4 py-6 text-body wrap-anywhere sm:px-6 sm:pb-14">
       <JsonLd data={graph} />
       <Breadcrumbs trail={trail} />
-      <p className="mt-7 text-sm font-bold uppercase tracking-widest text-brand-strong">{categories[item.hub]}</p>
+      <p className="paper-only sheet-label">PainMedicine.com · Visit handout</p>
+      <p className="no-print mt-7 text-sm font-bold uppercase tracking-widest text-brand-strong">{categories[item.hub]}</p>
       <h1 className="mt-2 mb-6 max-w-4xl text-3xl leading-tight font-semibold text-ink sm:text-5xl">{item.title}</h1>
       <figure className="grid items-start gap-6 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:gap-10">
         <FigureViewer item={item} />
         <figcaption className="space-y-4">
-          <p className="text-sm font-semibold text-muted">{item.review}</p>
-          <p className="text-xl leading-relaxed">{item.caption}</p>
-          <div className="flex flex-wrap items-center gap-2">
+          <p className="sheet-review text-sm font-semibold text-muted">{item.review}</p>
+          <p className="sheet-caption text-xl leading-relaxed">{item.caption}</p>
+          <div className="no-print flex flex-wrap items-center gap-2">
             <Link href={guide} prefetch={false} className="rounded-md bg-evergreen px-4 py-3 font-semibold text-white hover:underline">
               Read guide →
             </Link>
             <CopyLink path={path} />
           </div>
-          <details className="border-t border-line">
+          <section id="visit-handout" className="no-print scroll-mt-24 border-t border-line pt-4">
+            <h2 className="text-xl font-semibold text-ink">Take to your visit</h2>
+            <p className="mt-1 text-base text-muted">Print the illustration with its caption and space for notes, or save just the artwork.</p>
+            <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+              <PrintHandout />
+              <a href={figureDownload(item)} download className={link}>Download PNG · 2,400 px</a>
+            </div>
+          </section>
+          <details className="no-print border-t border-line">
             <summary className="cursor-pointer py-3 font-semibold text-brand-strong">Read illustration as text</summary>
             <p>{item.description}</p>
             {item.legend && <p className="mt-3">{item.legend}</p>}
           </details>
-          <div className="border-t border-line pt-4">
+          <div className="no-print border-t border-line pt-4">
             <h2 className="text-xl font-semibold text-ink">Source guide</h2>
             <Link href={guide + "#refs-heading"} prefetch={false} className={link}>{item.guide} · References</Link>
             {item.sources.filter(source => source.href !== guide + "#refs-heading").map((source, index) => (
@@ -94,6 +105,18 @@ export default async function FigurePage(props: Props) {
           </div>
         </figcaption>
       </figure>
+      <section className="paper-only sheet-notes">
+        <h2>Questions for my visit</h2>
+        <p>Which parts of this illustration apply to me?</p>
+        <div className="writing-line" />
+        <p>What should I do next, and when should I follow up?</p>
+        <div className="writing-line" />
+        <div className="writing-line" />
+        <div className="sheet-source">
+          <strong>Source guide · {item.guide}</strong>
+          <p>{SITE.url}{guide}</p>
+        </div>
+      </section>
       <nav aria-label="Illustrated learning path" className="mt-10 border-t border-line pt-6">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <p className="text-sm font-semibold text-brand-strong">Learning path · Step {index + 1} of {steps.length}</p>
