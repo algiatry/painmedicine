@@ -6,16 +6,18 @@ export default function ClinicalBanner({
   title,
   children,
   actions,
+  compact = false,
 }: {
   art: "brain" | "neuron" | "spine" | "therapy" | "pool" | "walk";
   label: string;
   title: string;
   children: React.ReactNode;
+  compact?: boolean;
   actions?: React.ReactNode;
 }) {
   return (
     <header
-      className="relative isolate overflow-hidden rounded-t-2xl [background:var(--signature-banner)] px-5 py-7 text-white sm:px-9 sm:py-10"
+      className={`relative isolate overflow-hidden rounded-t-2xl [background:var(--signature-banner)] px-5 text-white sm:px-9 sm:py-10 ${compact ? "pt-4 pb-6" : "py-7"}`}
     >
       <Image
         unoptimized
@@ -34,10 +36,10 @@ export default function ClinicalBanner({
         >
           {label}
         </p>
-        <h1 className="my-3 text-[clamp(2.15rem,4.6vw,4rem)] leading-tight font-semibold tracking-tight">
+        <h1 className={`text-[clamp(2.15rem,4.6vw,4rem)] leading-tight font-semibold tracking-tight ${compact ? "my-1 sm:my-3" : "my-3"}`}>
           {title}
         </h1>
-        <p className="text-lg">{children}</p>
+        <p className={compact ? "text-base sm:text-lg" : "text-lg"}>{children}</p>
         {actions}
       </div>
     </header>

@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import sharp from "sharp";
 import { test } from "node:test";
 import { buildIllustrations } from "../scripts/illustrations";
 import { regions } from "../src/lib/conditionRegions";
@@ -112,4 +113,33 @@ test("disc regression and complete disappearance remain distinct in the gallery"
   assert.equal(svg.match(/Not in abstract/g)?.length, 2);
   assert.match(item.description, /15% of extrusions and 43% of free fragments/);
   assert.ok(item.sources.some(source => source.href === "https://pubmed.ncbi.nlm.nih.gov/25009200/"));
+});
+
+test("standalone SVG labels fit the illustration frame", async () => {
+  const overflow: string[] = [];
+  let checked = 0;
+  for (const item of figures) {
+    const svg = Buffer.from(item.image.split(",")[1], "base64").toString();
+    if (!/<text\b/.test(svg)) continue;
+    const box = svg.match(/viewBox="([^"]+)"/);
+    assert.ok(box, item.title);
+    const [x, y, width, height] = box[1].trim().split(/[\s,]+/).map(Number);
+    const margin = 80;
+    const w = Math.ceil(width) + margin * 2;
+    const h = Math.ceil(height) + margin * 2;
+    // Keep transforms and font styles, but isolate text from intentional bleeds.
+    const labels = svg.replace(/<svg\b[^>]*>/, (root) => root
+      .replace(/\s(?:width|height|viewBox)="[^"]*"/g, "")
+      .replace(/>$/, ` width="${w}" height="${h}" viewBox="${x-margin} ${y-margin} ${w} ${h}">`))
+      .replace("</svg>", "<style>path,rect,circle,ellipse,polygon,polyline,line,use {display:none!important}</style></svg>");
+    const alpha = await sharp(Buffer.from(labels)).ensureAlpha().extractChannel("alpha").raw().toBuffer();
+    assert.ok(alpha.some(a => a > 64), item.title + " has no visible labels");
+    checked++;
+    if (alpha.some((a, i) => a > 64 && (i % w < margin || i % w >= margin + width ||
+        Math.floor(i / w) < margin || Math.floor(i / w) >= margin + height))) {
+      overflow.push(item.title);
+    }
+  }
+  console.log(`SVG label bounds: ${checked} text-bearing figures of ${figures.length} checked`);
+  assert.deepEqual(overflow, []);
 });

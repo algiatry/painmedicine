@@ -21,8 +21,8 @@ export default function IllustrationsPage() {
     <article className="mx-auto max-w-6xl px-4 py-6 text-body sm:px-6 sm:pb-14">
       <Breadcrumbs trail={breadcrumbTrail({ segments: ["illustrations"], currentLabel: "Illustration library" })} />
       <div className="mt-4">
-        <ClinicalBanner art="neuron" label="Visual reference" title="Illustration library">
-          Explore pain through {items.length} diagrams from {guides.length} guides.
+        <ClinicalBanner compact art="neuron" label="Visual reference" title="Illustration library">
+          {items.length} diagrams from {guides.length} guides
         </ClinicalBanner>
       </div>
       <Gallery items={items} />
