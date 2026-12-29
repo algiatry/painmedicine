@@ -2,7 +2,6 @@ import { NerveGuide } from "../science/NervePlate";
 import VisitQuestions from "./VisitQuestions";
 import Link from "next/link";
 import { Callout, Figure, H2, KeyTakeaways, P } from "../science/Figure";
-import { FIG } from "@/lib/fig";
 
 const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
@@ -16,64 +15,13 @@ export function PathFigure() {
   );
 }
 
-/**
- * Figure 2 – the disappearing disc: probability of spontaneous regression by
- * herniation type (Chiu 2015). Bar = pct of a 400px scale.
- */
 function ResorptionFigure() {
-  const rows = [
-    { label: "Mild bulge", pct: 13, note: "least alarming on MRI" },
-    { label: "Protrusion", pct: 41, note: "" },
-    { label: "Extrusion", pct: 70, note: "" },
-    { label: "Free fragment", pct: 96, note: "most alarming on MRI" },
-  ];
   return (
-    <Figure caption="The disappearing disc: how often each herniation type shrinks or resolves on follow-up imaging without surgery. The worse it looks, the more likely the body clears it (Chiu 2015, systematic review).">
-      <svg
-        role="img"
-        aria-labelledby="res-title res-desc"
-        viewBox="0 0 680 270"
-        className="mx-auto block h-auto w-full max-w-2xl"
-      >
-        <title id="res-title">Spontaneous regression of herniated discs, by type</title>
-        <desc id="res-desc">
-          Horizontal bar chart. Mild bulges regress in about 13 percent of
-          cases, protrusions 41 percent, extrusions 70 percent, and free
-          fragments about 96 percent – the most dramatic-looking herniations
-          are the most likely to resolve on their own.
-        </desc>
-
-        {rows.map((r, i) => {
-          const y = 34 + i * 54;
-          const w = 4 * r.pct;
-          return (
-            <g key={r.label}>
-              <text x="24" y={y + 20} fontSize="13.5" fontWeight="700" fill={FIG.ink}>
-                {r.label}
-              </text>
-              {r.note && (
-                <text x="24" y={y + 37} fontSize="11" fill={FIG.muted}>
-                  {r.note}
-                </text>
-              )}
-              <rect x="176" y={y} width="400" height="30" rx="6" fill={FIG.ground} />
-              <rect x="176" y={y} width={w} height="30" rx="6" fill={i === 3 ? FIG.nerveDark : FIG.nerve} />
-              <text
-                x={176 + w + 10}
-                y={y + 20}
-                fontSize="13.5"
-                fontWeight="700"
-                fill={FIG.nerveDark}
-              >
-                ~{r.pct}%
-              </text>
-            </g>
-          );
-        })}
-        <text x="176" y="256" fontSize="11.5" fill={FIG.muted}>
-          share of cases where the herniation regressed without surgery
-        </text>
-      </svg>
+    <Figure
+      caption="In a 2015 systematic review, follow-up scans showed how often disc material shrank in people treated without surgery. Shrinkage includes complete disappearance. The percentages describe imaging findings, not pain relief."
+      source={{ label: "Chiu et al. (2015), systematic review", href: "https://pubmed.ncbi.nlm.nih.gov/25009200/" }}
+    >
+      <NerveGuide kind="disc" />
     </Figure>
   );
 }
@@ -95,7 +43,7 @@ export default function Sciatica() {
         items={[
           <>In roughly <strong>nine cases out of ten</strong>, a herniated disc presses on a nerve root where it leaves the spinal canal.</>,
           <>The leg is where sciatica is felt, <strong>not where it lives</strong> – treating the leg misses the address.</>,
-          <>Herniated discs often shrink on their own: free fragments resolved in about <strong>96%</strong> of cases, extrusions in about <strong>70%</strong>.</>,
+          <>In one review, <strong>96%</strong> of free disc fragments shrank and <strong>43%</strong> disappeared completely.</>,
           <>Most episodes improve substantially within <strong>four to six weeks</strong> and resolve within about three months.</>,
         ]}
       />
@@ -155,22 +103,15 @@ export default function Sciatica() {
         point where their result would change the plan.
       </P>
 
-      <H2 id="disappearing-disc">The disappearing disc</H2>
+      <H2 id="disappearing-disc">How often do herniated discs shrink?</H2>
       <ResorptionFigure />
       <P>
-        Here is the most underappreciated fact in all of sciatica: herniated
-        discs are not permanent fixtures. The body treats escaped disc
-        material as debris, and immune cells move in to clear it. On
-        follow-up imaging, herniations shrink and often vanish over months, and the pattern is beautifully backwards. In a systematic review of
-        the follow-up studies, free disc fragments, the most dramatic
-        finding a scan can show, resolved in about <strong>96%</strong> of
-        cases, and extrusions in about <strong>70%</strong>, while mild
-        bulges barely changed. The angrier the herniation looks, the more of
-        it there is for the immune system to eat. Clinically this matches the
-        condition&rsquo;s natural story: most episodes improve substantially
-        within four to six weeks and resolve within about three months. If
-        you are in the early weeks and a radiology report is frightening
-        you, this figure is worth a second look.
+        A disc fragment can get smaller without disappearing. In the review,{" "}
+        <strong>96%</strong> of free fragments shrank and <strong>43%</strong>
+        {" "}disappeared completely. For extrusions, the corresponding figures
+        were <strong>70%</strong> and <strong>15%</strong>. The smaller group
+        is included in the larger one. These scans cannot tell you how soon
+        your symptoms will improve.
       </P>
 
       <H2 id="red-flags">When is sciatica an emergency?</H2>

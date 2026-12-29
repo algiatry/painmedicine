@@ -2,10 +2,38 @@
 
 import { useId, useState } from "react";
 import { FIG } from "@/lib/fig";
-import { BodyBack } from "../anatomy/BodyOutline";
+import { BodyBack, BodyFront } from "../anatomy/BodyOutline";
 import { PlateControls } from "./PlateControls";
 
 export const plates = {
+  disc: {
+    title: "Spontaneous regression of herniated discs, by type",
+    description: "Follow-up imaging showed shrinkage in 13% of bulges, 41% of protrusions, 70% of extrusions and 96% of free fragments. Complete disappearance occurred in 15% of extrusions and 43% of free fragments.",
+    layers: {
+      Overview: "Each bar uses the same scale. Complete disappearance counts as shrinkage.",
+      Shrinkage: "The teal bars include both partial shrinkage and complete disappearance.",
+      Disappearance: "The abstract gives complete disappearance rates for extrusions and free fragments only. Missing bars do not mean zero.",
+    },
+  },
+  diabetes: {
+    title: "The stocking-glove pattern of diabetic neuropathy",
+    description: "A front view highlights both feet and, with dashed rings, the hands. A detail of the sole shows how burning and reduced sensation can occur together.",
+    layers: {
+      Overview: "The feet are often affected first. The hands can be affected later.",
+      Burning: "Nerve damage can cause burning or tingling even when the skin looks normal.",
+      Numbness: "Reduced sensation can make a blister or cut hard to notice. Check both feet daily, including the soles.",
+    },
+  },
+  distribution: {
+    title: "The glove-and-stocking pattern",
+    description: "Two front views show symptoms in both feet, then a possible wider pattern affecting the lower legs and hands. The areas are examples, not fixed boundaries.",
+    layers: {
+      Overview: "The longest nerve fibers often show symptoms first, beginning in the toes.",
+      Feet: "Symptoms such as tingling or numbness often begin in the toes and soles of both feet.",
+      Spread: "Symptoms may move up the lower legs and later affect the fingers. This progression varies.",
+    },
+  },
+
   sciatica: {
     title: "Where sciatica starts and where it hurts",
     description: "Rear view. An amber ring marks a lower back nerve root. A teal path follows the back of one leg. Amber dashes indicate possible pain along that path.",
@@ -153,7 +181,114 @@ function NerveFiber({ layer }: { layer: string }) {
   );
 }
 
-const drawings = { sciatica: SciaticPath, stenosis: Posture, neuropathy: NerveFiber };
+function DiscChart({ layer }: { layer: string }) {
+  const rows = [
+    ["Bulge", 13, null], ["Protrusion", 41, null],
+    ["Extrusion", 70, 15], ["Free fragment", 96, 43],
+  ] as const;
+  return (
+    <>
+      <text x="12" y="23" fontWeight="bold">Changes on follow-up scans</text>
+      <g fontSize="14" fill={FIG.text}>
+        <rect x="12" y="38" width="15" height="10" rx="2" fill={FIG.nerveDark}/>
+        <text x="33" y="48">Any shrinkage</text>
+        <rect x="157" y="38" width="15" height="10" rx="2" fill={FIG.ink}/>
+        <text x="178" y="48">Complete disappearance</text>
+      </g>
+      {[0, 50, 100].map(value => (
+        <g key={value} transform={`translate(${125 + 2 * value} 0)`}>
+          <path d="M0 78 V256" stroke={FIG.line}/>
+          <text y="71" fontSize="13" textAnchor="middle" fill={FIG.textMid}>{value}%</text>
+        </g>
+      ))}
+      {rows.map(([label, shrink, gone], i) => (
+        <g key={label} transform={`translate(0 ${82 + 45 * i})`}>
+          <text x="12" y="13" fontSize="15" fontWeight="bold">{label}</text>
+          <g className="print:opacity-100" opacity={emphasis(layer, "Shrinkage")}>
+            <rect x="125" width={2 * shrink} height="15" rx="2" fill={FIG.nerveDark}/>
+            <text x={131 + 2 * shrink} y="13" fontSize="15" fontWeight="bold">{shrink}%</text>
+          </g>
+          <g className="print:opacity-100" opacity={emphasis(layer, "Disappearance")}>
+            {gone === null ? <text x="131" y="32" fontSize="13" fill={FIG.textMid}>Not in abstract</text> : (
+              <>
+                <rect x="125" y="20" width={2 * gone} height="12" rx="2" fill={FIG.ink}/>
+                <text x={131 + 2 * gone} y="32" fontSize="14">{gone}%</text>
+              </>
+            )}
+          </g>
+        </g>
+      ))}
+      <text x="12" y="280" fontSize="14" fill={FIG.text}>Complete disappearance is part of shrinkage.</text>
+      <text x="12" y="299" fontSize="13" fill={FIG.textMid}>Chiu et al. (2015) · Nonsurgical care</text>
+    </>
+  );
+}
+
+function SymptomMap({ spread = false, hands = false }: { spread?: boolean; hands?: boolean }) {
+  return (
+    <BodyFront>
+      {[false, true].map(right => (
+        <g key={String(right)} transform={right ? "translate(220 0) scale(-1 1)" : undefined}>
+          <ellipse cx="82" cy="431" rx="14" ry="9" strokeWidth="2" fill={FIG.signalTint} stroke={FIG.signalText}/>
+          {spread && <path d="M85 415 L87 340" strokeWidth="15" stroke={FIG.signalDark} opacity=".75"/>}
+          {(hands || spread) && (
+            <ellipse cx="46" cy="253" rx="15" ry="18" fill={spread ? FIG.signalTint : "none"}
+              stroke={FIG.signalText} strokeDasharray={hands ? "5 6" : undefined} strokeWidth="3"/>
+          )}
+        </g>
+      ))}
+    </BodyFront>
+  );
+}
+
+function Distribution({ layer }: { layer: string }) {
+  return (
+    <>
+      <path d="M190 10 V295" stroke={FIG.line}/>
+      {["Feet", "Spread"].map((name, i) => (
+        <g key={name} transform={`translate(${95 + i * 190} 0)`} textAnchor="middle">
+          <text y="22" fontWeight="bold">{i ? "Possible spread" : "Feet first"}</text>
+          <g transform="translate(-59.4 29) scale(.54)" opacity={emphasis(layer, name)} className="print:opacity-100">
+            <SymptomMap spread={i === 1} />
+          </g>
+          <text y="291" fontSize="14" fill={FIG.signalTextDark}>{i ? "Lower legs and hands" : "Toes and soles"}</text>
+        </g>
+      ))}
+    </>
+  );
+}
+
+function Diabetes({ layer }: { layer: string }) {
+  return (
+    <>
+      <g transform="translate(5 9) scale(.6)"><SymptomMap hands/></g>
+      <path d="M118 158 H143 V82 H158 M98 268 H149 V246 H162" fill="none" stroke={FIG.muted} strokeDasharray="3 4"/>
+      <text x="166" y="25" fontWeight="bold">Hands may follow</text>
+      <text x="166" y="46" fontSize="14" fill={FIG.text}>Dashed rings mark a</text>
+      <text x="166" y="64" fontSize="14" fill={FIG.text}>possible later pattern.</text>
+      <g transform="translate(168 89)" stroke={FIG.muted} strokeWidth="1.5" fill={FIG.white}>
+        <path d="M8 40 C4 18 51 16 55 34 C63 59 43 66 48 88 C58 120 19 127 16 103 C13 82 21 77 8 40 Z"/>
+        {[[10,12,9],[27,8,6],[40,9,5],[51,13,4],[60,19,4]].map(([x,y,r]) =>
+          <circle key={x} cx={x} cy={y} r={r}/>)}
+        <g opacity={emphasis(layer,"Burning")} className="print:opacity-100" stroke={FIG.signalText} fill="none">
+          <path d="M19 43 L25 31 L31 44 L38 30 L44 42" strokeWidth="3"/>
+          <path d="M49 39 H84"/>
+        </g>
+        <g opacity={emphasis(layer,"Numbness")} className="print:opacity-100" stroke={FIG.nerveDark}>
+          <circle cx="33" cy="98" r="12" fill={FIG.nerveGround} strokeDasharray="3 3" strokeWidth="2"/>
+          <path d="M46 98 H84"/>
+        </g>
+      </g>
+      <text x="260" y="133" fontWeight="bold" fill={FIG.signalTextDark}>Burning</text>
+      <text x="260" y="192" fontWeight="bold" fill={FIG.nerveDark}>Numbness</text>
+      <text x="166" y="240" fontWeight="bold">Feet often come first</text>
+      <text x="166" y="264" fontSize="14" fill={FIG.text}>Both sensations can occur</text>
+      <text x="166" y="283" fontSize="14" fill={FIG.text}>in the same foot.</text>
+    </>
+  );
+}
+
+const drawings = { disc: DiscChart, diabetes: Diabetes, distribution: Distribution, sciatica: SciaticPath, stenosis: Posture, neuropathy: NerveFiber };
 export function NervePlate({ kind, layer }: { kind: Kind; layer: string }) {
   const id = useId();
   const Drawing = drawings[kind];

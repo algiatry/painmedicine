@@ -1,53 +1,18 @@
+import { NerveGuide } from "../science/NervePlate";
 import VisitQuestions from "./VisitQuestions";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
-import { FIG } from "@/lib/fig";
 
 const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
 
 export function LengthFigure() {
   return (
-    <Figure caption="Length-dependent neuropathy starts at the farthest ends of the longest nerves. Symptoms typically begin in both toes, rise in a stocking pattern, and reach the hands later if the process advances.">
-      <svg
-        role="img"
-        aria-labelledby="dpn-title dpn-desc"
-        viewBox="0 0 680 340"
-        className="mx-auto block h-auto w-full max-w-2xl"
-      >
-        <title id="dpn-title">The stocking-glove pattern of diabetic neuropathy</title>
-        <desc id="dpn-desc">
-          A simplified body outline shows symptoms beginning intensely in both
-          feet, fading upward through the lower legs, and appearing later in the hands.
-        </desc>
-        <g fill="none" stroke={FIG.ink} strokeWidth="5" strokeLinecap="round">
-          <circle cx="340" cy="48" r="25" />
-          <path d="M340 74 V188 M340 104 L270 176 M340 104 L410 176 M340 188 L292 300 M340 188 L388 300" />
-        </g>
-        <g fill={FIG.signal} opacity="0.95">
-          <ellipse cx="282" cy="308" rx="27" ry="12" />
-          <ellipse cx="398" cy="308" rx="27" ry="12" />
-        </g>
-        <g fill={FIG.signalTint} opacity="0.8">
-          <path d="M273 300 L293 240 L316 248 L300 305 Z" />
-          <path d="M407 300 L387 240 L364 248 L380 305 Z" />
-        </g>
-        <g fill={FIG.nerve} opacity="0.8">
-          <circle cx="266" cy="180" r="14" />
-          <circle cx="414" cy="180" r="14" />
-        </g>
-        <g fontSize="14" fontWeight="700" fill={FIG.ink}>
-          <text x="52" y="105">Hands later</text>
-          <text x="500" y="238">Symptoms rise</text>
-          <text x="500" y="258">as nerves are affected</text>
-          <text x="52" y="304">Toes first</text>
-        </g>
-        <g stroke={FIG.line} strokeWidth="1.5" fill="none">
-          <path d="M145 101 L250 170" />
-          <path d="M492 244 L408 258" />
-          <path d="M130 300 L252 306" />
-        </g>
-      </svg>
+    <Figure
+      caption="Diabetic peripheral neuropathy often affects both feet first. Burning and reduced sensation can occur in the same foot. Hands may be affected later."
+      source={{ label: "Guide references", href: "/conditions/diabetic-neuropathy#refs-heading" }}
+    >
+      <NerveGuide kind="diabetes" />
     </Figure>
   );
 }
