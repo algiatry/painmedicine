@@ -3,7 +3,7 @@ import sharp from "sharp";
 import { test } from "node:test";
 import { buildIllustrations } from "../scripts/illustrations";
 import { regions } from "../src/lib/conditionRegions";
-import { filterFigures, guideAnchor, guideFromHash, fromRegion, collections, guidePath, matchesFigure } from "../src/lib/illustrations";
+import { galleryTopics, filterFigures, guideAnchor, guideFromHash, fromRegion, collections, guidePath, matchesFigure } from "../src/lib/illustrations";
 import { ALL_ARTICLES } from "../src/lib/articles";
 
 const menus: Record<string, string[]> = {};
@@ -198,4 +198,19 @@ test("the disc chart retains distinct outcome patterns in grayscale", async () =
     assert.ok(await contrast(221) < 10, "Solid shrinkage bar at " + width);
     assert.ok(await contrast(240) > 35, "Hatched disappearance bar at " + width);
   }
+});
+
+test("gallery topic counts reflect the current subset and preserve sort order", () => {
+  const pool = filterFigures(figures, { topic: "", query: "pain", alphabetical: true });
+  assert.ok(pool.length && pool.length < figures.length);
+  const { topics, results } = galleryTopics(pool, "conditions");
+  assert.deepEqual(results, pool.filter(item => item.hub === "conditions"));
+  assert.equal(topics[0].count, pool.length);
+  assert.equal(topics.slice(1).reduce((sum, topic) => sum + topic.count, 0), pool.length);
+  for (const { key, count } of topics) {
+    const next = galleryTopics(pool, key);
+    assert.equal(next.results.length, count);
+    assert.deepEqual(next.topics, topics);
+  }
+  assert.ok(galleryTopics([], "").topics.every(topic => topic.count === 0));
 });

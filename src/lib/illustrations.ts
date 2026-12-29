@@ -50,6 +50,18 @@ export function filterFigures(pool: Illustration[], filters: {
   return alphabetical ? results.sort((a,b) => a.title.localeCompare(b.title, "en")) : results;
 }
 
+// Count within the current search, guide, collection, body area and saved set.
+// A topic selection must not zero out its siblings.
+export function galleryTopics(pool: Illustration[], topic: string) {
+  const topics = [
+    { key: "", label: "All topics", count: pool.length },
+    ...Object.entries(categories).map(([key, label]) => ({
+      key, label, count: pool.filter(item => item.hub === key).length,
+    })),
+  ];
+  return { topics, results: topic ? pool.filter(item => item.hub === topic) : pool };
+}
+
 export function guidePath(item: Illustration) {
   return `/${item.hub}/${item.slug}`;
 }
