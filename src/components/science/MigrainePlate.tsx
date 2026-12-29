@@ -1,36 +1,18 @@
 "use client";
 
 import { useId, useState } from "react";
+import { PlateControls } from "./PlateControls";
 import { FIG } from "@/lib/fig";
 
 export const migraineTitle = "The trigeminal nerve in migraine";
-const layers = {
+
+export const layers = {
   Overview: "Rings mark two possible pain sites. Lines trace the three main nerve branches.",
   Pain: "Pain may be felt at the temple or behind the eye. The rings show examples.",
   Nerve: "The three branches serve the forehead, cheek and lower jaw.",
   CGRP: "Calcitonin gene-related peptide (CGRP) can bind to a receptor and help transmit pain signals.",
 };
 export type Layer = keyof typeof layers;
-
-export function PlateControls({ layer, select }: {
-  layer: Layer;
-  select: (value: Layer) => void;
-}) {
-  return (
-    <div className="px-2 py-2 text-center text-sm text-slate-800 print:hidden">
-      <div role="group" aria-label="Highlight a feature" className="flex flex-wrap justify-center gap-1">
-        {(Object.keys(layers) as Layer[]).map((name) => (
-          <button key={name} type="button" aria-pressed={layer === name}
-            onClick={() => select(name)}
-            className="min-h-11 rounded-md border border-slate-400 bg-white px-2 font-semibold hover:underline aria-pressed:border-teal-800 aria-pressed:bg-teal-800 aria-pressed:text-white">
-            {name}
-          </button>
-        ))}
-      </div>
-      <p aria-live="polite" className="mx-auto mt-2 max-w-lg text-pretty">{layers[layer]}</p>
-    </div>
-  );
-}
 
 // Keep the teaching key inside the SVG. The library exports the first SVG alone.
 export function MigrainePlate({ layer }: { layer: Layer }) {
@@ -105,7 +87,7 @@ export default function GuidePlate() {
       <div className="mx-auto rounded-xl bg-slate-50 p-1" style={{ width: "calc(min(100%, 32rem) * var(--diagram-scale, 1))" }}>
         <MigrainePlate layer={layer} />
       </div>
-      <PlateControls layer={layer} select={select} />
+      <PlateControls layers={layers} layer={layer} select={select} />
     </>
   );
 }

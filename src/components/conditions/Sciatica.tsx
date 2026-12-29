@@ -1,69 +1,17 @@
+import { NerveGuide } from "../science/NervePlate";
 import VisitQuestions from "./VisitQuestions";
 import Link from "next/link";
 import { Callout, Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
-import { BodyBack } from "../anatomy/BodyOutline";
 
 const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
 
-/**
- * Figure 1 – starts here, felt there: the back view with the sciatic path,
- * the pinch marked at the spine, and the pain radiating down the leg.
- */
 export function PathFigure() {
   return (
-    <Figure caption="Sciatica's defining trick: the problem sits at the spine, where a nerve root is pinched and inflamed, but the pain is felt along the nerve's territory, down the buttock and leg, often past the knee.">
-      <svg
-        role="img"
-        aria-labelledby="path-title path-desc"
-        viewBox="0 0 680 350"
-        className="mx-auto block h-auto w-full max-w-2xl"
-      >
-        <title id="path-title">Where sciatica starts and where it hurts</title>
-        <desc id="path-desc">
-          A schematic figure seen from behind. An amber marker at the lower
-          spine shows where the nerve root is compressed; a teal line traces
-          the sciatic nerve from the low back through the buttock and down the
-          back of the leg, with amber dashes along it showing the radiating
-          pain. Labels point to the start point and the felt pain.
-        </desc>
-
-        <g transform="translate(70 14) scale(0.7)">
-          <BodyBack sciatic="left" marks={[{ at: "lowBack", size: "md" }]}>
-            {/* the radiating signal, traveling the nerve's course */}
-            <path
-              d="M104 198 C96 212 92 224 92 242 L88 324 L85 410"
-              fill="none"
-              stroke={FIG.signal}
-              strokeWidth="1.8"
-              strokeDasharray="3 7"
-              strokeLinecap="round"
-            />
-          </BodyBack>
-        </g>
-
-        {/* starts here */}
-        <g fontSize="15" fontWeight="700" fill={FIG.ink}>
-          <text x="330" y="96">Starts here</text>
-        </g>
-        <g fontSize="12.5" fill={FIG.textMid}>
-          <text x="330" y="116">a nerve root pinched and inflamed</text>
-          <text x="330" y="133">where it exits the lower spine</text>
-        </g>
-        <path d="M322 108 Q240 120 162 146" fill="none" stroke={FIG.line} strokeWidth="1.5" />
-
-        {/* felt here */}
-        <g fontSize="15" fontWeight="700" fill={FIG.ink}>
-          <text x="330" y="238">Felt here</text>
-        </g>
-        <g fontSize="12.5" fill={FIG.textMid}>
-          <text x="330" y="258">electric, shooting pain radiating</text>
-          <text x="330" y="275">down the leg, often past the knee,</text>
-          <text x="330" y="292">into the foot</text>
-        </g>
-        <path d="M322 250 Q220 252 142 246" fill="none" stroke={FIG.line} strokeWidth="1.5" />
-      </svg>
+    <Figure caption="A lower back nerve root can become irritated or compressed. Pain may travel through the buttock and down one leg, sometimes below the knee."
+      source={{ label: "Guide references", href: "/conditions/sciatica#refs-heading" }}>
+      <NerveGuide kind="sciatica" />
     </Figure>
   );
 }

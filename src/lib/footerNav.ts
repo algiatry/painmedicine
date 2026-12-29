@@ -11,5 +11,6 @@ const patientTools = [
 export const FOOTER_NAV = {
   Explore: NAV,
   "Patient tools": patientTools,
-  Site: SUPPORT_LINKS,
+  // The disclaimer has a dedicated link beside the copyright.
+  Site: SUPPORT_LINKS.filter(({ href }) => href !== "/medical-disclaimer"),
 } as const;

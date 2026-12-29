@@ -1,55 +1,16 @@
+import { NerveGuide } from "../science/NervePlate";
 import VisitQuestions from "./VisitQuestions";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
-import { FIG } from "@/lib/fig";
 
 const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
 
 export function PostureFigure() {
   return (
-    <Figure caption="The shopping-cart sign: standing upright or walking commonly builds leg symptoms; sitting or bending forward opens space around the lumbar nerves and often settles them.">
-      <svg
-        role="img"
-        aria-labelledby="stenosis-title stenosis-desc"
-        viewBox="0 0 680 300"
-        className="mx-auto block h-auto w-full max-w-2xl"
-      >
-        <title id="stenosis-title">Posture pattern in lumbar spinal stenosis</title>
-        <desc id="stenosis-desc">
-          Two simplified paths compare symptoms building during upright standing
-          and walking with symptoms settling during sitting or forward bending.
-        </desc>
-        <rect x="36" y="46" width="284" height="196" rx="16" fill={FIG.ground} stroke={FIG.line} />
-        <rect x="360" y="46" width="284" height="196" rx="16" fill={FIG.nerveGround} stroke={FIG.line} />
-        <text x="178" y="78" textAnchor="middle" fontSize="16" fontWeight="700" fill={FIG.ink}>
-          Upright / walking
-        </text>
-        <text x="502" y="78" textAnchor="middle" fontSize="16" fontWeight="700" fill={FIG.ink}>
-          Sitting / leaning forward
-        </text>
-        <path d="M92 137 C140 113 190 161 256 124" fill="none" stroke={FIG.signal} strokeWidth="5" strokeLinecap="round" />
-        <path d="M416 137 C464 126 514 145 580 132" fill="none" stroke={FIG.nerve} strokeWidth="5" strokeLinecap="round" />
-        {[112, 158, 204, 250].map((x, i) => (
-          <circle key={x} cx={x} cy={i % 2 ? 154 : 122} r="7" fill={FIG.signal} />
-        ))}
-        {[436, 482, 528, 574].map((x) => (
-          <circle key={x} cx={x} cy="134" r="5" fill={FIG.nerve} />
-        ))}
-        <text x="178" y="190" textAnchor="middle" fontSize="14" fontWeight="700" fill={FIG.signalText}>
-          symptoms build
-        </text>
-        <text x="178" y="212" textAnchor="middle" fontSize="12" fill={FIG.textMid}>
-          pain · heaviness · tingling · weakness
-        </text>
-        <text x="502" y="190" textAnchor="middle" fontSize="14" fontWeight="700" fill={FIG.nerveDark}>
-          symptoms settle
-        </text>
-        <text x="502" y="212" textAnchor="middle" fontSize="12" fill={FIG.textMid}>
-          the classic posture response
-        </text>
-        <path d="M320 144 H360" stroke={FIG.line} strokeWidth="2" strokeDasharray="5 5" />
-      </svg>
+    <Figure caption="With lumbar spinal stenosis, standing or walking can bring on leg symptoms. Sitting or leaning forward may create more room for nerves and ease symptoms."
+      source={{ label: "Guide references", href: "/conditions/spinal-stenosis#refs-heading" }}>
+      <NerveGuide kind="stenosis" />
     </Figure>
   );
 }
