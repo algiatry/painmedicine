@@ -61,8 +61,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const figures = Object.keys(figureSlugs).map(title => ({
     url: SITE.url + figurePath({ title }),
+    lastModified: new Date("2026-12-29"),
     images: [SITE.url + figureImage({ title })],
   }));
 
-  return [...figures, ...staticEntries, ...hubEntries, ...articleEntries, ...reviewerEntries];
+  return [...staticEntries, ...figures, ...hubEntries, ...articleEntries, ...reviewerEntries];
 }

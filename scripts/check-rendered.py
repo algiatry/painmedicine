@@ -32,6 +32,7 @@ class Page(HTMLParser):
         self.duplicate_ids = set()
         self.missing_alt = 0
         self.illustrations = set()
+        self.social_images = {}
         self.titles = []
         self.robots = set()
         self.descriptions = []
@@ -68,13 +69,15 @@ class Page(HTMLParser):
             self.urgent_notices.append(self.headings == 1 and self.review is None)
         if tag == "aside" and a.get("aria-label") == "Possible acetaminophen overdose":
             self.overdose_notices.append(self.headings == 1 and self.review is None)
+        if tag == "meta" and (key := a.get("property") or a.get("name")) in {"og:image", "twitter:image"}:
+            self.social_images[key] = a.get("content")
         if tag == "source" and a.get("type") == "image/avif":
             src = a.get("srcset", "")
             if src.startswith("/clinical/avif/"):
                 self.illustrations.add(src)
         if tag == "img" and a.get("src", "").startswith("/"):
             src = urlsplit(a["src"]).path
-            if src.endswith((".svg", ".webp")):
+            if src.endswith((".svg", ".webp")) or src.startswith("/illustrations/"):
                 self.illustrations.add(src)
         if tag == "img" and "alt" not in a:
             self.missing_alt += 1
@@ -252,6 +255,10 @@ def check():
             raise SystemExit(f"Unexpected sitemap URL: {location}")
         if path in dates:
             raise SystemExit(f"Duplicate sitemap path: {path}")
+        if path.startswith("/illustrations/"):
+            images = entry.findall("{http://www.google.com/schemas/sitemap-image/1.1}image/{*}loc")
+            if [image.text for image in images] != [location + ".png"]:
+                raise SystemExit(f"Missing or mismatched image sitemap entry for {path}")
         dates[path] = entry.findtext("{*}lastmod")[:10]
     if "/" not in dates:
         raise SystemExit("Homepage missing from sitemap")
@@ -265,6 +272,21 @@ def check():
     }
     titles = set()
     errors = []
+    slugs = json.loads(Path("src/lib/figureSlugs.json").read_text())
+    for title, slug in slugs.items():
+        path = "/illustrations/" + slug
+        page = pages.get(path)
+        if not page or path not in pages["/illustrations"].links:
+            errors.append(f"{path} missing from sitemap or gallery")
+            continue
+        image = SITE + path + ".png"
+        objects = [node for node in page.schema if node.get("@type") == "ImageObject"]
+        if (path + ".png" not in page.illustrations
+                or page.social_images != {"og:image": image, "twitter:image": image}
+                or len(objects) != 1 or objects[0].get("contentUrl") != image
+                or objects[0].get("name") != title):
+            errors.append(f"{path} inconsistent figure, sharing or image metadata")
+    print(f"Checked {len(slugs)} illustration pages and preview images")
     landing = pages.get("/search")
     if not landing or "noindex" in landing.robots or "nofollow" in landing.robots:
         errors.append("Expected an indexable search landing page in the sitemap")
