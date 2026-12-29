@@ -14,6 +14,7 @@ async function snapshot(svg: Buffer, width: number) {
     .flatten({ background: "#fff" }).removeAlpha().raw().toBuffer({ resolveWithObject: true });
   const grid = await sharp(data, { raw: info }).resize(10, 8, { fit: "fill" })
     .greyscale().raw().toBuffer();
+  assert.ok(grid.some(value => value < 250), `Empty illustration at ${width}px`);
   return grid.toString("base64");
 }
 
@@ -40,7 +41,6 @@ test("library artwork matches mobile and desktop snapshots", async () => {
     const svg = Buffer.from(image.split(",")[1], "base64");
     assert.match(svg.toString(), /<svg [^>]*data-clinical-plate=/);
     actual[title] = await Promise.all(widths.map(width => snapshot(svg, width)));
-    console.log("VISUAL_BASE " + JSON.stringify([title, actual[title]]));
   }
   if (process.env.UPDATE_FIGURES === "1" && !process.env.CI) {
     writeFileSync(fixture, JSON.stringify(actual, null, 2) + "\n");
@@ -49,6 +49,7 @@ test("library artwork matches mobile and desktop snapshots", async () => {
   assert.deepEqual(Object.keys(actual).sort(), Object.keys(expected).sort());
   const failures: string[] = [];
   for (const [title, samples] of Object.entries(actual)) {
+    assert.equal(expected[title].length, widths.length, title);
     widths.forEach((width, i) => {
       if (changed(samples[i], expected[title][i])) failures.push(`${title} at ${width}px`);
     });

@@ -521,7 +521,13 @@ html[data-text-size="large"] {
 
 .journal-plate .diagram-label { fill: var(--ink); }
 .journal-plate .diagram-detail { fill: var(--muted); }
-.journal-plate .diagram-rule { stroke: var(--edge); }
+.journal-plate .diagram-rule {
+  stroke: var(--edge);
+  stroke: color-mix(in srgb, var(--edge) 80%, var(--muted));
+}
+@media (forced-colors: active) {
+  .journal-plate .diagram-rule { stroke: CanvasText; }
+}
 
 .journal-transcript {
   border: 1px solid var(--line);
