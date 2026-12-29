@@ -68,6 +68,11 @@ export default function AboutPage() {
             shows when we last checked the status of each drug or device.
           </li>
           <li>
+            <strong>Artwork.</strong> We use AI to create some decorative images,
+            such as guide covers. These are separate from the medical diagrams
+            that explain conditions and treatments.
+          </li>
+          <li>
             <strong>Independence.</strong> Content is not sponsored by drug or
             device manufacturers.
           </li>
