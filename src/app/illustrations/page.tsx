@@ -3,7 +3,7 @@ import ClinicalBanner from "@/components/ClinicalBanner";
 import Link from "next/link";
 import Breadcrumbs, { breadcrumbTrail } from "@/components/Breadcrumbs";
 import { pageMetadata } from "@/lib/metadata";
-import { guideAnchor, guidePath, type Illustration } from "@/lib/illustrations";
+import { figurePath, guideAnchor, guidePath, type Illustration } from "@/lib/illustrations";
 import figures from "@/generated/illustrations.json";
 import Gallery from "./Gallery";
 
@@ -30,6 +30,18 @@ export default function IllustrationsPage() {
         <span>Educational illustrations · See each guide for its review status.</span>
         <Link prefetch={false} href="/conditions" className="py-2 font-semibold underline">Explore the Pain Atlas →</Link>
       </div>
+      <details className="my-6 rounded-xl border border-line bg-surface p-4">
+        <summary className="cursor-pointer py-2 font-semibold text-brand-strong">All {items.length} illustrations A–Z</summary>
+        <ul className="mt-3 grid gap-x-6 sm:grid-cols-2 lg:grid-cols-3">
+          {[...items].sort((a, b) => a.title.localeCompare(b.title, "en")).map(item => (
+            <li key={item.title}>
+              <Link href={figurePath(item)} prefetch={false} className="block min-h-11 py-2 text-brand-strong underline">
+                {item.title}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </details>
       <details className="my-6 rounded-xl border border-line bg-surface p-4">
         <summary className="cursor-pointer py-2 font-semibold text-brand-strong">All {guides.length} illustrated guides A–Z</summary>
         <ul className="mt-3 grid gap-x-6 sm:grid-cols-2 lg:grid-cols-3">
