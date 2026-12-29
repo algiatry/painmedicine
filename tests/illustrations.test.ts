@@ -3,7 +3,7 @@ import sharp from "sharp";
 import { test } from "node:test";
 import { buildIllustrations } from "../scripts/illustrations";
 import { regions } from "../src/lib/conditionRegions";
-import { learningPath, figurePath, figureImage, figureSlugs, galleryTopics, filterFigures, guideAnchor, guideFromHash, fromRegion, collections, guidePath, matchesFigure } from "../src/lib/illustrations";
+import { figureDownload, learningPath, figurePath, figureImage, figureSlugs, galleryTopics, filterFigures, guideAnchor, guideFromHash, fromRegion, collections, guidePath, matchesFigure } from "../src/lib/illustrations";
 import { ALL_ARTICLES } from "../src/lib/articles";
 
 const menus: Record<string, string[]> = {};
@@ -218,11 +218,14 @@ test("gallery topic counts reflect the current subset and preserve sort order", 
 test("every published illustration has one stable page and public image", () => {
   assert.deepEqual(Object.keys(figureSlugs).sort(), figures.map(item => item.title).sort());
   assert.equal(new Set(figures.map(figurePath)).size, figures.length);
+  const files = figures.flatMap(item => [figureImage(item), figureDownload(item)]);
+  assert.equal(new Set(files).size, figures.length * 2);
   assert.equal(figurePath({ title: "The trigeminal nerve in migraine" }),
     "/illustrations/the-trigeminal-nerve-in-migraine");
   for (const item of figures) {
     assert.match(figurePath(item), /^\/illustrations\/[a-z0-9]+(-[a-z0-9]+)*$/);
     assert.equal(figureImage(item), figurePath(item) + ".png");
+    assert.equal(figureDownload(item), figurePath(item) + "-print.png");
   }
   assert.throws(() => figurePath({ title: "Unknown figure" }));
 });

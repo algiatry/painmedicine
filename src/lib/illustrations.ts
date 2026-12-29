@@ -329,3 +329,7 @@ export function figurePath(item: Pick<Illustration, "title">) {
 export function figureImage(item: Pick<Illustration, "title">) {
   return figurePath(item) + ".png";
 }
+
+export function figureDownload(item: Pick<Illustration, "title">) {
+  return figurePath(item) + "-print.png";
+}

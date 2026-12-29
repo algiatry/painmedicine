@@ -32,6 +32,7 @@ class Page(HTMLParser):
         self.duplicate_ids = set()
         self.missing_alt = 0
         self.illustrations = set()
+        self.downloads = []
         self.social_images = {}
         self.titles = []
         self.robots = set()
@@ -93,6 +94,8 @@ class Page(HTMLParser):
         if "data-review-state" in a:
             self.review = a["data-review-state"]
         if tag == "a" and "href" in a:
+            if "download" in a:
+                self.downloads.append(a["href"])
             self.links.append(a["href"])
             if "nofollow" not in (a.get("rel") or "").lower().split():
                 self.followable.append(a["href"])
@@ -281,6 +284,14 @@ def check():
         if not page or path not in pages["/illustrations"].links:
             errors.append(f"{path} missing from sitemap or gallery")
             continue
+        download = path + "-print.png"
+        if download not in page.downloads or "visit-handout" not in page.ids:
+            errors.append(f"{path} missing handout or PNG download")
+        with (Path("public") / download[1:]).open("rb") as png:
+            header = png.read(24)
+            if (header[:8] != b"\x89PNG\r\n\x1a\n" or int.from_bytes(header[16:20], "big") != 2400
+                    or not int.from_bytes(header[20:24], "big")):
+                errors.append(f"{download} expected a 2400px PNG")
         image = SITE + path + ".png"
         objects = [node for node in page.schema if node.get("@type") == "ImageObject"]
         if (path + ".png" not in page.illustrations
@@ -288,7 +299,7 @@ def check():
                 or len(objects) != 1 or objects[0].get("contentUrl") != image
                 or objects[0].get("name") != title):
             errors.append(f"{path} inconsistent figure, sharing or image metadata")
-    print(f"Checked {len(slugs)} illustration pages and preview images")
+    print(f"Checked {len(slugs)} illustration pages, preview images and print downloads")
     landing = pages.get("/search")
     if not landing or "noindex" in landing.robots or "nofollow" in landing.robots:
         errors.append("Expected an indexable search landing page in the sitemap")

@@ -15,12 +15,14 @@ const link = "inline-block py-2 font-semibold text-brand-strong underline underl
 
 export default function Viewer({
   list,
+  onFigurePage = false,
   index,
   saved,
   toggle,
   close,
 }: {
   list: Illustration[];
+  onFigurePage?: boolean;
   index: number;
   saved: string[];
   toggle: (title: string) => void;
@@ -245,6 +247,11 @@ export default function Viewer({
               >
                 Read guide →
               </Link>
+              {!onFigurePage && (
+                <Link prefetch={false} className={link} href={figurePath(item) + "#visit-handout"}>
+                  Print or download
+                </Link>
+              )}
               <CopyLink key={item.title} path={figurePath(item)} />
               <button className={button + " border border-edge"} aria-pressed={kept} onClick={() => toggle(item.title)}>
                 {kept ? "Saved ✓" : "Save"}

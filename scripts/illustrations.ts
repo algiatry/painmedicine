@@ -4,7 +4,7 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { ARTICLE_BODIES } from "../src/components/bodies";
 import { ALL_ARTICLES } from "../src/lib/articles";
-import { categories, collections, figureImage, type Illustration } from "../src/lib/illustrations";
+import { categories, collections, figureDownload, figureImage, type Illustration } from "../src/lib/illustrations";
 import { reviewLabel } from "../src/lib/search";
 
 // Self-contained SVG images isolate local SVG ids and keep the light figure
@@ -98,6 +98,10 @@ async function generate() {
     const svg = Buffer.from(item.image.split(",")[1], "base64");
     await sharp(svg, { density: 288 }).resize(1440)
       .flatten({ background: "#f0f5fa" }).png().toFile("public" + figureImage(item));
+    // Render from the vector artwork on white, independently of the preview.
+    await sharp(svg, { density: 576 }).resize(2400)
+      .flatten({ background: "#fff" }).withMetadata({ density: 300 }).png()
+      .toFile("public" + figureDownload(item));
   }
   console.log(`Indexed ${items.length} figures from ${guides.length} guides`);
 }
