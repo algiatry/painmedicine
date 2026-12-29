@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./figure-type.css";
 
 @layer base {
   h1,
@@ -520,7 +521,13 @@ html[data-text-size="large"] {
 
 .journal-plate .diagram-label { fill: var(--ink); }
 .journal-plate .diagram-detail { fill: var(--muted); }
-.journal-plate .diagram-rule { stroke: var(--edge); }
+.journal-plate .diagram-rule {
+  stroke: var(--edge);
+  stroke: color-mix(in srgb, var(--edge) 80%, var(--muted));
+}
+@media (forced-colors: active) {
+  .journal-plate .diagram-rule { stroke: CanvasText; }
+}
 
 .journal-transcript {
   border: 1px solid var(--line);
@@ -612,8 +619,8 @@ html[data-text-size="large"] {
 }
 
 .medical-medallion { fill: var(--surface); }
-.medical-label { fill: var(--ink); font-size: 19px; font-weight: 650; }
-.medical-detail { fill: var(--body); font-size: 17px; }
+.medical-label { fill: var(--ink); }
+.medical-detail { fill: var(--body); }
 
 @media (forced-colors: active) {
   .medical-figure .journal-plate svg {

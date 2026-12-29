@@ -1,0 +1,18 @@
+/* Shared by guide diagrams, interactive plates and isolated SVG exports.
+   Keep the authored type sizes and spacing of each coordinate system. */
+.diagram-viewport svg[role="img"],
+.journal-plate svg[role="img"],
+svg[data-clinical-plate] {
+  font-family: Arial, "Liberation Sans", sans-serif;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.diagram-viewport .diagram-label,
+.journal-plate .diagram-label,
+svg[data-clinical-plate] .diagram-label,
+.medical-label {
+  font-weight: 700;
+}
+
+.medical-label { font-size: 19px; }
+.medical-detail { font-size: 17px; }
