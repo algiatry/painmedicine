@@ -151,6 +151,8 @@ test("anatomical overlays survive standalone rendering at card and viewer sizes"
     "The stocking-glove pattern of diabetic neuropathy",
     "The glove-and-stocking pattern",
     "Tension-type headache and cluster headache compared",
+    "Posture pattern in lumbar spinal stenosis",
+    "Healthy nerve vs. damaged nerve",
   ]) {
     const figure = figures.find(item => item.title === title);
     assert.ok(figure, title);
@@ -168,11 +170,32 @@ test("anatomical overlays survive standalone rendering at card and viewer sizes"
         if (r < 170 && b > r + 15 && b < r + 50) contours++;
       }
       const context = title + " at " + width;
-      assert.ok(contours > 50, "Missing contours in " + context);
+      if (title !== "Healthy nerve vs. damaged nerve") {
+        assert.ok(contours > 50, "Missing contours in " + context);
+      }
       assert.ok(amber > 10, "Missing symptom overlay in " + context);
-      if (figure.slug === "migraine" || figure.slug === "sciatica") {
+      if (["migraine", "sciatica", "spinal-stenosis"].includes(figure.slug) || title === "Healthy nerve vs. damaged nerve") {
         assert.ok(teal > 20, "Missing nerve trace in " + context);
       }
     }
+  }
+});
+
+test("the disc chart retains distinct outcome patterns in grayscale", async () => {
+  const item = figures.find(entry => entry.title === "Spontaneous regression of herniated discs, by type");
+  assert.ok(item);
+  const svg = Buffer.from(item.image.split(",")[1], "base64");
+  for (const width of [320, 760]) {
+    const scale = width / 380;
+    // Sample inside the two free-fragment bars, away from edges and text.
+    const contrast = async (y: number) => {
+      const pixels = await sharp(svg, { density: 216 }).resize(width)
+        .extract({ left: Math.round(132 * scale), top: Math.round(y * scale),
+          width: Math.round(70 * scale), height: Math.round(5 * scale) })
+        .flatten({ background: "#fff" }).greyscale().raw().toBuffer();
+      return Math.max(...pixels) - Math.min(...pixels);
+    };
+    assert.ok(await contrast(221) < 10, "Solid shrinkage bar at " + width);
+    assert.ok(await contrast(240) > 35, "Hatched disappearance bar at " + width);
   }
 });

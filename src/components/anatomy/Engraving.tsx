@@ -26,3 +26,16 @@ export function Leader({ d, tone }: { d: string; tone: "pain" | "nerve" }) {
       strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
   );
 }
+
+// Parallel strokes fit inside the supplied bounds, including narrow chart keys.
+// A single path keeps the inline SVG compact without IDs or clipping masks.
+export function Hatching({ x, y, width, height, color = engraving.contour }: {
+  x: number; y: number; width: number; height: number; color?: string;
+}) {
+  const run = Math.min(6, height);
+  const count = Math.max(0, Math.floor((width - run) / 5) + 1);
+  const strokes = Array.from({ length: count }, (_, i) =>
+    `M${x + i * 5} ${y + height}l${run} -${height}`
+  ).join(" ");
+  return <path d={strokes} stroke={color} strokeWidth="1" fill="none" opacity=".7" />;
+}
