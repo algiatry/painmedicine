@@ -49,7 +49,7 @@ export default function Footer() {
         </div>
 
         <div className="flex flex-wrap items-center gap-x-5 border-t border-[#49706c] py-3 text-sm text-[#bad0d1]">
-          <p>© {new Date().getFullYear()} {SITE.name}</p>
+          <p className="basis-full @min-[26rem]:basis-auto">© {new Date().getFullYear()} {SITE.name}</p>
           <Link href="/medical-disclaimer" prefetch={false}
             className="inline-flex min-h-11 items-center underline-offset-4 hover:text-white hover:underline focus-visible:underline">
             Medical disclaimer
