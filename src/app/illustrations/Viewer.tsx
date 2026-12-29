@@ -1,3 +1,4 @@
+import { MigrainePlate, PlateControls, migraineTitle, type Layer } from "@/components/science/MigrainePlate";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
@@ -24,8 +25,10 @@ export default function Viewer({
   const heading = useRef<HTMLHeadingElement>(null);
   const [position, setPosition] = useState(index);
   const [zoom, setZoom] = useState(1);
+  const [layer, select] = useState<Layer>("Overview");
   const viewport = useRef<HTMLDivElement>(null);
   const item = list[position];
+  const pilot = item.title === migraineTitle;
   const kept = saved.includes(item.title);
   const href = guidePath(item);
 
@@ -42,6 +45,7 @@ export default function Viewer({
   function step(delta: number) {
     setPosition(position + delta);
     setZoom(1);
+    select("Overview");
     heading.current?.focus({ preventScroll: true });
     dialog.current!.scrollTop = 0;
   }
@@ -75,16 +79,23 @@ export default function Viewer({
             tabIndex={0}
             className="h-[36dvh] overflow-auto focus-visible:-outline-offset-4 md:h-[55dvh]"
           >
-            <Image
-              unoptimized
-              src={item.image}
-              width={960}
-              height={480}
-              alt={item.description}
-              className="max-w-none object-contain p-4"
-              style={{ width: zoom * 100 + "%", height: zoom * 100 + "%" }}
-            />
+            {pilot ? (
+              <div className="p-2" style={{ width: zoom * 100 + "%", height: zoom * 100 + "%" }}>
+                <MigrainePlate layer={layer} />
+              </div>
+            ) : (
+              <Image
+                unoptimized
+                src={item.image}
+                width={960}
+                height={480}
+                alt={item.description}
+                className="max-w-none object-contain p-4"
+                style={{ width: zoom * 100 + "%", height: zoom * 100 + "%" }}
+              />
+            )}
           </div>
+          {pilot && <PlateControls layer={layer} select={select} />}
           <div className="flex justify-center gap-2 py-2">
             <button
               className={button}

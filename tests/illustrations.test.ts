@@ -73,3 +73,15 @@ test("library filters intersect and sorting leaves the original sequence intact"
   assert.deepEqual(sorted, [...original].sort((a,b) => a.title.localeCompare(b.title, "en")));
   assert.deepEqual(figures, original);
 });
+
+test("the migraine plate carries its labels and signaling inset into the standalone SVG", () => {
+  const item = figures.find((entry) => entry.title === "The trigeminal nerve in migraine");
+  assert.ok(item);
+  const svg = Buffer.from(item.image.split(",")[1], "base64").toString();
+  for (const label of ["Temple", "Behind", "the eye", "Trigeminal", "nerve", "Pain site", "Branch", "CGRP binds to a receptor"]) {
+    assert.ok(svg.includes(">" + label + "</text>"), label);
+  }
+  assert.match(item.description, /amber rings/i);
+  assert.match(item.legend, /forehead, cheek and lower jaw/);
+  assert.match(item.legend, /Calcitonin gene-related peptide/);
+});
