@@ -85,3 +85,18 @@ test("the migraine plate carries its labels and signaling inset into the standal
   assert.match(item.legend, /forehead, cheek and lower jaw/);
   assert.match(item.legend, /Calcitonin gene-related peptide/);
 });
+
+test("nerve plates retain their keys and text equivalents outside the guide", () => {
+  for (const [title, label, explanation] of [
+    ["Where sciatica starts and where it hurts", "Nerve root", "Amber dashes"],
+    ["Posture pattern in lumbar spinal stenosis", "Leaning forward", "lumbar nerves"],
+    ["Healthy nerve vs. damaged nerve", "Healthy nerve fiber", "Myelin"],
+  ]) {
+    const item = figures.find(entry => entry.title === title);
+    assert.ok(item, title);
+    const svg = Buffer.from(item.image.split(",")[1], "base64").toString();
+    assert.ok(svg.includes(">" + label + "</text>"), title);
+    assert.ok(item.legend.includes(explanation), title);
+    assert.ok(item.sources.some(source => source.href.endsWith("#refs-heading")), title);
+  }
+});

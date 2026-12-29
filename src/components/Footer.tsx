@@ -48,23 +48,16 @@ export default function Footer() {
           ))}
         </div>
 
-        {/* Medical disclaimer – required on every page */}
-        <div className="border-t border-[#49706c] py-7 text-[0.9375rem]">
-          <p className="leading-relaxed">
-            {SITE.name} provides general education and cannot replace medical
-            advice. Talk with your clinician before starting, stopping, or
-            changing treatment.{" "}
-            <Link href="/medical-disclaimer" className="underline underline-offset-4">
-              Read the full disclaimer
-            </Link>
-            .
-          </p>
-          <div className="mt-3 flex flex-wrap items-center justify-between gap-x-4">
-            <p>© {new Date().getFullYear()} {SITE.name}</p>
-            <a href="#main-content" className="inline-flex min-h-11 items-center text-seafoam underline underline-offset-4">
-              Back to top ↑
-            </a>
-          </div>
+        <div className="flex flex-wrap items-center gap-x-5 border-t border-[#49706c] py-3 text-sm text-[#bad0d1]">
+          <p>© {new Date().getFullYear()} {SITE.name}</p>
+          <Link href="/medical-disclaimer" prefetch={false}
+            className="inline-flex min-h-11 items-center underline-offset-4 hover:text-white hover:underline focus-visible:underline">
+            Medical disclaimer
+          </Link>
+          <a href="#main-content" aria-label="Top of main content"
+            className="ml-auto inline-flex min-h-11 min-w-11 items-center justify-end gap-1 underline-offset-4 hover:text-white hover:underline focus-visible:underline">
+            Top <span aria-hidden="true">↑</span>
+          </a>
         </div>
       </div>
     </footer>

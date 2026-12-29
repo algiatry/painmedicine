@@ -1,4 +1,6 @@
-import { MigrainePlate, PlateControls, migraineTitle, type Layer } from "@/components/science/MigrainePlate";
+import { PlateControls } from "@/components/science/PlateControls";
+import { NervePlate, plateFor, plates } from "@/components/science/NervePlate";
+import { MigrainePlate, layers, migraineTitle, type Layer } from "@/components/science/MigrainePlate";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
@@ -28,7 +30,9 @@ export default function Viewer({
   const [layer, select] = useState<Layer>("Overview");
   const viewport = useRef<HTMLDivElement>(null);
   const item = list[position];
-  const pilot = item.title === migraineTitle;
+  const migraine = item.title === migraineTitle;
+  const kind = plateFor(item.title);
+  const [feature, highlight] = useState("Overview");
   const kept = saved.includes(item.title);
   const href = guidePath(item);
 
@@ -46,6 +50,7 @@ export default function Viewer({
     setPosition(position + delta);
     setZoom(1);
     select("Overview");
+    highlight("Overview");
     heading.current?.focus({ preventScroll: true });
     dialog.current!.scrollTop = 0;
   }
@@ -79,9 +84,9 @@ export default function Viewer({
             tabIndex={0}
             className="h-[36dvh] overflow-auto focus-visible:-outline-offset-4 md:h-[55dvh]"
           >
-            {pilot ? (
+            {migraine || kind ? (
               <div className="p-2" style={{ width: zoom * 100 + "%", height: zoom * 100 + "%" }}>
-                <MigrainePlate layer={layer} />
+                {kind ? <NervePlate kind={kind} layer={feature} /> : <MigrainePlate layer={layer} />}
               </div>
             ) : (
               <Image
@@ -95,7 +100,8 @@ export default function Viewer({
               />
             )}
           </div>
-          {pilot && <PlateControls layer={layer} select={select} />}
+          {migraine && <PlateControls layers={layers} layer={layer} select={select} />}
+          {kind && <PlateControls<string> layers={plates[kind].layers} layer={feature} select={highlight} />}
           <div className="flex justify-center gap-2 py-2">
             <button
               className={button}
