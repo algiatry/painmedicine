@@ -2,6 +2,7 @@
 
 import { useId, useState } from "react";
 import { FIG } from "@/lib/fig";
+import { Leader, NerveTrace } from "../anatomy/Engraving";
 import { BodyBack, BodyFront } from "../anatomy/BodyOutline";
 import { PlateControls } from "./PlateControls";
 
@@ -80,8 +81,8 @@ function SciaticPath({ layer }: { layer: string }) {
         <BodyBack>
           <path d="M110 94 V190" stroke={FIG.line} strokeWidth="7" strokeDasharray="5 4"/>
           <g opacity={emphasis(layer, "Path")} className="print:opacity-100">
-            <path d="M106 190 C99 207 93 219 93 242 L88 324 L85 410 M88 324 L81 356"
-              fill="none" stroke={FIG.nerveDark} strokeWidth="6"/>
+            <NerveTrace d="M106 190 C99 207 93 219 93 242 L88 324 L85 410 M88 324 L81 356"
+              width={6}/>
           </g>
           <g opacity={emphasis(layer, "Root")} className="print:opacity-100">
             <circle cx="106" cy="190" r="15" stroke={FIG.signalText} strokeWidth="3" fill={FIG.signalGround}/>
@@ -90,9 +91,9 @@ function SciaticPath({ layer }: { layer: string }) {
         </BodyBack>
       </g>
       <g fill="none" strokeWidth="1.4">
-        <path d="M181 126 L232 84 H367" stroke={FIG.signalText}/>
-        <path d="M164 158 L106 124 H13" stroke={FIG.nerveDark}/>
-        <path d="M166 215 L228 195 H367" stroke={FIG.signalText}/>
+        <Leader tone="pain" d="M181 126 L232 84 H367"/>
+        <Leader tone="nerve" d="M164 158 L106 124 H13"/>
+        <Leader tone="pain" d="M166 215 L228 195 H367"/>
         <path d="M169 141 Q170 153 168 179 L165 243" stroke={FIG.signalText}
           strokeWidth="4" strokeDasharray="5 7" opacity={emphasis(layer,"Pain")} className="print:opacity-100"/>
       </g>
@@ -229,10 +230,11 @@ function SymptomMap({ spread = false, hands = false }: { spread?: boolean; hands
     <BodyFront>
       {[false, true].map(right => (
         <g key={String(right)} transform={right ? "translate(220 0) scale(-1 1)" : undefined}>
-          <ellipse cx="82" cy="431" rx="14" ry="9" strokeWidth="2" fill={FIG.signalTint} stroke={FIG.signalText}/>
-          {spread && <path d="M85 415 L87 340" strokeWidth="15" stroke={FIG.signalDark} opacity=".75"/>}
+          <path d="M77 418 L68 431 Q66 437 74 438 L87 439 Q94 439 93 431 L92 418 Z"
+            strokeWidth="2.5" fill={FIG.signalTint} stroke={FIG.signalText}/>
+          {spread && <path d="M85 411 L87 340" strokeWidth="15" stroke={FIG.signalDark} opacity=".75"/>}
           {(hands || spread) && (
-            <ellipse cx="46" cy="253" rx="15" ry="18" fill={spread ? FIG.signalTint : "none"}
+            <ellipse cx="46" cy="253" rx="17" ry="20" fill={spread ? FIG.signal : "none"} fillOpacity=".28"
               stroke={FIG.signalText} strokeDasharray={hands ? "5 6" : undefined} strokeWidth="3"/>
           )}
         </g>
@@ -262,7 +264,7 @@ function Diabetes({ layer }: { layer: string }) {
   return (
     <>
       <g transform="translate(5 9) scale(.6)"><SymptomMap hands/></g>
-      <path d="M118 158 H143 V82 H158 M98 268 H149 V246 H162" fill="none" stroke={FIG.muted} strokeDasharray="3 4"/>
+      <path d="M120 160 H143 V82 H158 M98 268 H149 V246 H162" fill="none" stroke={FIG.muted} strokeDasharray="3 4"/>
       <text x="166" y="25" fontWeight="bold">Hands may follow</text>
       <text x="166" y="46" fontSize="14" fill={FIG.text}>Dashed rings mark a</text>
       <text x="166" y="64" fontSize="14" fill={FIG.text}>possible later pattern.</text>

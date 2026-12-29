@@ -143,3 +143,36 @@ test("standalone SVG labels fit the illustration frame", async () => {
   console.log(`SVG label bounds: ${checked} text-bearing figures of ${figures.length} checked`);
   assert.deepEqual(overflow, []);
 });
+
+test("anatomical overlays survive standalone rendering at card and viewer sizes", async () => {
+  for (const title of [
+    "The trigeminal nerve in migraine",
+    "Where sciatica starts and where it hurts",
+    "The stocking-glove pattern of diabetic neuropathy",
+    "The glove-and-stocking pattern",
+    "Tension-type headache and cluster headache compared",
+  ]) {
+    const figure = figures.find(item => item.title === title);
+    assert.ok(figure, title);
+    // Ignore annotation text so a colored label alone cannot satisfy the test.
+    const svg = Buffer.from(figure.image.split(",")[1], "base64").toString()
+      .replace(/<text\b[^>]*>[\s\S]*?<\/text>/g, "");
+    for (const width of [320, 760]) {
+      const pixels = await sharp(Buffer.from(svg), { density: 216 }).resize(width)
+        .flatten({ background: "#ffffff" }).toColourspace("srgb").raw().toBuffer();
+      let amber = 0, teal = 0, contours = 0;
+      for (let i = 0; i < pixels.length; i += 3) {
+        const r = pixels[i], g = pixels[i + 1], b = pixels[i + 2];
+        if (r > g + 35 && g > b + 30) amber++;
+        if (g > r + 50 && b > r + 40) teal++;
+        if (r < 170 && b > r + 15 && b < r + 50) contours++;
+      }
+      const context = title + " at " + width;
+      assert.ok(contours > 50, "Missing contours in " + context);
+      assert.ok(amber > 10, "Missing symptom overlay in " + context);
+      if (figure.slug === "migraine" || figure.slug === "sciatica") {
+        assert.ok(teal > 20, "Missing nerve trace in " + context);
+      }
+    }
+  }
+});
