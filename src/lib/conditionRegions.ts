@@ -44,3 +44,12 @@ export const regions: Region[] = [
   },
   { label: "Widespread pain", art: "pathway", slugs: ["fibromyalgia"], featured: "fibromyalgia" },
 ];
+
+// Only published body areas can be opened from an illustration page.
+export function atlasAnchor(region: Region) {
+  return "atlas-" + region.label.toLowerCase().replace(/[^a-z]+/g, "-");
+}
+
+export function atlasRegion(hash: string) {
+  return regions.find(region => hash === "#" + atlasAnchor(region));
+}

@@ -1,7 +1,7 @@
 import { existsSync } from "node:fs";
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { regions } from "../src/lib/conditionRegions";
+import { atlasAnchor, atlasRegion, regions } from "../src/lib/conditionRegions";
 import { CONDITION_ARTICLES } from "../src/lib/conditions";
 import { getHub } from "../src/lib/hubs";
 
@@ -94,5 +94,17 @@ test("atlas callouts have distinct labels, artwork and a position for every mapp
         assert.ok((heights[i] - heights[i - 1]) * 236 / 330 > 22, side + " " + edge);
       }
     }
+  }
+});
+
+test("atlas links open only known, unique body area fragments", () => {
+  assert.equal(new Set(regions.map(atlasAnchor)).size, regions.length);
+  for (const region of regions) {
+    assert.match(atlasAnchor(region), /^atlas-[a-z-]+$/);
+    assert.equal(atlasRegion("#" + atlasAnchor(region)), region);
+  }
+  assert.equal(atlasRegion("#atlas-head-face")?.label, "Head & face");
+  for (const hash of ["", "#atlas", "#atlas-results", "#atlas-head-face-extra", "#areas"]) {
+    assert.equal(atlasRegion(hash), undefined);
   }
 });
