@@ -334,7 +334,7 @@ function MapPanel({
             document.getElementById("atlas-results")?.focus();
           }}
         >
-          {area.label} · View guides →
+          {area.label} · View results →
         </button>
       </dialog>
     </div>
