@@ -74,7 +74,7 @@ export default function Gallery({ items }: { items: Illustration[] }) {
       setGuide(match);
       if (!match) return;
       setFiltersOpen(false);
-    setQuery("");
+      setQuery("");
       setCollection(undefined);
       setLimit(12);
       setArea("");
@@ -97,6 +97,7 @@ export default function Gallery({ items }: { items: Illustration[] }) {
       setGuide(undefined);
       window.history.replaceState(window.history.state, "", window.location.pathname + window.location.search);
     }
+    setFiltersOpen(false);
     setQuery("");
     setCollection(undefined);
     setFilter("");

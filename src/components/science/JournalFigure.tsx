@@ -68,14 +68,30 @@ export function JournalSequence({
   description,
   ...figure
 }: FigureProps & { stages: Stage[] }) {
+  // Wrap the drawing only. Keep complete sentences for the text alternative.
+  const rows = stages.map(stage => ({
+    ...stage,
+    lines: stage.lines.flatMap(line => {
+      if (line.length <= 34) return [line];
+      const words = line.split(" ");
+      const wrapped = [""];
+      for (const word of words) {
+        const last = wrapped.length - 1;
+        const next = [wrapped[last], word].filter(Boolean).join(" ");
+        if (wrapped[last] && next.length > 32) wrapped.push(word);
+        else wrapped[last] = next;
+      }
+      return wrapped;
+    }),
+  }));
   const offsets = [0];
-  for (const stage of stages) {
+  for (const stage of rows) {
     offsets.push(offsets[offsets.length - 1] + 40 + stage.lines.length * 18);
   }
 
   return (
     <JournalFigure {...figure} description={description} stages={stages} height={offsets[stages.length]}>
-      {stages.map(({ name, lines }, index) => (
+      {rows.map(({ name, lines }, index) => (
         <g key={name} transform={`translate(0 ${offsets[index]})`}>
           {index < stages.length - 1 && (
             <path d={`M22 33V${offsets[index + 1] - offsets[index] + 10}`} stroke="currentColor" fill="none" />
@@ -84,7 +100,7 @@ export function JournalSequence({
           <text x="22" y="26" textAnchor="middle" fill="currentColor" fontSize="11" fontWeight="650">{index + 1}</text>
           <text x="44" y="25" className="diagram-label" fontSize="18" fontWeight="650">{name}</text>
           {lines.map((line, lineIndex) => (
-            <text key={line} x="44" y={46 + lineIndex * 18} className="diagram-detail" fontSize="15">{line}</text>
+            <text key={lineIndex} x="44" y={46 + lineIndex * 18} className="diagram-detail" fontSize="15">{line}</text>
           ))}
         </g>
       ))}
