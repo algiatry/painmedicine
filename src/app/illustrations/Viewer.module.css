@@ -1,0 +1,28 @@
+.viewport {
+  position: absolute;
+  inset: 0 0 4rem;
+  overflow: auto;
+  overscroll-behavior-x: contain;
+}
+
+.zoom {
+  position: absolute;
+  bottom: .5rem;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Reserve a separate rail so the controls never obscure an SVG label. */
+@media (max-height: 500px) and (min-width: 540px) {
+  .viewport {
+    inset: 0 5rem 0 0;
+  }
+
+  .zoom {
+    left: auto;
+    right: .5rem;
+    bottom: 50%;
+    transform: translateY(50%);
+    flex-direction: column;
+  }
+}
