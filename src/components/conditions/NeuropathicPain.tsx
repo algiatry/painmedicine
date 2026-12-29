@@ -2,8 +2,6 @@ import { NerveGuide } from "../science/NervePlate";
 import GlossaryLink from "@/components/GlossaryLink";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
-import { FIG } from "@/lib/fig";
-import { BodyFront } from "../anatomy/BodyOutline";
 
 const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
@@ -17,66 +15,13 @@ export function WiringFigure() {
   );
 }
 
-/**
- * Figure 2 – the glove-and-stocking pattern: longest nerves fail first,
- * from the tips backward. First use of BodyFront's hand/foot anchors.
- */
 function StockingGloveFigure() {
   return (
-    <Figure caption="The glove-and-stocking pattern of peripheral neuropathy: the body's longest nerves struggle first, so symptoms begin in the toes and soles, spread upward, and reach the hands later.">
-      <svg
-        role="img"
-        aria-labelledby="sg-title sg-desc"
-        viewBox="0 0 680 360"
-        className="mx-auto block h-auto w-full max-w-2xl"
-      >
-        <title id="sg-title">The glove-and-stocking pattern</title>
-        <desc id="sg-desc">
-          A schematic figure seen from the front, with amber pain markers on
-          both feet and both hands. An upward arrow beside one leg shows
-          symptoms spreading from the toes toward the knee as neuropathy
-          advances.
-        </desc>
-
-        <g transform="translate(60 8) scale(0.72)">
-          <BodyFront
-            marks={[
-              { at: "footL", size: "md" },
-              { at: "footR", size: "md" },
-              { at: "handL", size: "sm" },
-              { at: "handR", size: "sm" },
-            ]}
-          />
-        </g>
-
-        {/* upward-spread arrow beside the left leg */}
-        <path
-          d="M96 318 L100 254"
-          fill="none"
-          stroke={FIG.signal}
-          strokeWidth="2.5"
-          strokeLinecap="round"
-          strokeDasharray="2 7"
-        />
-        <path d="M94 262 L100 250 L106 262" fill="none" stroke={FIG.signal} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-
-        {/* labels */}
-        <g fontSize="15" fontWeight="700" fill={FIG.ink}>
-          <text x="330" y="300">The stocking</text>
-          <text x="330" y="150">…then the glove</text>
-        </g>
-        <g fontSize="12.5" fill={FIG.textMid}>
-          <text x="330" y="320">starts in the toes and soles –</text>
-          <text x="330" y="337">the body&rsquo;s longest nerves fail first</text>
-          <text x="330" y="170">hands join later, once the</text>
-          <text x="330" y="187">damage reaches nerves of their length</text>
-        </g>
-        <path d="M322 312 Q240 330 172 324" fill="none" stroke={FIG.line} strokeWidth="1.5" />
-        <path d="M322 162 Q260 172 200 190" fill="none" stroke={FIG.line} strokeWidth="1.5" />
-        <text x="112" y="238" fontSize="11.5" fill={FIG.signalText}>
-          spreads upward
-        </text>
-      </svg>
+    <Figure
+      caption="In length-dependent peripheral neuropathy, symptoms often begin in both feet and can spread up the legs. Hands may become involved later. Other forms of nerve damage can follow different patterns."
+      source={{ label: "Guide references", href: "/conditions/neuropathic-pain#refs-heading" }}
+    >
+      <NerveGuide kind="distribution" />
     </Figure>
   );
 }

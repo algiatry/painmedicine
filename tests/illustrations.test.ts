@@ -88,6 +88,8 @@ test("the migraine plate carries its labels and signaling inset into the standal
 
 test("nerve plates retain their keys and text equivalents outside the guide", () => {
   for (const [title, label, explanation] of [
+    ["The glove-and-stocking pattern", "Feet first", "lower legs"],
+    ["The stocking-glove pattern of diabetic neuropathy", "Numbness", "blister"],
     ["Where sciatica starts and where it hurts", "Nerve root", "Amber dashes"],
     ["Posture pattern in lumbar spinal stenosis", "Leaning forward", "lumbar nerves"],
     ["Healthy nerve vs. damaged nerve", "Healthy nerve fiber", "Myelin"],
@@ -99,4 +101,15 @@ test("nerve plates retain their keys and text equivalents outside the guide", ()
     assert.ok(item.legend.includes(explanation), title);
     assert.ok(item.sources.some(source => source.href === guidePath(item) + "#refs-heading"), title);
   }
+});
+
+test("disc regression and complete disappearance remain distinct in the gallery", () => {
+  const item = figures.find(entry => entry.title === "Spontaneous regression of herniated discs, by type");
+  assert.ok(item);
+  const svg = Buffer.from(item.image.split(",")[1], "base64").toString();
+  assert.deepEqual(Array.from(svg.matchAll(/>(\d+)%<\/text>/g), m => Number(m[1])),
+    [0, 50, 100, 13, 41, 70, 15, 96, 43]);
+  assert.equal(svg.match(/Not in abstract/g)?.length, 2);
+  assert.match(item.description, /15% of extrusions and 43% of free fragments/);
+  assert.ok(item.sources.some(source => source.href === "https://pubmed.ncbi.nlm.nih.gov/25009200/"));
 });

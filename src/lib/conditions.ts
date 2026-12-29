@@ -153,7 +153,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Find out why pain can travel down the leg, how a herniated disc affects nerve roots and when surgery may help.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2026-12-29",
     answer:
       "Sciatica often feels like sharp or burning pain traveling from the lower back or buttock down the leg, usually on one side. A herniated disc can irritate a nerve root in the lower back. Many people improve over weeks to months. Sciatica on both sides, new groin numbness, bladder or bowel changes or worsening leg weakness need emergency assessment.",
     faqs: [
@@ -170,7 +170,7 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         question: "Can a herniated disc heal on its own?",
         answer:
-          "Yes, often. The immune system treats displaced disc material as debris to clear, and follow-up imaging shows herniations shrinking or vanishing over months. Counterintuitively, the dramatic-looking ones regress most: in a systematic review, free disc fragments resorbed in about 96% of cases and extrusions in about 70%, while mild bulges, the least alarming finding, changed least. A scary MRI report is not a life sentence.",
+          "Yes. In a systematic review of people treated without surgery, follow-up scans showed some shrinkage in 96% of free fragments and 70% of extrusions. Complete disappearance was less common, at 43% and 15% respectively. These figures describe changes on scans. They do not predict when your pain will improve.",
       },
       {
         question: "Do I need surgery for sciatica?",
@@ -273,7 +273,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn how neuropathic pain can cause burning in numb areas, why symptoms often start in the feet and what treatment options exist.",
     status: "sourced",
-    lastUpdated: "2026-12-23",
+    lastUpdated: "2026-12-29",
     answer:
       "Nerve pain, also called neuropathic pain, can feel like burning, tingling or sudden electric shocks. It happens when disease or damage affects the parts of the nervous system that carry or process sensations. An area can feel numb and still hurt when clothing brushes against it.",
     faqs: [
@@ -1062,7 +1062,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Recognize the signs of diabetic neuropathy, learn why burning and numbness can occur together and explore foot checks and treatment options.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2026-12-29",
     answer:
       "Diabetic peripheral neuropathy is nerve damage caused by diabetes, usually beginning in the toes and moving upward in a symmetrical stocking pattern. It can cause burning, shocks, tingling, numbness, or all of them at once. Pain treatment matters, but loss of protective sensation matters just as much: an unnoticed blister or wound can become the more dangerous part of the disease.",
     faqs: [
