@@ -51,18 +51,14 @@ export default function Footer() {
         {/* Medical disclaimer – required on every page */}
         <div className="border-t border-[#49706c] py-7 text-[0.9375rem]">
           <p className="leading-relaxed">
-            <strong>Medical disclaimer:</strong> The content on {SITE.name} is for
-            educational purposes only. It is not medical advice, and it is not a
-            substitute for diagnosis, treatment, or guidance from a licensed
-            clinician. Never disregard professional medical advice or delay
-            seeking it because of something you read here. Always talk to your
-            physician before starting, stopping, or changing any treatment.{" "}
+            {SITE.name} provides general education and cannot replace medical
+            advice. Talk with your clinician before starting, stopping, or
+            changing treatment.{" "}
             <Link href="/medical-disclaimer" className="underline underline-offset-4">
               Read the full disclaimer
             </Link>
             .
           </p>
-          <p className="mt-3">Decorative imagery includes AI-generated artwork.</p>
           <div className="mt-3 flex flex-wrap items-center justify-between gap-x-4">
             <p>© {new Date().getFullYear()} {SITE.name}</p>
             <a href="#main-content" className="inline-flex min-h-11 items-center text-seafoam underline underline-offset-4">
