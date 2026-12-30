@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -8,7 +9,10 @@ const link =
 
 export function TwoHeadachesFigure() {
   return (
-    <Figure caption="Two headaches at opposite ends of the scale. Tension-type headache is a mild-to-moderate pressure on both sides that can last hours to days. Cluster headache is an excruciating pain around one eye that lasts 15 minutes to three hours and returns in daily runs.">
+    <Figure
+      sources={figureSources.headachePatterns}
+      caption="Tension-type pain often feels like pressure on both sides of the head. Cluster attacks typically cause severe pain around one eye and last 15 to 180 minutes untreated. Location alone cannot identify the headache type."
+    >
       <svg
         role="img"
         aria-labelledby="tch-title tch-desc"

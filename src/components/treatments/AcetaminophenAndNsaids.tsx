@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -55,7 +56,10 @@ export default function AcetaminophenAndNsaids() {
         <Link className={link} href="/conditions/arthritis-pain">arthritis</Link>{" "}
         or ongoing back pain.
       </P>
-      <Figure caption="Both groups can ease pain. Ibuprofen and naproxen also reduce inflammation.">
+      <Figure
+        sources={figureSources.commonAnalgesics}
+        caption="Acetaminophen and NSAIDs can both ease pain. The exact way acetaminophen works remains uncertain. NSAIDs such as ibuprofen also reduce inflammation. The diagram simplifies where these drugs act."
+      >
         <svg role="img" aria-labelledby="an-title an-desc" viewBox="0 0 700 150" className="mx-auto block h-auto w-full max-w-3xl">
           <title id="an-title">Acetaminophen versus NSAIDs</title>
           <desc id="an-desc">Two panels: acetaminophen acting centrally, NSAIDs acting at injured tissue.</desc>

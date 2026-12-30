@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -44,7 +45,10 @@ export default function ComplementaryPainTreatments() {
           </>,
         ]}
       />
-      <Figure caption="Three different tools, similar-sized average effects: small, sometimes real, never a substitute for the active plan.">
+      <Figure
+        sources={figureSources.complementaryCare}
+        caption="The studies used different comparisons. Acupuncture researchers compared treatment with sham procedures. Evidence for TENS was uncertain in the cited overview. The manipulation review focused on chronic low back pain."
+      >
         <svg role="img" aria-labelledby="cm-title cm-desc" viewBox="0 0 700 140" className="mx-auto block h-auto w-full max-w-3xl">
           <title id="cm-title">Acupuncture, TENS, manipulation</title>
           <desc id="cm-desc">Three panels for acupuncture, TENS, and spinal manipulation.</desc>
@@ -53,10 +57,10 @@ export default function ComplementaryPainTreatments() {
           <text x="124" y="82" textAnchor="middle" fontSize="12" fill={FIG.textMid}>small vs sham</text>
           <rect x="242" y="16" width="216" height="108" rx="12" fill={FIG.signalGround} stroke={FIG.signal} strokeOpacity="0.4" />
           <text x="350" y="55" textAnchor="middle" fontSize="14" fontWeight="700" fill={FIG.ink}>TENS</text>
-          <text x="350" y="82" textAnchor="middle" fontSize="12" fill={FIG.textMid}>gate control · mixed trials</text>
+          <text x="350" y="82" textAnchor="middle" fontSize="12" fill={FIG.textMid}>uncertain evidence</text>
           <rect x="468" y="16" width="216" height="108" rx="12" fill={FIG.paper} stroke={FIG.faint} />
           <text x="576" y="55" textAnchor="middle" fontSize="14" fontWeight="700" fill={FIG.ink}>Manipulation</text>
-          <text x="576" y="82" textAnchor="middle" fontSize="12" fill={FIG.textMid}>small vs other care</text>
+          <text x="576" y="82" textAnchor="middle" fontSize="12" fill={FIG.textMid}>chronic low back pain</text>
         </svg>
       </Figure>
       <H2 id="acu">Acupuncture</H2>

@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import type { Article } from "@/lib/understanding";
 import AnswerFirst from "@/components/AnswerFirst";
 import EvidenceTable from "@/components/EvidenceTable";
@@ -10,7 +11,10 @@ const link =
 
 function PathwayFigure() {
   return (
-    <Figure caption="During a migraine attack the trigeminal nerve releases CGRP onto the brain's pain-sensitive coverings. Antibodies grab the peptide itself (or, in erenumab's case, its receptor). Gepants are small tablets that sit on the receptor. Same pathway, two molecular sizes.">
+    <Figure
+      sources={figureSources.cgrpTargets}
+      caption="Trigeminal nerves can release CGRP during migraine. Some preventive antibodies bind CGRP itself. Erenumab and small molecules called gepants block its receptor. The diagram shows targets, and timing of use varies by drug."
+    >
       <svg
         role="img"
         aria-labelledby="cgrp-path-title cgrp-path-desc"
@@ -21,7 +25,7 @@ function PathwayFigure() {
         <desc id="cgrp-path-desc">
           A trigeminal nerve on the left releases CGRP onto the meninges. Two
           blockers sit on the right: a Y-shaped antibody capturing the peptide,
-          and a small gepant tablet occupying the receptor.
+          and a gepant molecule occupying the receptor.
         </desc>
         <rect
           x="20"
@@ -189,7 +193,7 @@ function PathwayFigure() {
           fontSize="12"
           fill={FIG.textMid}
         >
-          small tablet on the receptor
+          blocks the CGRP receptor
         </text>
       </svg>
     </Figure>
@@ -242,7 +246,10 @@ function MapFigure() {
     </g>
   );
   return (
-    <Figure caption="Three jobs, not one ladder. Acute drugs stop an attack that has started. Preventives lower how often attacks arrive. Rimegepant has both uses in adults. Botox sits only in the chronic-migraine column.">
+    <Figure
+      sources={figureSources.migraineUses}
+      caption="Acute treatment aims to ease an attack in progress. Preventive treatment aims to reduce future attacks. In adults, rimegepant has both uses, with prevention limited to episodic migraine. The Botox example is for chronic migraine."
+    >
       <svg
         role="img"
         aria-labelledby="cgrp-map-title cgrp-map-desc"
@@ -254,7 +261,7 @@ function MapFigure() {
           Three panels: acute treatments including triptans, gepants, and
           lasmiditan; preventive CGRP antibodies, atogepant, and Botox for
           chronic migraine; and rimegepant, which can treat an attack and
-          prevent the next ones.
+          help prevent episodic migraine.
         </desc>
         {cell(
           16,
@@ -279,7 +286,7 @@ function MapFigure() {
           16,
           216,
           "Both",
-          ["rimegepant", "treat an attack", "or prevent the next"],
+          ["rimegepant", "treat an attack", "episodic prevention"],
           FIG.paper,
           FIG.faint,
         )}
