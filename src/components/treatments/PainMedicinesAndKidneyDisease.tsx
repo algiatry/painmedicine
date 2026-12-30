@@ -1,6 +1,9 @@
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
+import type { Article } from "@/lib/understanding";
 import { H2, KeyTakeaways, P } from "@/components/science/Figure";
 
-export default function PainMedicinesAndKidneyDisease() {
+export default function PainMedicinesAndKidneyDisease({ article }: { article: Article }) {
   return (
     <div>
       <KeyTakeaways items={[
@@ -9,23 +12,12 @@ export default function PainMedicinesAndKidneyDisease() {
         "A plan for days when you are sick can help you know whom to call.",
       ]} />
 
-      <H2 id="kidney-test">What does my kidney test tell the pharmacist?</H2>
+      <AnswerFirst blocks={article.answerFirst} id="kidney-test" />
       <P>
-        Imagine that you have used the same medicine for nerve pain for a year.
-        At your next visit, the pharmacist asks for your latest kidney test.
-        Why check again if the prescription has stayed the same?
-      </P>
-      <P>
-        The kidneys clear some medicines from the blood. If filtering slows,
-        more medicine can stay in the body between doses. That can raise the
-        chance of side effects. The National Kidney Foundation lists gabapentin
-        and pregabalin among the nerve pain medicines that need this kind of review.
-      </P>
-      <P>
-        Your lab report may show an estimated glomerular filtration rate, or
-        eGFR. It estimates how well the kidneys filter blood. A useful question
-        for the prescriber is “Has my kidney function changed enough to affect
-        how you prescribe this medicine?” A lab number alone cannot answer that.
+        The National Kidney Foundation lists gabapentin and pregabalin as
+        examples of nerve pain medicines that may need a dose review.
+        Ask, &ldquo;Has my kidney function changed enough to affect how you
+        prescribe this medicine?&rdquo;
       </P>
 
       <H2 id="blood-flow">Why ask about ibuprofen and naproxen?</H2>
@@ -40,6 +32,8 @@ export default function PainMedicinesAndKidneyDisease() {
         more likely with NSAIDs. Some cold products contain NSAIDs too. A
         pharmacist can check the active ingredients on both packages.
       </P>
+
+      <EvidenceTable table={article.studyTable} />
 
       <H2 id="sick-days">What if I get sick between appointments?</H2>
       <P>

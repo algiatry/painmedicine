@@ -21,22 +21,37 @@ No duplicate indexable hub surfaced in this set. No competing static robots file
 
 All 97 guides, five hubs, the Observatory and four research topic pages lack clinician sign-off. All 101 illustrations lack separate sign-off. The reviewer registry is empty. Keep the guide sign-off and illustration review processes separate. No names, credentials, publication dates or trial states were supplied by this pass.
 
-Start with the eight guides that render structured answers and tables. The first two already used both components. The other six now compare study questions, evidence limits and source links.
+Start with the ten guides that render structured answers and tables.
 
 | Guide | Priority for review |
 | --- | --- |
 | `/treatments/antidepressants-and-anticonvulsants` | Verify label and off-label distinctions and warnings. |
-| `/treatments/suzetrigine` | Check dated comparisons. VX-993 onset, tradeoffs, organ cautions and interactions remain unverified. Cebranopadol onset, organ cautions and interactions remain unverified. |
+| `/treatments/suzetrigine` | Check dated comparisons. Onset, organ cautions and interactions remain unverified for both VX-993 and cebranopadol. |
 | `/future-of-pain-medicine/vx-993` | Distinguish indications and verify results availability against the registry. |
 | `/future-of-pain-medicine/cebranopadol` | Reconcile poster and registry counts, then confirm current regulatory status before any update. |
 | `/conditions/migraine` and `/treatments/cgrp-and-headache-treatments` | Check attack versus prevention endpoints and the label. |
 | `/conditions/neuropathic-pain` and `/treatments/spinal-cord-stimulation` | Check population, comparator and applicability. |
+| `/treatments/pain-medicines-and-kidney-disease` | Check clearance and injury risk in the populations actually studied. |
+| `/treatments/pain-medicines-and-liver-disease` | Check the overdose subgroup and the limits of the compensated cirrhosis pilot. |
 
 Also review the context of the opioid mention in `/future-of-pain-medicine/neuroinflammation`. The content checker flagged it for human review.
 
+## Medication safety evidence audit, December 29, 2026
+
+The kidney guide separates [gabapentin clearance](https://pubmed.ncbi.nlm.nih.gov/8062491/) from [observed kidney injury risk with NSAID combinations](https://pubmed.ncbi.nlm.nih.gov/25874600/). The liver guide distinguishes [unintentional overdoses among people with acute liver failure](https://pubmed.ncbi.nlm.nih.gov/16317692/) from a [five-day compensated cirrhosis pilot](https://pubmed.ncbi.nlm.nih.gov/34558847/). Neither table supplies a personal dose.
+
+| Comparison field | VX-993 | Cebranopadol |
+| --- | --- | --- |
+| Tradeoffs | [Vertex surgery report](https://news.vrtx.com/news-releases/news-release-details/vertex-announces-results-phase-2-study-vx-993-treatment-acute) supports the reported adverse events and missed primary endpoint in bunion surgery. This resolves one of the seven gaps. | The existing adverse events are linked to the [sponsor-funded ALLEVIATE poster](https://epostersonline-2.s3.amazonaws.com/asraspring2026/asraspring2026.12001ca.NORMAL.pdf). |
+| Onset | The 48-hour pain score does not establish time to relief. | The first hour included in a pain score and [time to peak drug concentration](https://pubmed.ncbi.nlm.nih.gov/28623508/) do not establish time to relief. |
+| Organ cautions | Do not transfer suzetrigine label restrictions to VX-993. | The surgical poster does not establish kidney or liver precautions. |
+| Interactions | The sponsor report does not establish interaction guidance. | The surgical poster does not establish interaction guidance. |
+
+Keep the six open fields explicitly unverified until the specific endpoint, population and evidence are checked. No regulatory status or clinician review changed.
+
 ## Direct identifier gaps
 
-After the illustration follow-up, 12 of 97 guide reference lists (previously 18) have no direct ClinicalTrials.gov study URL or PubMed identifier URL. Some cite full-text PMC articles, agency guidance or other appropriate authorities. A PMID can describe a review and an NCT number identifies a registration. Neither alone establishes a primary result. Verify source type and claim support before adding any identifier.
+After the medication safety follow-up, 10 of 97 guide reference lists (previously 12) have no direct ClinicalTrials.gov study URL or PubMed identifier URL. Some cite full-text PMC articles, agency guidance or other appropriate authorities. A PMID can describe a review and an NCT number identifies a registration. Neither alone establishes a primary result. Verify source type and claim support before adding any identifier.
 
 - `/understanding-pain/why-does-my-body-ache-all-over`
 - `/understanding-pain/burning-tingling-pins-and-needles`
@@ -48,8 +63,6 @@ After the illustration follow-up, 12 of 97 guide reference lists (previously 18)
 - `/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain`
 - `/what-is-pain-medicine/what-does-a-pain-management-doctor-do`
 - `/what-is-pain-medicine/pain-clinics-vs-pain-medicine`
-- `/treatments/pain-medicines-and-kidney-disease`
-- `/treatments/pain-medicines-and-liver-disease`
 
 ## Illustration sources after the follow-up
 

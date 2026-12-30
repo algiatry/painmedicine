@@ -1,3 +1,4 @@
+import { alleviatePoster, kidneyReferences, kidneyStudies, liverReferences, liverStudies, vxSurgery } from "./medicationEvidence";
 import { papers, sedativeWarning } from "./figureSources";
 import { migraineStudies, migraineReferences } from "./migraineStudies";
 import type { Article } from "./understanding";
@@ -2527,7 +2528,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Find out how suzetrigine blocks NaV1.8, what its approval covers and which questions about chronic pain are still under study.",
     status: "sourced",
-    lastUpdated: "2026-12-26",
+    lastUpdated: "2026-12-29",
     answer:
       "Suzetrigine (Journavx) blocks the NaV1.8 sodium channel on peripheral pain nerves. The FDA approved it in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Phase 2 and 3 surgical-pain trials beat placebo. Itching, muscle spasms and rash were more common than with placebo. Diabetic nerve pain uses are still in studies.",
     faqs: [
@@ -2583,6 +2584,8 @@ export const TREATMENT_ARTICLES: Article[] = [
         title: "Journavx (suzetrigine) prescribing information",
         url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0976da4-1d20-4517-945c-b60ed2f41c12",
       },
+      vxSurgery,
+      alleviatePoster,
     ],
     answerFirst: [
       {
@@ -2614,7 +2617,8 @@ export const TREATMENT_ARTICLES: Article[] = [
           option: "VX-993",
           mechanism: "Aims to block the same NaV1.8 channel.",
           onset: null,
-          tradeoffs: null,
+          tradeoffs: "After bunion surgery, Vertex reported nausea and headache in the VX-993 groups. The trial missed its main pain relief goal. It did not test diabetic nerve pain.",
+          tradeoffsSource: { label: "Vertex surgery results", url: vxSurgery.url },
           organ: null,
           interactions: null,
           status: {
@@ -2627,7 +2631,8 @@ export const TREATMENT_ARTICLES: Article[] = [
           option: "Cebranopadol",
           mechanism: "Activates the nociceptin (NOP) and mu-opioid receptors.",
           onset: null,
-          tradeoffs: "Investigators reported nausea, vomiting and dizziness.",
+          tradeoffs: "Investigators reported nausea, vomiting and dizziness in the surgical trials. These short studies cannot establish long-term safety.",
+          tradeoffsSource: { label: "Sponsor-funded ALLEVIATE poster (PDF)", url: alleviatePoster.url },
           organ: null,
           interactions: null,
           status: {
@@ -3205,7 +3210,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     seoTitle: "Pain Medicines With Kidney Disease and What to Ask",
     description: "Learn why kidney function matters for pain medicines, how to spot NSAIDs in cold remedies and what to ask your pharmacist about sick days.",
     status: "sourced",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-29",
     answer: "With chronic kidney disease, some pain medicines can build up in the body. Others can affect blood flow to the kidneys. Your pharmacist and prescriber can review your latest kidney test, your full medicine list and what to do if you become dehydrated during an illness.",
     faqs: [
       {
@@ -3237,7 +3242,15 @@ export const TREATMENT_ARTICLES: Article[] = [
         title: "Estimated Glomerular Filtration Rate (eGFR)",
         url: "https://www.kidney.org/kidney-topics/estimated-glomerular-filtration-rate-egfr",
       },
+      ...kidneyReferences,
     ],
+    answerFirst: [{
+      id: "kidney-test",
+      question: "What does my kidney test tell the pharmacist?",
+      answer: "Your estimated glomerular filtration rate (eGFR) helps a pharmacist check how well your kidneys filter blood. Some medicines, including gabapentin, can stay in your body longer when kidney function declines. A single test cannot tell you how to change a prescription. Ask your prescriber to review it with you.",
+      requiredQualifiers: ["A single test cannot", "Ask your prescriber"],
+    }],
+    studyTable: kidneyStudies,
     related: [
       {
         title: "Pain medicines and your organs",
@@ -3263,7 +3276,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     seoTitle: "Pain Medicines With Liver Disease and Cirrhosis",
     description: "Learn how to spot acetaminophen in combination products, what APAP means and what to ask your liver specialist about pain relief with cirrhosis.",
     status: "sourced",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-29",
     answer: "With liver disease, a medication review starts with the active ingredients in every product you use. Acetaminophen can appear in both pain relievers and cold remedies. A pharmacist can spot overlap, and your liver specialist can explain how your diagnosis affects your options. A possible overdose needs immediate medical help.",
     faqs: [
       {
@@ -3295,7 +3308,15 @@ export const TREATMENT_ARTICLES: Article[] = [
         title: "Acetaminophen",
         url: "https://www.fda.gov/drugs/information-drug-class/acetaminophen",
       },
+      ...liverReferences,
     ],
+    answerFirst: [{
+      id: "two-labels",
+      question: "Why compare a cold remedy with a pain reliever?",
+      answer: "A cold remedy and a pain reliever can both contain acetaminophen. Check the active ingredients on each label, even when the brand names differ. Ask a pharmacist about ingredients you do not recognize. If you suspect an overdose, get medical help immediately, even if you feel well.",
+      requiredQualifiers: ["suspect an overdose", "get medical help immediately", "even if you feel well"],
+    }],
+    studyTable: liverStudies,
     related: [
       {
         title: "Pain medicines and your organs",

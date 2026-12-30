@@ -1,6 +1,9 @@
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
+import type { Article } from "@/lib/understanding";
 import { H2, KeyTakeaways, P } from "@/components/science/Figure";
 
-export default function PainMedicinesAndLiverDisease() {
+export default function PainMedicinesAndLiverDisease({ article }: { article: Article }) {
   return (
     <div>
       <KeyTakeaways items={[
@@ -9,13 +12,7 @@ export default function PainMedicinesAndLiverDisease() {
         "The type and severity of liver disease matter when a clinician reviews pain medicines.",
       ]} />
 
-      <H2 id="two-labels">Why compare a cold remedy with a pain reliever?</H2>
-      <P>
-        One box says “pain relief” and another says “cold and flu.”
-        The front of each box describes what the product is for. The active
-        ingredients section tells you what is inside. If both lists include
-        acetaminophen, both products contribute to the total amount.
-      </P>
+      <AnswerFirst blocks={article.answerFirst} id="two-labels" />
       <P>
         A prescription label can make that overlap hard to spot. The FDA
         lists APAP and Acetaminoph as abbreviations for acetaminophen.
@@ -37,6 +34,8 @@ export default function PainMedicinesAndLiverDisease() {
         I check with you before I use a new medicine?” Ask how your diagnosis
         affects the plan for occasional pain as well as ongoing pain.
       </P>
+
+      <EvidenceTable table={article.studyTable} />
 
       <H2 id="medicine-list">What else belongs on my list?</H2>
       <P>

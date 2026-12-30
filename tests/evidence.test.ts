@@ -12,6 +12,7 @@ const structured = ALL_ARTICLES.filter(a => a.answerFirst || a.evidenceTable || 
 
 test("answers directly follow their heading and tables have full headers", () => {
   for (const slug of ["vx-993", "cebranopadol", "cgrp-and-headache-treatments", "migraine",
+    "pain-medicines-and-kidney-disease", "pain-medicines-and-liver-disease",
     "neuropathic-pain", "spinal-cord-stimulation", "suzetrigine", "antidepressants-and-anticonvulsants"]) {
     const guide = structured.find(a => a.slug === slug);
     assert.ok(guide?.answerFirst?.length && (guide.studyTable || guide.evidenceTable), slug);
@@ -51,4 +52,44 @@ test("long answers and dropped qualifiers are reported", () => {
   const block = { id: "x", question: "?", answer: "word ".repeat(61), requiredQualifiers: ["not approved"] };
   assert.deepEqual(answerProblems(block), { length: 61, missing: ["not approved"] });
   assert.deepEqual(answerProblems({ ...block, answer: "Not approved " + "word ".repeat(45) }), { length: null, missing: [] });
+});
+
+test("organ safety tables keep study populations, limits and identifiers together", () => {
+  const cases = [
+    ["kidney", "8062491", /gabapentin/i, /hemodialysis/i],
+    ["kidney", "25874600", /NSAID/i, /observational/i],
+    ["liver", "16317692", /131 patients with acute liver failure.*38%/i, /cannot estimate/i],
+    ["liver", "34558847", /12 people with compensated cirrhosis/i, /cannot establish safety.*decompensated/i],
+  ] as const;
+  for (const [organ, id, population, limit] of cases) {
+    const guide = structured.find(a => a.slug === "pain-medicines-and-" + organ + "-disease")!;
+    const row = guide.studyTable!.rows.find(r => r.source === "https://pubmed.ncbi.nlm.nih.gov/" + id + "/");
+    assert.ok(row, id);
+    assert.match(row.measure, population);
+    assert.match(row.limit, limit);
+    assert.match(guide.answerFirst![0].answer, organ === "liver"
+      ? /get medical help immediately, even if you feel well/i
+      : /single test cannot.*prescription/i);
+  }
+});
+
+test("investigational drugs keep unknowns explicit and cite surgical observations separately", () => {
+  const article = structured.find(a => a.slug === "suzetrigine")!;
+  const html = renderToStaticMarkup(createElement(ARTICLE_BODIES[article.slug], { article }));
+  const cases = [
+    ["VX-993", "https://news.vrtx.com/news-releases/news-release-details/vertex-announces-results-phase-2-study-vx-993-treatment-acute", /bunion surgery.*did not test diabetic nerve pain/i],
+    ["Cebranopadol", "https://epostersonline-2.s3.amazonaws.com/asraspring2026/asraspring2026.12001ca.NORMAL.pdf", /surgical trials.*cannot establish long-term safety/i],
+  ] as const;
+  for (const [name, url, scope] of cases) {
+    const row = article.evidenceTable!.rows.find(r => r.option === name)!;
+    assert.deepEqual(unverifiedFields(row), ["onset", "organ", "interactions"]);
+    assert.match(row.tradeoffs!, scope);
+    assert.equal(row.tradeoffsSource?.url, url);
+    assert.ok(article.references.some(r => r.url === url));
+    const tr = html.split("<tr ").find(part => part.includes(">" + name + "</th>"))!.split("</tr>")[0];
+    assert.ok(tr.includes('href="' + url + '"') && tr.includes(row.tradeoffs!));
+    for (const label of ["Onset", "Organ cautions", "Interactions"]) {
+      assert.ok(tr.includes(label + ": not yet verified"), name + " " + label);
+    }
+  }
 });

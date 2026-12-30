@@ -73,9 +73,12 @@ export function renderChecklist({ guides, pipeline, trials }: Snapshot): string 
       lines.push("- [" + row.topic + "](" + row.source + ") — " + row.measure + " " + row.limit);
     }
     for (const row of guide.evidenceTable) {
+      const tradeoffs = row.tradeoffsSource
+        ? "[" + row.tradeoffs + "](" + row.tradeoffsSource.url + ")"
+        : row.tradeoffs ?? "Not yet verified";
       const cautions = "Organ cautions — " + (row.organ ?? "Not yet verified") +
         " Interactions — " + (row.interactions ?? "Not yet verified");
-      lines.push(`- **${row.option}**: ${row.status?.label ?? "Not yet verified"} Cautions: ${cautions}`);
+      lines.push(`- **${row.option}**: ${row.status?.label ?? "Not yet verified"} Onset: ${row.onset ?? "Not yet verified"} Tradeoffs: ${tradeoffs} Cautions: ${cautions}`);
     }
     lines.push("", "| Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |", "| --- | --- | --- | --- | --- | --- | --- | --- |",
       "| ChatGPT | | | | | | | |", "| Perplexity | | | | | | | |", "| Google AI Overviews | | | | | | | |", "");

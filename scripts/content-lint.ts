@@ -290,6 +290,9 @@ for (const a of ALL_ARTICLES) {
   for (const row of a.evidenceTable?.rows ?? []) {
     const fields = unverifiedFields(row);
     if (fields.length) warn(page, `TODO: verify evidence table, ${row.option}: ${fields.join(", ")}`);
+    const source = row.tradeoffsSource;
+    if (source && (!row.tradeoffs?.trim() || !source.label.trim() || !a.references.some(ref => ref.url === source.url)))
+      err(page, row.option + " needs a tradeoff, source label and matching guide reference");
     const statusSource = row.status?.source.url;
     if (row.status && !a.references.some(ref => ref.url === statusSource))
       err(page, row.option + " status source is missing from the guide references");

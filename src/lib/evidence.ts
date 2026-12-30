@@ -18,6 +18,8 @@ export type EvidenceRow = {
   mechanism: string | null;
   onset: string | null;
   tradeoffs: string | null;
+  /** Link study-specific observations separately from regulatory status. */
+  tradeoffsSource?: { label: string; url: string };
   organ: string | null;
   interactions: string | null;
   /** FDA or trial status. Always give the source that establishes it. */

@@ -183,10 +183,10 @@ Our answer:
 
 > Both can help with pain that lingers after shingles. In the U.S., pregabalin is also approved for painful diabetic neuropathy. Clinicians sometimes prescribe gabapentin for that condition off-label. Both can cause sleepiness and dizziness, and both can slow breathing, particularly with opioids or other sedating medicines. Never swap them milligram for milligram.
 
-- **Gabapentin (Neurontin)**: Prescribed off-label for painful diabetic neuropathy. Cautions: Organ cautions — Kidney function helps the prescriber decide how much is safe. Interactions — Can slow breathing, particularly with opioids or other sedating medicines.
-- **Pregabalin (Lyrica)**: FDA-approved for painful diabetic neuropathy. Cautions: Organ cautions — Kidney function helps the prescriber decide how much is safe. Interactions — Can slow breathing, particularly with opioids or other sedating medicines.
-- **Duloxetine (Cymbalta)**: Fibromyalgia and diabetic nerve pain are labeled uses in the United States. Cautions: Organ cautions — The label says to avoid it with chronic liver disease, cirrhosis, heavy alcohol use or severe kidney disease. Interactions — Can interact with other medicines.
-- **Amitriptyline**: Labeled for depression. Use for nerve pain is off-label. Cautions: Organ cautions — The label urges caution with liver problems and close monitoring with heart disease. It is not recommended right after a heart attack. Interactions — Can interact with other medicines.
+- **Gabapentin (Neurontin)**: Prescribed off-label for painful diabetic neuropathy. Onset: In the label's trials for pain after shingles, average pain scores were lower by the first week. Tradeoffs: Can cause dizziness and sleepiness. Cautions: Organ cautions — Kidney function helps the prescriber decide how much is safe. Interactions — Can slow breathing, particularly with opioids or other sedating medicines.
+- **Pregabalin (Lyrica)**: FDA-approved for painful diabetic neuropathy. Onset: In the label's nerve pain trials, some people had less pain as early as the first week. Tradeoffs: Can cause dizziness and swelling in the feet or ankles. Cautions: Organ cautions — Kidney function helps the prescriber decide how much is safe. Interactions — Can slow breathing, particularly with opioids or other sedating medicines.
+- **Duloxetine (Cymbalta)**: Fibromyalgia and diabetic nerve pain are labeled uses in the United States. Onset: In the label's diabetic nerve pain trials, some people had less pain as early as the first week. Tradeoffs: Can cause nausea and changes in blood pressure. Cautions: Organ cautions — The label says to avoid it with chronic liver disease, cirrhosis, heavy alcohol use or severe kidney disease. Interactions — Can interact with other medicines.
+- **Amitriptyline**: Labeled for depression. Use for nerve pain is off-label. Onset: The label gives no timing for pain. For depression, the full effect can take up to 30 days. Tradeoffs: Can cause dry mouth, constipation and drowsiness. Cautions: Organ cautions — The label urges caution with liver problems and close monitoring with heart disease. It is not recommended right after a heart attack. Interactions — Can interact with other medicines.
 
 | Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -196,7 +196,7 @@ Our answer:
 
 ### Suzetrigine (Journavx)
 
-https://painmedicine.com/treatments/suzetrigine (updated 2026-12-26)
+https://painmedicine.com/treatments/suzetrigine (updated 2026-12-29)
 
 Ask:
 
@@ -209,9 +209,9 @@ Our answer:
 
 > No. The FDA approved suzetrigine in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Vertex has described Phase 3 diabetic-neuropathy studies as ongoing. Until the label changes, those uses are research, not the approved job.
 
-- **Suzetrigine (Journavx)**: FDA-approved for moderate-to-severe acute pain in adults (January 2025). Cautions: Organ cautions — The label says to avoid it with severe liver disease or very low kidney function (eGFR below 15). Moderate liver disease can raise the risk of side effects. Interactions — Must not be taken with strong CYP3A inhibitors, which raise its levels. Avoid grapefruit. Some hormonal birth control may not work as well.
-- **VX-993**: Not FDA-approved. In Phase 2 for diabetic nerve pain. Development as a stand-alone acute pain treatment stopped. Cautions: Organ cautions — Not yet verified Interactions — Not yet verified
-- **Cebranopadol**: Not FDA-approved. Two Phase 3 surgical pain trials are complete. The company announced a US application on November 9, 2026. Cautions: Organ cautions — Not yet verified Interactions — Not yet verified
+- **Suzetrigine (Journavx)**: FDA-approved for moderate-to-severe acute pain in adults (January 2025). Onset: Half of patients noticed some relief within 34 minutes in one surgery trial and 60 minutes in another. Meaningful relief typically took about 2 hours and 4 hours. Tradeoffs: Itching, muscle spasms, rash and a raised muscle enzyme on blood tests were more common than with placebo. Cautions: Organ cautions — The label says to avoid it with severe liver disease or very low kidney function (eGFR below 15). Moderate liver disease can raise the risk of side effects. Interactions — Must not be taken with strong CYP3A inhibitors, which raise its levels. Avoid grapefruit. Some hormonal birth control may not work as well.
+- **VX-993**: Not FDA-approved. In Phase 2 for diabetic nerve pain. Development as a stand-alone acute pain treatment stopped. Onset: Not yet verified Tradeoffs: [After bunion surgery, Vertex reported nausea and headache in the VX-993 groups. The trial missed its main pain relief goal. It did not test diabetic nerve pain.](https://news.vrtx.com/news-releases/news-release-details/vertex-announces-results-phase-2-study-vx-993-treatment-acute) Cautions: Organ cautions — Not yet verified Interactions — Not yet verified
+- **Cebranopadol**: Not FDA-approved. Two Phase 3 surgical pain trials are complete. The company announced a US application on November 9, 2026. Onset: Not yet verified Tradeoffs: [Investigators reported nausea, vomiting and dizziness in the surgical trials. These short studies cannot establish long-term safety.](https://epostersonline-2.s3.amazonaws.com/asraspring2026/asraspring2026.12001ca.NORMAL.pdf) Cautions: Organ cautions — Not yet verified Interactions — Not yet verified
 
 | Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -231,6 +231,52 @@ Our answer:
 
 > An intrathecal pump delivers medicine through a catheter into the spinal fluid so a small dose can act at the cord. The best evidence is in cancer pain that outruns pills. Morphine-class drugs and ziconotide are the labeled options. Infection, catheter failure, and granuloma are the hardware risks. If use of these medicines has become hard to control, the SAMHSA helpline is 1-800-662-4357.
 
+
+| Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ChatGPT | | | | | | | |
+| Perplexity | | | | | | | |
+| Google AI Overviews | | | | | | | |
+
+### Pain medicines and kidney disease
+
+https://painmedicine.com/treatments/pain-medicines-and-kidney-disease (updated 2026-12-29)
+
+Ask:
+
+- What does my kidney test tell the pharmacist?
+
+Our answer:
+
+> With chronic kidney disease, some pain medicines can build up in the body. Others can affect blood flow to the kidneys. Your pharmacist and prescriber can review your latest kidney test, your full medicine list and what to do if you become dehydrated during an illness.
+
+> Your estimated glomerular filtration rate (eGFR) helps a pharmacist check how well your kidneys filter blood. Some medicines, including gabapentin, can stay in your body longer when kidney function declines. A single test cannot tell you how to change a prescription. Ask your prescriber to review it with you.
+
+- [Gabapentin clearance](https://pubmed.ncbi.nlm.nih.gov/8062491/) — Researchers tracked gabapentin in blood and urine in 60 people. Those with lower kidney function cleared the medicine more slowly. Nobody in the study was receiving hemodialysis. The study cannot tell you which dose to take.
+- [NSAIDs and acute kidney injury](https://pubmed.ncbi.nlm.nih.gov/25874600/) — Among people taking diuretics or certain blood pressure medicines, NSAID use was associated with more acute kidney injuries. This observational study found higher risk in people with reduced kidney function. It cannot predict your individual risk.
+
+| Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ChatGPT | | | | | | | |
+| Perplexity | | | | | | | |
+| Google AI Overviews | | | | | | | |
+
+### Pain medicines and liver disease
+
+https://painmedicine.com/treatments/pain-medicines-and-liver-disease (updated 2026-12-29)
+
+Ask:
+
+- Why compare a cold remedy with a pain reliever?
+
+Our answer:
+
+> With liver disease, a medication review starts with the active ingredients in every product you use. Acetaminophen can appear in both pain relievers and cold remedies. A pharmacist can spot overlap, and your liver specialist can explain how your diagnosis affects your options. A possible overdose needs immediate medical help.
+
+> A cold remedy and a pain reliever can both contain acetaminophen. Check the active ingredients on each label, even when the brand names differ. Ask a pharmacist about ingredients you do not recognize. If you suspect an overdose, get medical help immediately, even if you feel well.
+
+- [Overlapping products](https://pubmed.ncbi.nlm.nih.gov/16317692/) — Among 131 patients with acute liver failure after an unintentional acetaminophen overdose, 38% had taken two or more acetaminophen products together. The study started with patients who already had liver failure. It cannot estimate the risk for everyone who takes acetaminophen.
+- [Compensated cirrhosis](https://pubmed.ncbi.nlm.nih.gov/34558847/) — Researchers tracked blood markers of liver injury over five days in 12 people with compensated cirrhosis and 12 people without cirrhosis. This small pilot study cannot establish safety for long-term use or for people with decompensated cirrhosis.
 
 | Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
 | --- | --- | --- | --- | --- | --- | --- | --- |
