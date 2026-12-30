@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -16,7 +17,10 @@ function TeamRingFigure() {
   const cy = 170;
   const r = 118;
   return (
-    <Figure caption="A pain team, arranged the way the care model intends: around the patient, not above them. Composition varies by program – these are the roles named by IASP and major academic centers.">
+    <Figure
+      sources={figureSources.teamRoles}
+      caption="A pain team can bring together several kinds of expertise. The people involved and who coordinates care vary by program and by your needs."
+    >
       <svg
         role="img"
         aria-labelledby="team-title team-desc"

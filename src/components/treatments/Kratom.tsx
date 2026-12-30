@@ -1,10 +1,14 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
 
 function LeafForkFigure() {
   return (
-    <Figure caption="The same leaf, two very different products. Traditional leaf preparations carry only trace 7-OH; concentrated 7-OH tablets isolate and multiply the leaf's most opioid-like compound, and are the target of the 2026 federal scheduling action.">
+    <Figure
+      sources={figureSources.kratomProducts}
+      caption="Kratom leaves naturally contain trace amounts of 7-OH. Products with added or concentrated 7-OH can expose people to much higher amounts. Both types carry risks."
+    >
       <svg
         role="img"
         aria-labelledby="kratom-fork-title kratom-fork-desc"
@@ -17,7 +21,7 @@ function LeafForkFigure() {
         <desc id="kratom-fork-desc">
           A kratom leaf at the top splits into two paths: traditional leaf
           products with trace 7-OH on the left, and concentrated 7-OH tablets
-          on the right, which carry a regulatory caution note.
+          on the right, which carry a risk warning.
         </desc>
 
         {/* the leaf */}
@@ -40,7 +44,7 @@ function LeafForkFigure() {
             Kratom leaf (Mitragyna speciosa)
           </text>
           <text x="370" y="164" textAnchor="middle" fontSize="12" fill={FIG.textMid}>
-            mitragynine ≈ 1–2% of dry leaf · 7-OH only in traces
+            7-OH occurs naturally in trace amounts
           </text>
         </g>
 
@@ -64,10 +68,10 @@ function LeafForkFigure() {
           strokeWidth="2"
           markerEnd="url(#kratom-arrow)"
         />
-        <text x="240" y="188" textAnchor="middle" fontSize="12" fill={FIG.muted}>
+        <text x="163" y="186" textAnchor="middle" fontSize="12" fill={FIG.muted}>
           dried &amp; ground
         </text>
-        <text x="502" y="188" textAnchor="middle" fontSize="12" fill={FIG.muted}>
+        <text x="586" y="186" textAnchor="middle" fontSize="12" fill={FIG.muted}>
           extracted or synthesized
         </text>
 
@@ -81,10 +85,10 @@ function LeafForkFigure() {
             powder · tea · capsules
           </text>
           <text x="195" y="297" textAnchor="middle" fontSize="12.5" fill={FIG.textMid}>
-            mitragynine-dominant, 7-OH below 0.05%
+            mostly mitragynine among alkaloids
           </text>
           <text x="195" y="323" textAnchor="middle" fontSize="12" fontWeight="600" fill={FIG.nerveDark}>
-            not federally scheduled (state laws vary)
+            product contents can vary
           </text>
         </g>
 
@@ -101,7 +105,7 @@ function LeafForkFigure() {
             isolated or synthetic 7-OH, far above leaf levels
           </text>
           <text x="545" y="323" textAnchor="middle" fontSize="12" fontWeight="600" fill={FIG.cautionText}>
-            target of the 2026 DEA Schedule I action
+            risk of dependence and overdose
           </text>
         </g>
       </svg>

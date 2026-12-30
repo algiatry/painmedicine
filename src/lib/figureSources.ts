@@ -11,6 +11,25 @@ function paper(pmid: string, source: string, title: string, scope: string) {
 }
 
 export const papers = {
+  cgrpSignal: paper("33008504", "Chen & Wu", "A new era for migraine: The role of calcitonin gene-related peptide in the trigeminovascular system",
+    "CGRP and trigeminal signaling"),
+  geneRepression: paper("33692134", "Moreno et al.", "Long-lasting analgesia via targeted in situ repression of NaV1.7 in mice",
+    "Experimental NaV1.7 repression in mice"),
+  acuteMigraine: paper("40238974", "American Family Physician", "Acute Migraine Headache: Treatment Strategies",
+    "Review of acute migraine treatments"),
+  alphaDelta: paper("27118808", "Alles & Smith", "The Anti-Allodynic Gabapentinoids: Myths, Paradoxes, and Acute Effects",
+    "Gabapentinoid binding to calcium channel subunits"),
+  descendingControl: paper("29160850", "Obata", "Analgesic Mechanisms of Antidepressants for Neuropathic Pain",
+    "How antidepressants may affect pain pathways"),
+  gabapentinReview: paper("28597471", "Wiffen et al.", "Gabapentin for chronic neuropathic pain in adults",
+    "Cochrane review of gabapentin for nerve pain"),
+  duloxetineReview: paper("24385423", "Lunn et al.", "Duloxetine for treating painful neuropathy, chronic pain or fibromyalgia",
+    "Duloxetine review including fibromyalgia"),
+  combinedRehab: paper("25694111", "Kamper et al.", "Multidisciplinary biopsychosocial rehabilitation for chronic low back pain: Cochrane systematic review and meta-analysis",
+    "Review of coordinated rehabilitation for chronic low back pain"),
+  paracetamol: paper("21054454", "Toussaint et al.", "What do we (not) know about how paracetamol (acetaminophen) works?",
+    "Review of proposed acetaminophen mechanisms"),
+
   gate: paper("5320816", "Melzack & Wall", "Pain mechanisms: a new theory",
     "Original gate control theory"),
   mechanisms: paper("26835783", "Kosek et al.", "Do we need a third mechanistic descriptor for chronic pain states?",
@@ -318,5 +337,74 @@ export const figureSources = {
   pacing: [
     { label: "NHS guide to balancing activity and rest", href: "https://www.merseycare.nhs.uk/chronic-pain/pacing" },
     { label: "Systematic review of pacing in chronic pain · PMID 31120836", href: "https://pubmed.ncbi.nlm.nih.gov/31120836/" },
+  ],
+  precisionTargets: [
+    papers.alphaDelta.link,
+    papers.cgrpSignal.link,
+    papers.geneRepression.link,
+  ],
+  teamRoles: [
+    { label: "IASP guidance on pain treatment services", href: "https://www.iasp-pain.org/resources/guidelines/pain-treatment-services/" },
+    { label: "Cleveland Clinic overview of pain team roles", href: "https://my.clevelandclinic.org/health/treatments/21514-pain-management" },
+  ],
+  kratomProducts: [
+    { label: "FDA overview of kratom and its risks", href: "https://www.fda.gov/news-events/public-health-focus/fda-and-kratom" },
+    { label: "FDA guide to identifying concentrated 7-OH products", href: "https://www.fda.gov/news-events/public-health-focus/hiding-plain-sight-7-oh-products" },
+  ],
+  dependence: [
+    { label: "CDC guidance on withdrawal, tapering and opioid use disorder", href: "https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm" },
+  ],
+  evidenceExamples: [
+    { label: "Cochrane overview of exercise for chronic pain · PMID 28436583", href: "https://pubmed.ncbi.nlm.nih.gov/28436583/" },
+    { label: "Cochrane review of psychological therapies · PMID 32794606", href: "https://pubmed.ncbi.nlm.nih.gov/32794606/" },
+    { label: "SPACE trial of opioid and nonopioid strategies · PMID 29509867", href: "https://pubmed.ncbi.nlm.nih.gov/29509867/" },
+  ],
+  combinedCare: [
+    papers.combinedRehab.link,
+    { label: "CDC guidance on combining treatments and checking risks", href: "https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm" },
+  ],
+  cgrpTargets: [
+    papers.cgrpSignal.link,
+    { label: "Erenumab prevention trial · PMID 29171821", href: "https://pubmed.ncbi.nlm.nih.gov/29171821/" },
+    { label: "Rimegepant prescribing information", href: "https://labeling.pfizer.com/ShowLabeling.aspx?id=19036" },
+  ],
+  migraineUses: [
+    papers.acuteMigraine.link,
+    { label: "American Headache Society statement on CGRP prevention · PMID 38466028", href: "https://pubmed.ncbi.nlm.nih.gov/38466028/" },
+    { label: "PREEMPT trials in chronic migraine · PMID 20487038", href: "https://pubmed.ncbi.nlm.nih.gov/20487038/" },
+    { label: "Rimegepant indications for adults", href: "https://labeling.pfizer.com/ShowLabeling.aspx?id=19036" },
+  ],
+  nerveTargets: [
+    papers.alphaDelta.link,
+    papers.descendingControl.link,
+  ],
+  nerveIndications: [
+    papers.gabapentinReview.link,
+    papers.duloxetineReview.link,
+    { label: "Placebo-controlled pregabalin trial in sciatica · PMID 28328324", href: "https://pubmed.ncbi.nlm.nih.gov/28328324/" },
+    { label: "NICE guidance on chronic primary pain", href: "https://www.nice.org.uk/guidance/ng193" },
+  ],
+  suzetrigineTarget: [
+    { label: "Journavx prescribing information and mechanism", href: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0976da4-1d20-4517-945c-b60ed2f41c12" },
+    { label: "VX-548 trial in acute postoperative pain · PMID 37530822", href: "https://pubmed.ncbi.nlm.nih.gov/37530822/" },
+  ],
+  commonAnalgesics: [
+    papers.paracetamol.link,
+    { label: "NSAID mechanisms and risks", href: "https://www.ncbi.nlm.nih.gov/books/NBK547742/" },
+    { label: "Review of oral pain medicines after acute soft tissue injury · PMID 32797734", href: "https://pubmed.ncbi.nlm.nih.gov/32797734/" },
+  ],
+  complementaryCare: [
+    { label: "Acupuncture meta-analysis for chronic pain · PMID 22965186", href: "https://pubmed.ncbi.nlm.nih.gov/22965186/" },
+    { label: "Cochrane overview of TENS for chronic pain · PMID 30941745", href: "https://pubmed.ncbi.nlm.nih.gov/30941745/" },
+    { label: "Spinal manipulation review for chronic low back pain · PMID 21328304", href: "https://pubmed.ncbi.nlm.nih.gov/21328304/" },
+  ],
+  headachePatterns: [
+    { label: "Clinical review of tension-type headache · PMID 33767185", href: "https://pubmed.ncbi.nlm.nih.gov/33767185/" },
+    { label: "Clinical review of cluster headache · PMID 29493566", href: "https://pubmed.ncbi.nlm.nih.gov/29493566/" },
+  ],
+  arthritisOptions: [
+    { label: "ACR and Arthritis Foundation osteoarthritis guideline · PMID 31908163", href: "https://pubmed.ncbi.nlm.nih.gov/31908163/" },
+    { label: "Review of knee steroid injections · PMID 26490760", href: "https://pubmed.ncbi.nlm.nih.gov/26490760/" },
+    { label: "Randomized trial of total knee replacement · PMID 26488691", href: "https://pubmed.ncbi.nlm.nih.gov/26488691/" },
   ],
 } satisfies Record<string, FigureSource[]>;

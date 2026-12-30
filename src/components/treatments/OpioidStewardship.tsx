@@ -17,7 +17,7 @@ export default function OpioidStewardship() {
             Opioids act on one receptor system with three jobs: it dampens pain, regulates <strong>breathing</strong>, and marks experiences as rewarding.
           </>,
           <>
-            <strong>Physical dependence</strong> happens to essentially everyone on sustained therapy and is not the same as opioid use disorder, which is a treatable medical condition.
+            <strong>Physical dependence</strong> can develop with regular use and is not the same as opioid use disorder, which is a treatable medical condition.
           </>,
           <>
             Overdose is rarely one drug: opioids combined with <strong>benzodiazepines</strong>, alcohol, or sleep medications suppress breathing, and naloxone is the antidote.
@@ -58,14 +58,7 @@ export default function OpioidStewardship() {
 
       <H2 id="dependence">Dependence is physiology, not a diagnosis</H2>
       <P>
-        Take opioids regularly for a few weeks and the body adapts: receptor
-        systems recalibrate around the drug&rsquo;s presence. That adaptation
-        is <strong>physical dependence</strong>, and it happens to essentially
-        everyone on sustained therapy, the same way the body adapts to blood
-        pressure medication or antidepressants. It means only one thing:
-        stopping suddenly will cause withdrawal: muscle aches, sweating,
-        insomnia, restlessness, diarrhea, anxiety. Unpleasant, temporary, and
-        not dangerous in itself for most adults.
+        With regular use, the body can adapt to opioids. This is <strong>physical dependence</strong>. Stopping suddenly or reducing the dose too quickly can cause withdrawal symptoms such as sweating, muscle aches and anxiety. Discuss any change with the prescribing clinician.
       </P>
       <P>
         <strong>Opioid use disorder</strong> is a different thing entirely: a
@@ -190,7 +183,10 @@ export default function OpioidStewardship() {
 
 function DependenceVsAddictionFigure() {
   return (
-    <Figure caption="Two words the culture blurs and medicine keeps separate. Dependence is the body's adaptation – expected, universal with sustained use, reversible by taper. Opioid use disorder is a treatable medical condition – loss of control despite harm. Neither is a character verdict.">
+    <Figure
+      sources={figureSources.dependence}
+      caption="Physical dependence can develop with regular opioid use. Withdrawal alone during medically supervised treatment does not establish opioid use disorder. Clinicians look for a pattern of use that causes distress or impairment."
+    >
       <svg
         role="img"
         aria-labelledby="dep-title dep-desc"
@@ -199,7 +195,7 @@ function DependenceVsAddictionFigure() {
       >
         <title id="dep-title">Dependence versus opioid use disorder</title>
         <desc id="dep-desc">
-          Two cards side by side: dependence – universal body adaptation,
+          Two cards side by side: dependence – a possible adaptation to regular use,
           withdrawal on sudden stop, managed by taper, and opioid use
           disorder, a treatable medical condition.
         </desc>
@@ -212,13 +208,13 @@ function DependenceVsAddictionFigure() {
             = physiology
           </text>
           <text x="190" y="102" textAnchor="middle" fontSize="12.5" fill={FIG.textMid}>
-            body adapts with sustained use
+            body can adapt to regular use
           </text>
           <text x="190" y="124" textAnchor="middle" fontSize="12.5" fill={FIG.textMid}>
-            sudden stop → withdrawal
+            stopping suddenly can cause withdrawal
           </text>
           <text x="190" y="150" textAnchor="middle" fontSize="12" fontWeight="600" fill={FIG.nerveDark}>
-            managed by gradual taper
+            discuss changes with your clinician
           </text>
         </g>
         <g>

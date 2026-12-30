@@ -1,3 +1,4 @@
+import { papers } from "./figureSources";
 import { drugProfiles } from "./drugProfiles";
 import type { Article } from "./understanding";
 
@@ -552,6 +553,9 @@ export const FUTURE_ARTICLES: Article[] = [
       },
     ],
     references: [
+      papers.alphaDelta.reference,
+      papers.cgrpSignal.reference,
+      papers.geneRepression.reference,
       {
         source: "NCBI / PMC",
         title:

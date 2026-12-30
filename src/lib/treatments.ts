@@ -915,7 +915,7 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         question: "What's the difference between dependence and addiction?",
         answer:
-          "Dependence is physiology: anyone taking opioids regularly for weeks develops it, because the body adapts to the drug's presence – stopping suddenly then triggers withdrawal (aches, sweating, insomnia, anxiety, diarrhea). It is expected, not a moral failing. Opioid use disorder (addiction) is different: a medical condition marked by loss of control, craving, and continued use despite harm. Most people prescribed opioids for pain do not develop the disorder, and the distinction matters – withdrawal symptoms after a taper do not mean you are addicted, and having a use disorder does not mean you deserve anything less than treatment.",
+          "Physical dependence can develop with regular opioid use. Stopping suddenly may then cause withdrawal. Opioid use disorder (addiction) is different: a medical condition marked by loss of control, craving, and continued use despite harm. Most people prescribed opioids for pain do not develop the disorder, and the distinction matters – withdrawal symptoms after a taper do not mean you are addicted, and having a use disorder does not mean you deserve anything less than treatment.",
       },
       {
         question: "What are the most dangerous opioid combinations?",
@@ -1031,17 +1031,17 @@ export const TREATMENT_ARTICLES: Article[] = [
     status: "sourced",
     lastUpdated: "2026-08-28",
     answer:
-      "No single pain treatment wins across the board – that is the evidence's clearest finding, not a failure of it. Nearly every option helps modestly on average; treatments differ in how certain the evidence is, how long benefits last, how safe they are, and which pain mechanism they fit. The winning strategy is not finding the one big fix – it is stacking well-matched, modest, durable wins.",
+      "Compare treatments by asking who took part in the studies, what the researchers measured and how long benefits lasted. Choose a goal with your clinician and review progress alongside side effects. Combining approaches may help, but a combination can also increase risks.",
     faqs: [
       {
         question: "What is the most effective treatment for chronic pain?",
         answer:
-          "The answer is a reframe: effectiveness lives in the match, not the treatment. Nerve-pain medications outperform everything else for neuropathic pain and underperform for arthritis; exercise holds the strongest recommendations across the most conditions; a stimulator can transform the right candidate and does nothing for the wrong one. Across trials, average effects are modest nearly everywhere, so the strongest plans combine several matched treatments rather than searching for a single dominant one.",
+          "The answer depends on your condition, your goals and the risks of each option. Ask your clinician about evidence for people with similar symptoms and how to tell whether a treatment is helping.",
       },
       {
         question: "Why do all these treatments only work “modestly”?",
         answer:
-          "Because trial averages flatten very different individual stories. A “modest average benefit” typically means some people improved substantially, many a little, and some not at all – blended into one number. That has two practical consequences: a modest average is not a prediction of your result, and finding your responders' treatments requires fair, sequential trials. It is also why combinations beat single agents: modest effects from different mechanisms add, and their side effects mostly don't.",
+          "Because trial averages flatten very different individual stories. A “modest average benefit” typically means some people improved substantially, many a little, and some not at all – blended into one number. That has two practical consequences: a modest average is not a prediction of your result, and finding your responders' treatments requires fair, sequential trials. When combining treatments, check for overlapping benefits and added side effects.",
       },
       {
         question: "How can I tell whether a pain treatment claim is trustworthy?",
@@ -1060,6 +1060,8 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      papers.combinedRehab.reference,
+      { source: "CDC MMWR", title: "CDC Clinical Practice Guideline for Prescribing Opioids for Pain – United States, 2022", url: "https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm" },
       {
         source: "Cochrane / PubMed",
         title:
@@ -1771,6 +1773,8 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      papers.acuteMigraine.reference,
+      papers.cgrpSignal.reference,
       ...migraineReferences,
       {
         source: "Pfizer",
@@ -1890,6 +1894,10 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      papers.gabapentinReview.reference,
+      papers.duloxetineReview.reference,
+      papers.alphaDelta.reference,
+      papers.descendingControl.reference,
       {
         source: "NHS Specialist Pharmacy Service",
         title: "Switching between gabapentin and pregabalin for neuropathic pain",
@@ -2925,6 +2933,7 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      papers.paracetamol.reference,
       {
         source: "Cochrane / PubMed",
         title: "Jones et al. Oral non-steroidal anti-inflammatory drugs versus other oral analgesic agents for acute soft tissue injury (2020)",

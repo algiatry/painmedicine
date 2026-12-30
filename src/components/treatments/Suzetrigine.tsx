@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -44,7 +45,10 @@ export default function Suzetrigine({ article }: { article: Article }) {
           </>,
         ]}
       />
-      <Figure caption="Ordinary pain pills act at tissue chemistry or in the brain. Suzetrigine sits on the peripheral nerve's own sodium channel. That is a different address, which is why it is a different class.">
+      <Figure
+        sources={figureSources.suzetrigineTarget}
+        caption="Suzetrigine blocks NaV1.8 sodium channels in peripheral sensory nerves. The illustration shows its target. The study below evaluated acute pain after surgery and cannot establish benefit for chronic pain."
+      >
         <svg role="img" aria-labelledby="suz-title suz-desc" viewBox="0 0 700 140" className="mx-auto block h-auto w-full max-w-3xl">
           <title id="suz-title">Where suzetrigine acts</title>
           <desc id="suz-desc">A peripheral nerve with NaV1.8 marked as the block site, away from the brain.</desc>
@@ -56,7 +60,7 @@ export default function Suzetrigine({ article }: { article: Article }) {
           <text x="350" y="82" textAnchor="middle" fontSize="12" fill={FIG.textMid}>NaV1.8 · suzetrigine</text>
           <rect x="484" y="20" width="200" height="100" rx="12" fill={FIG.paper} stroke={FIG.faint} />
           <text x="584" y="60" textAnchor="middle" fontSize="13" fontWeight="700" fill={FIG.ink}>brain</text>
-          <text x="584" y="82" textAnchor="middle" fontSize="12" fill={FIG.textMid}>not this drug&apos;s job</text>
+          <text x="584" y="82" textAnchor="middle" fontSize="12" fill={FIG.textMid}>central nervous system</text>
         </svg>
       </Figure>
       <EvidenceTable table={article.evidenceTable} />

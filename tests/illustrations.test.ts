@@ -417,3 +417,23 @@ test("each figure belongs to one ordered path with distinct links and no duplica
     }
   }
 });
+
+test("medication and decision figures match the evidence in each guide", () => {
+  checkIllustrationSources({
+    "the-precision-ladder-of-pain-treatments": ["27118808", "33008504", "33692134"],
+    "the-multidisciplinary-pain-team": ["https://www.iasp-pain.org/resources/guidelines/pain-treatment-services/", "https://my.clevelandclinic.org/health/treatments/21514-pain-management"],
+    "kratom-leaf-products-versus-concentrated-7-oh-products": ["https://www.fda.gov/news-events/public-health-focus/fda-and-kratom", "https://www.fda.gov/news-events/public-health-focus/hiding-plain-sight-7-oh-products"],
+    "dependence-versus-opioid-use-disorder": ["https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm"],
+    "pain-treatments-by-evidence-certainty-and-typical-benefit": ["28436583", "32794606", "29509867"],
+    "serial-single-fixes-versus-stacked-modest-wins": ["25694111", "https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm"],
+    "how-cgrp-drugs-interrupt-a-migraine-attack": ["33008504", "29171821", "https://labeling.pfizer.com/ShowLabeling.aspx?id=19036"],
+    "acute-preventive-and-dual-headache-drugs": ["40238974", "38466028", "20487038", "https://labeling.pfizer.com/ShowLabeling.aspx?id=19036"],
+    "two-mechanisms-of-nerve-pain-medication": ["27118808", "29160850"],
+    "where-these-drugs-help-and-where-they-do-not": ["28597471", "24385423", "28328324", "https://www.nice.org.uk/guidance/ng193"],
+    "where-suzetrigine-acts": ["https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0976da4-1d20-4517-945c-b60ed2f41c12", "37530822"],
+    "acetaminophen-versus-nsaids": ["21054454", "https://www.ncbi.nlm.nih.gov/books/NBK547742/", "32797734"],
+    "acupuncture-tens-manipulation": ["22965186", "30941745", "21328304"],
+    "tension-type-headache-and-cluster-headache-compared": ["33767185", "29493566"],
+    "the-treatment-ladder-for-knee-and-hip-osteoarthritis": ["31908163", "26490760", "26488691"],
+  });
+});

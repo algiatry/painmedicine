@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import VisitQuestions from "./VisitQuestions";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
@@ -10,12 +11,15 @@ const link =
 export function LadderFigure() {
   const steps = [
     { y: 216, x: 40, w: 600, fill: FIG.nerveTint, name: "For everyone", detail: "Exercise · weight loss if needed · education and self-management" },
-    { y: 156, x: 100, w: 480, fill: FIG.nerveGround, name: "Add as needed", detail: "Anti-inflammatory gels or tablets · cane or knee brace" },
+    { y: 156, x: 100, w: 480, fill: FIG.nerveGround, name: "Add as needed", detail: "Knee gels · oral NSAIDs · walking aids" },
     { y: 96, x: 160, w: 360, fill: FIG.signalGround, name: "Short-term help", detail: "Steroid injection for a flare" },
     { y: 36, x: 220, w: 240, fill: FIG.signalTint, name: "Advanced disease", detail: "Joint replacement" },
   ];
   return (
-    <Figure caption="How guidelines stack the options for knee and hip osteoarthritis. The base is for everyone and continues at every stage; each step up is added to it, never swapped for it.">
+    <Figure
+      sources={figureSources.arthritisOptions}
+      caption="Exercise and education can continue alongside other care. Topical NSAIDs are an option for knee arthritis. The hip joint is deeper. The injection review and replacement trial linked here studied knees. Choices depend on symptoms, risks and preferences."
+    >
       <svg
         role="img"
         aria-labelledby="oa-title oa-desc"

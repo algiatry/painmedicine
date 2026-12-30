@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -5,80 +6,35 @@ import { FIG } from "@/lib/fig";
 const link =
   "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
 
-/**
- * Figure 1 – the evidence map: certainty of evidence (x) against typical
- * average benefit (y), one dot per treatment family. Schematic synthesis of
- * the reviews cited across the site – positions approximate by design.
- */
 function EvidenceMapFigure() {
   return (
-    <Figure caption="The evidence map: how certain the evidence is (left to right) against the typical average benefit in trials (bottom to top). Positions are a schematic synthesis of the reviews cited on this page and across this site – approximate by design, and averages hide wide individual variation. Teal = low-risk active care; slate = drugs and procedures; the red ring marks a high-risk option whose long-term evidence came up short.">
+    <Figure
+      sources={figureSources.evidenceExamples}
+      caption="Each row asks a different question. The reviews compare different groups, and the SPACE trial measured daily function over 12 months in people with chronic back or hip or knee arthritis pain. You cannot rank these options by comparing rows."
+    >
       <svg
         role="img"
         aria-labelledby="map2-title map2-desc"
-        viewBox="0 0 680 420"
+        viewBox="0 0 680 330"
         className="mx-auto block h-auto w-full max-w-2xl"
       >
         <title id="map2-title">Pain treatments by evidence certainty and typical benefit</title>
         <desc id="map2-desc">
-          A scatter chart. High-certainty, modest-benefit region: exercise and
-          active rehab, CBT and mindfulness, and short-term relievers.
-          Moderate-certainty, larger-benefit-in-selected-patients region:
-          stimulators and radiofrequency ablation, and nerve-pain drugs when
-          matched to nerve pain. Long-term opioids sit at low benefit despite
-          tested evidence, marked with a red ring. Most supplements sit at
-          low certainty with unknown benefit.
+          Exercise studies varied in quality. CBT had small average benefits over usual care.
+          In SPACE, opioids did not improve function more than nonopioid treatment at one year.
         </desc>
-
-        {/* axes */}
-        <line x1="90" y1="360" x2="644" y2="360" stroke={FIG.faint} strokeWidth="2" />
-        <line x1="90" y1="360" x2="90" y2="52" stroke={FIG.faint} strokeWidth="2" />
-        <text x="644" y="382" textAnchor="end" fontSize="12" fill={FIG.muted}>
-          how certain the evidence is →
-        </text>
-        <text x="90" y="40" fontSize="12" fill={FIG.muted}>
-          ↑ typical average benefit
-        </text>
-
-        {/* teal: active, low-risk */}
-        <circle cx="590" cy="230" r="10" fill={FIG.nerve} />
-        <text x="575" y="222" textAnchor="end" fontSize="12" fontWeight="700" fill={FIG.nerveDark}>
-          Exercise &amp; active rehab
-        </text>
-        <circle cx="555" cy="290" r="10" fill={FIG.nerve} />
-        <text x="540" y="284" textAnchor="end" fontSize="12" fontWeight="700" fill={FIG.nerveDark}>
-          CBT &amp; mindfulness
-        </text>
-
-        {/* slate: drugs & procedures */}
-        <circle cx="390" cy="100" r="10" fill={FIG.muted} />
-        <text x="390" y="78" textAnchor="middle" fontSize="12" fontWeight="700" fill={FIG.text}>
-          Stimulators, in selected patients
-        </text>
-        <circle cx="350" cy="185" r="10" fill={FIG.muted} />
-        <text x="335" y="190" textAnchor="end" fontSize="12" fontWeight="700" fill={FIG.text}>
-          RFA – after confirming blocks
-        </text>
-        <circle cx="525" cy="150" r="10" fill={FIG.muted} />
-        <text x="525" y="128" textAnchor="middle" fontSize="12" fontWeight="700" fill={FIG.text}>
-          Nerve-pain drugs, for nerve pain
-        </text>
-        <circle cx="612" cy="315" r="10" fill={FIG.muted} />
-        <text x="597" y="320" textAnchor="end" fontSize="12" fontWeight="700" fill={FIG.text}>
-          Short-term relievers – real, brief
-        </text>
-
-        {/* caution: long-term opioids */}
-        <circle cx="430" cy="322" r="10" fill={FIG.white} stroke={FIG.caution} strokeWidth="3.5" />
-        <text x="430" y="348" textAnchor="middle" fontSize="12" fontWeight="700" fill={FIG.cautionText}>
-          Long-term opioids – no advantage in SPACE
-        </text>
-
-        {/* low certainty */}
-        <circle cx="150" cy="330" r="10" fill={FIG.soft} stroke={FIG.faint} strokeWidth="2" />
-        <text x="150" y="308" textAnchor="middle" fontSize="12" fontWeight="700" fill={FIG.muted}>
-          Most supplements – unproven
-        </text>
+        {[
+          ["Exercise for chronic pain", "Cochrane overview", "Some studies found better function. Evidence quality was low."],
+          ["CBT for chronic pain", "Cochrane review", "Small average improvements in pain versus usual care."],
+          ["Opioids for back or arthritis pain", "SPACE trial", "No advantage over nonopioid care for function at one year."],
+        ].map(([topic, study, result], i) => (
+          <g key={topic} transform={`translate(12 ${10 + i * 106})`}>
+            <rect width="656" height="96" rx="10" fill={FIG.nerveGround} />
+            <text x="18" y="35" fontSize="22" fontWeight="700" fill={FIG.ink}>{topic}</text>
+            <text x="636" y="35" textAnchor="end" fontSize="18" fill={FIG.nerveDark}>{study}</text>
+            <text x="18" y="71" fontSize="20" fill={FIG.textMid}>{result}</text>
+          </g>
+        ))}
       </svg>
     </Figure>
   );
@@ -91,13 +47,16 @@ function EvidenceMapFigure() {
 function StackingFigure() {
   const segs = [
     { label: "graded exercise", fill: FIG.nerve },
-    { label: "sleep repaired", fill: FIG.nerveDark },
+    { label: "sleep support", fill: FIG.nerveDark },
     { label: "matched medication", fill: FIG.cyan },
-    { label: "a procedure's window", fill: FIG.indigo },
+    { label: "rehabilitation", fill: FIG.indigo },
     { label: "pacing & skills", fill: FIG.nerveBright },
   ];
   return (
-    <Figure caption="The strategy the evidence supports. Left: treatments tried one at a time, each judged 'only modest' and abandoned. Right: the same modest effects, matched to mechanism and kept, stacking, because benefits from different mechanisms add, and their side effects mostly don't.">
+    <Figure
+      sources={figureSources.combinedCare}
+      caption="The bars represent parts of a care plan. Their heights do not measure pain relief. A combined plan may help, but its benefits can overlap and side effects can accumulate. Review each part against your goals."
+    >
       <svg
         role="img"
         aria-labelledby="stk-title stk-desc"
@@ -108,8 +67,7 @@ function StackingFigure() {
         <desc id="stk-desc">
           Two panels. Left: five short bars in a row, each with a small cross
           above it – treatments tried alone and abandoned. Right: the same
-          five effects stacked into one tall column labeled a changed
-          trajectory.
+          five approaches grouped into one possible care plan.
         </desc>
 
         <line x1="340" y1="40" x2="340" y2="280" stroke={FIG.soft} strokeWidth="1.5" />
@@ -152,13 +110,13 @@ function StackingFigure() {
         })}
         <line x1="380" y1="250" x2="640" y2="250" stroke={FIG.faint} strokeWidth="1.5" />
         <text x="582" y="122" fontSize="11.5" fontWeight="700" fill={FIG.nerveDark}>
-          a changed
+          a possible
         </text>
         <text x="582" y="138" fontSize="11.5" fontWeight="700" fill={FIG.nerveDark}>
-          trajectory
+          care plan
         </text>
         <text x="510" y="274" textAnchor="middle" fontSize="11.5" fill={FIG.textMid}>
-          matched to mechanism, kept, combined
+          review benefits and risks together
         </text>
       </svg>
     </Figure>
@@ -169,34 +127,25 @@ export default function ComparingYourOptions() {
   return (
     <div>
       <P>
-        Every page in this hub ends at the same question, so this page
-        faces it directly: <em>of all of it (the drugs, the needles, the
-        devices, the therapies) what works?</em> The honest
-        answer is better than the marketing answer, but it requires a
-        reframe. Read the trial literature whole and its clearest finding
-        is that <strong>no treatment wins across the board</strong>:
-        nearly everything helps modestly on average, and the real
-        differences between options lie elsewhere, in how{" "}
+        To compare pain treatments, ask how{" "}
         <em>certain</em> the evidence is, how <em>long</em> benefits
         last, how <em>safe</em> the option is, and which{" "}
         <Link href="/understanding-pain/types-of-pain" className={link}>
           pain mechanism
         </Link>{" "}
-        it fits. This page maps those differences the way the field sees
-        them, and teaches the reading skills to weigh any option, or any
-        claim, yourself.
+        it fits. Choose a goal that matters to you, such as walking to a nearby shop.
       </P>
 
       <KeyTakeaways
         items={[
           <>
-            <strong>No treatment wins across the board</strong>: nearly everything helps modestly, and the real differences lie in certainty, durability, safety, and mechanism fit.
+            Compare the size and duration of any benefit with the risks.
           </>,
           <>
-            Exercise, active rehabilitation, and behavioral therapies sit on the <strong>high-certainty shore</strong>: modest on average, durable, and essentially risk-free, which is why guidelines start there.
+            Check which condition the researchers studied and what they compared.
           </>,
           <>
-            The strategy is to <strong>stack modest wins</strong>: effects from different mechanisms add, while their side effects mostly don&rsquo;t.
+            Review each part of a combined plan for added benefit and side effects.
           </>,
           <>
             In the SPACE trial, the opioid arm ended <strong>no better on function, slightly worse on pain</strong>, with more side effects.
@@ -204,32 +153,23 @@ export default function ComparingYourOptions() {
         ]}
       />
 
-      <H2 id="the-map">The map</H2>
+      <H2 id="the-map">Three examples from pain research</H2>
       <EvidenceMapFigure />
       <P>
-        Two regions of the map deserve your attention. The{" "}
-        <strong>high-certainty shore</strong> on the right holds{" "}
+        Studies of{" "}
         <Link href="/treatments/physical-and-behavioral-therapies" className={link}>
           exercise, active rehabilitation, and the behavioral therapies
         </Link>{" "}
-        – benefits that are modest on average but proven across the most
-        trials, durable, and essentially risk-free, which is why
-        guidelines start there. The{" "}
-        <strong>selection-dependent heights</strong> in the upper middle
-        hold the{" "}
+        often use different comparisons from trials of{" "}
         <Link href="/treatments/interventional-procedures" className={link}>
           stimulators and ablation
         </Link>{" "}
-        and the{" "}
+        or{" "}
         <Link href="/treatments/medications-for-pain" className={link}>
           nerve-pain drugs
         </Link>
-        : larger effects, but only in the right patient; a stimulator
-        transforms a matched candidate and does nothing for anyone else.
-        Everything about using this map well follows from one habit:
-        never ask &ldquo;does it work?&rdquo; without adding{" "}
-        <em>for which mechanism, in whom, for how long, at what
-        risk</em>.
+        . Ask which results apply to you. Consider{" "}
+        <em>the condition, the comparison group, the follow-up period and the risks</em>.
       </P>
 
       <P>
@@ -238,57 +178,31 @@ export default function ComparingYourOptions() {
 
       <H2 id="four-rules">Four rules for reading the evidence</H2>
       <P>
-        <strong>One: averages hide responders.</strong> A modest mean
-        effect usually blends people who improved substantially with
-        people who didn&rsquo;t improve at all. The average is not your
-        forecast; it is a reason to run fair trials and find your
-        responders&rsquo; list. <strong>Two: certainty and size are
-        different axes.</strong> Exercise is certain and modest; plenty
-        of heavily marketed options are uncertain and loud. When forced
-        to choose, the field chooses certainty: you can build on what
-        you can trust. <strong>Three: mechanism fit beats potency</strong>
-        – the lesson of the{" "}
-        <Link href="/treatments/medications-for-pain" className={link}>
-          medications map
-        </Link>
-        , and it generalizes to every row of the toolbox.{" "}
-        <strong>Four: durability and safety multiply.</strong> A modest
-        effect that is safe and lasts compounds year over year; a strong
-        effect that is brief or costly to the body does not. This is the
-        quiet math behind why guidelines keep putting the unglamorous
-        options first.
+        <strong>Look beyond averages.</strong> A study average can hide large differences between people.{" "}
+        <strong>Check the uncertainty.</strong> A large estimate from a small study can still be uncertain.{" "}
+        <strong>Check the match.</strong> For example, did the{" "}
+        <Link href="/treatments/medications-for-pain" className={link}>medication study</Link>{" "}
+        include people with your type of pain?{" "}
+        <strong>Ask about follow-up.</strong> How long did researchers track relief and side effects?
       </P>
 
       <H2 id="stacking">The stacking strategy</H2>
       <StackingFigure />
       <P>
-        Those four rules converge on the strategy this site keeps
-        arriving at from every direction: <strong>stack modest
-        wins</strong>. Chronic pain care fails most often not because
-        options failed but because each was tried alone, judged
-        &ldquo;only modest,&rdquo; and abandoned before the next
-        audition. The alternative is additive: movement rebuilt with{" "}
+        A clinician might help you combine movement and{" "}
         <Link href="/treatments/physical-and-behavioral-therapies" className={link}>
           pacing
         </Link>
-        , sleep{" "}
+        , work on{" "}
         <Link href="/understanding-pain/pain-and-sleep" className={link}>
-          repaired
+          sleep
         </Link>
-        , a mechanism-matched medication kept because it earns its place,
-        a{" "}
-        <Link href="/treatments/interventional-procedures" className={link}>
-          procedure&rsquo;s window
-        </Link>{" "}
-        spent on rehabilitation. Effects from different mechanisms add;
-        their side effects mostly don&rsquo;t. No single layer looks
-        dramatic. The stack changes trajectories.
+        , or consider a <Link href="/treatments/interventional-procedures" className={link}>procedure</Link>. Track changes in function and side effects together. A new treatment can add risk even if an earlier one helped.
       </P>
 
       <H2 id="space">Where the long-term opioid evidence landed</H2>
       <P>
-        One comparison on the map deserves its own paragraph, because a
-        rigorous trial finally ran it. The SPACE trial randomized
+        The SPACE trial randomized
         veterans with chronic back pain or hip and knee arthritis to
         opioid or non-opioid medication strategies and followed them for
         a year: the opioid arm ended <strong>no better on

@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -10,8 +11,8 @@ const STEPS = [
     fill: FIG.ground,
     stroke: FIG.line,
     title: "Small molecules",
-    sub: "act broadly",
-    ex: "opioids · gabapentinoids",
+    sub: "bind nerve targets",
+    ex: "gabapentinoids",
   },
   {
     x: 250,
@@ -20,8 +21,8 @@ const STEPS = [
     fill: FIG.indigoTint,
     stroke: FIG.indigo,
     title: "Antibodies",
-    sub: "block one molecule",
-    ex: "CGRP · anti-NGF",
+    sub: "bind a target",
+    ex: "CGRP or receptor",
   },
   {
     x: 460,
@@ -30,7 +31,7 @@ const STEPS = [
     fill: FIG.violetTint,
     stroke: FIG.violet,
     title: "Gene therapy",
-    sub: "targets the gene itself",
+    sub: "gene silencing in mice",
     ex: "NaV1.7 / SCN9A",
   },
 ];
@@ -38,7 +39,10 @@ const STEPS = [
 function PrecisionFigure() {
   const baseline = 310;
   return (
-    <Figure caption="The trend in pain drugs: from broad-acting molecules, to antibodies that block a single target, to gene therapies aimed at the pain gene itself.">
+    <Figure
+      sources={figureSources.precisionTargets}
+      caption="The steps show different drug targets. The gene study tested a way to reduce NaV1.7 production in mice. The height of a step says nothing about how much relief a person might get."
+    >
       <svg
         role="img"
         aria-labelledby="bio-title bio-desc"
@@ -47,9 +51,7 @@ function PrecisionFigure() {
       >
         <title id="bio-title">The precision ladder of pain treatments</title>
         <desc id="bio-desc">
-          A rising three-step staircase: broad small-molecule drugs, then
-          single-target antibodies, then gene therapy – each step more precise
-          than the last.
+          Three targets illustrated by gabapentinoids, CGRP antibodies and experimental gene silencing in mice.
         </desc>
 
         {/* precision arrow along the tops */}
@@ -60,7 +62,7 @@ function PrecisionFigure() {
           </marker>
         </defs>
         <text x="664" y="70" textAnchor="end" fontSize="12.5" fontWeight="600" fill={FIG.nerveDark}>
-          more precise →
+          different targets →
         </text>
 
         {STEPS.map((s) => (

@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -10,7 +11,10 @@ const link =
 
 function MechanismsFigure() {
   return (
-    <Figure caption="Two different jobs, both aimed at nerve pain. Gabapentinoids quiet overexcited calcium channels on damaged nerves. Duloxetine and the tricyclics strengthen the spinal cord's own descending brakes. Neither is an ordinary painkiller, and neither is being prescribed as a comment on your mood.">
+    <Figure
+      sources={figureSources.nerveTargets}
+      caption="Gabapentin and pregabalin bind a part of calcium channels involved in nerve signaling. Some antidepressants may strengthen pathways from the brain that reduce pain signals in the spinal cord. These are proposed mechanisms, and individual responses vary."
+    >
       <svg
         role="img"
         aria-labelledby="nerve-meds-title nerve-meds-desc"
@@ -21,8 +25,7 @@ function MechanismsFigure() {
           Two mechanisms of nerve-pain medication
         </title>
         <desc id="nerve-meds-desc">
-          Left panel: a gabapentinoid calming calcium channels on an
-          overexcited nerve. Right panel: an SNRI or tricyclic strengthening
+          Left panel: a gabapentinoid binding to a calcium channel subunit. Right panel: an SNRI or tricyclic strengthening
           descending inhibitory pathways from the brain to the spinal cord.
         </desc>
         <rect
@@ -67,7 +70,7 @@ function MechanismsFigure() {
           fontSize="12"
           fill={FIG.textMid}
         >
-          calm overexcited calcium channels
+          bind calcium channel subunits
         </text>
         <text
           x="178"
@@ -128,7 +131,7 @@ function MechanismsFigure() {
           fontSize="12"
           fill={FIG.textMid}
         >
-          strengthen the descending brakes
+          may strengthen descending inhibition
         </text>
         <text
           x="522"
@@ -188,7 +191,10 @@ function FitFigure() {
     </g>
   );
   return (
-    <Figure caption="The evidence is condition-specific. Diabetic nerve pain and post-shingles pain are the home turf. Pregabalin did not beat placebo for sciatica. NICE tells clinicians not to start gabapentinoids for chronic primary pain.">
+    <Figure
+      sources={figureSources.nerveIndications}
+      caption="Gabapentin helps some people with diabetic nerve pain or pain after shingles. Pregabalin did not outperform placebo for sciatica. NICE advises against starting gabapentinoids for chronic primary pain. That guidance does not apply to every antidepressant."
+    >
       <svg
         role="img"
         aria-labelledby="nerve-fit-title nerve-fit-desc"
@@ -197,28 +203,26 @@ function FitFigure() {
       >
         <title id="nerve-fit-title">Where these drugs help, and where they do not</title>
         <desc id="nerve-fit-desc">
-          Three panels: evidence holds for diabetic neuropathy and post-shingles
-          pain; mixed or modest for fibromyalgia; does not hold for sciatica or
-          as a first start for chronic primary pain.
+          Gabapentin can help diabetic and post-shingles pain. Duloxetine has modest average effects in fibromyalgia. Pregabalin did not beat placebo in a sciatica trial.
         </desc>
         {panel(
           16,
-          "Holds",
-          ["diabetic nerve pain", "post-shingles pain", "NICE first-line four"],
+          "Gabapentin",
+          ["diabetic nerve pain", "post-shingles pain", "some people benefit"],
           FIG.nerveGround,
           FIG.nerveDark,
         )}
         {panel(
           242,
-          "Modest",
-          ["fibromyalgia (duloxetine)", "other nerve pain", "review side effects"],
+          "Duloxetine",
+          ["fibromyalgia", "modest average effect", "review side effects"],
           FIG.signalGround,
           FIG.signal,
         )}
         {panel(
           468,
-          "Does not",
-          ["sciatica (pregabalin RCT)", "chronic primary pain", "as a general pill"],
+          "Pregabalin",
+          ["sciatica trial", "no advantage", "over placebo"],
           FIG.paper,
           FIG.faint,
         )}
