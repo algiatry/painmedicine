@@ -8,10 +8,12 @@ function Unverified({ label }: { label?: string }) {
 }
 
 /** Two related facts in one cell. Each missing one is named, never dropped. */
-function Pair({ items }: { items: [string, string | null][] }) {
-  if (items.every(([, value]) => value === null)) return <Unverified />;
-  return items.map(([label, value]) => (
-    <p key={label} className="mb-2">{value ?? <Unverified label={label} />}</p>
+function Pair({ items }: { items: [string, string | null, { label: string; url: string }?][] }) {
+  return items.map(([label, value, source]) => (
+    <p key={label} className="mb-2">
+      {value ?? <Unverified label={label} />}
+      {value && source && <> <a className={link} href={source.url} rel="noreferrer">{source.label}</a></>}
+    </p>
   ));
 }
 
@@ -45,7 +47,7 @@ export default function EvidenceTable({ table }: { table?: Table | StudyTable })
               <tr key={row.option} className="border-t border-line align-top">
                 <th scope="row" className="p-3 text-ink">{row.option}</th>
                 <td className="p-3">{row.mechanism ?? <Unverified />}</td>
-                <td className="p-3"><Pair items={[["Onset", row.onset], ["Tradeoffs", row.tradeoffs]]} /></td>
+                <td className="p-3"><Pair items={[["Onset", row.onset], ["Tradeoffs", row.tradeoffs, row.tradeoffsSource]]} /></td>
                 <td className="p-3"><Pair items={[["Organ cautions", row.organ], ["Interactions", row.interactions]]} /></td>
                 <td className="p-3">
                   {row.status ? (

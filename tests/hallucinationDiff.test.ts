@@ -27,3 +27,16 @@ test("status edits show up as changes and in the checklist", () => {
   assert.deepEqual(changedIds(before, after), [before.pipeline[0].id]);
   assert.ok(renderChecklist(after).includes(`| ${before.pipeline[0].id} | Discontinued |`));
 });
+
+test("the quarterly checklist distinguishes surgical observations from unknown onset", () => {
+  const snapshot = buildSnapshot();
+  const checklist = renderChecklist(snapshot);
+  const guide = snapshot.guides.find(g => g.id === "/treatments/suzetrigine")!;
+  for (const option of ["VX-993", "Cebranopadol"]) {
+    const row = guide.evidenceTable.find(r => r.option === option)!;
+    const line = checklist.split("\n").find(s => s.startsWith("- **" + option + "**"))!;
+    assert.match(line, /Onset: Not yet verified/);
+    assert.ok(line.includes(row.tradeoffs!) && line.includes(row.tradeoffsSource!.url));
+    assert.match(line, /Organ cautions — Not yet verified Interactions — Not yet verified/);
+  }
+});
