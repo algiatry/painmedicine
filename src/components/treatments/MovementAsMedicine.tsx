@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -48,7 +49,8 @@ export default function MovementAsMedicine() {
           </>,
         ]}
       />
-      <Figure caption="Loading that stays under the flare line, then steps up by plan. Fitness is a side effect. The target is capacity and threat-unlearning.">
+      <Figure sources={figureSources.progression}
+      caption="Each step represents a possible change in activity. The height and timing of the steps are illustrative. Evidence for exercise in chronic low back pain does not establish a single progression schedule.">
         <svg role="img" aria-labelledby="mv-title mv-desc" viewBox="0 0 700 130" className="mx-auto block h-auto w-full max-w-3xl">
           <title id="mv-title">Progressive loading</title>
           <desc id="mv-desc">A staircase of activity rising over weeks.</desc>

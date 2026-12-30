@@ -87,7 +87,8 @@ function LeversFigure() {
  */
 function PacingFigure() {
   return (
-    <Figure caption="The boom-bust cycle vs. pacing. Left: a good day's overexertion triggers a flare and lost days, and the swings slowly trend downward. Right: pacing starts below the flare threshold and progresses by plan, not by pain – slower-feeling, faster-compounding.">
+    <Figure sources={figureSources.activityPattern}
+      caption="These example schedules compare bursts of activity followed by long breaks with a plan that alternates activity and rest. Real progress can be uneven. Research on pacing has found more consistent activity in some people, with no clear reduction in pain severity.">
       <svg
         role="img"
         aria-labelledby="pace-title pace-desc"
@@ -129,7 +130,7 @@ function PacingFigure() {
           Pacing
         </text>
         <text x="510" y="75" textAnchor="middle" fontSize="12" fill={FIG.textMid}>
-          progress by plan, not by pain
+          balance activity and rest
         </text>
         <line x1="374" y1="210" x2="646" y2="210" stroke={FIG.faint} strokeWidth="1.5" />
         <path
@@ -143,8 +144,8 @@ function PacingFigure() {
         <text x="510" y="232" textAnchor="middle" fontSize="11" fill={FIG.muted}>
           weeks →
         </text>
-        <text x="382" y="188" fontSize="10.5" fill={FIG.nerveDark}>
-          starts below the flare line
+        <text x="382" y="144" fontSize="10.5" fill={FIG.nerveDark}>
+          start with a manageable task
         </text>
       </svg>
     </Figure>

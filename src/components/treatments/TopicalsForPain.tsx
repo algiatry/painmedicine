@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -49,7 +50,8 @@ function ThreeJobsFigure() {
     </g>
   );
   return (
-    <Figure caption="Three different jobs on the skin. Diclofenac gel is an anti-inflammatory for a joint you can reach. Lidocaine quiets nerve endings under a patch. Capsaicin exhausts local pain fibers. Menthol rubs are a fourth family and do not stand in for these.">
+    <Figure sources={figureSources.topicalOptions}
+      caption="Diclofenac gel, lidocaine patches and capsaicin products have different uses. Evidence varies with the condition and formulation. The capsaicin review covers high-concentration patches, and the lidocaine review found limited evidence for nerve pain.">
       <svg
         role="img"
         aria-labelledby="topical-jobs-title topical-jobs-desc"
@@ -59,8 +61,8 @@ function ThreeJobsFigure() {
         <title id="topical-jobs-title">Three topical pain treatments</title>
         <desc id="topical-jobs-desc">
           Three panels: diclofenac gel for reachable osteoarthritic joints,
-          lidocaine patches for localized nerve pain, and capsaicin to exhaust
-          local pain fibers.
+          lidocaine patches for localized nerve pain, and capsaicin acting on
+          local nerve endings.
         </desc>
         {panel(
           16,
@@ -79,7 +81,7 @@ function ThreeJobsFigure() {
         {panel(
           468,
           "Capsaicin",
-          ["exhausts pain fibers", "clinic high-strength", "OTC cream is milder"],
+          ["acts on nerve endings", "clinic high-strength", "OTC cream is milder"],
           FIG.paper,
           FIG.faint,
         )}
@@ -90,7 +92,8 @@ function ThreeJobsFigure() {
 
 function ReachFigure() {
   return (
-    <Figure caption="Topicals work where the joint or the painful skin is close to the surface. A knee or a hand is a fair target. A hip sits too deep for gel to be a first-line osteoarthritis treatment, which is why the ACR guideline treats knee and hip differently.">
+    <Figure sources={figureSources.topicalDepth}
+      caption="The American College of Rheumatology strongly recommends topical NSAIDs for knee osteoarthritis and conditionally recommends them for hand osteoarthritis. The guideline panel did not evaluate them for hip osteoarthritis because the joint is deep. The arrows illustrate anatomy only.">
       <svg
         role="img"
         aria-labelledby="topical-reach-title topical-reach-desc"
@@ -100,7 +103,7 @@ function ReachFigure() {
         <title id="topical-reach-title">Where topical drugs can reach</title>
         <desc id="topical-reach-desc">
           A knee joint near the skin with gel reaching the joint line, versus a
-          deep hip joint the same gel cannot usefully reach.
+          hip joint farther from the skin surface.
         </desc>
         <rect
           x="20"
@@ -265,7 +268,7 @@ export default function TopicalsForPain() {
             The labeled home is post-shingles pain, not every burning foot.
           </>,
           <>
-            <strong>Capsaicin</strong> exhausts local pain fibers. The
+            <strong>Capsaicin</strong> can reduce the sensitivity of local nerve endings. The
             high-strength version is applied in clinic; drugstore cream is
             a milder cousin.
           </>,

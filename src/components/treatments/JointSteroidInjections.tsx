@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -42,7 +43,8 @@ export default function JointSteroidInjections() {
           </>,
         ]}
       />
-      <Figure caption="The steroid is aimed at the joint lining, not at a nerve root in the spine. Same drug family, different job, different evidence.">
+      <Figure sources={figureSources.jointTarget}
+      caption="A joint injection delivers medicine into the joint space. A spinal epidural injection places medicine near a spinal nerve root. The knee arthritis evidence applies to joint injections and cannot predict relief from an epidural.">
         <svg
           role="img"
           aria-labelledby="csi-title csi-desc"
@@ -51,17 +53,17 @@ export default function JointSteroidInjections() {
         >
           <title id="csi-title">Joint injection versus epidural</title>
           <desc id="csi-desc">
-            Two panels: a needle into a knee joint space, versus a needle
-            into the epidural space around a nerve root.
+            An oval represents the joint space. The line in the second
+            panel represents the epidural target near a nerve root.
           </desc>
           <rect x="16" y="16" width="324" height="128" rx="12" fill={FIG.nerveGround} stroke={FIG.nerve} strokeOpacity="0.4" />
           <text x="178" y="44" textAnchor="middle" fontSize="14" fontWeight="700" fill={FIG.ink}>Joint</text>
           <ellipse cx="178" cy="88" rx="40" ry="22" fill={FIG.white} stroke={FIG.nerveDark} strokeWidth="2" />
-          <text x="178" y="128" textAnchor="middle" fontSize="12" fill={FIG.textMid}>synovial space · weeks</text>
+          <text x="178" y="128" textAnchor="middle" fontSize="12" fill={FIG.textMid}>inside the joint</text>
           <rect x="360" y="16" width="324" height="128" rx="12" fill={FIG.signalGround} stroke={FIG.signal} strokeOpacity="0.4" />
           <text x="522" y="44" textAnchor="middle" fontSize="14" fontWeight="700" fill={FIG.ink}>Epidural</text>
-          <path d="M490 70 v50" stroke={FIG.nerveDark} strokeWidth="8" strokeLinecap="round" />
-          <text x="522" y="128" textAnchor="middle" fontSize="12" fill={FIG.textMid}>nerve root · also weeks</text>
+          <path d="M522 68 v35" stroke={FIG.nerveDark} strokeWidth="8" strokeLinecap="round" />
+          <text x="522" y="128" textAnchor="middle" fontSize="12" fill={FIG.textMid}>near a spinal nerve root</text>
         </svg>
       </Figure>
       <H2 id="numbers">What the reviews measured</H2>

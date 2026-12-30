@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -7,7 +8,8 @@ const link =
 
 function TwoJobsFigure() {
   return (
-    <Figure caption="Most pills called muscle relaxants do not act on the muscle. They sedate the central nervous system. A smaller family, used for true spasticity after spinal-cord or brain injury, does act on spinal circuits. Mixing the two jobs is how a seized-up back gets treated as if it were a neurologic disease.">
+    <Figure sources={figureSources.relaxantGroups}
+      caption="The term muscle relaxant covers drugs used for different problems. Cyclobenzaprine is an example used for acute muscle spasm. Baclofen is used for neurologic spasticity. Some medicines can cause drowsiness. Feeling sleepy does not establish pain relief.">
       <svg
         role="img"
         aria-labelledby="mr-jobs-title mr-jobs-desc"
@@ -16,10 +18,8 @@ function TwoJobsFigure() {
       >
         <title id="mr-jobs-title">Two jobs sharing one name</title>
         <desc id="mr-jobs-desc">
-          Two panels: antispasmodics such as cyclobenzaprine that sedate the
-          nervous system for acute back or neck spasm, and antispasticity
-          drugs such as baclofen and tizanidine used for neurologic
-          spasticity.
+          Two examples of different uses. Cyclobenzaprine is used for
+          acute muscle spasm and baclofen for neurologic spasticity.
         </desc>
         <rect
           x="16"
@@ -66,7 +66,7 @@ function TwoJobsFigure() {
           fontSize="12"
           fill={FIG.textMid}
         >
-          mostly sedation, days not months
+          drowsiness can occur
         </text>
         <rect
           x="360"
@@ -122,7 +122,8 @@ function TwoJobsFigure() {
 
 function EvidenceFigure() {
   return (
-    <Figure caption="ACP 2017 listed skeletal muscle relaxants as an option for acute low back pain if a drug is wanted. Cashin's 2021 review found the average pain drop may not clear a clinically important bar, with plenty of drowsiness. Friedman's emergency-department trial found adding cyclobenzaprine to naproxen did not improve function at one week.">
+    <Figure sources={figureSources.relaxantStudies}
+      caption="The ACP guideline lists muscle relaxants as one option for acute low back pain. A later review found uncertain evidence of a small short-term benefit. In an emergency department trial, adding cyclobenzaprine to naproxen did not improve function at one week.">
       <svg
         role="img"
         aria-labelledby="mr-ev-title mr-ev-desc"
@@ -184,27 +185,23 @@ export default function MuscleRelaxantsForPain() {
   return (
     <div>
       <P>
-        The name oversells the mechanism. Most drugs labeled muscle
-        relaxants do not loosen a knotted muscle the way a massage does.
-        They quiet the central nervous system. Drowsiness is not a side
-        effect off to the side of the benefit; for many of these pills it
-        is close to the benefit. They are a short course for a seized-up{" "}
+        Muscle relaxants are a group of medicines with different uses.
+        Drowsiness is a possible side effect. Ask what improvement to
+        look for and when to reassess a short course for{" "}
         <Link href="/conditions/low-back-pain" className={link}>
           back
         </Link>{" "}
         or{" "}
         <Link href="/conditions/neck-pain" className={link}>
           neck
-        </Link>
-        , not a maintenance plan, and not a different, stronger
-        painkiller.
+        </Link>{" "}spasm.
       </P>
 
       <KeyTakeaways
         items={[
           <>
-            Most of these pills are <strong>sedatives with a spasm
-            label</strong>, not local muscle drugs.
+            Muscle spasm and neurologic spasticity can call for
+            <strong> different treatments</strong>.
           </>,
           <>
             ACP lists them as an option for{" "}

@@ -349,7 +349,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "What does an interventional pain specialist do? Compare injections, nerve blocks, ablation and stimulators, and prepare questions about risks and recovery.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2026-12-29",
     answer:
       "Interventional pain medicine uses procedures to investigate a possible source of pain or relieve symptoms. Examples include injections, nerve blocks, radiofrequency ablation and implanted stimulators. The expected benefit, risks and recovery depend on the diagnosis and the procedure.",
     faqs: [
@@ -376,7 +376,7 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         question: "What percentage of people get relief from a spinal cord stimulator, and does it wear off?",
         answer:
-          "In trials, “relief” usually means pain cut by at least half, and most well-selected candidates with nerve-type pain reach that during the temporary trial, which is why the trial comes first. Over years, benefit can fade for some people and a minority have the device removed. A 2026 meta-analysis of 669 patients found newer “burst” stimulation beat conventional stimulation by about 1.3 points on a 10-point pain scale, with no clear difference in quality of life – a real but modest edge. The best predictor of your result is your own trial week, not the brochure.",
+          "A temporary trial can show whether stimulation helps you in daily life. Studies often define success as at least 50% pain relief. Results vary by condition and device, and benefits can fade over time. Ask when to reassess the device if relief changes.",
       },
       {
         question: "Are procedures a substitute for physical therapy?",
@@ -385,6 +385,26 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      {
+        source: "NCBI Bookshelf",
+        title: "Lumbar Epidural Steroid Injection",
+        url: "https://www.ncbi.nlm.nih.gov/books/NBK470189/",
+      },
+      {
+        source: "PubMed",
+        title: "Evidence-based consensus guidelines on patient selection and trial stimulation for spinal cord stimulation therapy for chronic non-cancer pain",
+        url: "https://pubmed.ncbi.nlm.nih.gov/37001888/",
+      },
+      {
+        source: "Cleveland Clinic",
+        title: "Radiofrequency Ablation (RFA)",
+        url: "https://my.clevelandclinic.org/health/treatments/17411-radiofrequency-ablation",
+      },
+      {
+        source: "PubMed",
+        title: "ECAP-controlled closed-loop versus open-loop SCS for the treatment of chronic pain: 36-month results of the EVOKE blinded randomized clinical trial",
+        url: "https://pubmed.ncbi.nlm.nih.gov/37640452/",
+      },
       {
         source: "Ann Intern Med / PubMed",
         title:
@@ -483,7 +503,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Learn who may benefit from spinal cord stimulation, what happens during a trial and how to interpret success rates and device risks.",
     status: "sourced",
-    lastUpdated: "2026-11-25",
+    lastUpdated: "2026-12-29",
     answer:
       "A spinal cord stimulator is a small implanted device that delivers mild electrical pulses to the spinal cord, changing how pain signals are processed before they reach the brain. Its most distinctive feature is unusual in medicine: before anything is implanted, you wear a temporary trial for about a week to test whether it helps you.",
     answerFirst: [{
@@ -515,12 +535,12 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         question: "What is the trial, and why does it come first?",
         answer:
-          "Before a permanent implant, a temporary system is placed through the skin and worn for roughly a week while you go about ordinary life. If it cuts your pain by about half or more, the permanent device is likely to help too, and only then is it implanted. If it does not, nothing permanent goes in. This test-drive is the single best predictor of your result, which is why it comes first.",
+          "A temporary trial lets you assess pain and everyday activities while using the stimulator. A reduction in pain of at least 50% is a common goal. Discuss function, side effects, risks and personal goals before deciding whether to proceed.",
       },
       {
         question: "What is the success rate of a spinal cord stimulator, and does it wear off?",
         answer:
-          "Most well-selected candidates with nerve-type pain reach at least a 50% reduction during the trial week, which is the point of running it. Over years, benefit can fade for some people, and a minority have the device removed. In a randomized trial in painful diabetic neuropathy, high-frequency stimulation produced large, sustained relief that medication alone had not. Your own trial, not an average, is the best guide to what you can expect.",
+          "Success rates depend on the condition, device, outcome measured and length of follow-up. Some people lose benefit over time. A helpful trial cannot predict exactly how long relief will last.",
       },
       {
         question: "What are the newer types: high-frequency, burst, DRG, and closed-loop?",
@@ -534,6 +554,11 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      {
+        source: "PubMed",
+        title: "Evidence-based consensus guidelines on patient selection and trial stimulation for spinal cord stimulation therapy for chronic non-cancer pain",
+        url: "https://pubmed.ncbi.nlm.nih.gov/37001888/",
+      },
       {
         source: "NCBI StatPearls",
         title: "Spinal Cord Stimulator Implant",
@@ -617,7 +642,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "See how physical therapy, CBT, mindfulness and activity pacing fit into chronic pain care and what clinical trials have found.",
     status: "sourced",
-    lastUpdated: "2026-08-28",
+    lastUpdated: "2026-12-29",
     answer:
       "Physical and behavioral therapies are the active half of pain medicine – graded movement that rebuilds the body's capacity, and brain-targeted approaches like CBT and mindfulness that turn down the pain system's amplification. Their effects are modest on average but durable, side-effect-free, and compounding, which is why they hold the strongest recommendations in most chronic pain guidelines.",
     faqs: [
@@ -648,6 +673,16 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      {
+        source: "Mersey Care NHS Foundation Trust",
+        title: "Pacing",
+        url: "https://www.merseycare.nhs.uk/chronic-pain/pacing",
+      },
+      {
+        source: "PubMed",
+        title: "Effectiveness of Pacing as a Learned Strategy for People With Chronic Pain: A Systematic Review",
+        url: "https://pubmed.ncbi.nlm.nih.gov/31120836/",
+      },
       {
         source: "Cochrane / PubMed",
         title:
@@ -2056,9 +2091,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Compare lidocaine patches, capsaicin and diclofenac gel. Learn how the location of pain affects what a topical treatment can reach.",
     status: "sourced",
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-29",
     answer:
-      "Topical pain treatments act on a joint or a strip of skin you can reach. Diclofenac gel is an anti-inflammatory for osteoarthritis in listed joints and is sold over the counter. Lidocaine quiets nerve endings, mainly for post-shingles pain. Capsaicin exhausts local pain fibers. They are not a quieter pill for every pain, and gel is not first-line for a deep hip.",
+      "Topical pain treatments act on a joint or a strip of skin you can reach. Diclofenac gel is an anti-inflammatory for osteoarthritis in listed joints and is sold over the counter. Lidocaine quiets nerve endings, mainly for post-shingles pain. Capsaicin can reduce sensitivity in local nerve endings. They are not a quieter pill for every pain, and gel is not first-line for a deep hip.",
     faqs: [
       {
         question: "Does Voltaren gel work as well as an anti-inflammatory pill?",
@@ -2092,6 +2127,11 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      {
+        source: "PubMed",
+        title: "Topical capsaicin for pain management: therapeutic potential and mechanisms of action of the new high-concentration capsaicin 8% patch",
+        url: "https://pubmed.ncbi.nlm.nih.gov/21852280/",
+      },
       {
         source: "Cochrane / PubMed",
         title: "Derry et al. – Topical NSAIDs for chronic musculoskeletal pain in adults",
@@ -2151,7 +2191,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Learn why clinicians test a medial branch nerve before radiofrequency ablation and what trials found about relief from facet joint pain.",
     status: "sourced",
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-29",
     answer:
       "A diagnostic nerve block asks whether a specific structure is generating pain. Radiofrequency ablation uses heat to quiet the same small nerves, most often the medial branches to the facet joints, typically for many months to a year. The nerves regrow. The large MINT trials found no clinically important add-on versus exercise. NICE still considers denervation after a positive block.",
     faqs: [
@@ -2253,7 +2293,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Learn how results differ for radiating nerve pain, back pain and spinal stenosis, how long relief may last and what risks to discuss.",
     status: "sourced",
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-29",
     answer:
       "An epidural steroid injection puts anti-inflammatory medicine next to an irritated spinal nerve root. Reviews find a small, short-term benefit for radiating sciatica-type pain and little for ordinary back pain. NICE says do not offer spinal injections for isolated low back pain. The FDA has not approved corticosteroids for this use and warns of rare but serious neurologic events.",
     faqs: [
@@ -2289,6 +2329,11 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      {
+        source: "NCBI Bookshelf",
+        title: "Lumbar Epidural Steroid Injection",
+        url: "https://www.ncbi.nlm.nih.gov/books/NBK470189/",
+      },
       {
         source: "Ann Intern Med / PubMed",
         title:
@@ -2356,14 +2401,14 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Review the evidence on cyclobenzaprine and other muscle relaxants for acute back pain, including sedation and limits on longer use.",
     status: "sourced",
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-29",
     answer:
       "Most pills called muscle relaxants act on the brain and spinal cord, not on the muscle fiber. They are a short course for acute back or neck spasm, with drowsiness as the usual tax. ACP lists them as an option for acute low back pain if a drug is wanted. A 2021 review found the average pain drop may not be clinically important, and adding cyclobenzaprine to naproxen did not improve function at one week.",
     faqs: [
       {
         question: "Do muscle relaxants relax muscles?",
         answer:
-          "Mostly no. Cyclobenzaprine, methocarbamol, metaxalone, and similar antispasmodics sedate the central nervous system. Baclofen and dantrolene are a different family, used for true neurologic spasticity. The name describes the symptom people hope to treat, not where the drug works.",
+          "Muscle relaxants work in different ways. Some act on the central nervous system and may cause drowsiness. Ask which symptom the medicine is intended to treat and how to judge whether it helps.",
       },
       {
         question: "Do they work for back pain?",
@@ -2443,7 +2488,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Learn what to expect from steroid injections in the knee, shoulder or hip and what research shows about short-term osteoarthritis relief.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2026-12-29",
     answer:
       "A joint steroid injection puts corticosteroid into the synovial space of a knee, shoulder, hip, or smaller joint. Relief, when it comes, lasts weeks. Cochrane evidence for knee osteoarthritis is short-term. It does not rebuild cartilage, and it is a different procedure from an epidural steroid injection aimed at a nerve root.",
     faqs: [
@@ -2474,6 +2519,11 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      {
+        source: "NCBI Bookshelf",
+        title: "Lumbar Epidural Steroid Injection",
+        url: "https://www.ncbi.nlm.nih.gov/books/NBK470189/",
+      },
       {
         source: "Cochrane / PubMed",
         title: "Jüni et al. – Intra-articular corticosteroid for knee osteoarthritis",
@@ -2759,7 +2809,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Learn how a pump delivers medicine into spinal fluid, when it is considered for cancer pain and what to ask about refills and device risks.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2026-12-29",
     answer:
       "An intrathecal pump delivers medicine through a catheter into the spinal fluid so a small dose can act at the cord. The best evidence is in cancer pain that outruns pills. Morphine-class drugs and ziconotide are the labeled options. Infection, catheter failure, and granuloma are the hardware risks. If use of these medicines has become hard to control, the SAMHSA helpline is 1-800-662-4357.",
     faqs: [
@@ -2790,6 +2840,11 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      {
+        source: "Johns Hopkins Medicine",
+        title: "Intrathecal Pain Pump",
+        url: "https://www.hopkinsmedicine.org/health/expert-qa/intrathecal-pain-pump",
+      },
       {
         source: "J Clin Oncol / PubMed",
         title:
@@ -2959,7 +3014,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Explore how movement affects the nervous system, what trials show for chronic low back pain and why sticking with activity matters.",
     status: "sourced",
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-29",
     answer:
       "Exercise treats pain by turning on the body's own dampening chemistry, rebuilding muscle that cushions joints, and teaching a sensitized nervous system that movement is not a threat. Hayden's 2021 Cochrane review found moderate-certainty evidence that exercise reduces pain in chronic low back pain versus no treatment or usual care. Guidelines put it first. The form you will repeat is the one that works.",
     faqs: [
@@ -2985,6 +3040,11 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      {
+        source: "Mersey Care NHS Foundation Trust",
+        title: "Pacing",
+        url: "https://www.merseycare.nhs.uk/chronic-pain/pacing",
+      },
       {
         source: "Cochrane / PubMed",
         title: "Hayden et al. – Exercise therapy for chronic low back pain",
@@ -3019,7 +3079,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Learn how the boom-bust cycle develops and how activity pacing uses a steady baseline and planned increases to manage daily tasks.",
     status: "sourced",
-    lastUpdated: "2026-11-27",
+    lastUpdated: "2026-12-29",
     answer:
       "Pacing is staying active without the boom-bust cycle: find a baseline you can repeat on a bad day, keep it with dull consistency, then increase on a schedule. NICE's low-back guideline is built around staying active. Pacing is how staying active survives real life. It is not the same as doing less forever.",
     faqs: [
@@ -3045,6 +3105,16 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      {
+        source: "Mersey Care NHS Foundation Trust",
+        title: "Pacing",
+        url: "https://www.merseycare.nhs.uk/chronic-pain/pacing",
+      },
+      {
+        source: "PubMed",
+        title: "Effectiveness of Pacing as a Learned Strategy for People With Chronic Pain: A Systematic Review",
+        url: "https://pubmed.ncbi.nlm.nih.gov/31120836/",
+      },
       {
         source: "NICE",
         title: "Low back pain and sciatica in over 16s: assessment and management (NG59)",

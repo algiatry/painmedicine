@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import type { Article } from "@/lib/understanding";
 import AnswerFirst from "@/components/AnswerFirst";
 import EvidenceTable from "@/components/EvidenceTable";
@@ -31,12 +32,13 @@ function TrialPathwayFigure() {
     {
       n: "3",
       title: "Decision",
-      body: ["About half or more relief:", "implant. If not: remove it."],
+      body: ["Review relief and function", "Discuss risks and goals"],
       x: 480,
     },
   ];
   return (
-    <Figure caption="The pathway that sets this therapy apart. A temporary trial lets you test the effect in ordinary life before anything permanent is placed, and a weak trial is a reason not to implant. Adapted from the StatPearls overview of spinal cord stimulator implantation.">
+    <Figure sources={figureSources.stimulatorTrial}
+      caption="A temporary trial lets you assess pain and daily activities before deciding about a permanent implant. A reduction in pain of at least 50% is a common trial goal. Discuss function, side effects and your priorities with the care team. A successful trial cannot guarantee lasting relief.">
       <svg
         role="img"
         aria-labelledby="scs-path-title scs-path-desc"
@@ -46,8 +48,8 @@ function TrialPathwayFigure() {
         <title id="scs-path-title">The trial-first pathway</title>
         <desc id="scs-path-desc">
           Three stages left to right: evaluation, a temporary week-long trial
-          worn at home, and a decision in which about half or more pain relief
-          leads to a permanent implant while a weak result ends in removal.
+          worn at home, and a discussion of pain relief, function, risks
+          and personal goals before deciding whether to proceed.
         </desc>
         {steps.map((s, i) => (
           <g key={s.n}>
@@ -136,7 +138,7 @@ function EvidenceFigure() {
         y: 30,
       },
       {
-        title: "Pain after spine surgery",
+        title: "Chronic back and leg pain",
         body: ["Closed-loop beat open-loop", "in the blinded EVOKE trial"],
         x: 20,
         y: 150,
@@ -149,7 +151,8 @@ function EvidenceFigure() {
       },
     ];
   return (
-    <Figure caption="Where the randomized evidence is strongest, and the trials behind it. The device has the best support in nerve-type pain; a 2026 meta-analysis found burst stimulation modestly ahead of conventional stimulation on pain, without a clear quality-of-life difference.">
+    <Figure sources={figureSources.stimulatorStudies}
+      caption="These trials studied different conditions and stimulation methods. The burst comparison pools results across studies. The review found a difference in average pain scores but no clear difference in quality of life. These results cannot rank devices for an individual.">
       <svg
         role="img"
         aria-labelledby="scs-ev-title scs-ev-desc"
@@ -160,7 +163,7 @@ function EvidenceFigure() {
         <desc id="scs-ev-desc">
           Four cards: painful diabetic neuropathy supported by a 10 kHz
           randomized trial; complex regional pain syndrome supported by the
-          Kemler and ACCURATE trials; pain after spine surgery, where
+          Kemler and ACCURATE trials; chronic back and leg pain, where
           closed-loop stimulation beat open-loop in the EVOKE trial; and a
           comparison showing burst stimulation about 1.3 points better than
           conventional on a 10-point scale, with no clear quality-of-life gap.
@@ -220,8 +223,7 @@ export default function SpinalCordStimulation({ article }: { article: Article })
         items={[
           <>
             You <strong>test-drive it before you commit</strong>: a temporary
-            trial worn for about a week decides whether a permanent device goes
-            in.
+            trial can help you and your clinician decide whether to proceed.
           </>,
           <>
             The evidence is strongest for <strong>nerve-type pain</strong>:
@@ -235,7 +237,7 @@ export default function SpinalCordStimulation({ article }: { article: Article })
           <>
             Newer designs, including{" "}
             <strong>high-frequency, burst, DRG, and closed-loop</strong>{" "}
-            stimulation, improve on the original in blinded trials.
+            stimulation, have been studied in different patient groups.
           </>,
         ]}
       />
@@ -267,11 +269,10 @@ export default function SpinalCordStimulation({ article }: { article: Article })
         permanent is placed, a clinician threads temporary leads through a
         needle, connects them to an external generator, and sends you home for
         roughly a week to live with the stimulation during ordinary activity.
-        If your pain drops by about half or more, the permanent device is likely
-        to help, and only then is it implanted in a short procedure. If the
-        trial does not deliver, the leads come out and nothing permanent goes
-        in. That week is the single best predictor of how you will do, which is
-        why no reputable program skips it.
+        Before the trial, choose an activity you want to assess, such as
+        walking to a nearby store. Review changes in pain and function
+        together with your clinician. Ask what happens if the trial is
+        uncomfortable or the benefit fades.
       </P>
 
       <AnswerFirst blocks={article.answerFirst} id="who-and-evidence" />
@@ -291,10 +292,8 @@ export default function SpinalCordStimulation({ article }: { article: Article })
         </Link>
         , the therapy earned its reputation through the Kemler trial and, later,
         dorsal root ganglion stimulation in the ACCURATE study. Pain that
-        continues after spine surgery is the third established territory. Across
-        these uses, most well-selected candidates reach at least a 50% reduction
-        during the trial, and that result, not a brochure average, is the number
-        that matters for you.
+        continues after spine surgery is the third established territory. The
+        results of a trial in one condition may not apply to another.
       </P>
 
       <H2 id="newer-devices">The newer devices</H2>

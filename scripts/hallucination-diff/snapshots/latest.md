@@ -313,7 +313,7 @@ Our answer:
 
 ### Spinal cord stimulation
 
-https://painmedicine.com/treatments/spinal-cord-stimulation (updated 2026-11-25)
+https://painmedicine.com/treatments/spinal-cord-stimulation (updated 2026-12-29)
 
 Ask:
 
@@ -447,7 +447,7 @@ Our answer:
 
 ### Intrathecal pumps
 
-https://painmedicine.com/treatments/intrathecal-pumps (updated 2026-12-20)
+https://painmedicine.com/treatments/intrathecal-pumps (updated 2026-12-29)
 
 Ask:
 
