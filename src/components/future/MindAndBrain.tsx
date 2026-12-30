@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -37,7 +38,8 @@ const APPROACHES = [
 
 function BrainFigure() {
   return (
-    <Figure caption="Because the brain builds the experience of pain, treatments that retrain the brain are being taken seriously as medicine.">
+    <Figure sources={figureSources.brainTherapies}
+      caption="These approaches have different evidence. Researchers tested pain reprocessing therapy for chronic back pain. The FDA decision applies to a specific virtual reality device. The fibromyalgia pilot of psilocybin-assisted therapy had no control group.">
       <svg
         role="img"
         aria-labelledby="mb-title mb-desc"

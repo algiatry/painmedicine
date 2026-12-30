@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { JournalSequence } from "@/components/science/JournalFigure";
@@ -7,7 +8,8 @@ function LevelsFigure() {
     <JournalSequence
       title="Where neuromodulation acts"
       description="The location of each stimulation technique, shown from the brain to the peripheral nerves."
-      caption="Neuromodulation now acts at every level of the pain pathway, from the brain down to a single peripheral nerve."
+      sources={figureSources.stimulationSites}
+      caption="These techniques target different parts of the nervous system. The studies involved different conditions and devices. Their placement in this diagram does not rank their effectiveness."
       stages={[
         { name: "Brain", lines: ["Noninvasive rTMS", "Magnetic pulses through a scalp coil"] },
         { name: "Spinal cord", lines: ["Spinal cord stimulation (SCS)", "Includes 10 kHz and closed-loop systems"] },

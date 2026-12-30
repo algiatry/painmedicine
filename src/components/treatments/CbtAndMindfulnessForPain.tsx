@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -25,10 +26,8 @@ export default function CbtAndMindfulnessForPain() {
             disability.
           </>,
           <>
-            Cherkin&rsquo;s JAMA trial found{" "}
-            <strong>MBSR and CBT both beat usual care</strong> for
-            chronic low back pain, with gains at a year, and no
-            meaningful difference between them.
+            In a trial of chronic low back pain, more people improved with
+            <strong> MBSR or CBT</strong> than with usual care at 26 weeks.
           </>,
           <>
             ACT and CBT for insomnia are cousins, not replacements.
@@ -42,7 +41,8 @@ export default function CbtAndMindfulnessForPain() {
           </>,
         ]}
       />
-      <Figure caption="CBT works the thoughts and behaviors that amplify pain. Mindfulness works attention. Same nervous system, two training methods. Cherkin found them statistically tied.">
+      <Figure sources={figureSources.mindfulness}
+      caption="In a trial of chronic low back pain, more people improved with either mindfulness-based stress reduction or cognitive behavioral therapy than with usual care at 26 weeks. The study found no statistically significant difference between the two programs. That does not establish equivalence.">
         <svg role="img" aria-labelledby="cbt-title cbt-desc" viewBox="0 0 700 140" className="mx-auto block h-auto w-full max-w-3xl">
           <title id="cbt-title">CBT and mindfulness</title>
           <desc id="cbt-desc">Two panels for CBT and MBSR, both pointing at the pain system.</desc>
@@ -60,9 +60,9 @@ export default function CbtAndMindfulnessForPain() {
         therapies for chronic pain (excluding headache) found CBT
         produced small to moderate benefits for pain, disability, and
         mood versus usual treatment. Cherkin randomized adults with
-        chronic low back pain to MBSR, CBT, or usual care: both active
-        arms beat usual care on function and pain at 26 and 52 weeks,
-        and they did not differ from each other in a way that mattered.
+        chronic low back pain to MBSR, CBT, or usual care. At 26 weeks,
+        more participants in each program reported meaningful improvement
+        in function and how much pain bothered them than in usual care.
         Acceptance and commitment therapy aims at a life that has
         shrunk, without waiting for pain to leave first. CBT for
         insomnia treats the{" "}

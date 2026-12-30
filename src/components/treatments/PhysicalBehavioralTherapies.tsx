@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -11,7 +12,8 @@ const link =
  */
 function LeversFigure() {
   return (
-    <Figure caption="Why one page covers both: physical and behavioral therapies pull two levers on the same pain system – movement rebuilds what the body can do, and brain-targeted work turns down the system's amplification. Most successful plans pull both.">
+    <Figure sources={figureSources.rehabilitation}
+      caption="Movement and behavioral approaches can address different goals, such as walking farther or managing a flare. The dial illustrates one way to think about these goals. Benefits vary by person and condition.">
       <svg
         role="img"
         aria-labelledby="lev-title lev-desc"
