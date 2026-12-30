@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import type { Article } from "@/lib/understanding";
 import AnswerFirst from "@/components/AnswerFirst";
 import EvidenceTable from "@/components/EvidenceTable";
@@ -11,7 +12,8 @@ const link =
 
 export function WiringFigure() {
   return (
-    <Figure caption="A damaged nerve can send pain signals without a new injury. This example shows disrupted insulation around a nerve fiber, one of several possible changes in neuropathic pain."
+    <Figure sources={figureSources.nerveDamage}
+      caption="A damaged nerve can send pain signals without a new injury. This example shows disrupted insulation around a nerve fiber, one of several possible changes in neuropathic pain."
       source={{ label: "Guide references", href: "/conditions/neuropathic-pain#refs-heading" }}>
       <NerveGuide kind="neuropathy" />
     </Figure>
@@ -21,6 +23,7 @@ export function WiringFigure() {
 function StockingGloveFigure() {
   return (
     <Figure
+      sources={figureSources.lengthDependent}
       caption="In length-dependent peripheral neuropathy, symptoms often begin in both feet and can spread up the legs. Hands may become involved later. Other forms of nerve damage can follow different patterns."
       source={{ label: "Guide references", href: "/conditions/neuropathic-pain#refs-heading" }}
     >

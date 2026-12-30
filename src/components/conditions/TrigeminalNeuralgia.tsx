@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -8,7 +9,8 @@ const link =
 
 export function BranchesFigure() {
   return (
-    <Figure caption="The trigeminal nerve carries feeling from the face through three branches. Trigeminal neuralgia most often strikes the middle and lower branches (the cheek, teeth, gums, and jaw) on one side.">
+    <Figure sources={figureSources.facialBranches}
+      caption="The trigeminal nerve carries feeling from the face through three branches. Trigeminal neuralgia most often strikes the middle and lower branches (the cheek, teeth, gums, and jaw) on one side.">
       <svg
         role="img"
         aria-labelledby="tn-title tn-desc"

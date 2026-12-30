@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import GlossaryLink from "@/components/GlossaryLink";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
@@ -37,7 +38,8 @@ export function SignsFigure() {
     },
   ];
   return (
-    <Figure caption="The four sign categories of the Budapest diagnostic criteria. CRPS is pain out of proportion plus a limb that visibly changes – the diagnosis is made from the pattern, not from any single test.">
+    <Figure sources={figureSources.budapest}
+      caption="The Budapest criteria group signs and symptoms into four categories. Clinicians consider what the person reports, what they find on examination and whether another condition better explains the symptoms. The illustration alone cannot establish a CRPS diagnosis.">
       <svg
         role="img"
         aria-labelledby="signs-title signs-desc"

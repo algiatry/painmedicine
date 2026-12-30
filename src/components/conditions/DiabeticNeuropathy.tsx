@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import { NerveGuide } from "../science/NervePlate";
 import VisitQuestions from "./VisitQuestions";
 import Link from "next/link";
@@ -9,6 +10,7 @@ const link =
 export function LengthFigure() {
   return (
     <Figure
+      sources={figureSources.diabeticPattern}
       caption="Diabetic peripheral neuropathy often affects both feet first. Burning and reduced sensation can occur in the same foot. Hands may be affected later."
       source={{ label: "Guide references", href: "/conditions/diabetic-neuropathy#refs-heading" }}
     >

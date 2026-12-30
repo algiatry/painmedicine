@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -12,7 +13,8 @@ const link =
  */
 export function WidespreadFigure() {
   return (
-    <Figure caption="The fibromyalgia map: pain on both sides of the body, above and below the waist, and the sites shift over weeks. The distribution itself is the diagnostic clue: no injury produces this pattern, but a sensitized pain system does.">
+    <Figure sources={figureSources.widespread}
+      caption="The markers show one example of widespread pain. Clinicians also ask about symptom duration, fatigue, sleep and thinking. A body map alone cannot diagnose fibromyalgia or rule out other causes.">
       <svg
         role="img"
         aria-labelledby="wide-title wide-desc"
