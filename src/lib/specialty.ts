@@ -27,7 +27,7 @@ export const SPECIALTY_ARTICLES: Article[] = [
     seoTitle: "When Should You See a Pain Specialist?",
     description: "Pain disrupting sleep or work? Learn when to ask for a pain specialist referral, when to seek urgent care and what to ask if advised to wait.",
     status: "sourced",
-    lastUpdated: "2026-12-22",
+    lastUpdated: "2026-12-29",
     answer: "Ask about a pain specialist if pain is severe, keeps interrupting daily life or remains hard to manage despite treatment. You can raise the question before three months. New or worsening symptoms may need assessment sooner than a routine referral.",
     faqs: [
       { question: "Can I ask for a referral at my first appointment?", answer: "Yes. Describe the severity and impact of your pain. Your clinician can discuss which service might help and whether an assessment or treatment is needed first." },
@@ -44,7 +44,25 @@ export const SPECIALTY_ARTICLES: Article[] = [
       { source: "NHS", title: "Symptoms of a stroke", url: "https://www.nhs.uk/conditions/stroke/symptoms/" },
       { source: "NHS", title: "Back pain", url: "https://www.nhs.uk/conditions/back-pain/" },
       { source: "NHS", title: "Joint pain", url: "https://www.nhs.uk/symptoms/joint-pain/" },
+      { source: "PubMed", title: "Waiting for multidisciplinary chronic pain services: A prospective study over 2.5 years", url: "https://pubmed.ncbi.nlm.nih.gov/29322830/" },
     ],
+    answerFirst: [{
+      id: "timing",
+      question: "Do I have to wait three months?",
+      answer: "You can ask about a referral before three months, especially if pain disrupts sleep, work or basic activities. The three-month mark helps describe chronic pain. Clinic and insurance requirements vary. Ask who will reassess you while you wait and which changes need urgent attention.",
+      requiredQualifiers: ["before three months", "requirements vary"],
+    }],
+    studyTable: {
+      kind: "studies",
+      id: "timing-study",
+      caption: "Waiting for pain care",
+      rows: [{
+        topic: "Australian waiting list study",
+        measure: "Researchers followed 339 people waiting for one Australian pain service. Over longer waits, pain interfered more with daily life even though pain intensity did not increase.",
+        limit: "This observational study cannot set a safe waiting period for an individual.",
+        source: "https://pubmed.ncbi.nlm.nih.gov/29322830/",
+      }],
+    },
     related: [
       { title: "Choosing a specialist", href: "/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain", blurb: "Compare specialties and check referral requirements." },
       { title: "What a pain doctor does", href: "/what-is-pain-medicine/what-does-a-pain-management-doctor-do", blurb: "See how a specialist can help review a treatment plan." },
@@ -58,7 +76,7 @@ export const SPECIALTY_ARTICLES: Article[] = [
     seoTitle: "What Kind of Doctor Should I See for Pain?",
     description: "Compare pain specialists, neurologists, rheumatologists, physiatrists and orthopedists. Learn where to start and how to ask for a referral.",
     status: "sourced",
-    lastUpdated: "2026-12-22",
+    lastUpdated: "2026-12-29",
     answer: "For nonurgent pain with no clear cause, primary care is a good place to start. The right specialist depends on what you need help with, such as identifying a nerve problem, restoring movement or managing persistent pain.",
     faqs: [
       { question: "Can I see a pain specialist without a referral?", answer: "It depends on the clinic and your health plan. Ask the office what records it requires and check with your insurer before scheduling." },
@@ -74,7 +92,25 @@ export const SPECIALTY_ARTICLES: Article[] = [
       { source: "ABMS", title: "American Board of Anesthesiology: pain medicine", url: "https://abms.org/member-board/american-board-of-anesthesiology/" },
       { source: "HealthCare.gov", title: "Referral", url: "https://www.healthcare.gov/glossary/referral/" },
       { source: "HealthCare.gov", title: "Prior authorization", url: "https://www.healthcare.gov/glossary/prior-authorization/" },
+      { source: "PubMed", title: "Comparison of stratified primary care management for low back pain with current best practice (STarT Back): a randomised controlled trial", url: "https://pubmed.ncbi.nlm.nih.gov/21963002/" },
     ],
+    answerFirst: [{
+      id: "referral",
+      question: "Do I need a referral?",
+      answer: "Check with both the clinic and your health plan before booking. Ask whether the specific clinician and location are in network, whether you need a referral and what records to send. Prior authorization is a separate step. Approval does not guarantee payment for a visit or procedure.",
+      requiredQualifiers: ["both the clinic and your health plan", "does not guarantee payment"],
+    }],
+    studyTable: {
+      kind: "studies",
+      id: "referral-study",
+      caption: "Matching care to back pain needs",
+      rows: [{
+        topic: "STarT Back trial",
+        measure: "An English trial assigned 851 people with back pain to care matched to their risk of ongoing disability or to usual care. Researchers compared disability scores over time.",
+        limit: "The study tested a care pathway for back pain. It cannot identify the right specialist for every type of pain.",
+        source: "https://pubmed.ncbi.nlm.nih.gov/21963002/",
+      }],
+    },
     related: [
       { title: "The pain team", href: "/what-is-pain-medicine/the-pain-team", blurb: "Explore how different professionals work together." },
       { title: "Choosing a pain clinic", href: "/what-is-pain-medicine/pain-clinics-vs-pain-medicine", blurb: "Compare services and questions to ask." },
@@ -88,7 +124,7 @@ export const SPECIALTY_ARTICLES: Article[] = [
     seoTitle: "What Does a Pain Management Doctor Do?",
     description: "Learn how a pain doctor evaluates symptoms, decides whether tests could help, discusses treatments and tracks progress with you at follow-up.",
     status: "sourced",
-    lastUpdated: "2026-12-22",
+    lastUpdated: "2026-12-29",
     answer: "A pain management doctor evaluates what may be causing pain and helps you choose a plan for relief and daily activities. They may review medicines, coordinate rehabilitation, recommend a test or discuss a procedure. Ask who will follow up and how you will judge progress.",
     faqs: [
       { question: "Does seeing a pain doctor mean I need injections?", answer: "No. Your options depend on your symptoms, goals and the services the clinic offers. Ask about the purpose of any proposed injection, possible benefits and harms, and alternatives." },
@@ -102,7 +138,25 @@ export const SPECIALTY_ARTICLES: Article[] = [
       { source: "NHS", title: "How to get NHS help for your pain", url: "https://www.nhs.uk/live-well/pain/how-to-get-nhs-help-for-your-pain/" },
       { source: "RadiologyInfo.org", title: "Nerve block", url: "https://www.radiologyinfo.org/en/info/nerveblock" },
       { source: "CDC", title: "Clinical practice guideline for prescribing opioids for pain, 2022", url: "https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm" },
+      { source: "PubMed", title: "Development and initial validation of the PEG, a three-item scale assessing pain intensity and interference", url: "https://pubmed.ncbi.nlm.nih.gov/19418100/" },
     ],
+    answerFirst: [{
+      id: "assessment",
+      question: "How does the doctor assess my pain?",
+      answer: "A pain doctor may ask how your symptoms began, examine movement and sensation, and review previous treatments. Bring a medication list and one activity you want to regain. A pain score alone cannot show how your day has changed. Ask how you will measure progress together.",
+      requiredQualifiers: ["may ask", "score alone cannot"],
+    }],
+    studyTable: {
+      kind: "studies",
+      id: "assessment-study",
+      caption: "Tracking daily function",
+      rows: [{
+        topic: "PEG questionnaire",
+        measure: "Researchers tested three questions about pain intensity, enjoyment of life and general activity in two groups of patients.",
+        limit: "The PEG can help track changes. It cannot diagnose the cause of pain or choose a treatment.",
+        source: "https://pubmed.ncbi.nlm.nih.gov/19418100/",
+      }],
+    },
     related: [
       { title: "Choosing a specialist", href: "/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain", blurb: "Compare specialties and plan a referral." },
       { title: "Your first visit", href: "/what-is-pain-medicine/your-first-visit", blurb: "Prepare records and questions for your appointment." },
@@ -382,25 +436,13 @@ export const SPECIALTY_ARTICLES: Article[] = [
     description:
       "Learn the difference between a clinic name and board certification in pain medicine. See what to ask about training, safety and follow-up care.",
     status: "sourced",
-    lastUpdated: LAST_UPDATED,
+    lastUpdated: "2026-12-29",
     answer:
-      "“Pain clinic” is not a protected term – anyone can use it. Pain medicine is a board-certified specialty with verifiable credentials. The real thing shows five signals: fellowship-trained physicians you can verify through the ABMS, a thorough first evaluation, team-based multimodal care, guideline-following safety habits, and open coordination with your primary care clinician.",
+      "Ask who will evaluate you, how to verify their training and who will follow up. Check the physician’s license and board certification separately. Before booking, ask what the visit costs, which records the clinic needs and how it will share the plan with your usual clinician.",
     faqs: [
-      {
-        question: "Is every “pain clinic” run by a pain specialist?",
-        answer:
-          "No. The phrase carries no licensing weight of its own, so it covers everything from academic interdisciplinary centers to storefronts. The fastest way through the ambiguity is to check the physician, not the sign: the ABMS's free lookup verifies pain medicine subspecialty certification in minutes.",
-      },
-      {
-        question: "What credentials should I look for?",
-        answer:
-          "The ABMS-recognized standard: board certification in pain medicine through one of six ABMS member boards, all built on a 12-month ACGME-accredited fellowship and one shared exam. Other pain credentials exist outside the ABMS system; they are not equivalent to the ACGME/ABMS pathway, though some experienced clinicians hold them alongside their primary certification.",
-      },
-      {
-        question: "What does careful prescribing look like at a good practice?",
-        answer:
-          "Openness plus safety habits: risks and benefits discussed plainly, the state prescription-monitoring database checked, naloxone offered where appropriate, sometimes toxicology testing – the practices in the CDC's 2022 guideline, applied routinely to everyone. A practice that pairs careful prescribing with non-drug options and coordinates with your primary care clinician is showing you its quality.",
-      },
+      { question: "Is every pain clinic run by a pain specialist?", answer: "A clinic name cannot tell you who will evaluate you. Ask for the clinician’s name, professional role and training before booking." },
+      { question: "What credentials should I look for?", answer: "For a US physician, check the state medical board for license status and any public disciplinary actions. If the physician lists board certification in pain medicine, confirm that specific credential with the issuing board." },
+      { question: "What should I ask about prescribing?", answer: "Ask what benefit to expect, how the team checks for side effects and interactions, and who handles refills. Confirm when you will review the plan together." },
     ],
     references: [
       {
@@ -429,7 +471,27 @@ export const SPECIALTY_ARTICLES: Article[] = [
         title: "How to find out if a physician is licensed and board certified",
         url: "https://support.nlm.nih.gov/knowledgebase/article/KA-04429/en-us",
       },
+      { source: "FSMB", title: "Contact a State Medical Board", url: "https://www.fsmb.org/contact-a-state-medical-board" },
+      { source: "ABMS", title: "Certification Matters", url: "https://www.certificationmatters.org/" },
+      { source: "PubMed", title: "Collaborative care for chronic pain in primary care: a cluster randomized trial", url: "https://pubmed.ncbi.nlm.nih.gov/19318652/" },
     ],
+    answerFirst: [{
+      id: "training",
+      question: "How can I check a pain physician’s credentials?",
+      answer: "Ask for the physician’s full name, practice location and certifying board. In the US, check the state medical board for license status and public disciplinary information. Check board certification separately and look for Pain Medicine by name. A clinic name alone cannot confirm either credential.",
+      requiredQualifiers: ["separately", "cannot confirm either credential"],
+    }],
+    studyTable: {
+      kind: "studies",
+      id: "training-study",
+      caption: "Coordinated care",
+      rows: [{
+        topic: "Collaborative care trial",
+        measure: "Researchers compared collaborative care with usual care for 401 patients at five US Veterans Affairs primary care clinics. The team tracked symptoms and shared recommendations with clinicians.",
+        limit: "This trial studied a care model. It cannot verify a physician’s credentials or rate a particular clinic.",
+        source: "https://pubmed.ncbi.nlm.nih.gov/19318652/",
+      }],
+    },
     related: [
       {
         title: "Find help",

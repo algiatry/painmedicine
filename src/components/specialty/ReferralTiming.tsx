@@ -1,9 +1,12 @@
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
+import type { Article } from "@/lib/understanding";
 import Link from "next/link";
 import { H2, P } from "../science/Figure";
 
 const link = "font-semibold text-brand-strong underline underline-offset-4";
 
-export default function ReferralTiming() {
+export default function ReferralTiming({ article }: { article: Article }) {
   return (
     <div>
       <H2 id="urgent">What should I do before waiting for a referral?</H2>
@@ -21,13 +24,8 @@ export default function ReferralTiming() {
         for more warning signs.
       </P>
 
-      <H2 id="timing">Do I have to wait three months?</H2>
-      <P>
-        No. Three months is a common threshold for describing{" "}
-        <Link className={link} href="/understanding-pain/acute-vs-chronic-pain">chronic pain</Link>.
-        You can discuss a referral earlier. Individual clinics and health
-        plans may have their own requirements.
-      </P>
+      <AnswerFirst blocks={article.answerFirst} id="timing" />
+
       <P>
         For example, UK guidance from NICE says clinicians can consider
         referral for adults with <Link className={link} href="/conditions/neuropathic-pain">nerve pain</Link>{" "}
@@ -35,6 +33,8 @@ export default function ReferralTiming() {
         limits daily life, including sleep. The clinician may suggest a pain
         service, a specialist in the underlying condition or both.
       </P>
+
+      <P>Ask how the clinic defines <Link className={link} href="/understanding-pain/acute-vs-chronic-pain">chronic pain</Link> and what information it needs from your clinician.</P>
 
       <H2 id="signs">What makes a pain consultation worth discussing?</H2>
       <P>
@@ -78,6 +78,8 @@ export default function ReferralTiming() {
           compare specialties and referral requirements
         </Link>.
       </P>
+
+      <EvidenceTable table={article.studyTable} />
 
       <H2 id="review">What if the answer is “let’s wait”?</H2>
       <P>

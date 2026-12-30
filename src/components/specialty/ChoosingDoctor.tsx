@@ -1,9 +1,12 @@
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
+import type { Article } from "@/lib/understanding";
 import Link from "next/link";
 import { H2, P } from "../science/Figure";
 
 const link = "font-semibold text-brand-strong underline underline-offset-4";
 
-export default function ChoosingDoctor() {
+export default function ChoosingDoctor({ article }: { article: Article }) {
   return (
     <div>
       <H2 id="start">Who should I call first?</H2>
@@ -67,20 +70,13 @@ export default function ChoosingDoctor() {
         </Link>.
       </P>
 
-      <H2 id="referral">Do I need a referral?</H2>
+      <AnswerFirst blocks={article.answerFirst} id="referral" />
+      <EvidenceTable table={article.studyTable} />
       <P>
-        In the United States, check with both your health plan and the
-        specialist’s office. A <strong>referral</strong> is a request from
-        your primary care clinician to see a specialist or get a service.
-        Some plans require one. The clinic may also need records before
-        scheduling.
-      </P>
-      <P>
-        <strong>Prior authorization</strong> is a separate approval from
-        your health plan that may be required for a particular service.
-        Ask whether the clinician and location are in network, whether the
-        visit needs a referral or approval, and what you may owe. If a
-        procedure comes up later, check coverage for that separately.
+        For a US plan, ask the insurer, “Does this visit require a referral
+        from primary care? Do I need separate approval for tests or procedures?”
+        Ask the office to confirm it received your records and give you an
+        estimate of your share of the cost.
       </P>
 
       <H2 id="request">How do I ask for a referral?</H2>

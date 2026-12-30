@@ -122,3 +122,27 @@ test("symptom guides retain diagnostic caveats and put urgent care before study 
     }
   }
 });
+
+test("specialist guides connect visit preparation to the relevant study and credential checks", () => {
+  const studies = [
+    ["when-to-see-a-pain-specialist", "29322830"],
+    ["what-kind-of-doctor-should-i-see-for-pain", "21963002"],
+    ["what-does-a-pain-management-doctor-do", "19418100"],
+    ["pain-clinics-vs-pain-medicine", "19318652"],
+  ] as const;
+  for (const [slug, pmid] of studies) {
+    const article = structured.find(a => a.slug === slug);
+    assert.ok(article?.answerFirst?.length && article.studyTable, slug);
+    const html = renderToStaticMarkup(createElement(ARTICLE_BODIES[slug], { article }));
+    assert.ok(html.includes('href="/visit-checklist"'), slug);
+    assert.ok(html.slice(html.indexOf("<table"), html.indexOf("</table>")).includes(
+      'href="https://pubmed.ncbi.nlm.nih.gov/' + pmid + '/"'), slug);
+    if (slug === "when-to-see-a-pain-specialist") {
+      assert.ok(html.slice(0, html.indexOf("<table")).includes('id="urgent"'));
+    }
+    if (slug === "pain-clinics-vs-pain-medicine") {
+      assert.ok(html.includes('href="https://www.fsmb.org/contact-a-state-medical-board"'));
+      assert.ok(html.includes('href="https://www.certificationmatters.org/"'));
+    }
+  }
+});

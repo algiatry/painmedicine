@@ -21,9 +21,9 @@ const DIRECTORIES = [
       "The public tool from the American Board of Medical Specialties to check whether a doctor is board certified.",
   },
   {
-    name: "ABMS – Verify Certification",
-    url: "https://www.abms.org/board-certification/verify-certification/",
-    blurb: "Confirm a physician's board certification directly with ABMS.",
+    name: "Federation of State Medical Boards",
+    url: "https://www.fsmb.org/contact-a-state-medical-board",
+    blurb: "Find your state medical board and follow its license lookup link.",
   },
   {
     name: "ABPMR Physician Search",
@@ -41,7 +41,7 @@ const DIRECTORIES = [
 
 const RED_FLAGS = [
   "Prescribes strong opioids on a first visit with no exam, records, or clear diagnosis.",
-  "Operates cash-only, avoids insurance, and keeps few or no records.",
+  "Will not explain fees or say how to obtain a copy of your records.",
   "Guarantees a cure, or promises to eliminate your pain completely.",
   "Offers the same treatment to everyone, or skips a physical exam entirely.",
   "Discourages second opinions or talking to your other clinicians.",
@@ -100,15 +100,14 @@ export default function FindHelpPage() {
         <HelpPanels>
           <section id="certified" tabIndex={-1} aria-labelledby="certified-title" className="rounded-xl border border-line bg-surface p-5 sm:p-9">
             <h2 id="certified-title" className="text-2xl sm:text-[1.75rem] font-bold tracking-tight text-ink">
-              Start with board certification
+              Check the license and board certification
             </h2>
             <p className="mt-4 text-body">
-              Pain medicine is a recognized subspecialty. The strongest signal of a
-              qualified physician is <strong>board certification</strong> – completed
-              fellowship training and a passed certifying exam, most often entered
-              through anesthesiology, physical medicine &amp; rehabilitation,
-              neurology, or psychiatry. You can verify any doctor&rsquo;s
-              certification yourself, for free, at the sources below.
+              Ask for the full name of the physician you will see. Check their
+              license with the medical board in the state where they practice.
+              Separately, check the specialty listed by the certifying board.
+              If you cannot find a match, ask the office which board issued the
+              certification and verify it directly with that board.
             </p>
             <p>
               <Link className={link} href="/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain">

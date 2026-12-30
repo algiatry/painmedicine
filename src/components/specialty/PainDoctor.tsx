@@ -1,9 +1,12 @@
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
+import type { Article } from "@/lib/understanding";
 import Link from "next/link";
 import { H2, P } from "../science/Figure";
 
 const link = "font-semibold text-brand-strong underline underline-offset-4";
 
-export default function PainDoctor() {
+export default function PainDoctor({ article }: { article: Article }) {
   return (
     <div>
       <P>
@@ -13,18 +16,17 @@ export default function PainDoctor() {
         </Link>.
       </P>
 
-      <H2 id="assessment">How does the doctor assess my pain?</H2>
+      <AnswerFirst blocks={article.answerFirst} id="assessment" />
+
       <P>
         Imagine you have back and leg pain. You used to walk your child to
         school, but now you stop twice on the way. That detail gives the
         doctor a starting point for the exam and a way to judge progress later.
       </P>
       <P>
-        The doctor asks where the pain starts, how far it travels, what brings
-        it on and what happens when you stop walking. They may watch you move
-        and check strength, reflexes and sensation. They also review previous
-        reports and ask which treatments helped, which caused problems and
-        how pain affects sleep and daily life.
+        Bring a short timeline, previous reports and the names of treatments
+        that helped or caused side effects. Note how far you can walk before
+        stopping and how long you need to rest afterward.
       </P>
       <P>
         You can ask, “What do you think is causing this, and what are you
@@ -89,6 +91,8 @@ export default function PainDoctor() {
         earlier call. A <Link className={link} href="/pain-diary">weekly pain diary</Link>{" "}
         can help you compare ordinary days with difficult ones.
       </P>
+
+      <EvidenceTable table={article.studyTable} />
 
       <H2 id="coordination">Who looks after me between visits?</H2>
       <P>

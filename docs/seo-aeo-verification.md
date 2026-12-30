@@ -21,7 +21,7 @@ No duplicate indexable hub surfaced in this set. No competing static robots file
 
 All 97 guides, five hubs, the Observatory and four research topic pages lack clinician sign-off. All 101 illustrations lack separate sign-off. The reviewer registry is empty. Keep the guide sign-off and illustration review processes separate. No names, credentials, publication dates or trial states were supplied by this pass.
 
-Start with the sixteen guides that render structured answers and tables.
+Start with the twenty guides that render structured answers and tables.
 
 | Guide | Priority for review |
 | --- | --- |
@@ -34,6 +34,7 @@ Start with the sixteen guides that render structured answers and tables.
 | `/treatments/pain-medicines-and-kidney-disease` | Check clearance and injury risk in the populations actually studied. |
 | `/treatments/pain-medicines-and-liver-disease` | Check the overdose subgroup and the limits of the compensated cirrhosis pilot. |
 | Six symptom guides below | Check the diagnostic limits and warning signs alongside the patient examples. |
+| Four specialist guides below | Check referral timing, urgent advice, credential checks and care coordination. |
 
 Also review the context of the opioid mention in `/future-of-pain-medicine/neuroinflammation`. The content checker flagged it for human review.
 
@@ -63,14 +64,18 @@ Each guide links two primary reports from its study table and bibliography. The 
 | `/understanding-pain/pain-despite-normal-tests` | [Blood tests in rheumatoid arthritis](https://pubmed.ncbi.nlm.nih.gov/19411389/) | [Lower back MRI](https://pubmed.ncbi.nlm.nih.gov/8208267/) |
 | `/understanding-pain/why-does-pain-move-around-my-body` | [Joint flares](https://pubmed.ncbi.nlm.nih.gov/30297331/) | [Pain traveling down a leg](https://pubmed.ncbi.nlm.nih.gov/31608144/) |
 
-## Direct identifier gaps
+## Finding the right pain specialist, December 29, 2026
 
-After the symptom guide follow-up, four of 97 guide reference lists (previously ten) have no direct ClinicalTrials.gov study URL or PubMed identifier URL. Some cite full-text PMC articles, agency guidance or other appropriate authorities. A PMID can describe a review and an NCT number identifies a registration. Neither alone establishes a primary result. Verify source type and claim support before adding any identifier.
+All 97 guide bibliographies now include at least one direct PubMed or ClinicalTrials.gov study URL. This measures link coverage only. A PMID may identify a review and a registration may lack results. Clinical sign-off remains a separate editorial task.
 
-- `/what-is-pain-medicine/when-to-see-a-pain-specialist`
-- `/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain`
-- `/what-is-pain-medicine/what-does-a-pain-management-doctor-do`
-- `/what-is-pain-medicine/pain-clinics-vs-pain-medicine`
+| Guide | Primary study | Limit |
+| --- | --- | --- |
+| `/what-is-pain-medicine/when-to-see-a-pain-specialist` | [Waiting for pain care](https://pubmed.ncbi.nlm.nih.gov/29322830/) | This observational study cannot set a safe waiting period for an individual. |
+| `/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain` | [Matching care to back pain needs](https://pubmed.ncbi.nlm.nih.gov/21963002/) | The study tested a care pathway for back pain. It cannot identify the right specialist for every type of pain. |
+| `/what-is-pain-medicine/what-does-a-pain-management-doctor-do` | [Tracking daily function](https://pubmed.ncbi.nlm.nih.gov/19418100/) | The PEG can help track changes. It cannot diagnose the cause of pain or choose a treatment. |
+| `/what-is-pain-medicine/pain-clinics-vs-pain-medicine` | [Coordinated care](https://pubmed.ncbi.nlm.nih.gov/19318652/) | This trial studied a care model. It cannot verify a physician’s credentials or rate a particular clinic. |
+
+Check state licensure through the [state medical board directory](https://www.fsmb.org/contact-a-state-medical-board) and ABMS certification through [Certification Matters](https://www.certificationmatters.org/). Keep both links visible on the clinic guide and Find Help.
 
 ## Illustration sources after the follow-up
 

@@ -223,6 +223,94 @@ Our answer:
 | Perplexity | | | | | | | |
 | Google AI Overviews | | | | | | | |
 
+### When Should You See a Pain Management Specialist? Signs It’s Time to Ask for a Referral
+
+https://painmedicine.com/what-is-pain-medicine/when-to-see-a-pain-specialist (updated 2026-12-29)
+
+Ask:
+
+- Do I have to wait three months?
+
+Our answer:
+
+> Ask about a pain specialist if pain is severe, keeps interrupting daily life or remains hard to manage despite treatment. You can raise the question before three months. New or worsening symptoms may need assessment sooner than a routine referral.
+
+> You can ask about a referral before three months, especially if pain disrupts sleep, work or basic activities. The three-month mark helps describe chronic pain. Clinic and insurance requirements vary. Ask who will reassess you while you wait and which changes need urgent attention.
+
+- [Australian waiting list study](https://pubmed.ncbi.nlm.nih.gov/29322830/) — Researchers followed 339 people waiting for one Australian pain service. Over longer waits, pain interfered more with daily life even though pain intensity did not increase. This observational study cannot set a safe waiting period for an individual.
+
+| Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ChatGPT | | | | | | | |
+| Perplexity | | | | | | | |
+| Google AI Overviews | | | | | | | |
+
+### What Kind of Doctor Should I See for Pain? A Guide to Specialists and Referrals
+
+https://painmedicine.com/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain (updated 2026-12-29)
+
+Ask:
+
+- Do I need a referral?
+
+Our answer:
+
+> For nonurgent pain with no clear cause, primary care is a good place to start. The right specialist depends on what you need help with, such as identifying a nerve problem, restoring movement or managing persistent pain.
+
+> Check with both the clinic and your health plan before booking. Ask whether the specific clinician and location are in network, whether you need a referral and what records to send. Prior authorization is a separate step. Approval does not guarantee payment for a visit or procedure.
+
+- [STarT Back trial](https://pubmed.ncbi.nlm.nih.gov/21963002/) — An English trial assigned 851 people with back pain to care matched to their risk of ongoing disability or to usual care. Researchers compared disability scores over time. The study tested a care pathway for back pain. It cannot identify the right specialist for every type of pain.
+
+| Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ChatGPT | | | | | | | |
+| Perplexity | | | | | | | |
+| Google AI Overviews | | | | | | | |
+
+### What Does a Pain Management Doctor Actually Do? Treatments, Tests and What to Expect
+
+https://painmedicine.com/what-is-pain-medicine/what-does-a-pain-management-doctor-do (updated 2026-12-29)
+
+Ask:
+
+- How does the doctor assess my pain?
+
+Our answer:
+
+> A pain management doctor evaluates what may be causing pain and helps you choose a plan for relief and daily activities. They may review medicines, coordinate rehabilitation, recommend a test or discuss a procedure. Ask who will follow up and how you will judge progress.
+
+> A pain doctor may ask how your symptoms began, examine movement and sensation, and review previous treatments. Bring a medication list and one activity you want to regain. A pain score alone cannot show how your day has changed. Ask how you will measure progress together.
+
+- [PEG questionnaire](https://pubmed.ncbi.nlm.nih.gov/19418100/) — Researchers tested three questions about pain intensity, enjoyment of life and general activity in two groups of patients. The PEG can help track changes. It cannot diagnose the cause of pain or choose a treatment.
+
+| Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ChatGPT | | | | | | | |
+| Perplexity | | | | | | | |
+| Google AI Overviews | | | | | | | |
+
+### Pain clinics vs. pain medicine
+
+https://painmedicine.com/what-is-pain-medicine/pain-clinics-vs-pain-medicine (updated 2026-12-29)
+
+Ask:
+
+- How can I check a pain physician’s credentials?
+
+Our answer:
+
+> Ask who will evaluate you, how to verify their training and who will follow up. Check the physician’s license and board certification separately. Before booking, ask what the visit costs, which records the clinic needs and how it will share the plan with your usual clinician.
+
+> Ask for the physician’s full name, practice location and certifying board. In the US, check the state medical board for license status and public disciplinary information. Check board certification separately and look for Pain Medicine by name. A clinic name alone cannot confirm either credential.
+
+- [Collaborative care trial](https://pubmed.ncbi.nlm.nih.gov/19318652/) — Researchers compared collaborative care with usual care for 401 patients at five US Veterans Affairs primary care clinics. The team tracked symptoms and shared recommendations with clinicians. This trial studied a care model. It cannot verify a physician’s credentials or rate a particular clinic.
+
+| Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ChatGPT | | | | | | | |
+| Perplexity | | | | | | | |
+| Google AI Overviews | | | | | | | |
+
 ### Spinal cord stimulation
 
 https://painmedicine.com/treatments/spinal-cord-stimulation (updated 2026-11-25)
