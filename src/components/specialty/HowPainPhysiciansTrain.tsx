@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -13,7 +14,10 @@ const FEEDERS = [
 
 function PathwayFigure() {
   return (
-    <Figure caption="Many doors, one standard: six specialties feed the same 12-month accredited fellowship and one shared board exam – about nine years of training after college.">
+    <Figure
+      sources={figureSources.trainingRoutes}
+      caption="These are examples of US training routes. The timeline assumes a four-year residency. Residency length varies, and each board sets its own certification requirements. Completing a fellowship alone does not establish board certification."
+    >
       <svg
         role="img"
         aria-labelledby="train-title train-desc"
@@ -22,10 +26,7 @@ function PathwayFigure() {
       >
         <title id="train-title">The training pathway to pain medicine</title>
         <desc id="train-desc">
-          Six residency specialties converge into a 12-month ACGME pain
-          medicine fellowship, which leads to one shared board exam certified
-          by six ABMS boards. A timeline beneath shows four years of medical
-          school, four of residency, and one of fellowship.
+          Examples of specialty backgrounds leading to a 12-month pain medicine fellowship. Board eligibility varies. The sample timeline includes four years each for medical school and residency.
         </desc>
         <defs>
           <marker
@@ -57,7 +58,7 @@ function PathwayFigure() {
           );
         })}
         <text x="181" y="238" textAnchor="middle" fontSize="12" fill={FIG.muted}>
-          a 4-year residency, six specialties
+          examples of prior training
         </text>
 
         {/* converging arrows */}
@@ -83,7 +84,7 @@ function PathwayFigure() {
           One shared board exam
         </text>
         <text x="550" y="256" textAnchor="middle" fontSize="11.5" fill={FIG.signalTextDark}>
-          six ABMS boards certify to one standard
+          check eligibility with your board
         </text>
 
         {/* years timeline */}
@@ -101,7 +102,7 @@ function PathwayFigure() {
             fellowship
           </text>
           <text x="60" y="300" textAnchor="start" fontSize="11" fontWeight="600" fill={FIG.textMid}>
-            ≈ 9 years after college
+            Example with a four-year residency
           </text>
         </g>
       </svg>
@@ -115,18 +116,13 @@ export default function HowPainPhysiciansTrain() {
       <PathwayFigure />
 
       <P>
-        Behind the title &ldquo;pain specialist&rdquo; sits one of
-        medicine&rsquo;s more distinctive training pathways – a specialty
-        physicians enter not through one door but through six, converging on a
-        single fellowship and a single certifying standard. Knowing how the
-        pathway works turns a vague title into something you can actually
-        check.
+        Physicians can enter pain medicine from different specialties. Fellowship training and board certification are separate steps. You can check both when choosing a specialist.
       </P>
 
       <KeyTakeaways
         items={[
           <>
-            Training is a four-year residency plus a <strong>12-month ACGME-accredited
+            After residency, physicians can pursue a <strong>12-month ACGME-accredited
             fellowship</strong> devoted to pain medicine.
           </>,
           <>
@@ -144,14 +140,9 @@ export default function HowPainPhysiciansTrain() {
         ]}
       />
 
-      <H2 id="the-road">The nine-year road</H2>
+      <H2 id="the-road">How long training takes</H2>
       <P>
-        The arithmetic is straightforward. After a standard four-year medical
-        degree comes a <strong>four-year residency</strong> for the most common
-        routes – anesthesiology or physical medicine &amp; rehabilitation, with
-        neurology and psychiatry close behind, though across the six feeder
-        specialties residency runs three to five years. Only then comes the
-        specialty&rsquo;s defining step: a{" "}
+        Four years of medical school and a four-year residency are one example. Residency length varies by specialty. The next step in this pathway is a{" "}
         <strong>12-month fellowship devoted entirely to pain medicine</strong>,
         accredited by the ACGME, the body that accredits US physician
         training. Fellows spend that year across the full territory (evaluation, medications, procedures, rehabilitation, and the

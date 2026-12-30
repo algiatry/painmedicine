@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -16,7 +17,10 @@ export function JawMapFigure() {
   const ox = 40;
   const oy = 20;
   return (
-    <Figure caption="Three places a 'jaw problem' can live. The joint itself sits just in front of the ear. The masseter (cheek) and temporalis (temple) muscles do the chewing and clenching, and in most people with TMD, the muscles are the main source of pain, not the joint.">
+    <Figure
+      sources={figureSources.jawSites}
+      caption="The jaw joint sits in front of the ear. The masseter in the cheek and the temporalis at the temple help move the jaw. Pain may involve the joint, the muscles or both. An examination helps distinguish them."
+    >
       <svg
         role="img"
         aria-labelledby="tmj-map-title tmj-map-desc"
@@ -79,7 +83,10 @@ export function JawMapFigure() {
  */
 function ClickFigure() {
   return (
-    <Figure caption="A clicking jaw usually means the cushioning disc slips forward and pops back as the mouth opens – 'disc displacement with reduction.' It is common, often lifelong, and by itself usually painless. Pain is a separate question, and it tracks with muscle overload, sleep, and a sensitized pain system more than with the click.">
+    <Figure
+      sources={figureSources.jawClick}
+      caption="A disc moving back into place as the mouth opens can cause a click. Painless joint sounds are common. A click alone cannot explain jaw pain or establish a disc diagnosis."
+    >
       <svg
         role="img"
         aria-labelledby="click-title click-desc"
@@ -106,7 +113,7 @@ function ClickFigure() {
         <path d="M118 104 C 130 92 152 92 160 102" fill="none" stroke={FIG.signalDark} strokeWidth="6" strokeLinecap="round" />
         <path d="M126 122 l -14 -10" stroke={FIG.signalDark} strokeWidth="2" strokeLinecap="round" />
         <text x="174" y="176" textAnchor="middle" fontSize="12.5" fill={FIG.textMid}>
-          disc slips forward, pops back on opening
+          disc can move back into place
         </text>
         <text x="174" y="194" textAnchor="middle" fontSize="12.5" fontWeight="700" fill={FIG.nerveDark}>
           common · usually painless
@@ -133,7 +140,7 @@ function ClickFigure() {
           </g>
         ))}
         <text x="506" y="194" textAnchor="middle" fontSize="12.5" fontWeight="700" fill={FIG.signalTextDark}>
-          different drivers · different treatment
+          possible contributing factors
         </text>
       </svg>
     </Figure>

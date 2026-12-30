@@ -56,6 +56,7 @@ export const FUTURE_ARTICLES: Article[] = [
       },
     ],
     references: [
+      { source: "FDA", title: "Drug Trials Snapshots: Journavx", url: "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-journavx" },
       {
         source: "PubMed",
         title: "Mayorga et al. – Randomized single-dose study of mavatrep for painful knee osteoarthritis",

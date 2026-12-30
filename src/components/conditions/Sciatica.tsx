@@ -21,7 +21,7 @@ function ResorptionFigure() {
   return (
     <Figure
       caption="In a 2015 systematic review, follow-up scans showed how often disc material shrank in people treated without surgery. Shrinkage includes complete disappearance. The percentages describe imaging findings, not pain relief."
-      source={{ label: "Chiu et al. (2015), systematic review", href: "https://pubmed.ncbi.nlm.nih.gov/25009200/" }}
+      source={{ label: "Chiu et al. (2015), systematic review · PMID 25009200", href: "https://pubmed.ncbi.nlm.nih.gov/25009200/" }}
     >
       <NerveGuide kind="disc" />
     </Figure>

@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -13,7 +14,10 @@ export function TransitionFigure() {
     { x: 542, y: 198, label: "settling" },
   ];
   return (
-    <Figure caption="Most postoperative pain falls as tissue heals. Persistent postsurgical pain follows a different path: the signal plateaus or changes character instead of continuing toward recovery.">
+    <Figure
+      sources={figureSources.surgicalRecovery}
+      caption="The curves illustrate two possible recoveries. Clinicians consider chronic postsurgical pain when pain develops or increases after surgery and persists for at least three months in the affected area. They also check for other causes, including infection."
+    >
       <svg role="img" aria-labelledby="pps-title pps-desc" viewBox="0 0 680 320" className="mx-auto block h-auto w-full max-w-2xl">
         <title id="pps-title">The transition from acute to persistent postsurgical pain</title>
         <desc id="pps-desc">One line declines during expected recovery while another plateaus beyond the three-month threshold.</desc>

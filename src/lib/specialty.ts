@@ -173,12 +173,12 @@ export const SPECIALTY_ARTICLES: Article[] = [
     status: "sourced",
     lastUpdated: LAST_UPDATED,
     answer:
-      "A pain physician trains for about nine years after college: four years of medical school, a four-year residency, most often anesthesiology, physical medicine & rehabilitation, neurology, or psychiatry, then a 12-month ACGME-accredited pain medicine fellowship. Board certification runs through a single shared exam administered by the American Board of Anesthesiology since 1993, with six ABMS boards certifying to the same standard.",
+      "A US pain medicine fellowship accredited by the ACGME lasts 12 months after residency. Residency length varies by specialty. Six ABMS member boards offer pain medicine certification. Each board sets requirements for its candidates, so fellowship training alone does not confirm certification.",
     faqs: [
       {
         question: "How many years does a pain specialist train?",
         answer:
-          "About nine years after college: four years of medical school, a four-year residency (anesthesiology, physical medicine & rehabilitation, neurology, and psychiatry all run four years), and then a 12-month fellowship accredited by the ACGME devoted entirely to pain medicine.",
+          "One example is nine years after college, with four years in medical school, four years in residency and a 12-month pain medicine fellowship. The total depends on the residency.",
       },
       {
         question: "How do I check whether a doctor is board-certified in pain medicine?",
@@ -195,13 +195,13 @@ export const SPECIALTY_ARTICLES: Article[] = [
       {
         source: "ACGME",
         title: "Program Requirements for Graduate Medical Education in Pain Medicine",
-        url: "https://www.acgme.org/globalassets/pfassets/programrequirements/2025-reformatted-requirements/530_painmedicine_2025_reformatted.pdf",
+        url: "https://www.acgme.org/globalassets/pfassets/programrequirements/2026-prs/530_painmedicine_2026.pdf",
       },
       {
         source: "ABMS",
         title:
-          "ABMS Member Board Requirements for Initial Certification in a Subspecialty (2025; archived copy)",
-        url: "https://web.archive.org/web/20260821214518/https://www.abms.org/wp-content/uploads/2025/06/Requirements-for-Initial-Certification-Subspecialty_V2_20250613.pdf",
+          "ABMS Member Board Requirements for Initial Certification in a Subspecialty (2026)",
+        url: "https://abms.org/wp-content/uploads/2026/10/ABMS-Member-Board-Requirements-for-Initial-Certification-Subspecialty_20261028.pdf",
       },
       {
         source: "American Board of Anesthesiology",
