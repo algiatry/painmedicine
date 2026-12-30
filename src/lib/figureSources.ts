@@ -129,4 +129,63 @@ export const figureSources = {
   shoulder: [
     { label: "SIX-Shoulder trial of injection and exercise therapy · PMID 41534300", href: "https://pubmed.ncbi.nlm.nih.gov/41534300/" },
   ],
+  lowBack: [
+    { label: "WHO overview of nonspecific low back pain", href: "https://www.who.int/news-room/fact-sheets/detail/low-back-pain" },
+    { label: "Systematic review of spine imaging in people without symptoms", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4464797/" },
+  ],
+  sciatica: [
+    { label: "NHS guide to sciatica symptoms", href: "https://www.nhs.uk/conditions/sciatica/" },
+    { label: "Ropper and Zafonte review of sciatica · PMID 25806916", href: "https://pubmed.ncbi.nlm.nih.gov/25806916/" },
+  ],
+  widespread: [
+    { label: "Revised fibromyalgia diagnostic criteria · PMID 27916278", href: "https://pubmed.ncbi.nlm.nih.gov/27916278/" },
+    { label: "NIAMS guide to widespread pain and other symptoms", href: "https://www.niams.nih.gov/health-topics/fibromyalgia" },
+  ],
+  nerveDamage: [
+    { label: "Review of nerve injury and pain signaling", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5371025/" },
+    { label: "IASP definition of neuropathic pain", href: "https://www.iasp-pain.org/resources/terminology/" },
+  ],
+  lengthDependent: [
+    { label: "NINDS guide to peripheral neuropathy", href: "https://www.ninds.nih.gov/health-information/disorders/peripheral-neuropathy" },
+    { label: "Clinical review of neuropathic pain patterns", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5371025/" },
+  ],
+  migrainePhases: [
+    { label: "Clinical review of migraine · PMID 33211930", href: "https://pubmed.ncbi.nlm.nih.gov/33211930/" },
+    { label: "MedlinePlus guide to the phases of an attack", href: "https://medlineplus.gov/migraine.html" },
+  ],
+  migrainePathway: [
+    { label: "Charles review of migraine mechanisms · PMID 29229375", href: "https://pubmed.ncbi.nlm.nih.gov/29229375/" },
+  ],
+  jointChanges: [
+    { label: "NIAMS overview of joint changes in osteoarthritis", href: "https://www.niams.nih.gov/health-topics/osteoarthritis" },
+    { label: "Rheumatoid arthritis review covering joint inflammation · PMID 27156434", href: "https://pubmed.ncbi.nlm.nih.gov/27156434/" },
+  ],
+  jointTiming: [
+    { label: "NIAMS guide to osteoarthritis symptoms", href: "https://www.niams.nih.gov/health-topics/osteoarthritis" },
+    { label: "Clinical review of rheumatoid arthritis · PMID 27156434", href: "https://pubmed.ncbi.nlm.nih.gov/27156434/" },
+  ],
+  diabeticPattern: [
+    { label: "NIDDK guide to diabetic peripheral neuropathy", href: "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/peripheral-neuropathy" },
+    { label: "Review of diabetic neuropathy and sensory changes", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7096070/" },
+  ],
+  stenosis: [
+    { label: "Review of symptoms and posture in lumbar stenosis", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3260477/" },
+    { label: "MedlinePlus overview of spinal stenosis", href: "https://medlineplus.gov/spinalstenosis.html" },
+  ],
+  neckPatterns: [
+    { label: "Review of neck pain diagnosis and management · PMID 28807894", href: "https://pubmed.ncbi.nlm.nih.gov/28807894/" },
+  ],
+  budapest: [
+    { label: "Validation study of the Budapest criteria · PMID 20493633", href: "https://pubmed.ncbi.nlm.nih.gov/20493633/" },
+    { label: "Clinical overview of complex regional pain syndrome", href: "https://www.ncbi.nlm.nih.gov/books/NBK430719/" },
+  ],
+  shingles: [
+    { label: "CDC guidance on rash healing and persistent pain", href: "https://www.cdc.gov/shingles/hcp/clinical-signs/index.html" },
+    { label: "CDC overview of antiviral treatment timing", href: "https://www.cdc.gov/shingles/hcp/clinical-overview/index.html" },
+    { label: "National Institute on Aging guide to the course of shingles", href: "https://www.nia.nih.gov/health/shingles/shingles" },
+  ],
+  facialBranches: [
+    { label: "NINDS guide to trigeminal nerve branches", href: "https://www.ninds.nih.gov/health-information/disorders/trigeminal-neuralgia" },
+    { label: "Clinical review of trigeminal neuralgia · PMID 32813951", href: "https://pubmed.ncbi.nlm.nih.gov/32813951/" },
+  ],
 } satisfies Record<string, FigureSource[]>;

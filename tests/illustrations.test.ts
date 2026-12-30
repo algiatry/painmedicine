@@ -70,6 +70,24 @@ test("priority illustrations cite specific sources from their own guide", () => 
   }
 });
 
+function checkIllustrationSources(expected: Record<string, string[]>) {
+  for (const [slug, identifiers] of Object.entries(expected)) {
+    const item = figures.find(f => figurePath(f) === "/illustrations/" + slug);
+    assert.ok(item, slug);
+    const guide = ALL_ARTICLES.find(a => a.slug === item.slug && a.hub === item.hub);
+    assert.ok(guide, slug);
+    const urls = identifiers.map(id => /^\d+$/.test(id) ? "https://pubmed.ncbi.nlm.nih.gov/" + id + "/" : id);
+    const sources = item.sources.filter(s => s.href !== guidePath(item) + "#refs-heading");
+    assert.deepEqual(sources.map(s => s.href), urls, slug);
+    for (const { href, label } of sources) {
+      assert.ok(guide.references.some(ref => ref.url === href), href);
+      assert.ok(label.trim() && !item.caption.includes(label), slug);
+      const pmid = href.match(/^https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)\/$/);
+      if (pmid) assert.ok(label.endsWith("PMID " + pmid[1]), slug);
+    }
+  }
+}
+
 test("treatment illustrations retain their own study or guidance links in caption order", () => {
   const expected: Record<string, string[]> = {
     "honest-placebo-vs-usual-care-in-chronic-low-back-pain": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC5113234/"],
@@ -88,20 +106,36 @@ test("treatment illustrations retain their own study or guidance links in captio
     "early-palliative-care-in-the-temel-trial": ["20818875"],
     "relief-over-time-injection-versus-exercise": ["41534300"],
   };
-  for (const [slug, identifiers] of Object.entries(expected)) {
-    const item = figures.find(f => figurePath(f) === "/illustrations/" + slug);
-    assert.ok(item, slug);
-    const guide = ALL_ARTICLES.find(a => a.slug === item.slug && a.hub === item.hub);
-    assert.ok(guide, slug);
-    const urls = identifiers.map(id => /^\d+$/.test(id) ? "https://pubmed.ncbi.nlm.nih.gov/" + id + "/" : id);
-    assert.deepEqual(item.sources.map(s => s.href), urls, slug);
-    for (const { href, label } of item.sources) {
-      assert.ok(guide.references.some(ref => ref.url === href), href);
-      assert.ok(label.trim() && !item.caption.includes(label), slug);
-      const pmid = href.match(/^https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)\/$/);
-      if (pmid) assert.ok(label.endsWith("PMID " + pmid[1]), slug);
-    }
-  }
+  checkIllustrationSources(expected);
+});
+
+test("condition and anatomy captions match their guide bibliographies", () => {
+  checkIllustrationSources({
+    "what-can-hurt-in-the-lower-back": ["https://www.who.int/news-room/fact-sheets/detail/low-back-pain", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4464797/"],
+    "where-sciatica-starts-and-where-it-hurts": ["https://www.nhs.uk/conditions/sciatica/", "25806916"],
+    "the-widespread-pain-pattern-of-fibromyalgia": ["27916278", "https://www.niams.nih.gov/health-topics/fibromyalgia"],
+    "healthy-nerve-vs-damaged-nerve": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC5371025/", "https://www.iasp-pain.org/resources/terminology/"],
+    "the-glove-and-stocking-pattern": ["https://www.ninds.nih.gov/health-information/disorders/peripheral-neuropathy", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5371025/"],
+    "the-four-phases-of-a-migraine-attack": ["33211930", "https://medlineplus.gov/migraine.html"],
+    "the-trigeminal-nerve-in-migraine": ["29229375"],
+    "healthy-joint-osteoarthritis-and-inflammatory-arthritis": ["https://www.niams.nih.gov/health-topics/osteoarthritis", "27156434"],
+    "mechanical-vs-inflammatory-pain-through-the-day": ["https://www.niams.nih.gov/health-topics/osteoarthritis", "27156434"],
+    "the-stocking-glove-pattern-of-diabetic-neuropathy": ["https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/peripheral-neuropathy", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7096070/"],
+    "posture-pattern-in-lumbar-spinal-stenosis": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC3260477/", "https://medlineplus.gov/spinalstenosis.html"],
+    "three-clinical-patterns-of-neck-pain": ["28807894"],
+    "the-four-sign-categories-of-crps": ["20493633", "https://www.ncbi.nlm.nih.gov/books/NBK430719/"],
+    "from-shingles-to-postherpetic-neuralgia": ["https://www.cdc.gov/shingles/hcp/clinical-signs/index.html", "https://www.cdc.gov/shingles/hcp/clinical-overview/index.html", "https://www.nia.nih.gov/health/shingles/shingles"],
+    "the-three-branches-of-the-trigeminal-nerve": ["https://www.ninds.nih.gov/health-information/disorders/trigeminal-neuralgia", "32813951"],
+  });
+});
+
+test("shingles timeline distinguishes rash healing from persistent pain", () => {
+  const item = figures.find(f => f.title === "From shingles to postherpetic neuralgia");
+  assert.ok(item);
+  assert.match(item.caption, /two to four weeks/);
+  assert.match(item.description, /more than 90 days after rash onset/);
+  const svg = Buffer.from(item.image.split(",")[1], "base64").toString();
+  assert.match(svg, />2–4 weeks</);
 });
 
 test("collection steps resolve to distinct figures and search uses guide and figure text", () => {

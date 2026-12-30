@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -28,7 +29,8 @@ export function PatternFigure() {
   ];
 
   return (
-    <Figure caption="The location is only the start. Clinicians separate local neck pain from a nerve-root pattern in one arm and the rarer spinal-cord pattern affecting coordination, walking, or several limbs.">
+    <Figure sources={figureSources.neckPatterns}
+      caption="The location is only the start. Clinicians separate local neck pain from a nerve-root pattern in one arm and the rarer spinal-cord pattern affecting coordination, walking, or several limbs.">
       <svg
         role="img"
         aria-labelledby="neck-pattern-title neck-pattern-desc"

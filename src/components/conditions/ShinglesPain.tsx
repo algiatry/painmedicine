@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -7,7 +8,8 @@ const link =
 
 export function TimelineFigure() {
   return (
-    <Figure caption="Shingles follows one nerve, so the rash and the pain stay in one band on one side of the body. The rash usually clears within three to five weeks. Pain that is still there about three months after the rash began is called postherpetic neuralgia.">
+    <Figure sources={figureSources.shingles}
+      caption="The shingles rash usually affects one side of the body and heals in two to four weeks. Pain in the affected area that continues more than 90 days after the rash began is called postherpetic neuralgia. The timeline shows one possible course.">
       <svg
         role="img"
         aria-labelledby="shingles-title shingles-desc"
@@ -17,8 +19,8 @@ export function TimelineFigure() {
         <title id="shingles-title">From shingles to postherpetic neuralgia</title>
         <desc id="shingles-desc">
           A torso with a band of pain on one side, beside a timeline: warning
-          pain for one to five days, a rash that clears in three to five weeks,
-          and pain lasting beyond three months, which is postherpetic neuralgia.
+          pain for one to five days, a rash that clears in two to four weeks,
+          and pain lasting more than 90 days after rash onset, which is postherpetic neuralgia.
         </desc>
 
         {/* Torso with a one-sided band */}
@@ -29,7 +31,7 @@ export function TimelineFigure() {
         <path d="M95 138 H131 L129 166 H95 Z" fill={FIG.signal} opacity="0.9" />
         <path d="M95 84 V232" stroke={FIG.nerve} strokeWidth="3" strokeDasharray="2 7" strokeLinecap="round" />
         <text x="95" y="262" textAnchor="middle" fontSize="13" fontWeight="700" fill={FIG.ink}>
-          One nerve, one side
+          Often one-sided
         </text>
 
         {/* Timeline */}
@@ -51,8 +53,8 @@ export function TimelineFigure() {
         </g>
         <g fontSize="12.5" fill={FIG.text}>
           <text x="250" y="192" textAnchor="middle">1–5 days</text>
-          <text x="345" y="192" textAnchor="middle">3–5 weeks</text>
-          <text x="520" y="192" textAnchor="middle">about 3 months</text>
+          <text x="345" y="192" textAnchor="middle">2–4 weeks</text>
+          <text x="520" y="192" textAnchor="middle">90 days from rash</text>
         </g>
         <text x="220" y="232" fontSize="13" fill={FIG.textMid}>
           Antiviral treatment works best within

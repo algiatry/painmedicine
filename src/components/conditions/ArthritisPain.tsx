@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -32,7 +33,8 @@ export function JointsFigure() {
     },
   ];
   return (
-    <Figure caption="One word, two diseases. Osteoarthritis is the joint's own tissues changing – cartilage thinning, bone remodeling, a narrowed space. Inflammatory arthritis is different in kind: the immune system inflames the synovial lining itself (amber).">
+    <Figure sources={figureSources.jointChanges}
+      caption="These drawings compare a healthy joint with two examples of arthritis. Osteoarthritis can affect cartilage and bone. In rheumatoid arthritis, inflammation affects the joint lining, shown in amber. The drawings simplify changes that can overlap.">
       <svg
         role="img"
         aria-labelledby="joints-title joints-desc"
@@ -71,7 +73,8 @@ export function JointsFigure() {
  */
 function PatternsFigure() {
   return (
-    <Figure caption="Two examples of how joint pain can change during the day. Osteoarthritis often hurts more with use. Inflammatory arthritis can cause prolonged morning stiffness. Patterns overlap, so timing alone cannot establish a diagnosis.">
+    <Figure sources={figureSources.jointTiming}
+      caption="Two examples of how joint pain can change during the day. Osteoarthritis often hurts more with use. Inflammatory arthritis can cause prolonged morning stiffness. Patterns overlap, so timing alone cannot establish a diagnosis.">
       <svg
         role="img"
         aria-labelledby="pat-title pat-desc"

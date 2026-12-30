@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import GlossaryLink from "@/components/GlossaryLink";
 import VisitQuestions from "./VisitQuestions";
 import Link from "next/link";
@@ -14,7 +15,8 @@ export function GeneratorsFigure() {
     <JournalFigure
       title="What can hurt in the lower back"
       description="A schematic of the lower spine and sacrum, with five possible sources of pain labeled: muscles and ligaments, a disc, a facet joint, a nerve root, and a sacroiliac joint."
-      caption="The lower back's candidate pain generators. Any of these structures can hurt, and in most episodes, no single one can be confidently blamed."
+      sources={figureSources.lowBack}
+      caption="Several structures in the lower back can contribute to pain. Similar changes can appear on scans of people without pain, so an image alone may not identify the cause."
       height={290}
     >
       <g stroke="currentColor" strokeWidth="1.8" fill="none">

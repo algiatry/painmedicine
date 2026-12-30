@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import type { Article } from "@/lib/understanding";
 import AnswerFirst from "@/components/AnswerFirst";
 import EvidenceTable from "@/components/EvidenceTable";
@@ -15,9 +16,10 @@ function PhasesFigure() {
   return (
     <JournalSequence
       title="The four phases of a migraine attack"
-      source={{ label: "Sources: migraine classification and clinical review", href: "#refs-heading" }}
+      source={{ label: "Guide references", href: "#refs-heading" }}
       description="A schematic sequence of prodrome, aura when present, headache, and postdrome. The stages are not drawn to scale."
-      caption="A migraine attack in four phases (phases not drawn to scale). The headache is the loudest chapter, but the attack often starts a day earlier and ends a day later, which is why 'just take something for the headache' misreads the disease."
+      sources={figureSources.migrainePhases}
+      caption="These are four possible phases of a migraine attack. Some people skip phases, including aura. Symptoms can start before the headache and continue after it eases. The timeline is schematic."
       stages={[
         { name: "Prodrome", lines: ["Hours to a day before", "Yawning, cravings, or mood shifts"] },
         { name: "Aura, when present", lines: ["About 1 in 3 people with migraine", "Can include shimmering zigzags"] },
@@ -31,8 +33,9 @@ function PhasesFigure() {
 export function EngineFigure({ sourceHref = "#refs-heading" }: { sourceHref?: string }) {
   return (
     <Figure
+      sources={figureSources.migrainePathway}
       caption="Migraine pain can occur at the temple or behind the eye. The lines show simplified nerve branches, and the rings mark possible pain sites. CGRP is one messenger involved in pain signaling."
-      source={{ label: "Sources: migraine mechanism and clinical review", href: sourceHref }}
+      source={{ label: "Guide references", href: sourceHref }}
     >
       <GuidePlate />
       <dl className="sr-only print:not-sr-only">

@@ -7,6 +7,7 @@ type FigureProps = {
   description: string;
   caption: string;
   source?: FigureSource;
+  sources?: readonly FigureSource[];
 };
 
 type Stage = { name: string; lines: string[] };
@@ -16,6 +17,7 @@ export function JournalFigure({
   description,
   caption,
   source,
+  sources = [],
   height,
   children,
   stages,
@@ -58,6 +60,7 @@ export function JournalFigure({
       <figcaption className="journal-caption">
         {caption}
         {source && <FigureSourceLink source={source} />}
+        {sources.map(item => <FigureSourceLink key={item.href} source={item} />)}
       </figcaption>
     </figure>
   );

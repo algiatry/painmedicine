@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import { NerveGuide } from "../science/NervePlate";
 import VisitQuestions from "./VisitQuestions";
 import Link from "next/link";
@@ -8,7 +9,8 @@ const link =
 
 export function PostureFigure() {
   return (
-    <Figure caption="With lumbar spinal stenosis, standing or walking can bring on leg symptoms. Sitting or leaning forward may create more room for nerves and ease symptoms."
+    <Figure sources={figureSources.stenosis}
+      caption="With lumbar spinal stenosis, standing or walking can bring on leg symptoms. Sitting or leaning forward may create more room for nerves and ease symptoms."
       source={{ label: "Guide references", href: "/conditions/spinal-stenosis#refs-heading" }}>
       <NerveGuide kind="stenosis" />
     </Figure>
