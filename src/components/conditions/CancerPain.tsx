@@ -12,7 +12,10 @@ const link =
  */
 export function SourcesFigure() {
   return (
-    <Figure caption="Cancer pain has three sources, and they call for different tools: the disease itself, the treatments that fight it, and, for a growing population of survivors, the marks treatment leaves behind.">
+    <Figure
+      sources={figureSources.cancerSources}
+      caption="Cancer can cause pain by affecting bones, nerves or organs. Treatment can also cause pain, and some symptoms persist after treatment ends. These categories overlap. New pain can have other causes and deserves assessment."
+    >
       <svg
         role="img"
         aria-labelledby="src-title src-desc"
@@ -42,7 +45,7 @@ export function SourcesFigure() {
           <circle cx="20" cy="26" r="4" fill={FIG.signal} />
         </g>
         <g fontSize="11.5" fill={FIG.textMid} textAnchor="middle">
-          <text x="116" y="158">bone involvement – the most common</text>
+          <text x="116" y="158">bone involvement</text>
           <text x="116" y="176">nerves pressed or invaded</text>
           <text x="116" y="194">organs stretched or blocked</text>
         </g>
@@ -64,7 +67,7 @@ export function SourcesFigure() {
           <text x="340" y="194">radiation&rsquo;s local effects</text>
         </g>
         <text x="340" y="240" textAnchor="middle" fontSize="11" fill={FIG.muted}>
-          expected, monitored, and treatable
+          symptoms can vary by treatment
         </text>
 
         {/* the years after */}
@@ -82,7 +85,7 @@ export function SourcesFigure() {
           <text x="564" y="194">joint pain from hormone therapy</text>
         </g>
         <text x="564" y="240" textAnchor="middle" fontSize="11" fill={FIG.muted}>
-          survivor pain – real, common, treatable
+          pain can persist after treatment
         </text>
       </svg>
     </Figure>

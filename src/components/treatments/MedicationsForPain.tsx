@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import MedicineComparison from "./MedicineComparison";
 import Link from "next/link";
 import { JournalSequence } from "@/components/science/JournalFigure";
@@ -13,7 +14,8 @@ function MapFigure() {
       title="Where pain medications act"
       source={{ label: "Sources: medication reviews and guidelines", href: "#refs-heading" }}
       description="Examples by site and mechanism along the pain pathway: anti-inflammatory medications at tissue, signal blockers at the nerve, medications affecting spinal signaling, and centrally acting medications."
-      caption="Where pain medications act along the pathway from tissue to brain. Each family intervenes at a different point, which is why no single 'painkiller' covers every pain."
+      sources={figureSources.medicationSites}
+      caption="These examples show where medicines can affect pain signals. Some drugs act at several sites, and researchers are still studying how acetaminophen works. The location of pain alone cannot tell you which medicine will help."
       stages={[
         { name: "Tissue", lines: ["NSAIDs reduce inflammatory signaling."] },
         { name: "Nerve", lines: ["Suzetrigine blocks signal transmission.", "Topicals include lidocaine and capsaicin."] },

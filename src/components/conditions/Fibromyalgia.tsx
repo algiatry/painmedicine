@@ -73,7 +73,10 @@ export function WidespreadFigure() {
  */
 function ReceiptsFigure() {
   return (
-    <Figure caption="Three measurable findings behind fibromyalgia: brain imaging shows the same pain activation at roughly half the pressure; spinal fluid carries about three times the pain-transmitting substance P; and the body's pain-inhibits-pain reflex underperforms on testing (reviewed in Clauw 2014).">
+    <Figure
+      sources={figureSources.fibromyalgiaFindings}
+      caption="These studies compared groups. Participants with fibromyalgia reported similar pain at lower pressure in one imaging study. A separate study found more substance P in spinal fluid. Tests of pain inhibition varied across studies. None of these measurements diagnoses an individual."
+    >
       <svg
         role="img"
         aria-labelledby="rec-title rec-desc"
@@ -82,11 +85,7 @@ function ReceiptsFigure() {
       >
         <title id="rec-title">The measurable evidence in fibromyalgia</title>
         <desc id="rec-desc">
-          Three panels. One: paired bars showing the same brain pain response
-          occurs at about half the pressure in fibromyalgia. Two: paired bars
-          showing spinal-fluid substance P about three times higher. Three: a
-          mostly empty meter showing the built-in pain-inhibition reflex
-          underperforming.
+          Groups with fibromyalgia reported similar pain at lower pressure in an imaging study, had about three times the average spinal-fluid substance P in another study and showed reduced pain inhibition on average in a review.
         </desc>
 
         {[14, 238, 462].map((x) => (
@@ -98,15 +97,15 @@ function ReceiptsFigure() {
           Brain imaging
         </text>
         <rect x="52" y="100" width="42" height="70" rx="5" fill={FIG.soft} />
-        <rect x="126" y="135" width="42" height="35" rx="5" fill={FIG.signal} />
+        <rect x="126" y="130" width="42" height="40" rx="5" fill={FIG.signal} />
         <line x1="44" y1="170" x2="188" y2="170" stroke={FIG.faint} strokeWidth="1.5" />
         <g fontSize="10.5" fill={FIG.muted} textAnchor="middle">
           <text x="73" y="186">others</text>
           <text x="147" y="186">fibromyalgia</text>
         </g>
         <g fontSize="11" fill={FIG.textMid} textAnchor="middle">
-          <text x="116" y="212">same pain response</text>
-          <text x="116" y="228">at ~half the pressure</text>
+          <text x="116" y="212">similar pain ratings</text>
+          <text x="116" y="228">at lower pressure</text>
         </g>
 
         {/* 2 – spinal fluid */}
@@ -122,21 +121,20 @@ function ReceiptsFigure() {
         </g>
         <g fontSize="11" fill={FIG.textMid} textAnchor="middle">
           <text x="340" y="212">pain-transmitting substance P</text>
-          <text x="340" y="228">roughly three times higher</text>
+          <text x="340" y="228">about 3 times the level</text>
         </g>
 
         {/* 3 – the brakes */}
         <text x="564" y="66" textAnchor="middle" fontSize="13.5" fontWeight="700" fill={FIG.ink}>
           The built-in brakes
         </text>
-        <rect x="496" y="122" width="136" height="14" rx="7" fill={FIG.soft} />
-        <rect x="496" y="122" width="34" height="14" rx="7" fill={FIG.signal} />
-        <text x="564" y="158" textAnchor="middle" fontSize="10.5" fill={FIG.muted}>
-          pain-inhibits-pain reflex
+        <path d="M564 93 V135 M550 121 L564 135 L578 121" fill="none" stroke={FIG.signal} strokeWidth="5" strokeLinecap="round" />
+        <text x="564" y="158" textAnchor="middle" fontSize="11" fill={FIG.muted}>
+          lower on average
         </text>
         <g fontSize="11" fill={FIG.textMid} textAnchor="middle">
-          <text x="564" y="212">the pain-dampening system</text>
-          <text x="564" y="228">underperforms on testing</text>
+          <text x="564" y="212">pain inhibition</text>
+          <text x="564" y="228">varies across studies</text>
         </g>
       </svg>
     </Figure>
@@ -165,7 +163,7 @@ export default function Fibromyalgia() {
       <KeyTakeaways
         items={[
           <>Fibromyalgia affects roughly <strong>2 to 4% of people</strong> and is the signature example of nociplastic pain – an over-sensitive pain system.</>,
-          <>Brain imaging shows the <strong>same pain-processing activation at roughly half the pressure</strong>, and substance P in spinal fluid is about three times higher.</>,
+          <>Research shows <strong>group differences in pain processing</strong>. Individual results vary.</>,
           <>Pain rarely travels alone: profound fatigue, unrefreshing sleep, and &ldquo;fibro fog&rdquo; are part of the picture.</>,
           <>Understanding the condition is itself a treatment, and the strongest evidence belongs to <strong>gentle, gradual movement</strong>.</>,
         ]}
@@ -189,25 +187,12 @@ export default function Fibromyalgia() {
         like, as opposed to a pain <em>site</em> problem.
       </P>
 
-      <H2 id="receipts">The receipts</H2>
+      <H2 id="receipts">What researchers measured</H2>
       <ReceiptsFigure />
       <P>
-        The old accusation was that nothing measurable was wrong. That era
-        is over. In a landmark brain-imaging study, people with fibromyalgia
-        showed the <strong>same pain-processing activation as controls at
-        roughly half the pressure</strong> – their brains were doing exactly
-        what they reported: hurting more with less. Spinal-fluid studies
-        found <strong>pain-transmitting substance P about three times
-        higher</strong>. And the body&rsquo;s{" "}
-        <Link href="/understanding-pain/how-pain-works" className={link}>
-          built-in pain-dampening reflex
-        </Link>{" "}
-        reliably underperforms on testing. Amplifier up, brakes down –
-        measured, replicated, reviewed. In 2017 the international
-        pain-science community formalized the category this evidence had
-        been demanding. None of this makes fibromyalgia &ldquo;in your
-        head&rdquo; in the dismissive sense; it makes it in your nervous
-        system, which is where all pain lives.
+        In a brain imaging study, participants with fibromyalgia reported similar pain at lower pressure than controls. Another group of researchers found about three times as much substance P in spinal fluid on average, with only a weak link to tenderness. Tests of the body&rsquo;s{" "}
+        <Link href="/understanding-pain/how-pain-works" className={link}>pain inhibition</Link>{" "}
+        also show differences between groups. Test methods and individual responses vary.
       </P>
 
       <H2 id="origins">Where it comes from</H2>

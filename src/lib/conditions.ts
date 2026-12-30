@@ -1,3 +1,4 @@
+import { papers } from "./figureSources";
 import { migraineStudies, migraineReferences } from "./migraineStudies";
 import type { Article } from "./understanding";
 
@@ -670,7 +671,7 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         question: "Is fibromyalgia a real disease or is it in my head?",
         answer:
-          "It is real, and the evidence is measurable. Brain imaging shows people with fibromyalgia producing the same pain-processing activation as controls at roughly half the pressure. Spinal fluid carries elevated levels of pain-transmitting chemicals. And the body's own pain-dampening reflexes underperform on testing. Fibromyalgia is the signature example of nociplastic pain, pain from a sensitized pain system, recognized by the international pain-science community. Being brain-involved does not make it imaginary; all pain is made by the nervous system.",
+          "Fibromyalgia is real. Studies have found differences in how groups with and without fibromyalgia respond to pressure and regulate pain. These findings help explain symptoms, but a brain scan or spinal fluid measurement cannot establish the diagnosis in one person.",
       },
       {
         question: "What causes fibromyalgia?",
@@ -694,6 +695,8 @@ export const CONDITION_ARTICLES: Article[] = [
       },
     ],
     references: [
+      papers.substanceP.reference,
+      papers.modulation.reference,
       {
         source: "JAMA / PubMed",
         title: "Clauw – Fibromyalgia: a clinical review",
@@ -1017,6 +1020,7 @@ export const CONDITION_ARTICLES: Article[] = [
       },
     ],
     references: [
+      papers.endoMuscles.reference,
       {
         source: "American College of Obstetricians and Gynecologists",
         title: "ACOG Clinical Practice Guideline No. 11 – Evaluation and Diagnosis of Endometriosis",
@@ -1675,6 +1679,7 @@ export const CONDITION_ARTICLES: Article[] = [
       },
     ],
     references: [
+      papers.crossSensitivity.reference,
       {
         source: "Obstet Gynecol / PubMed",
         title: "ACOG Practice Bulletin No. 218 – Chronic Pelvic Pain (2020)",
@@ -1758,7 +1763,7 @@ export const CONDITION_ARTICLES: Article[] = [
     status: "sourced",
     lastUpdated: "2026-09-08",
     answer:
-      "Central post-stroke pain is burning, aching, or cold-sensitive pain on the side of the body a stroke affected, caused by damage inside the brain's pain pathway itself, classically the thalamus. It affects roughly 1 in 10 stroke survivors, usually begins weeks to months after the stroke, and follows the map of sensory change rather than a joint or muscle. It is treated with nerve-pain medications and, when refractory, brain stimulation.",
+      "Central post-stroke pain is burning, aching, or cold-sensitive pain on the side of the body a stroke affected, caused by damage inside the brain's pain pathway itself, classically the thalamus. It affects roughly 1 in 10 stroke survivors, can begin immediately or months later, and follows the map of sensory change rather than a joint or muscle. It is treated with nerve-pain medications and, when refractory, brain stimulation.",
     faqs: [
       {
         question: "What does central post-stroke pain feel like?",
@@ -1773,7 +1778,7 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         question: "Why did my pain start months after the stroke?",
         answer:
-          "Delayed onset is typical. A 2020 meta-analysis found only about a third of cases begin in the first month; most start between one month and a year, and some later. The delay is a major reason the condition is missed, because by then follow-up is sparse and a new pain gets attributed to a joint or to the stroke in general.",
+          "Central pain can begin at the time of a stroke or appear weeks or months later. A 2020 review also reported cases beginning more than a year later. These estimates describe when pain began among people who developed central pain.",
       },
       {
         question: "What treatments help central post-stroke pain?",
@@ -1903,6 +1908,7 @@ export const CONDITION_ARTICLES: Article[] = [
       },
     ],
     references: [
+      papers.shoulderOverlap.reference,
       {
         source: "Musculoskeletal Science and Practice / PubMed",
         title: "Versloot et al. – Effectiveness of a corticosteroid injection versus exercise therapy for shoulder pain in general practice (SIX-Shoulder Study): a randomized controlled trial (2026)",

@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P, anim } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -15,7 +16,8 @@ export function PathwayLesionFigure() {
   return (
     <Figure
       animate
-      caption="Central post-stroke pain is pain from an injury inside the pain pathway itself. Signals for pain and temperature travel from the body up the spinothalamic tract to the thalamus, the brain's relay, and on to the cortex. A stroke that damages any part of that line (the thalamus is the classic site) leaves a system that generates pain without input from the body."
+      sources={figureSources.strokePathway}
+      caption="A stroke can damage pathways that carry information about pain and temperature. This example shows an injury in the thalamus and altered sensation on the opposite side of the body. Other stroke locations can also cause central pain."
     >
       <svg
         role="img"
@@ -89,10 +91,10 @@ export function PathwayLesionFigure() {
 }
 
 /**
- * Figure 2 – the delay. CPSP usually arrives weeks to months after the
- * stroke, which is why it is so often missed. Liampas 2020 pooled onset.
+ * Figure 2 shows separately pooled onset estimates from Liampas et al.
  */
 const ONSET = [
+  { label: "At the time of the stroke", pct: 26, accent: FIG.signalDark },
   { label: "Within the first month", pct: 31, accent: FIG.signal },
   { label: "Between 1 month and 1 year", pct: 41, accent: FIG.signalDark },
   { label: "After the first year", pct: 5, accent: FIG.faint },
@@ -100,18 +102,19 @@ const ONSET = [
 
 function OnsetFigure() {
   return (
-    <Figure caption="When central post-stroke pain begins, pooled from a 2020 meta-analysis. Only about a third of cases start in the first month; most arrive later, often after rehabilitation has ended and after the person has stopped expecting anything new from the stroke. The delay is a large part of why it goes unrecognized.">
+    <Figure
+      sources={figureSources.strokeTiming}
+      caption="Pain may begin with the stroke or appear later. These estimates describe people who developed central post-stroke pain, not all stroke survivors. The researchers pooled each estimate separately, so the percentages need not add up to 100%."
+    >
       <svg
         role="img"
         aria-labelledby="onset-title onset-desc"
-        viewBox="0 0 680 220"
+        viewBox="0 0 680 282"
         className="mx-auto block h-auto w-full max-w-2xl"
       >
         <title id="onset-title">When central post-stroke pain begins</title>
         <desc id="onset-desc">
-          Three horizontal bars: about 31 percent of cases begin within the
-          first month, about 41 percent between one month and one year, and
-          about 5 percent after the first year.
+          Four separately pooled estimates for onset among people with central post-stroke pain. About 26 percent at stroke onset, 31 percent within a month, 41 percent between one month and one year and 5 percent after one year.
         </desc>
         {ONSET.map((b, i) => {
           const y = 40 + i * 58;
@@ -129,8 +132,8 @@ function OnsetFigure() {
             </g>
           );
         })}
-        <text x="40" y="208" fontSize="11.5" fill={FIG.muted}>
-          Liampas et al. 2020, pooled onset timing; onset after the first year is uncommon
+        <text x="40" y="267" fontSize="11.5" fill={FIG.muted}>
+          Liampas et al. (2020) · Separate estimates do not sum to 100%.
         </text>
       </svg>
     </Figure>
@@ -192,15 +195,7 @@ export default function CentralPostStrokePain() {
       <H2 id="the-delay">The delay</H2>
       <OnsetFigure />
       <P>
-        A 2020 meta-analysis pooled the available studies and found central
-        pain in about 11% of stroke survivors overall, rising above 50% after
-        strokes that struck the thalamus or the brainstem. Only
-        a third of cases began in the first month. Most started between one
-        month and a year, and some later still. By then, follow-up visits are
-        spaced out, rehabilitation has often ended, and a new burning pain is
-        easy to attribute to a shoulder, a hip, or &ldquo;just part of the
-        stroke.&rdquo; The clue is the map: central pain follows the
-        territory of sensory change, not a joint or a muscle.
+        A 2020 review found that central pain could start at the time of the stroke, during the following weeks or months, or more than a year later. The timing alone cannot tell you whether pain is related to a stroke.
       </P>
 
       <H2 id="why-it-hurts">Why it hurts</H2>

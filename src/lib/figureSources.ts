@@ -11,6 +11,16 @@ function paper(pmid: string, source: string, title: string, scope: string) {
 }
 
 export const papers = {
+  shoulderOverlap: paper("32206519", "Katsuura et al.", "Overlapping, Masquerading, and Causative Cervical Spine and Shoulder Pathology: A Systematic Review",
+    "Review of overlapping neck and shoulder symptoms"),
+  crossSensitivity: paper("17920206", "Malykhina", "Neural mechanisms of pelvic organ cross-sensitization",
+    "Review of shared pelvic sensory pathways"),
+  endoMuscles: paper("33326662", "Phan et al.", "Widespread myofascial dysfunction and sensitisation in women with endometriosis-associated chronic pelvic pain: A cross-sectional study",
+    "Study of muscle pain and sensitivity in endometriosis"),
+  modulation: paper("29454976", "O'Brien et al.", "Defective Endogenous Pain Modulation in Fibromyalgia: A Meta-Analysis of Temporal Summation and Conditioned Pain Modulation Paradigms",
+    "Meta-analysis of pain modulation in fibromyalgia"),
+  substanceP: paper("7526868", "Russell et al.", "Elevated cerebrospinal fluid levels of substance P in patients with the fibromyalgia syndrome",
+    "Study of substance P in spinal fluid"),
   cgrpSignal: paper("33008504", "Chen & Wu", "A new era for migraine: The role of calcitonin gene-related peptide in the trigeminovascular system",
     "CGRP and trigeminal signaling"),
   geneRepression: paper("33692134", "Moreno et al.", "Long-lasting analgesia via targeted in situ repression of NaV1.7 in mice",
@@ -406,5 +416,72 @@ export const figureSources = {
     { label: "ACR and Arthritis Foundation osteoarthritis guideline · PMID 31908163", href: "https://pubmed.ncbi.nlm.nih.gov/31908163/" },
     { label: "Review of knee steroid injections · PMID 26490760", href: "https://pubmed.ncbi.nlm.nih.gov/26490760/" },
     { label: "Randomized trial of total knee replacement · PMID 26488691", href: "https://pubmed.ncbi.nlm.nih.gov/26488691/" },
+  ],
+  trainingRoutes: [
+    { label: "ACGME pain medicine fellowship requirements", href: "https://www.acgme.org/globalassets/pfassets/programrequirements/2026-prs/530_painmedicine_2026.pdf" },
+    { label: "ABMS requirements by certifying board", href: "https://abms.org/wp-content/uploads/2026/10/ABMS-Member-Board-Requirements-for-Initial-Certification-Subspecialty_20261028.pdf" },
+    { label: "American Board of Anesthesiology exam overview", href: "https://www.theaba.org/subspecialty-exam-type/pain-medicine-exam/" },
+  ],
+  medicationSites: [
+    { label: "NSAIDs and inflammatory signaling", href: "https://www.ncbi.nlm.nih.gov/books/NBK547742/" },
+    { label: "FDA overview of suzetrigine and peripheral pain signals", href: "https://www.fda.gov/news-events/press-announcements/fda-approves-novel-non-opioid-treatment-moderate-severe-acute-pain" },
+    { label: "Review of nerve pain medicines and topical treatments", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4493167/" },
+    papers.alphaDelta.link,
+    papers.descendingControl.link,
+    { label: "CDC guidance on opioids for pain", href: "https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm" },
+    papers.paracetamol.link,
+  ],
+  deepHip: [
+    { label: "Review of sciatic nerve and piriformis variants · PMID 19998490", href: "https://pubmed.ncbi.nlm.nih.gov/19998490/" },
+    { label: "Deep gluteal anatomy and nerve entrapment · PMID 27011826", href: "https://pubmed.ncbi.nlm.nih.gov/27011826/" },
+    { label: "BodyParts3D anatomical data", href: "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html" },
+  ],
+  piriformisSigns: [
+    { label: "Systematic review of reported clinical features · PMID 20596735", href: "https://pubmed.ncbi.nlm.nih.gov/20596735/" },
+    { label: "Updated review of symptoms and examination findings · PMID 28836092", href: "https://pubmed.ncbi.nlm.nih.gov/28836092/" },
+  ],
+  fibromyalgiaFindings: [
+    { label: "Brain imaging during pressure stimulation · PMID 12115241", href: "https://pubmed.ncbi.nlm.nih.gov/12115241/" },
+    papers.substanceP.link,
+    papers.modulation.link,
+  ],
+  cancerSources: [
+    { label: "National Cancer Institute guide to cancer pain", href: "https://www.cancer.gov/about-cancer/treatment/side-effects/pain" },
+    { label: "ASCO guideline on pain in adult cancer survivors · PMID 27458286", href: "https://pubmed.ncbi.nlm.nih.gov/27458286/" },
+  ],
+  surgicalRecovery: [
+    { label: "IASP classification of chronic postsurgical pain · PMID 30586070", href: "https://pubmed.ncbi.nlm.nih.gov/30586070/" },
+    { label: "Review of pain trajectories after surgery · PMID 30983589", href: "https://pubmed.ncbi.nlm.nih.gov/30983589/" },
+  ],
+  endometriosisLayers: [
+    { label: "ESHRE guideline on endometriosis", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8951218/" },
+    papers.endoMuscles.link,
+  ],
+  jawSites: [
+    { label: "NIDCR guide to jaw joints and muscles", href: "https://www.nidcr.nih.gov/health-info/tmd" },
+    { label: "Diagnostic criteria for muscle and joint pain · PMID 24482784", href: "https://pubmed.ncbi.nlm.nih.gov/24482784/" },
+  ],
+  jawClick: [
+    { label: "NIDCR guidance on painless jaw sounds", href: "https://www.nidcr.nih.gov/health-info/tmd" },
+    { label: "Clinical criteria for disc displacement · PMID 24482784", href: "https://pubmed.ncbi.nlm.nih.gov/24482784/" },
+    { label: "Review of pain mechanisms in jaw disorders · PMID 27422858", href: "https://pubmed.ncbi.nlm.nih.gov/27422858/" },
+  ],
+  pelvicOverlap: [
+    { label: "Clinical review of chronic pelvic pain in women · PMID 34128995", href: "https://pubmed.ncbi.nlm.nih.gov/34128995/" },
+    papers.crossSensitivity.link,
+  ],
+  pelvicDomains: [
+    { label: "Original UPOINT study of symptom patterns and severity · PMID 19118880", href: "https://pubmed.ncbi.nlm.nih.gov/19118880/" },
+  ],
+  strokePathway: [
+    { label: "Clinical review of central post-stroke pain · PMID 19679277", href: "https://pubmed.ncbi.nlm.nih.gov/19679277/" },
+    { label: "Mapping thalamic lesions associated with pain · PMID 22719000", href: "https://pubmed.ncbi.nlm.nih.gov/22719000/" },
+  ],
+  strokeTiming: [
+    { label: "Meta-analysis of central post-stroke pain onset · PMID 32451951", href: "https://pubmed.ncbi.nlm.nih.gov/32451951/" },
+  ],
+  shoulderSites: [
+    { label: "Clinical review of shoulder pain in primary care · PMID 42606850", href: "https://pubmed.ncbi.nlm.nih.gov/42606850/" },
+    papers.shoulderOverlap.link,
   ],
 } satisfies Record<string, FigureSource[]>;

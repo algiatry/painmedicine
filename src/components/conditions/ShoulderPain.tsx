@@ -15,7 +15,10 @@ const link =
  */
 export function ShoulderFigure() {
   return (
-    <Figure caption="A shallow socket, a roof, and a narrow gap. The rotator cuff tendons (teal) wrap the ball of the upper arm bone and pass under the bony acromion through the subacromial space. Most non-traumatic shoulder pain comes from that space, from the joint capsule, or from the joint surfaces, and some arrives from the neck.">
+    <Figure
+      sources={figureSources.shoulderSites}
+      caption="The rotator cuff tendons pass beneath a bony projection called the acromion. Pain can arise in nearby tissues, the joint capsule or the joint itself. Neck problems can also cause shoulder symptoms. The drawing cannot identify the cause of an individual’s pain."
+    >
       <svg
         role="img"
         aria-labelledby="shoulder-anat-title shoulder-anat-desc"

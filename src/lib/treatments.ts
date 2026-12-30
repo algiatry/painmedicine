@@ -225,6 +225,9 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      papers.alphaDelta.reference,
+      papers.descendingControl.reference,
+      papers.paracetamol.reference,
       {
         source: "JAMA / PubMed",
         title:

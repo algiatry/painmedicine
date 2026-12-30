@@ -437,3 +437,38 @@ test("medication and decision figures match the evidence in each guide", () => {
     "the-treatment-ladder-for-knee-and-hip-osteoarthritis": ["31908163", "26490760", "26488691"],
   });
 });
+
+test("remaining illustration captions link to the specific sources in their guides", () => {
+  checkIllustrationSources({
+    "the-training-pathway-to-pain-medicine": ["https://www.acgme.org/globalassets/pfassets/programrequirements/2026-prs/530_painmedicine_2026.pdf", "https://abms.org/wp-content/uploads/2026/10/ABMS-Member-Board-Requirements-for-Initial-Certification-Subspecialty_20261028.pdf", "https://www.theaba.org/subspecialty-exam-type/pain-medicine-exam/"],
+    "where-pain-medications-act": ["https://www.ncbi.nlm.nih.gov/books/NBK547742/", "https://www.fda.gov/news-events/press-announcements/fda-approves-novel-non-opioid-treatment-moderate-severe-acute-pain", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4493167/", "27118808", "29160850", "https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm", "21054454"],
+    "piriformis-and-the-sciatic-nerve-posterior-view": ["19998490", "27011826", "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html"],
+    "the-four-features-of-piriformis-syndrome": ["20596735", "28836092"],
+    "the-measurable-evidence-in-fibromyalgia": ["12115241", "7526868", "29454976"],
+    "the-three-sources-of-cancer-pain": ["https://www.cancer.gov/about-cancer/treatment/side-effects/pain", "27458286"],
+    "the-transition-from-acute-to-persistent-postsurgical-pain": ["30586070", "30983589"],
+    "four-layers-of-endometriosis-associated-pain": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC8951218/", "33326662"],
+    "where-temporomandibular-pain-comes-from": ["https://www.nidcr.nih.gov/health-info/tmd", "24482784"],
+    "the-click-and-the-pain-are-different-things": ["https://www.nidcr.nih.gov/health-info/tmd", "24482784", "27422858"],
+    "why-pelvic-pain-rarely-has-a-single-source": ["34128995", "17920206"],
+    "six-domains-of-chronic-pelvic-pain": ["19118880"],
+    "where-the-injury-sits-in-central-post-stroke-pain": ["19679277", "22719000"],
+    "when-central-post-stroke-pain-begins": ["32451951"],
+    "where-shoulder-pain-can-come-from": ["42606850", "32206519"],
+  });
+});
+
+test("every published illustration has distinct external citations in its own bibliography", () => {
+  for (const item of figures) {
+    const guide = ALL_ARTICLES.find(a => a.slug === item.slug && a.hub === item.hub);
+    assert.ok(guide, item.title);
+    const external = item.sources.filter(s => s.href.startsWith("https://"));
+    assert.ok(external.length, item.title);
+    assert.equal(new Set(external.map(s => s.href)).size, external.length, item.title);
+    for (const { href, label } of external) {
+      assert.ok(guide.references.some(ref => ref.url === href), item.title + " " + href);
+      const pmid = href.match(/^https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)\/$/);
+      if (pmid) assert.ok(label.endsWith("PMID " + pmid[1]), item.title);
+    }
+  }
+});

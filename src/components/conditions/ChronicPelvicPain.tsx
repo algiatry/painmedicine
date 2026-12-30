@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -12,15 +13,18 @@ const link =
  * convergence is why pelvic pain so often has more than one source.
  */
 const TENANTS = [
-  { label: "Bladder", sub: "IC / bladder pain syndrome", x: 340, y: 96 },
-  { label: "Bowel", sub: "irritable bowel", x: 470, y: 150 },
-  { label: "Reproductive organs", sub: "endometriosis, prostate", x: 340, y: 214 },
-  { label: "Pelvic floor muscles", sub: "myofascial pain, found in 50–90%", x: 210, y: 150 },
+  { label: "Bladder", sub: "IC / bladder pain syndrome", x: 154, y: 70 },
+  { label: "Bowel", sub: "irritable bowel", x: 526, y: 70 },
+  { label: "Reproductive organs", sub: "endometriosis, prostate", x: 154, y: 254 },
+  { label: "Pelvic floor muscles", sub: "muscle tenderness", x: 526, y: 254 },
 ];
 
 export function NeighborhoodFigure() {
   return (
-    <Figure caption="The pelvis is one small neighborhood with many tenants, and they share nerve lines. Bladder, bowel, reproductive organs, and the pelvic floor muscles all report to overlapping segments of the spinal cord, so pain from one is routinely felt as pain from another, and over time, several sources tend to hurt at once.">
+    <Figure
+      sources={figureSources.pelvicOverlap}
+      caption="Signals from pelvic organs can converge along shared nerve pathways. This may help explain why symptoms overlap. The boxes show possible contributors, including pelvic floor muscles. They do not show the actual position of each organ."
+    >
       <svg
         role="img"
         aria-labelledby="pelvis-title pelvis-desc"
@@ -29,46 +33,25 @@ export function NeighborhoodFigure() {
       >
         <title id="pelvis-title">Why pelvic pain rarely has a single source</title>
         <desc id="pelvis-desc">
-          Four labeled circles for bladder, bowel, reproductive organs, and
-          pelvic floor muscles overlap around a central point marked as shared
-          nerve supply, inside a pelvic bowl outline.
+          Four boxes for the bladder, bowel, reproductive organs and pelvic
+          floor muscles connect to shared sensory pathways.
         </desc>
-        {/* pelvic bowl */}
-        <path
-          d="M110 60 C 120 40 180 30 250 44 C 300 54 380 54 430 44 C 500 30 560 40 570 60 C 590 110 560 220 440 260 C 400 274 280 274 240 260 C 120 220 90 110 110 60 Z"
-          fill={FIG.paper}
-          stroke={FIG.line}
-          strokeWidth="2"
-        />
-        {TENANTS.map((t) => (
-          <g key={t.label}>
-            <circle cx={t.x} cy={t.y} r="58" fill={FIG.nerveTint} stroke={FIG.nerve} strokeWidth="1.6" fillOpacity="0.55" />
+        {TENANTS.map(({ label, sub, x, y }) => (
+          <g key={label}>
+            <line x1={x} y1={y} x2="340" y2="162" stroke={FIG.nerve} strokeWidth="2" />
+            <rect x={x - 138} y={y - 48} width="276" height="96" rx="14" fill={FIG.nerveTint} stroke={FIG.nerve} />
+            <text x={x} y={y - 6} textAnchor="middle" fontSize="19" fontWeight="700" fill={FIG.ink}>
+              {label}
+            </text>
+            <text x={x} y={y + 22} textAnchor="middle" fontSize="16" fill={FIG.textMid}>
+              {sub}
+            </text>
           </g>
         ))}
-        {/* shared nerve supply */}
-        <circle cx="340" cy="155" r="20" fill={FIG.signal} fillOpacity="0.9" />
-        <circle cx="340" cy="155" r="32" fill="none" stroke={FIG.signal} strokeWidth="2" strokeOpacity="0.5" />
-        <text x="340" y="159" textAnchor="middle" fontSize="11" fontWeight="700" fill={FIG.white}>
-          shared
+        <rect x="202" y="133" width="276" height="58" rx="29" fill={FIG.nerveDark} />
+        <text x="340" y="168" textAnchor="middle" fontSize="18" fontWeight="700" fill={FIG.white}>
+          Shared sensory pathways
         </text>
-        <text x="340" y="171" textAnchor="middle" fontSize="9.5" fontWeight="700" fill={FIG.white}>
-          nerves
-        </text>
-        {TENANTS.map((t) => {
-          const above = t.y < 155;
-          const ly = t.y === 155 ? t.y - 66 : above ? t.y - 66 : t.y + 74;
-          const lx = t.x;
-          return (
-            <g key={t.label + "-label"}>
-              <text x={lx} y={ly} textAnchor="middle" fontSize="13.5" fontWeight="700" fill={FIG.ink}>
-                {t.label}
-              </text>
-              <text x={lx} y={ly + 16} textAnchor="middle" fontSize="11.5" fill={FIG.muted}>
-                {t.sub}
-              </text>
-            </g>
-          );
-        })}
       </svg>
     </Figure>
   );
@@ -81,15 +64,18 @@ export function NeighborhoodFigure() {
 const DOMAINS = [
   ["Urinary", "frequency, urgency, bladder pain"],
   ["Psychosocial", "mood, stress, catastrophizing"],
-  ["Organ-specific", "endometriosis, prostate, bladder wall"],
-  ["Infection", "the minority where a microbe is found"],
+  ["Organ-specific", "prostate tenderness"],
+  ["Infection", "evidence of infection"],
   ["Neurologic / systemic", "IBS, fibromyalgia, sensitized system"],
   ["Tenderness", "pelvic floor muscle trigger points"],
 ];
 
 function DomainsFigure() {
   return (
-    <Figure caption="The UPOINT approach, developed for men with chronic prostatitis / pelvic pain syndrome and now applied broadly: instead of asking 'which organ?', the clinician checks six domains and treats each one that is active. Most people have two or three, and outcomes improve when all of them are addressed.">
+    <Figure
+      sources={figureSources.pelvicDomains}
+      caption="Researchers developed UPOINT to describe symptoms and examination findings in men with chronic prostatitis and chronic pelvic pain syndrome. Their study linked more active domains to greater symptom severity. It did not test whether treating every domain improves outcomes."
+    >
       <svg
         role="img"
         aria-labelledby="upoint-title upoint-desc"
@@ -252,11 +238,7 @@ export default function ChronicPelvicPain() {
       <DomainsFigure />
       <P>
         Urologists treating men with chronic pelvic pain syndrome developed a
-        practical fix for the one-organ trap: the UPOINT system, which sorts
-        each patient&rsquo;s picture into six domains and treats every active
-        one. In the original 2009 study, the more domains a person had, the
-        worse their symptoms, which is exactly what a multi-source condition
-        should show. The same logic now runs through the American College of
+        practical fix for the one-organ trap: the UPOINT system, which groups findings into six domains. Men with more active domains reported more severe symptoms in the original study. The same logic now runs through the American College of
         Obstetricians and Gynecologists&rsquo; 2020 practice bulletin for
         women: a systematic history and examination that covers the
         gynecologic, urologic, gastrointestinal, musculoskeletal, and

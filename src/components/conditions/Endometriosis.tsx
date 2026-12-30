@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -14,7 +15,10 @@ export function PainLayersFigure() {
   ];
 
   return (
-    <Figure caption="Endometriosis pain can become layered. Treating visible lesions may matter, but muscles, neighboring organs, and an amplified pain system can also need attention.">
+    <Figure
+      sources={figureSources.endometriosisLayers}
+      caption="Pain with endometriosis can involve more than one process. A study of women with persistent pelvic pain found muscle tenderness and increased sensitivity. The layers show possible contributors. Their order does not indicate disease stage."
+    >
       <svg
         role="img"
         aria-labelledby="endo-layers-title endo-layers-desc"

@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -18,7 +19,10 @@ const link =
 function DeepHipFigure() {
   const scale = 0.62;
   return (
-    <Figure caption="The deep hip, seen from behind (the patient's right is on your right). Piriformis is the small pear-shaped muscle running from the sacrum out to the top of the thigh bone, drawn here in teal beneath the ghosted gluteus medius. The sciatic nerve (drawn schematically, in amber) leaves the pelvis right underneath it, which is the whole story of this page. Bone and muscle outlines are projected from BodyParts3D 4.0 (DBCLS, CC BY 4.0).">
+    <Figure
+      sources={figureSources.deepHip}
+      caption="Viewed from behind, the piriformis runs from the sacrum to the upper thigh bone. The amber line shows a common path of the sciatic nerve beneath the muscle. Anatomy varies. Bone and muscle outlines adapted from BodyParts3D, © The Database Center for Life Science, CC BY 4.0."
+    >
       <svg
         role="img"
         aria-labelledby="deephip-title deephip-desc"
@@ -84,7 +88,10 @@ function QuartetFigure() {
     { title: "Provoked by tensioning", body: ["positions that stretch or", "contract piriformis fire it"], x: 352, y: 160 },
   ];
   return (
-    <Figure caption="The quartet. Two systematic reviews, eight years apart, kept finding the same four features in reported cases: buttock pain, pain aggravated by sitting, tenderness over the greater sciatic notch, and pain on maneuvers that tension the piriformis. Together they define the syndrome – none of them, alone, proves it (Hopayian 2010, 2018).">
+    <Figure
+      sources={figureSources.piriformisSigns}
+      caption="Two reviews found these features in reports of piriformis syndrome. They can guide an examination, but the studies did not establish how accurately the four findings distinguish this condition from other causes of buttock pain."
+    >
       <svg
         role="img"
         aria-labelledby="quartet-title quartet-desc"
@@ -95,8 +102,7 @@ function QuartetFigure() {
         <desc id="quartet-desc">
           Four cards arranged in a two-by-two grid: buttock pain, worse with
           sitting, tenderness at the greater sciatic notch, and pain provoked
-          by tensioning the piriformis. A caption underneath reads that the
-          four together define the syndrome.
+          by tensioning the piriformis. These features can also occur in other conditions.
         </desc>
         {cards.map((c) => (
           <g key={c.title}>
@@ -115,7 +121,7 @@ function QuartetFigure() {
           </g>
         ))}
         <text x="340" y="278" textAnchor="middle" fontSize="12" fill={FIG.textMid}>
-          four together, not one alone, and a straight-leg raise that hurts does not rule it out
+          These findings can guide an examination but cannot confirm the diagnosis.
         </text>
       </svg>
     </Figure>
