@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -40,7 +41,7 @@ const GROUPS = [
 
 function MetabolizerFigure() {
   return (
-    <Figure caption="The same dose of codeine, three different people. These examples illustrate how CYP2D6 activity affects conversion to morphine. The bars show relative amounts only.">
+    <Figure sources={figureSources.codeine} caption="The same dose of codeine, three different people. These examples illustrate how CYP2D6 activity affects conversion to morphine. The bars show relative amounts only.">
       <svg
         role="img"
         aria-labelledby="pgx-title pgx-desc"

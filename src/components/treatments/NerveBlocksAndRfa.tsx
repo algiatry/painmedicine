@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -112,7 +113,7 @@ function TwoStepFigure() {
 
 function EvidenceFigure() {
   return (
-    <Figure caption="Two facts that can sit together. The MINT trials found radiofrequency added no clinically important pain drop beyond a structured exercise program. NICE still says consider it after a positive diagnostic block, when conservative care has failed. Technique, selection, and what fills the window are the argument in between.">
+    <Figure sources={figureSources.mint} caption="In the MINT trials, adding radiofrequency denervation to exercise produced no clinically important improvement in pain. NICE describes when to consider the procedure for selected people with chronic low back pain, including a positive response to a diagnostic medial branch block.">
       <svg
         role="img"
         aria-labelledby="rfa-ev-title rfa-ev-desc"

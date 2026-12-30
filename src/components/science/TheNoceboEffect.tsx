@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P, anim } from "./Figure";
 import { FIG } from "@/lib/fig";
@@ -109,7 +110,7 @@ const EXPECT_BARS = [
 
 function ExpectationFigure() {
   return (
-    <Figure caption="Healthy volunteers received a steady infusion of the opioid remifentanil during heat pain (Bingel 2011). When told the drug was flowing, pain relief roughly doubled. When told it had been switched off, while it was still flowing, relief vanished entirely. Brain scans matched: the negative expectation engaged the hippocampus and the relief disappeared from pain-processing regions.">
+    <Figure sources={figureSources.remifentanil} caption="Healthy volunteers received a steady infusion of the opioid remifentanil during heat pain (Bingel 2011). When told the drug was flowing, pain relief roughly doubled. When told it had been switched off, while it was still flowing, relief vanished entirely. Brain scans matched: the negative expectation engaged the hippocampus and the relief disappeared from pain-processing regions.">
       <svg
         role="img"
         aria-labelledby="expect-title expect-desc"
@@ -158,7 +159,7 @@ const SAMSON = [
 
 function SamsonFigure() {
   return (
-    <Figure caption="The SAMSON trial: 60 people (49 completed the protocol) who had quit statins because of side effects each spent months on a statin, months on placebo, and months on no tablet, in random order, rating symptoms daily. Placebo months felt almost exactly as bad as statin months. About 90% of the symptom burden was present on an inert tablet, the trial's 'nocebo ratio' of 0.90.">
+    <Figure sources={figureSources.samson} caption="The SAMSON trial: 60 people (49 completed the protocol) who had quit statins because of side effects each spent months on a statin, months on placebo, and months on no tablet, in random order, rating symptoms daily. Placebo months felt almost exactly as bad as statin months. About 90% of the symptom burden was present on an inert tablet, the trial's 'nocebo ratio' of 0.90.">
       <svg
         role="img"
         aria-labelledby="samson-title samson-desc"

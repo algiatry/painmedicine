@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -175,7 +176,7 @@ export function ShoulderFigure() {
  */
 function TradeoffFigure() {
   return (
-    <Figure caption="Two shapes, not one winner. In the one-year SIX-Shoulder trial, people given a corticosteroid injection felt better sooner, while people who completed twelve sessions of exercise therapy were doing better at six, nine, and twelve months. The curves are drawn to show the pattern, not exact values, and the trial’s own confidence intervals were wide.">
+    <Figure sources={figureSources.shoulder} caption="In the SIX-Shoulder trial, the injection group reported greater improvement at six weeks. The exercise group reported greater improvement at six, nine and twelve months. The curves illustrate the timing of these differences. They do not plot exact scores.">
       <svg
         role="img"
         aria-labelledby="shoulder-trade-title shoulder-trade-desc"

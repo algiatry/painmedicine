@@ -70,6 +70,40 @@ test("priority illustrations cite specific sources from their own guide", () => 
   }
 });
 
+test("treatment illustrations retain their own study or guidance links in caption order", () => {
+  const expected: Record<string, string[]> = {
+    "honest-placebo-vs-usual-care-in-chronic-low-back-pain": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC5113234/"],
+    "the-same-opioid-dose-under-three-expectations": ["21325618"],
+    "symptom-intensity-on-no-tablet-placebo-and-statin": ["34531021"],
+    "cyp2d6-and-codeine-the-metabolizer-spectrum": ["https://www.ncbi.nlm.nih.gov/books/NBK100662/", "https://files.cpicpgx.org/data/guideline/publication/opioids/2020/33387367.pdf"],
+    "sedative-combinations-and-breathing": ["https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm"],
+    "opioid-benefit-versus-placebo-by-acute-condition": ["41739420", "37392748"],
+    "monitored-ketamine-infusion-versus-at-home-ketamine": ["29870458", "https://www.asahq.org/about-asa/newsroom/news-releases/2026/06/boom-in-ketamine-clinics-and-at-home-delivery-sparks-safety-concerns"],
+    "full-agonist-opioid-versus-buprenorphine-effect-on-breathing-as-the-amount-rises": ["15833777", "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=794aa355-66de-41b8-aedf-f2c40f6bc664"],
+    "benefits-and-side-effects-of-non-inhaled-cannabinoids-for-chronic-pain": ["34497047"],
+    "a-gradual-taper-compared-with-an-abrupt-stop": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC9639433/", "34342618"],
+    "mint-versus-nice": ["28672319", "https://www.nice.org.uk/guidance/ng59"],
+    "how-long-the-benefit-lasts": ["26302454", "24988555"],
+    "vertebroplasty-versus-sham": ["19657122", "19657121"],
+    "early-palliative-care-in-the-temel-trial": ["20818875"],
+    "relief-over-time-injection-versus-exercise": ["41534300"],
+  };
+  for (const [slug, identifiers] of Object.entries(expected)) {
+    const item = figures.find(f => figurePath(f) === "/illustrations/" + slug);
+    assert.ok(item, slug);
+    const guide = ALL_ARTICLES.find(a => a.slug === item.slug && a.hub === item.hub);
+    assert.ok(guide, slug);
+    const urls = identifiers.map(id => /^\d+$/.test(id) ? "https://pubmed.ncbi.nlm.nih.gov/" + id + "/" : id);
+    assert.deepEqual(item.sources.map(s => s.href), urls, slug);
+    for (const { href, label } of item.sources) {
+      assert.ok(guide.references.some(ref => ref.url === href), href);
+      assert.ok(label.trim() && !item.caption.includes(label), slug);
+      const pmid = href.match(/^https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)\/$/);
+      if (pmid) assert.ok(label.endsWith("PMID " + pmid[1]), slug);
+    }
+  }
+});
+
 test("collection steps resolve to distinct figures and search uses guide and figure text", () => {
   for (const { titles } of collections) {
     assert.equal(figures.filter((item) => titles.includes(item.title)).length, titles.length);

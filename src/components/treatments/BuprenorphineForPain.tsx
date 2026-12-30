@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -15,7 +16,7 @@ const link =
 
 function CeilingFigure() {
   return (
-    <Figure caption="A schematic, not a measurement. As the amount of a full-agonist opioid rises, its effect on breathing keeps rising with it. Buprenorphine's effect on breathing flattens out – the 'ceiling' studied by Dahan and colleagues. The shaded band marks the danger zone the ceiling tends to stay below. Mixing in alcohol or sedatives can push either curve upward.">
+    <Figure sources={figureSources.breathing} caption="In a controlled study, breathing suppression leveled off with increasing IV buprenorphine over the range studied. Neither curve shows a safe dose. Buprenorphine can cause life-threatening breathing problems, especially with other sedatives or alcohol.">
       <svg
         role="img"
         aria-labelledby="bup-ceiling-title bup-ceiling-desc"
@@ -27,21 +28,18 @@ function CeilingFigure() {
           amount rises
         </title>
         <desc id="bup-ceiling-desc">
-          A schematic chart with the amount of drug on the horizontal axis and
-          suppression of breathing on the vertical axis, with no numbers. A
-          slate line for a full-agonist opioid such as morphine rises steadily
-          into a red-shaded danger zone at the top. A teal line for
-          buprenorphine rises at first, then bends and flattens into a plateau
-          below the danger zone, labeled the ceiling effect.
+          The full agonist curve rises as the amount increases. The
+          buprenorphine curve rises and then levels off in the range shown.
+          Both medicines can dangerously suppress breathing.
         </desc>
 
-        {/* danger band */}
+        {/* safety note */}
         <rect x="70" y="40" width="560" height="52" rx="6" fill={FIG.cautionGround} />
         <text x="84" y="63" fontSize="12" fontWeight="600" fill={FIG.cautionText}>
-          breathing suppressed enough to be dangerous
+          Both medicines can dangerously slow breathing
         </text>
         <text x="84" y="80" fontSize="11.5" fill={FIG.cautionText}>
-          the zone that overdose deaths come from
+          The curves cannot identify a safe dose.
         </text>
 
         {/* axes */}
