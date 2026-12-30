@@ -25,6 +25,21 @@ export const drugProfiles: Article[] = [
     lastUpdated: "2026-12-20",
     status: "sourced",
     answer: "VX-993 is an experimental medicine that targets a channel on nerves that carry pain signals. Vertex stopped pursuing it on its own for acute pain. A separate Phase 2 trial is studying painful diabetic neuropathy. As of December 20, 2026, the trial registry has no results posted for that study.",
+    answerFirst: [{
+      id: "trials",
+      question: "Can the surgery study tell us whether VX-993 helps diabetic nerve pain?",
+      answer: "The surgery study measured pain over 48 hours after a bunion operation. The diabetic neuropathy study measures changes in pain over 12 weeks in a different group of people. The first study cannot establish whether VX-993 relieves diabetic nerve pain or is safe for longer use.",
+      requiredQualifiers: ["cannot establish", "12 weeks"],
+    }],
+    studyTable: {
+      kind: "studies",
+      id: "vx-studies",
+      caption: "What the two VX-993 studies measured",
+      rows: [
+        { topic: "Bunion surgery", measure: "Changes in pain scores over 48 hours in 367 participants.", limit: "Vertex stopped development as a stand-alone acute pain treatment.", source: "https://clinicaltrials.gov/study/NCT06619847" },
+        { topic: "Painful diabetic neuropathy", measure: "A week of daily ratings at week 12 compared with the starting average.", limit: "Planned enrollment of 300 was an estimate.", source: "https://clinicaltrials.gov/study/NCT06619860" },
+      ],
+    },
     faqs: [
       { question: "Is VX-993 FDA approved?", answer: "As of December 20, 2026, VX-993 remains investigational in the US. The FDA approval of suzetrigine applies to a different medicine." },
       { question: "When might the nerve pain results be available?", answer: "In its November 2, 2026 update, Vertex said it expected to share results in mid-2027. Timing can change. The study record is NCT06619860." },
@@ -51,6 +66,21 @@ export const drugProfiles: Article[] = [
     lastUpdated: "2026-12-20",
     status: "sourced",
     answer: "Cebranopadol is an investigational pain medicine that acts on two receptors, including the mu-opioid receptor. On November 9, 2026, Adneuris announced a US application for moderate to severe acute pain in adults. As of December 20, 2026, we found no FDA approval for this medicine.",
+    answerFirst: [{
+      id: "trials",
+      question: "What did the surgical trials find?",
+      answer: "In a sponsor-funded conference poster, investigators reported that cebranopadol reduced pain more than placebo on the main measure in both trials. The studies combined pain ratings over the first two days after surgery. They cannot establish long-term safety or tell us how quickly people returned to normal activities.",
+      requiredQualifiers: ["sponsor-funded", "cannot establish"],
+    }],
+    studyTable: {
+      kind: "studies",
+      id: "surgical-studies",
+      caption: "Cebranopadol study records and sponsor poster counts",
+      rows: [
+        { topic: "Abdominal surgery", measure: "Pain ratings from hour 4 through hour 48.", limit: "The registry lists 279 participants. The poster reports 303 randomized.", source: "https://clinicaltrials.gov/study/NCT06545097" },
+        { topic: "Bunion surgery", measure: "Pain ratings from hour 2 through hour 48.", limit: "The registry lists 240 participants. The poster reports 242 enrolled.", source: "https://clinicaltrials.gov/study/NCT06423703" },
+      ],
+    },
     faqs: [
       { question: "Is cebranopadol FDA approved?", answer: "No US approval was identified in our December 20, 2026 check. The sponsor reported submitting an application. The FDA still has to evaluate the evidence before it can authorize marketing." },
       { question: "Is cebranopadol opioid-free?", answer: "No. It activates the mu-opioid receptor as well as the nociceptin receptor. The second target alone cannot establish how often serious opioid-related harms occur." },

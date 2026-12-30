@@ -23,7 +23,7 @@ test("no source file links to a retired hub", () => {
   // The analytics exclusion keeps the old path private for cached pages.
   const allowed = new Set(["src/lib/redirects.ts", "src/lib/analyticsPrivacy.ts"]);
   for (const entry of readdirSync("src", { recursive: true, withFileTypes: true })) {
-    const file = join(entry.parentPath, entry.name);
+    const file = join(entry.parentPath, entry.name).replaceAll("\\", "/");
     if (!entry.isFile() || !/\.tsx?$/.test(file) || allowed.has(file) || file.startsWith("src/generated")) continue;
     const source = readFileSync(file, "utf8");
     for (const hub of RETIRED_HUBS) assert.ok(!new RegExp(`["'\`(]${hub.source}["'\`#?/)]`).test(source), `${file} links to ${hub.source}`);

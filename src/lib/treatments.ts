@@ -1,3 +1,4 @@
+import { migraineStudies, migraineReferences } from "./migraineStudies";
 import type { Article } from "./understanding";
 
 /**
@@ -483,6 +484,21 @@ export const TREATMENT_ARTICLES: Article[] = [
     lastUpdated: "2026-11-25",
     answer:
       "A spinal cord stimulator is a small implanted device that delivers mild electrical pulses to the spinal cord, changing how pain signals are processed before they reach the brain. Its most distinctive feature is unusual in medicine: before anything is implanted, you wear a temporary trial for about a week to test whether it helps you.",
+    answerFirst: [{
+      id: "who-and-evidence",
+      question: "Who has been studied in spinal cord stimulation trials?",
+      answer: "Researchers have studied spinal cord stimulation in people with painful diabetic neuropathy and complex regional pain syndrome. Results for one condition do not predict how much relief someone with a different diagnosis will get. The type of stimulation and the comparison treatment matter too.",
+      requiredQualifiers: ["do not predict", "comparison treatment"],
+    }],
+    studyTable: {
+      kind: "studies",
+      id: "stimulation-studies",
+      caption: "Two randomized studies of spinal cord stimulation",
+      rows: [
+        { topic: "Painful diabetic neuropathy", measure: "High-frequency stimulation plus medical management compared with medical management alone.", limit: "This was a study of a specific device approach and diagnosis.", source: "https://pubmed.ncbi.nlm.nih.gov/33818600/" },
+        { topic: "Complex regional pain syndrome", measure: "Stimulation plus physical therapy compared with physical therapy alone.", limit: "The comparison treatment differed from the diabetic neuropathy study.", source: "https://pubmed.ncbi.nlm.nih.gov/10965008/" },
+      ],
+    },
     faqs: [
       {
         question: "What is a spinal cord stimulator and how does it work?",
@@ -1675,6 +1691,13 @@ export const TREATMENT_ARTICLES: Article[] = [
     lastUpdated: "2026-12-20",
     answer:
       "Migraine medicines have two main goals. Acute treatments relieve symptoms during an attack. Preventive treatments aim to reduce the number of migraine days over time. Some medicines, including rimegepant, have evidence for both uses in adults.",
+    answerFirst: [{
+      id: "rimegepant",
+      question: "How does rimegepant (Nurtec ODT) fit both goals?",
+      answer: "In the US, rimegepant is approved for adults to treat migraine attacks with or without aura and to prevent episodic migraine. The evidence for each use comes from a different study. Relief at two hours does not establish how well a medicine prevents attacks.",
+      requiredQualifiers: ["adults", "episodic", "does not establish"],
+    }],
+    studyTable: migraineStudies,
     faqs: [
       {
         question: "What is CGRP, and why do migraine drugs target it?",
@@ -1708,6 +1731,7 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      ...migraineReferences,
       {
         source: "Pfizer",
         title: "Nurtec ODT US prescribing information, sections 1, 5, 7 and 14",
@@ -2530,6 +2554,11 @@ export const TREATMENT_ARTICLES: Article[] = [
       },
     ],
     references: [
+      {
+        source: "Adneuris Therapeutics",
+        title: "Company announcement of the cebranopadol application (November 9, 2026)",
+        url: "https://www.biospace.com/press-releases/adneuris-therapeutics-reaches-key-regulatory-milestone-with-fda-submission-of-new-drug-application-for-cebranopadol-in-moderate-to-severe-acute-pain",
+      },
       {
         source: "NEJM / PubMed",
         title: "Jones et al. – Selective Inhibition of NaV1.8 with VX-548 for Acute Pain",

@@ -1,3 +1,6 @@
+import type { Article } from "@/lib/understanding";
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
 import { NerveGuide } from "../science/NervePlate";
 import GlossaryLink from "@/components/GlossaryLink";
 import Link from "next/link";
@@ -26,7 +29,7 @@ function StockingGloveFigure() {
   );
 }
 
-export default function NeuropathicPain() {
+export default function NeuropathicPain({ article }: { article: Article }) {
   return (
     <div>
       <P>
@@ -115,17 +118,15 @@ export default function NeuropathicPain() {
         diabetic neuropathy care, pain or no pain.
       </P>
 
-      <H2 id="treatment">How neuropathic pain is treated today</H2>
+      <AnswerFirst blocks={article.answerFirst} id="treatment" />
+      <EvidenceTable table={article.studyTable} />
       <P>
-        A clinician can look for causes that can be treated, such as a vitamin
-        deficiency or a trapped nerve. For pain relief, options include
-        gabapentin, pregabalin and certain antidepressants. You can{" "}
         <Link href="/treatments/antidepressants-and-anticonvulsants#compare" className={link}>
-          compare four nerve pain medicines and their side effects
+          Compare four nerve pain medicines and their side effects
         </Link>.
       </P>
       <P>
-        Relief varies from person to person. If a study reports one extra
+        If a study reports one extra
         person helped for every nine treated, that counts the difference
         between the medicine and placebo groups. People in both groups may
         have felt better. A{" "}

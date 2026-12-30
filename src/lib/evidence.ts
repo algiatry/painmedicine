@@ -26,7 +26,15 @@ export type EvidenceRow = {
 
 export type EvidenceTable = { id: string; caption: string; rows: EvidenceRow[] };
 
-export const ANSWER_WORDS = { min: 40, max: 70 };
+/** Compare study questions without implying a drug approval or a treatment recommendation. */
+export type StudyTable = {
+  kind: "studies";
+  id: string;
+  caption: string;
+  rows: { topic: string; measure: string; limit: string; source: string }[];
+};
+
+export const ANSWER_WORDS = { min: 40, max: 60 };
 export const UNVERIFIED = "Not yet verified";
 export const trialUrl = (id: string) => `https://clinicaltrials.gov/study/${id}`;
 

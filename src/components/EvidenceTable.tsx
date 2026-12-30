@@ -1,4 +1,4 @@
-import { UNVERIFIED, trialUrl, type EvidenceTable as Table } from "@/lib/evidence";
+import { UNVERIFIED, trialUrl, type StudyTable, type EvidenceTable as Table } from "@/lib/evidence";
 
 const link = "font-medium text-brand-strong underline underline-offset-2";
 const COLUMNS = ["Option", "How it works", "Onset and tradeoffs", "Organ and interaction cautions", "FDA or trial status"];
@@ -15,19 +15,33 @@ function Pair({ items }: { items: [string, string | null][] }) {
   ));
 }
 
-export default function EvidenceTable({ table }: { table?: Table }) {
+export default function EvidenceTable({ table }: { table?: Table | StudyTable }) {
   if (!table) throw new Error("Missing evidenceTable");
-  const { id, caption, rows } = table;
+  const { id, caption } = table;
+  const studies = "kind" in table && table.kind === "studies";
+  const columns = studies ? ["Study", "What it measured", "What to keep in mind", "Source"] : COLUMNS;
   return (
     <div className="my-6">
       <div role="region" aria-labelledby={id} tabIndex={0} className="overflow-x-auto rounded-xl border border-line bg-surface">
         <table data-evidence-table="" className="w-full min-w-[60rem] text-left text-base [overflow-wrap:normal]">
           <caption id={id} className="p-4 text-left font-semibold text-ink"><span className="sticky left-4 inline-block max-w-[70vw]">{caption}</span></caption>
           <thead className="bg-note text-note-ink">
-            <tr>{COLUMNS.map(label => <th key={label} scope="col" className="p-3 align-bottom not-first:min-w-40">{label}</th>)}</tr>
+            <tr>{columns.map(label => <th key={label} scope="col" className="p-3 align-bottom not-first:min-w-40">{label}</th>)}</tr>
           </thead>
           <tbody>
-            {rows.map(row => (
+            {table.rows.map(row => "topic" in row ? (
+              <tr key={row.topic} className="border-t border-line align-top">
+                <th scope="row" className="p-3 text-ink">{row.topic}</th>
+                <td className="p-3">{row.measure}</td>
+                <td className="p-3">{row.limit}</td>
+                <td className="p-3">
+                  <a className={link} href={row.source} rel="noreferrer">
+                    {row.source.startsWith("https://pubmed.ncbi.nlm.nih.gov/") ? "PMID " : ""}
+                    {row.source.split("/").filter(Boolean).at(-1)}
+                  </a>
+                </td>
+              </tr>
+            ) : (
               <tr key={row.option} className="border-t border-line align-top">
                 <th scope="row" className="p-3 text-ink">{row.option}</th>
                 <td className="p-3">{row.mechanism ?? <Unverified />}</td>
@@ -53,9 +67,9 @@ export default function EvidenceTable({ table }: { table?: Table }) {
           </tbody>
         </table>
       </div>
-      <p className="mt-2 text-sm text-muted">
+      {!studies && <p className="mt-2 text-sm text-muted">
         “{UNVERIFIED}” means we have not confirmed that detail against a source. It does not mean there is no risk. Ask a pharmacist or your prescriber.
-      </p>
+      </p>}
     </div>
   );
 }

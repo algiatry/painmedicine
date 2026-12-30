@@ -7,9 +7,7 @@ function query(raw: string | string[] | undefined) {
   return (Array.isArray(raw) ? raw[0] : raw)?.trim() ?? "";
 }
 
-export async function generateMetadata({ searchParams }: Props) {
-  return searchMetadata(query((await searchParams).q));
-}
+export const metadata = searchMetadata("results");
 
 // Filters, pagination and arbitrary free text render per request.
 export default async function SearchResults({ searchParams }: Props) {

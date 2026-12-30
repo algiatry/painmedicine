@@ -1,3 +1,6 @@
+import type { Article } from "@/lib/understanding";
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -285,7 +288,7 @@ function MapFigure() {
   );
 }
 
-export default function CgrpAndHeadacheTreatments() {
+export default function CgrpAndHeadacheTreatments({ article }: { article: Article }) {
   return (
     <div>
       <P>
@@ -326,11 +329,9 @@ export default function CgrpAndHeadacheTreatments() {
         page covers the disease. This page covers the drugs.
       </P>
 
-      <H2 id="rimegepant">How does rimegepant (Nurtec ODT) fit both goals?</H2>
+      <AnswerFirst blocks={article.answerFirst} id="rimegepant" />
+      <EvidenceTable table={article.studyTable} />
       <P>
-        In the US, rimegepant is approved for adults to treat migraine attacks
-        with or without aura and to prevent episodic migraine. The evidence for
-        each use comes from a different study.{" "}
         <Link className={link} href="/research-observatory/migraine">Compare rimegepant with placebo at two hours and over weeks 9 to 12</Link>.
       </P>
       <P>

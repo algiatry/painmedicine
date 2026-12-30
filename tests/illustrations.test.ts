@@ -23,6 +23,7 @@ test("illustrations retain source guide, caption, description and isolated SVG a
   assert.equal(new Set(figures.map(guidePath)).size, 70);
   for (const item of figures) {
     assert.ok(ALL_ARTICLES.some((a) => a.slug === item.slug && a.hub === item.hub && a.references.length));
+    assert.equal(item.review, "Not yet medically reviewed", item.title);
     assert.ok(item.caption && item.description && item.review, item.title);
     const svg = Buffer.from(item.image.split(",")[1], "base64").toString();
     assert.match(svg, /^<svg xmlns="http:\/\/www.w3.org\/2000\/svg"/);

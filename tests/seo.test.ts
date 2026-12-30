@@ -3,6 +3,7 @@ import { test } from "node:test";
 import { isEditorialDate } from "../src/lib/reviewers";
 import { GLOSSARY, termSlug } from "../src/lib/glossary";
 import { CRAWLER_GROUPS, renderRobots } from "../src/lib/crawlers";
+import { GET, revalidate } from "../src/app/robots.txt/route";
 import sitemap from "../src/app/sitemap";
 import { ALL_ARTICLES } from "../src/lib/articles";
 import { HUBS } from "../src/lib/hubs";
@@ -12,13 +13,14 @@ import { medicalWebPage, website } from "../src/lib/schema";
 import { SITE } from "../src/lib/site";
 
 test("only the search landing page is indexable and SearchAction uses the public GET URL", () => {
-  const landing = searchMetadata("");
+  const landing = searchMetadata("directory");
   assert.deepEqual(landing.robots, { index: true, follow: true });
   assert.equal(landing.alternates?.canonical, "/search");
 
-  const results = searchMetadata("back pain & sleep");
+  const results = searchMetadata("results");
   assert.deepEqual(results.robots, { index: false, follow: true });
-  assert.equal(results.alternates?.canonical, "/search?q=back+pain+%26+sleep");
+  assert.equal(results.alternates?.canonical, "/search");
+  assert.equal(results.openGraph?.url, "/search");
   assert.deepEqual(website().potentialAction, {
     "@type": "SearchAction",
     target: {
@@ -125,4 +127,20 @@ test("turning off training blocks only the training group", () => {
   const training = text.split("\n\n").find(block => block.includes("GPTBot"))!;
   assert.match(training, /Disallow: \/$/);
   assert.ok(!training.includes("OAI-SearchBot"));
+});
+
+test("robots route returns plain text with one canonical sitemap and no indexing block", async () => {
+  assert.equal(revalidate, 3600);
+  const response = GET();
+  assert.equal(response.status, 200);
+  assert.match(response.headers.get("content-type") ?? "", /^text\/plain/);
+  assert.equal(response.headers.get("x-robots-tag"), null);
+  const text = await response.text();
+  assert.equal(text, renderRobots());
+  assert.deepEqual(text.match(/^Sitemap: .*$/gm), ["Sitemap: https://painmedicine.com/sitemap.xml"]);
+  for (const { url } of sitemap()) {
+    const parsed = new URL(url);
+    assert.equal(parsed.origin, SITE.url);
+    assert.equal(parsed.search + parsed.hash, "");
+  }
 });

@@ -1,3 +1,6 @@
+import type { Article } from "@/lib/understanding";
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
 import GlossaryLink from "@/components/GlossaryLink";
 import VisitQuestions from "./VisitQuestions";
 import Link from "next/link";
@@ -50,7 +53,7 @@ export function EngineFigure({ sourceHref = "#refs-heading" }: { sourceHref?: st
   );
 }
 
-export default function Migraine() {
+export default function Migraine({ article }: { article: Article }) {
   return (
     <div>
       <P>
@@ -149,18 +152,17 @@ export default function Migraine() {
         or <Link href="/conditions/trigeminal-neuralgia" className={link}>trigeminal neuralgia</Link>.
       </P>
 
-      <H2 id="treatment">How do migraine attack treatment and prevention differ?</H2>
+      <AnswerFirst blocks={article.answerFirst} id="treatment" />
+      <EvidenceTable table={article.studyTable} />
       <P>
-        <strong>Acute treatment</strong> aims to relieve an attack already underway.
-        Options include anti-inflammatory medicines, triptans and some gepants.
+        <strong>Acute options</strong> include anti-inflammatory medicines, triptans and some gepants.
         A clinician can review heart and blood vessel conditions, other medicines
         and past side effects before recommending an option. Opioids are generally
         avoided for routine migraine care.
         If you or someone you love is struggling with opioid or other substance use, the SAMHSA National Helpline is free, confidential, and open 24/7 at 1-800-662-HELP (4357).
       </P>
       <P>
-        <strong>Prevention</strong> aims to reduce how often migraine interferes
-        with daily life. Options include certain blood pressure and seizure
+        <strong>Preventive options</strong> include certain blood pressure and seizure
         medicines, antidepressants, CGRP antibodies and preventive gepants.
         Botulinum toxin injections are an option for chronic migraine.
         <Link href="/treatments/cgrp-and-headache-treatments" className={link}> Compare migraine medicines and their risks</Link>.

@@ -19,9 +19,7 @@ function searchTerm(term: string) {
   return q;
 }
 
-export async function generateMetadata({ params }: Props) {
-  return searchMetadata(searchTerm((await params).term));
-}
+export const metadata = searchMetadata("results");
 
 export default async function SearchResults({ params }: Props) {
   return <SearchView q={searchTerm((await params).term)} />;

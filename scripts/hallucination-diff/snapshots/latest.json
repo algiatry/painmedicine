@@ -6,8 +6,32 @@
       "title": "VX-993 and diabetic nerve pain",
       "lastUpdated": "2026-12-20",
       "reviewStatus": "sourced",
+      "studyTable": [
+        {
+          "topic": "Bunion surgery",
+          "measure": "Changes in pain scores over 48 hours in 367 participants.",
+          "limit": "Vertex stopped development as a stand-alone acute pain treatment.",
+          "source": "https://clinicaltrials.gov/study/NCT06619847"
+        },
+        {
+          "topic": "Painful diabetic neuropathy",
+          "measure": "A week of daily ratings at week 12 compared with the starting average.",
+          "limit": "Planned enrollment of 300 was an estimate.",
+          "source": "https://clinicaltrials.gov/study/NCT06619860"
+        }
+      ],
       "summary": "VX-993 is an experimental medicine that targets a channel on nerves that carry pain signals. Vertex stopped pursuing it on its own for acute pain. A separate Phase 2 trial is studying painful diabetic neuropathy. As of December 20, 2026, the trial registry has no results posted for that study.",
-      "answerFirst": [],
+      "answerFirst": [
+        {
+          "id": "trials",
+          "question": "Can the surgery study tell us whether VX-993 helps diabetic nerve pain?",
+          "answer": "The surgery study measured pain over 48 hours after a bunion operation. The diabetic neuropathy study measures changes in pain over 12 weeks in a different group of people. The first study cannot establish whether VX-993 relieves diabetic nerve pain or is safe for longer use.",
+          "requiredQualifiers": [
+            "cannot establish",
+            "12 weeks"
+          ]
+        }
+      ],
       "evidenceTable": [],
       "statusQuestions": [
         {
@@ -22,8 +46,32 @@
       "title": "Cebranopadol for acute pain",
       "lastUpdated": "2026-12-20",
       "reviewStatus": "sourced",
+      "studyTable": [
+        {
+          "topic": "Abdominal surgery",
+          "measure": "Pain ratings from hour 4 through hour 48.",
+          "limit": "The registry lists 279 participants. The poster reports 303 randomized.",
+          "source": "https://clinicaltrials.gov/study/NCT06545097"
+        },
+        {
+          "topic": "Bunion surgery",
+          "measure": "Pain ratings from hour 2 through hour 48.",
+          "limit": "The registry lists 240 participants. The poster reports 242 enrolled.",
+          "source": "https://clinicaltrials.gov/study/NCT06423703"
+        }
+      ],
       "summary": "Cebranopadol is an investigational pain medicine that acts on two receptors, including the mu-opioid receptor. On November 9, 2026, Adneuris announced a US application for moderate to severe acute pain in adults. As of December 20, 2026, we found no FDA approval for this medicine.",
-      "answerFirst": [],
+      "answerFirst": [
+        {
+          "id": "trials",
+          "question": "What did the surgical trials find?",
+          "answer": "In a sponsor-funded conference poster, investigators reported that cebranopadol reduced pain more than placebo on the main measure in both trials. The studies combined pain ratings over the first two days after surgery. They cannot establish long-term safety or tell us how quickly people returned to normal activities.",
+          "requiredQualifiers": [
+            "sponsor-funded",
+            "cannot establish"
+          ]
+        }
+      ],
       "evidenceTable": [],
       "statusQuestions": [
         {
@@ -38,6 +86,7 @@
       "title": "Neuromodulation for pain",
       "lastUpdated": "2026-12-21",
       "reviewStatus": "sourced",
+      "studyTable": [],
       "summary": "Neuromodulation uses electrical or magnetic pulses to change how the nervous system processes pain. Some people with diabetic nerve pain or complex regional pain syndrome get substantial relief. For low back pain, a six-month placebo comparison found little benefit. The diagnosis, device and comparison treatment all matter.",
       "answerFirst": [],
       "evidenceTable": [],
@@ -49,8 +98,32 @@
       "title": "Spinal cord stimulation",
       "lastUpdated": "2026-11-25",
       "reviewStatus": "sourced",
+      "studyTable": [
+        {
+          "topic": "Painful diabetic neuropathy",
+          "measure": "High-frequency stimulation plus medical management compared with medical management alone.",
+          "limit": "This was a study of a specific device approach and diagnosis.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/33818600/"
+        },
+        {
+          "topic": "Complex regional pain syndrome",
+          "measure": "Stimulation plus physical therapy compared with physical therapy alone.",
+          "limit": "The comparison treatment differed from the diabetic neuropathy study.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/10965008/"
+        }
+      ],
       "summary": "A spinal cord stimulator is a small implanted device that delivers mild electrical pulses to the spinal cord, changing how pain signals are processed before they reach the brain. Its most distinctive feature is unusual in medicine: before anything is implanted, you wear a temporary trial for about a week to test whether it helps you.",
-      "answerFirst": [],
+      "answerFirst": [
+        {
+          "id": "who-and-evidence",
+          "question": "Who has been studied in spinal cord stimulation trials?",
+          "answer": "Researchers have studied spinal cord stimulation in people with painful diabetic neuropathy and complex regional pain syndrome. Results for one condition do not predict how much relief someone with a different diagnosis will get. The type of stimulation and the comparison treatment matter too.",
+          "requiredQualifiers": [
+            "do not predict",
+            "comparison treatment"
+          ]
+        }
+      ],
       "evidenceTable": [],
       "statusQuestions": []
     },
@@ -60,6 +133,7 @@
       "title": "Ketamine",
       "lastUpdated": "2026-10-04",
       "reviewStatus": "sourced",
+      "studyTable": [],
       "summary": "Ketamine is a surgical anesthetic, approved since 1970, that blocks NMDA receptors – the docking sites that help pain signals grow louder in the spinal cord. Monitored IV infusions can bring short-term relief in some neuropathic and CRPS pain, but long-term evidence is weak and it is not FDA-approved for pain. At-home lozenges carry the same effects without anyone watching.",
       "answerFirst": [],
       "evidenceTable": [],
@@ -71,6 +145,7 @@
       "title": "Buprenorphine for chronic pain",
       "lastUpdated": "2026-10-04",
       "reviewStatus": "sourced",
+      "studyTable": [],
       "summary": "Buprenorphine is an opioid that only partly switches on the mu-opioid receptor, so its effect on breathing reaches a ceiling that morphine and oxycodone lack. It is FDA-approved for pain in its own patch and buccal-film products, separate from the addiction formulations. In a 2025 randomized trial, people on high-dose opioids offered a switch cut their dose about 40 percent with slightly less pain, but so did those not offered it.",
       "answerFirst": [],
       "evidenceTable": [],
@@ -82,8 +157,33 @@
       "title": "CGRP therapies and headache medications",
       "lastUpdated": "2026-12-20",
       "reviewStatus": "sourced",
+      "studyTable": [
+        {
+          "topic": "Treating an attack",
+          "measure": "Two hours after treatment, who was pain-free? Separately, who was free of their most bothersome symptom, such as nausea or sensitivity to light or sound?",
+          "limit": "Two-hour relief does not measure prevention.",
+          "source": "https://clinicaltrials.gov/study/NCT03461757"
+        },
+        {
+          "topic": "Preventing attacks",
+          "measure": "During weeks 9 to 12, how did the average number of migraine days per month change from the start of the study?",
+          "limit": "Monthly migraine days do not tell you how quickly an attack will ease.",
+          "source": "https://clinicaltrials.gov/study/NCT03732638"
+        }
+      ],
       "summary": "Migraine medicines have two main goals. Acute treatments relieve symptoms during an attack. Preventive treatments aim to reduce the number of migraine days over time. Some medicines, including rimegepant, have evidence for both uses in adults.",
-      "answerFirst": [],
+      "answerFirst": [
+        {
+          "id": "rimegepant",
+          "question": "How does rimegepant (Nurtec ODT) fit both goals?",
+          "answer": "In the US, rimegepant is approved for adults to treat migraine attacks with or without aura and to prevent episodic migraine. The evidence for each use comes from a different study. Relief at two hours does not establish how well a medicine prevents attacks.",
+          "requiredQualifiers": [
+            "adults",
+            "episodic",
+            "does not establish"
+          ]
+        }
+      ],
       "evidenceTable": [],
       "statusQuestions": []
     },
@@ -93,6 +193,7 @@
       "title": "Medicines for nerve pain",
       "lastUpdated": "2026-12-26",
       "reviewStatus": "sourced",
+      "studyTable": [],
       "summary": "For many types of nerve pain in adults, a clinician may consider gabapentin, pregabalin, duloxetine or amitriptyline. The choice depends on the cause, your other medicines and which side effects could interfere with daily life. Sciatica and trigeminal neuralgia need separate consideration.",
       "answerFirst": [
         {
@@ -176,6 +277,7 @@
       "title": "Suzetrigine (Journavx)",
       "lastUpdated": "2026-12-26",
       "reviewStatus": "sourced",
+      "studyTable": [],
       "summary": "Suzetrigine (Journavx) blocks the NaV1.8 sodium channel on peripheral pain nerves. The FDA approved it in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Phase 2 and 3 surgical-pain trials beat placebo. Itching, muscle spasms and rash were more common than with placebo. Diabetic nerve pain uses are still in studies.",
       "answerFirst": [
         {
@@ -260,8 +362,79 @@
       "title": "Intrathecal pumps",
       "lastUpdated": "2026-12-20",
       "reviewStatus": "sourced",
+      "studyTable": [],
       "summary": "An intrathecal pump delivers medicine through a catheter into the spinal fluid so a small dose can act at the cord. The best evidence is in cancer pain that outruns pills. Morphine-class drugs and ziconotide are the labeled options. Infection, catheter failure, and granuloma are the hardware risks. If use of these medicines has become hard to control, the SAMHSA helpline is 1-800-662-4357.",
       "answerFirst": [],
+      "evidenceTable": [],
+      "statusQuestions": []
+    },
+    {
+      "id": "/conditions/neuropathic-pain",
+      "url": "https://painmedicine.com/conditions/neuropathic-pain",
+      "title": "Neuropathic pain",
+      "lastUpdated": "2026-12-29",
+      "reviewStatus": "sourced",
+      "studyTable": [
+        {
+          "topic": "Medicines and non-invasive stimulation",
+          "measure": "A systematic review compared pain relief across studies.",
+          "limit": "A pooled result cannot predict an individual response.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/40252663/"
+        },
+        {
+          "topic": "Spinal cord stimulation",
+          "measure": "A randomized trial studied painful diabetic neuropathy.",
+          "limit": "The findings concern a specific cause of nerve pain.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/33818600/"
+        }
+      ],
+      "summary": "Nerve pain, also called neuropathic pain, can feel like burning, tingling or sudden electric shocks. It happens when disease or damage affects the parts of the nervous system that carry or process sensations. An area can feel numb and still hurt when clothing brushes against it.",
+      "answerFirst": [
+        {
+          "id": "treatment",
+          "question": "How is neuropathic pain treated?",
+          "answer": "A clinician can look for causes that can be treated, such as a vitamin deficiency or a trapped nerve. For pain relief, options include gabapentin, pregabalin and certain antidepressants. Relief varies from person to person. A study average cannot predict how much relief you will feel.",
+          "requiredQualifiers": [
+            "varies",
+            "cannot predict"
+          ]
+        }
+      ],
+      "evidenceTable": [],
+      "statusQuestions": []
+    },
+    {
+      "id": "/conditions/migraine",
+      "url": "https://painmedicine.com/conditions/migraine",
+      "title": "Migraine",
+      "lastUpdated": "2026-12-20",
+      "reviewStatus": "sourced",
+      "studyTable": [
+        {
+          "topic": "Treating an attack",
+          "measure": "Two hours after treatment, who was pain-free? Separately, who was free of their most bothersome symptom, such as nausea or sensitivity to light or sound?",
+          "limit": "Two-hour relief does not measure prevention.",
+          "source": "https://clinicaltrials.gov/study/NCT03461757"
+        },
+        {
+          "topic": "Preventing attacks",
+          "measure": "During weeks 9 to 12, how did the average number of migraine days per month change from the start of the study?",
+          "limit": "Monthly migraine days do not tell you how quickly an attack will ease.",
+          "source": "https://clinicaltrials.gov/study/NCT03732638"
+        }
+      ],
+      "summary": "Migraine is a neurological condition with recurring attacks. Headache is one phase of an attack. Nausea and sensitivity to light or sound are also common. Some people experience aura, such as spreading zigzag lines in their vision. Treatment can help relieve an attack or reduce how often attacks happen.",
+      "answerFirst": [
+        {
+          "id": "treatment",
+          "question": "How do migraine attack treatment and prevention differ?",
+          "answer": "Acute treatment aims to relieve an attack already underway. Prevention aims to reduce how often migraine interferes with daily life. A medicine that helps during an attack may not prevent future attacks. Researchers measure these goals separately, even when they study the same medicine.",
+          "requiredQualifiers": [
+            "may not prevent",
+            "separately"
+          ]
+        }
+      ],
       "evidenceTable": [],
       "statusQuestions": []
     }

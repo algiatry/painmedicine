@@ -1,4 +1,4 @@
-import type { AnswerBlock, EvidenceTable } from "./evidence";
+import type { AnswerBlock, EvidenceTable, StudyTable } from "./evidence";
 import type { PageMeta } from "./schema";
 
 /**
@@ -37,6 +37,7 @@ export type Article = PageMeta & {
   answerFirst?: AnswerBlock[];
   /** Structured comparison. Render it with <EvidenceTable>. */
   evidenceTable?: EvidenceTable;
+  studyTable?: StudyTable;
   /** Cross-links to sibling pages (the science → science/treatment triangle). */
   related: { title: string; href: string; blurb: string }[];
 };

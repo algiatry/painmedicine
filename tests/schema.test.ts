@@ -78,6 +78,10 @@ test("a reviewer appears in the graph only with a verified review", () => {
     boards: [], sameAs: [], disclosures: "None", joinedAt: "2026-01-01",
   });
   try {
+    for (const reviewedAt of ["", "2026-02-29", "9999-12-31"]) {
+      const invalid = medicalPageGraph({ ...page, status: "reviewed", review: { ...review, reviewedAt } });
+      assert.deepEqual(schemaProblems(invalid, { reviewed: false }), []);
+    }
     const reviewed = medicalPageGraph({ ...page, status: "reviewed", review });
     assert.deepEqual(schemaProblems(reviewed, { reviewed: true }), []);
     const person = reviewed["@graph"].find(node => node["@type"] === "Person")!;

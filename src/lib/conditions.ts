@@ -1,3 +1,4 @@
+import { migraineStudies, migraineReferences } from "./migraineStudies";
 import type { Article } from "./understanding";
 
 /**
@@ -276,6 +277,21 @@ export const CONDITION_ARTICLES: Article[] = [
     lastUpdated: "2026-12-29",
     answer:
       "Nerve pain, also called neuropathic pain, can feel like burning, tingling or sudden electric shocks. It happens when disease or damage affects the parts of the nervous system that carry or process sensations. An area can feel numb and still hurt when clothing brushes against it.",
+    answerFirst: [{
+      id: "treatment",
+      question: "How is neuropathic pain treated?",
+      answer: "A clinician can look for causes that can be treated, such as a vitamin deficiency or a trapped nerve. For pain relief, options include gabapentin, pregabalin and certain antidepressants. Relief varies from person to person. A study average cannot predict how much relief you will feel.",
+      requiredQualifiers: ["varies", "cannot predict"],
+    }],
+    studyTable: {
+      kind: "studies",
+      id: "nerve-pain-studies",
+      caption: "How the evidence for nerve pain differs",
+      rows: [
+        { topic: "Medicines and non-invasive stimulation", measure: "A systematic review compared pain relief across studies.", limit: "A pooled result cannot predict an individual response.", source: "https://pubmed.ncbi.nlm.nih.gov/40252663/" },
+        { topic: "Spinal cord stimulation", measure: "A randomized trial studied painful diabetic neuropathy.", limit: "The findings concern a specific cause of nerve pain.", source: "https://pubmed.ncbi.nlm.nih.gov/33818600/" },
+      ],
+    },
     faqs: [
       {
         question: "What does neuropathic pain feel like?",
@@ -407,6 +423,13 @@ export const CONDITION_ARTICLES: Article[] = [
     lastUpdated: "2026-12-20",
     answer:
       "Migraine is a neurological condition with recurring attacks. Headache is one phase of an attack. Nausea and sensitivity to light or sound are also common. Some people experience aura, such as spreading zigzag lines in their vision. Treatment can help relieve an attack or reduce how often attacks happen.",
+    answerFirst: [{
+      id: "treatment",
+      question: "How do migraine attack treatment and prevention differ?",
+      answer: "Acute treatment aims to relieve an attack already underway. Prevention aims to reduce how often migraine interferes with daily life. A medicine that helps during an attack may not prevent future attacks. Researchers measure these goals separately, even when they study the same medicine.",
+      requiredQualifiers: ["may not prevent", "separately"],
+    }],
+    studyTable: migraineStudies,
     faqs: [
       {
         question: "Is migraine just a bad headache?",
@@ -435,6 +458,7 @@ export const CONDITION_ARTICLES: Article[] = [
       },
     ],
     references: [
+      ...migraineReferences,
       {
         source: "ICHD-3 (IHS)",
         title: "The International Classification of Headache Disorders, 3rd edition – migraine criteria",
