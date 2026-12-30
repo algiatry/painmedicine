@@ -1,9 +1,12 @@
 import Link from "next/link";
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
+import type { Article } from "@/lib/understanding";
 import { H2, P } from "./Figure";
 
 const link = "font-semibold text-brand-strong underline underline-offset-4";
 
-export default function BodyAches() {
+export default function BodyAches({ article }: { article: Article }) {
   return (
     <div>
       <H2 id="urgent">When do body aches need urgent care?</H2>
@@ -26,7 +29,7 @@ export default function BodyAches() {
         your sight. Get emergency care immediately for any new vision change.
       </P>
 
-      <H2 id="onset">What changed before the aches started?</H2>
+      <AnswerFirst blocks={article.answerFirst} id="onset" />
       <P>
         <strong>You suddenly feel ill.</strong> Flu can bring on aches, chills,
         fatigue and a cough within a short time. You can have flu without a
@@ -46,6 +49,8 @@ export default function BodyAches() {
         medicine name, dose and date of the change handy. Ask for advice
         before changing treatment yourself.
       </P>
+
+      <EvidenceTable table={article.studyTable} />
 
       <H2 id="persistent">What if I wake up stiff or keep aching?</H2>
       <P>

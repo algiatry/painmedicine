@@ -1,4 +1,7 @@
 import Link from "next/link";
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
+import type { Article } from "@/lib/understanding";
 import { H2, P } from "./Figure";
 
 const link = "font-semibold text-brand-strong underline underline-offset-4";
@@ -51,17 +54,10 @@ function Comparison() {
   );
 }
 
-export default function PainComparison() {
+export default function PainComparison({ article }: { article: Article }) {
   return (
     <>
-      <H2 id="compare">Quick comparison</H2>
-      <P>
-        Two people can point to the same knee and need different care.
-        Strengthening exercises may help an arthritic knee, while burning
-        that travels down the leg may call for a nerve exam.
-        <strong> Symptoms can overlap.</strong> Use these clues to describe
-        your pain to a clinician.
-      </P>
+      <AnswerFirst blocks={article.answerFirst} id="compare" />
       <P>
         If a joint is hot and swollen or you suddenly cannot put weight on
         it, <a className={link} href="#care">check when to get urgent help</a> first.
@@ -193,6 +189,8 @@ export default function PainComparison() {
           recurring swelling, prolonged morning stiffness or pain that
           keeps getting worse or interferes with sleep or everyday tasks.</li>
       </ul>
+      <EvidenceTable table={article.studyTable} />
+
       <P>
         Before your visit, <Link className={link} href="/understanding-pain/measuring-pain">write down</Link>{" "}
         where the pain starts, where it travels, what brings it on and

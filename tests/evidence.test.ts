@@ -93,3 +93,32 @@ test("investigational drugs keep unknowns explicit and cite surgical observation
     }
   }
 });
+
+test("symptom guides retain diagnostic caveats and put urgent care before study results", () => {
+  const cases = [
+    ["why-does-my-body-ache-all-over", "urgent", "Timing alone cannot", "30803847", "23183941"],
+    ["burning-tingling-pins-and-needles", "emergency", "Location alone cannot", "21929918", "27088890"],
+    ["nerve-pain-vs-muscle-pain-vs-joint-pain", "care", "alone cannot identify", "15733628", "31150093"],
+    ["why-does-pain-come-and-go", "urgent", "Timing alone cannot", "28708009", "30995523"],
+    ["pain-despite-normal-tests", "care", "cannot measure how much pain", "19411389", "8208267"],
+    ["why-does-pain-move-around-my-body", "care", "Location alone cannot", "30297331", "31608144"],
+  ] as const;
+  for (const [slug, urgentId, caveat, first, second] of cases) {
+    const article = structured.find(a => a.slug === slug)!;
+    const block = article.answerFirst![0];
+    assert.deepEqual(answerProblems(block), { length: null, missing: [] }, slug);
+    assert.ok(block.answer.includes(caveat), slug);
+    const html = renderToStaticMarkup(createElement(ARTICLE_BODIES[slug], { article }));
+    const urgent = html.indexOf('<h2 id="' + urgentId + '"');
+    const table = html.indexOf("<table data-evidence-table");
+    assert.ok(urgent >= 0 && urgent < table, slug);
+    assert.match(html.slice(urgent, table), /emergency (care|services|help)/i, slug);
+    assert.ok(html.includes(caveat), slug);
+    assert.deepEqual(article.studyTable!.rows.map(row => row.source),
+      [first, second].map(id => "https://pubmed.ncbi.nlm.nih.gov/" + id + "/"), slug);
+    for (const row of article.studyTable!.rows) {
+      assert.ok(html.slice(table).includes(row.limit), row.topic);
+      assert.equal(article.references.filter(r => r.url === row.source).length, 1, row.topic);
+    }
+  }
+});

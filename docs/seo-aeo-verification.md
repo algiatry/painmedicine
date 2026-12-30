@@ -21,7 +21,7 @@ No duplicate indexable hub surfaced in this set. No competing static robots file
 
 All 97 guides, five hubs, the Observatory and four research topic pages lack clinician sign-off. All 101 illustrations lack separate sign-off. The reviewer registry is empty. Keep the guide sign-off and illustration review processes separate. No names, credentials, publication dates or trial states were supplied by this pass.
 
-Start with the ten guides that render structured answers and tables.
+Start with the sixteen guides that render structured answers and tables.
 
 | Guide | Priority for review |
 | --- | --- |
@@ -33,6 +33,7 @@ Start with the ten guides that render structured answers and tables.
 | `/conditions/neuropathic-pain` and `/treatments/spinal-cord-stimulation` | Check population, comparator and applicability. |
 | `/treatments/pain-medicines-and-kidney-disease` | Check clearance and injury risk in the populations actually studied. |
 | `/treatments/pain-medicines-and-liver-disease` | Check the overdose subgroup and the limits of the compensated cirrhosis pilot. |
+| Six symptom guides below | Check the diagnostic limits and warning signs alongside the patient examples. |
 
 Also review the context of the opioid mention in `/future-of-pain-medicine/neuroinflammation`. The content checker flagged it for human review.
 
@@ -49,16 +50,23 @@ The kidney guide separates [gabapentin clearance](https://pubmed.ncbi.nlm.nih.go
 
 Keep the six open fields explicitly unverified until the specific endpoint, population and evidence are checked. No regulatory status or clinician review changed.
 
+## Symptom guide evidence, December 29, 2026
+
+Each guide links two primary reports from its study table and bibliography. The answers distinguish symptoms a reader can describe from a diagnosis. Check that summaries preserve the study population and that urgent advice remains visible before the evidence.
+
+| Guide | Study one | Study two |
+| --- | --- | --- |
+| `/understanding-pain/why-does-my-body-ache-all-over` | [Flu testing](https://pubmed.ncbi.nlm.nih.gov/30803847/) | [Muscle symptoms during a statin trial](https://pubmed.ncbi.nlm.nih.gov/23183941/) |
+| `/understanding-pain/burning-tingling-pins-and-needles` | [Carpal tunnel syndrome](https://pubmed.ncbi.nlm.nih.gov/21929918/) | [Diabetic neuropathy](https://pubmed.ncbi.nlm.nih.gov/27088890/) |
+| `/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain` | [Nerve pain assessment](https://pubmed.ncbi.nlm.nih.gov/15733628/) | [Knee pain](https://pubmed.ncbi.nlm.nih.gov/31150093/) |
+| `/understanding-pain/why-does-pain-come-and-go` | [Facial pain triggers](https://pubmed.ncbi.nlm.nih.gov/28708009/) | [Knee pain diaries](https://pubmed.ncbi.nlm.nih.gov/30995523/) |
+| `/understanding-pain/pain-despite-normal-tests` | [Blood tests in rheumatoid arthritis](https://pubmed.ncbi.nlm.nih.gov/19411389/) | [Lower back MRI](https://pubmed.ncbi.nlm.nih.gov/8208267/) |
+| `/understanding-pain/why-does-pain-move-around-my-body` | [Joint flares](https://pubmed.ncbi.nlm.nih.gov/30297331/) | [Pain traveling down a leg](https://pubmed.ncbi.nlm.nih.gov/31608144/) |
+
 ## Direct identifier gaps
 
-After the medication safety follow-up, 10 of 97 guide reference lists (previously 12) have no direct ClinicalTrials.gov study URL or PubMed identifier URL. Some cite full-text PMC articles, agency guidance or other appropriate authorities. A PMID can describe a review and an NCT number identifies a registration. Neither alone establishes a primary result. Verify source type and claim support before adding any identifier.
+After the symptom guide follow-up, four of 97 guide reference lists (previously ten) have no direct ClinicalTrials.gov study URL or PubMed identifier URL. Some cite full-text PMC articles, agency guidance or other appropriate authorities. A PMID can describe a review and an NCT number identifies a registration. Neither alone establishes a primary result. Verify source type and claim support before adding any identifier.
 
-- `/understanding-pain/why-does-my-body-ache-all-over`
-- `/understanding-pain/burning-tingling-pins-and-needles`
-- `/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain`
-- `/understanding-pain/why-does-pain-come-and-go`
-- `/understanding-pain/pain-despite-normal-tests`
-- `/understanding-pain/why-does-pain-move-around-my-body`
 - `/what-is-pain-medicine/when-to-see-a-pain-specialist`
 - `/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain`
 - `/what-is-pain-medicine/what-does-a-pain-management-doctor-do`

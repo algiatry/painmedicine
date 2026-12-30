@@ -1,9 +1,12 @@
 import Link from "next/link";
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
+import type { Article } from "@/lib/understanding";
 import { H2, P } from "./Figure";
 
 const link = "font-semibold text-brand-strong underline underline-offset-4";
 
-export default function IntermittentPain() {
+export default function IntermittentPain({ article }: { article: Article }) {
   return (
     <div>
       <H2 id="urgent">Can pain be urgent even if it stops?</H2>
@@ -24,7 +27,7 @@ export default function IntermittentPain() {
         similar episode cleared up on its own.
       </P>
 
-      <H2 id="between">What happens between episodes?</H2>
+      <AnswerFirst blocks={article.answerFirst} id="between" />
       <P>
         <strong>“I feel fine until it starts again.”</strong> Intermittent
         pain comes in separate episodes. A clinician will want to know how
@@ -77,6 +80,8 @@ export default function IntermittentPain() {
           pain that changes location
         </Link>.
       </P>
+
+      <EvidenceTable table={article.studyTable} />
 
       <H2 id="flare">What can I do during a familiar flare?</H2>
       <P>
