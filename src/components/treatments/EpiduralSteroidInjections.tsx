@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -134,7 +135,7 @@ function AimFigure() {
 
 function WindowFigure() {
   return (
-    <Figure caption="Chou's systematic review found a real, small, short-term benefit for radiculopathy and little for spinal stenosis or ordinary back pain. The LESS trial in stenosis found steroid plus lidocaine no better than lidocaine alone at six weeks on disability. A window of weeks is the product. A standing series is not.">
+    <Figure sources={figureSources.epidural} caption="A systematic review found small, short-term benefits for radiculopathy. In the LESS trial for lumbar spinal stenosis, adding steroid to lidocaine produced no significant difference in disability at six weeks. These studies covered different conditions.">
       <svg
         role="img"
         aria-labelledby="esi-win-title esi-win-desc"

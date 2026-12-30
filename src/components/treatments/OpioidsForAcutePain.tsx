@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -305,7 +306,7 @@ function BenefitByConditionFigure() {
   const scale = barMax / 20;
 
   return (
-    <Figure caption="How much lower pain was with an opioid than with placebo, on a 0–100 scale, in the 2026 Sydney overview of 59 systematic reviews, plus the OPAL trial for acute back and neck pain. Benefit is real after painful procedures and in abdominal emergencies; for everyday musculoskeletal injuries it is very small, and the harms column fills in.">
+    <Figure sources={figureSources.acuteOpioids} caption="Average differences in pain scores versus placebo on a 0–100 scale. The overview measured abdominal and surgical pain immediately and musculoskeletal pain at a later time. The back and neck result comes from the separate OPAL trial. Missing harms data leave safety uncertain.">
       <svg
         role="img"
         aria-labelledby="ofa-title ofa-desc"

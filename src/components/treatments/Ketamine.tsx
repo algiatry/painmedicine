@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -7,7 +8,7 @@ const link =
 
 function InfusionVersusHomeFigure() {
   return (
-    <Figure caption="The same molecule, two very different settings. In a monitored infusion, the people and equipment that handle sedation, blood-pressure swings, and breathing changes are in the room. With mailed lozenges, they are not, which is the gap the ASA and the FDA have both pointed to.">
+    <Figure sources={figureSources.ketamine} caption="The infusion guidance describes monitoring for changes in sedation, blood pressure and breathing. The American Society of Anesthesiologists raises concerns about access to that monitoring with at-home ketamine. The diagram compares care settings without estimating complication rates.">
       <svg
         role="img"
         aria-labelledby="ketamine-settings-title ketamine-settings-desc"

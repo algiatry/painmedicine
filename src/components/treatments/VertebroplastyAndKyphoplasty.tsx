@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -38,7 +39,7 @@ export default function VertebroplastyAndKyphoplasty() {
           </>,
         ]}
       />
-      <Figure caption="Cement into a collapsed vertebral body, with or without a balloon. The 2009 sham trials tested vertebroplasty. They did not prove the pain was imaginary. They showed the procedure did not beat a simulated one.">
+      <Figure sources={figureSources.vertebroplasty} caption="Cement into a collapsed vertebral body, with or without a balloon. The 2009 sham trials tested vertebroplasty. They did not prove the pain was imaginary. They showed the procedure did not beat a simulated one.">
         <svg role="img" aria-labelledby="vp-title vp-desc" viewBox="0 0 700 150" className="mx-auto block h-auto w-full max-w-3xl">
           <title id="vp-title">Vertebroplasty versus sham</title>
           <desc id="vp-desc">Two similar-looking procedures: cement in, versus a simulated procedure without cement.</desc>

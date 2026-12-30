@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import GlossaryLink from "@/components/GlossaryLink";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
@@ -9,7 +10,7 @@ const link =
 /** Two ways down: a slow, stepped taper with a pause versus an abrupt stop. */
 function TwoPathsFigure() {
   return (
-    <Figure caption="Two ways a dose can come down (illustrative, not a schedule). Guidelines describe the first: small steps, agreed in advance, with room to pause. They warn against the second, which can trigger severe withdrawal and has been linked to overdose and mental health crises.">
+    <Figure sources={figureSources.taper} caption="The gradual taper illustrates a plan agreed with a clinician, with room to pause. It does not give a dosing schedule. Abrupt changes can cause withdrawal. The observational study found an association between tapering and serious harms and could not establish cause.">
       <svg
         role="img"
         aria-labelledby="taper-title taper-desc"

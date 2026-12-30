@@ -76,4 +76,57 @@ export const figureSources = {
     { label: "FDA warning on opioids and benzodiazepines", href: sedativeWarning.url },
     papers.combinations.link,
   ],
+  openPlacebo: [
+    { label: "Carvalho trial of open-label placebo for back pain", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5113234/" },
+  ],
+  remifentanil: [
+    { label: "Bingel heat-pain experiment in healthy volunteers · PMID 21325618", href: "https://pubmed.ncbi.nlm.nih.gov/21325618/" },
+  ],
+  samson: [
+    { label: "SAMSON crossover trial of statin symptoms · PMID 34531021", href: "https://pubmed.ncbi.nlm.nih.gov/34531021/" },
+  ],
+  codeine: [
+    { label: "NCBI review of CYP2D6 and codeine metabolism", href: "https://www.ncbi.nlm.nih.gov/books/NBK100662/" },
+    { label: "CPIC guidance on opioid pharmacogenetics", href: "https://files.cpicpgx.org/data/guideline/publication/opioids/2020/33387367.pdf" },
+  ],
+  sedation: [
+    { label: "CDC guidance on sedative combinations and naloxone", href: "https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm" },
+  ],
+  acuteOpioids: [
+    { label: "Overview of 59 reviews of opioids for acute pain · PMID 41739420", href: "https://pubmed.ncbi.nlm.nih.gov/41739420/" },
+    { label: "OPAL trial of acute back and neck pain · PMID 37392748", href: "https://pubmed.ncbi.nlm.nih.gov/37392748/" },
+  ],
+  ketamine: [
+    { label: "Consensus guidance on monitored IV ketamine for chronic pain · PMID 29870458", href: "https://pubmed.ncbi.nlm.nih.gov/29870458/" },
+    { label: "ASA safety concerns about home delivery", href: "https://www.asahq.org/about-asa/newsroom/news-releases/2026/06/boom-in-ketamine-clinics-and-at-home-delivery-sparks-safety-concerns" },
+  ],
+  breathing: [
+    { label: "Dahan study comparing IV buprenorphine and fentanyl · PMID 15833777", href: "https://pubmed.ncbi.nlm.nih.gov/15833777/" },
+    { label: "Butrans label warnings about breathing and sedatives", href: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=794aa355-66de-41b8-aedf-f2c40f6bc664" },
+  ],
+  cannabinoids: [
+    { label: "BMJ systematic review of cannabinoids for chronic pain · PMID 34497047", href: "https://pubmed.ncbi.nlm.nih.gov/34497047/" },
+  ],
+  taper: [
+    { label: "CDC guidance on individualized opioid tapering", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639433/" },
+    { label: "Observational study of risks associated with tapering · PMID 34342618", href: "https://pubmed.ncbi.nlm.nih.gov/34342618/" },
+  ],
+  mint: [
+    { label: "MINT trials of radiofrequency denervation plus exercise · PMID 28672319", href: "https://pubmed.ncbi.nlm.nih.gov/28672319/" },
+    { label: "NICE guideline NG59 on selection for radiofrequency denervation", href: "https://www.nice.org.uk/guidance/ng59" },
+  ],
+  epidural: [
+    { label: "Systematic review of epidural injections for radiculopathy and stenosis · PMID 26302454", href: "https://pubmed.ncbi.nlm.nih.gov/26302454/" },
+    { label: "LESS trial of injections for lumbar spinal stenosis · PMID 24988555", href: "https://pubmed.ncbi.nlm.nih.gov/24988555/" },
+  ],
+  vertebroplasty: [
+    { label: "Kallmes sham-controlled vertebroplasty trial · PMID 19657122", href: "https://pubmed.ncbi.nlm.nih.gov/19657122/" },
+    { label: "Buchbinder sham-controlled vertebroplasty trial · PMID 19657121", href: "https://pubmed.ncbi.nlm.nih.gov/19657121/" },
+  ],
+  palliative: [
+    { label: "Temel trial in metastatic non-small-cell lung cancer · PMID 20818875", href: "https://pubmed.ncbi.nlm.nih.gov/20818875/" },
+  ],
+  shoulder: [
+    { label: "SIX-Shoulder trial of injection and exercise therapy · PMID 41534300", href: "https://pubmed.ncbi.nlm.nih.gov/41534300/" },
+  ],
 } satisfies Record<string, FigureSource[]>;

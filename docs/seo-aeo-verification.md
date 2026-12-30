@@ -79,7 +79,7 @@ Check state licensure through the [state medical board directory](https://www.fs
 
 ## Illustration sources after the follow-up
 
-The nine priority illustrations now link directly to the sources below. The guide, library viewer and individual illustration page share the same caption links. On each illustration page, only external links from the caption enter the ImageObject citations. Internal links still point to the guide and its references.
+The first nine priority illustrations link directly to the sources below. The guide, library viewer and individual illustration page share the same caption links. On each illustration page, only external links from the caption enter the ImageObject citations. Internal links still point to the guide and its references.
 
 | Illustration | What the sources cover |
 | --- | --- |
@@ -93,4 +93,26 @@ The nine priority illustrations now link directly to the sources below. The guid
 | [Organ-by-organ safety map for common pain medications](https://painmedicine.com/illustrations/organ-by-organ-safety-map-for-common-pain-medications) | FDA and NIDDK guidance and an NSAID trial meta-analysis (PMID 23726390) |
 | [Three dangerous combination patterns](https://painmedicine.com/illustrations/three-dangerous-combination-patterns) | FDA ingredient and sedative warnings and a kidney injury case-control study (PMID 23299844) |
 
-Across all 101 figures, 11 now have direct external links, including nine with a PubMed link. The other 90 still need a source-to-figure check. Start with diagrams that compare benefits, harms or trial outcomes. For practice standards and terminology, prefer the relevant professional guidance. The clinician review queue remains unchanged.
+### Treatment and outcome illustrations
+
+These 15 figures use 23 links from 14 existing guide bibliographies. The study labels identify the relevant population or comparison. Guidance and product warnings cover separate safety questions.
+
+| Illustration | Sources |
+| --- | --- |
+| [Honest placebo vs. usual care in chronic low back pain](https://painmedicine.com/illustrations/honest-placebo-vs-usual-care-in-chronic-low-back-pain) | [Carvalho trial of open-label placebo for back pain](https://pmc.ncbi.nlm.nih.gov/articles/PMC5113234/) |
+| [The same opioid dose under three expectations](https://painmedicine.com/illustrations/the-same-opioid-dose-under-three-expectations) | [Bingel heat-pain experiment in healthy volunteers · PMID 21325618](https://pubmed.ncbi.nlm.nih.gov/21325618/) |
+| [Symptom intensity on no tablet, placebo, and statin](https://painmedicine.com/illustrations/symptom-intensity-on-no-tablet-placebo-and-statin) | [SAMSON crossover trial of statin symptoms · PMID 34531021](https://pubmed.ncbi.nlm.nih.gov/34531021/) |
+| [CYP2D6 and codeine – the metabolizer spectrum](https://painmedicine.com/illustrations/cyp2d6-and-codeine-the-metabolizer-spectrum) | [NCBI review of CYP2D6 and codeine metabolism](https://www.ncbi.nlm.nih.gov/books/NBK100662/) · [CPIC guidance on opioid pharmacogenetics](https://files.cpicpgx.org/data/guideline/publication/opioids/2020/33387367.pdf) |
+| [Sedative combinations and breathing](https://painmedicine.com/illustrations/sedative-combinations-and-breathing) | [CDC guidance on sedative combinations and naloxone](https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm) |
+| [Opioid benefit versus placebo by acute condition](https://painmedicine.com/illustrations/opioid-benefit-versus-placebo-by-acute-condition) | [Overview of 59 reviews of opioids for acute pain · PMID 41739420](https://pubmed.ncbi.nlm.nih.gov/41739420/) · [OPAL trial of acute back and neck pain · PMID 37392748](https://pubmed.ncbi.nlm.nih.gov/37392748/) |
+| [Monitored ketamine infusion versus at-home ketamine](https://painmedicine.com/illustrations/monitored-ketamine-infusion-versus-at-home-ketamine) | [Consensus guidance on monitored IV ketamine for chronic pain · PMID 29870458](https://pubmed.ncbi.nlm.nih.gov/29870458/) · [ASA safety concerns about home delivery](https://www.asahq.org/about-asa/newsroom/news-releases/2026/06/boom-in-ketamine-clinics-and-at-home-delivery-sparks-safety-concerns) |
+| [Full-agonist opioid versus buprenorphine: effect on breathing as the amount rises](https://painmedicine.com/illustrations/full-agonist-opioid-versus-buprenorphine-effect-on-breathing-as-the-amount-rises) | [Dahan study comparing IV buprenorphine and fentanyl · PMID 15833777](https://pubmed.ncbi.nlm.nih.gov/15833777/) · [Butrans label warnings about breathing and sedatives](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=794aa355-66de-41b8-aedf-f2c40f6bc664) |
+| [Benefits and side effects of non-inhaled cannabinoids for chronic pain](https://painmedicine.com/illustrations/benefits-and-side-effects-of-non-inhaled-cannabinoids-for-chronic-pain) | [BMJ systematic review of cannabinoids for chronic pain · PMID 34497047](https://pubmed.ncbi.nlm.nih.gov/34497047/) |
+| [A gradual taper compared with an abrupt stop](https://painmedicine.com/illustrations/a-gradual-taper-compared-with-an-abrupt-stop) | [CDC guidance on individualized opioid tapering](https://pmc.ncbi.nlm.nih.gov/articles/PMC9639433/) · [Observational study of risks associated with tapering · PMID 34342618](https://pubmed.ncbi.nlm.nih.gov/34342618/) |
+| [MINT versus NICE](https://painmedicine.com/illustrations/mint-versus-nice) | [MINT trials of radiofrequency denervation plus exercise · PMID 28672319](https://pubmed.ncbi.nlm.nih.gov/28672319/) · [NICE guideline NG59 on selection for radiofrequency denervation](https://www.nice.org.uk/guidance/ng59) |
+| [How long the benefit lasts](https://painmedicine.com/illustrations/how-long-the-benefit-lasts) | [Systematic review of epidural injections for radiculopathy and stenosis · PMID 26302454](https://pubmed.ncbi.nlm.nih.gov/26302454/) · [LESS trial of injections for lumbar spinal stenosis · PMID 24988555](https://pubmed.ncbi.nlm.nih.gov/24988555/) |
+| [Vertebroplasty versus sham](https://painmedicine.com/illustrations/vertebroplasty-versus-sham) | [Kallmes sham-controlled vertebroplasty trial · PMID 19657122](https://pubmed.ncbi.nlm.nih.gov/19657122/) · [Buchbinder sham-controlled vertebroplasty trial · PMID 19657121](https://pubmed.ncbi.nlm.nih.gov/19657121/) |
+| [Early palliative care in the Temel trial](https://painmedicine.com/illustrations/early-palliative-care-in-the-temel-trial) | [Temel trial in metastatic non-small-cell lung cancer · PMID 20818875](https://pubmed.ncbi.nlm.nih.gov/20818875/) |
+| [Relief over time: injection versus exercise](https://painmedicine.com/illustrations/relief-over-time-injection-versus-exercise) | [SIX-Shoulder trial of injection and exercise therapy · PMID 41534300](https://pubmed.ncbi.nlm.nih.gov/41534300/) |
+
+Across all 101 figures, 26 now have direct external links, including 21 with a PubMed link. The other 75 still need a source-to-figure check. Start with diagrams that compare benefits, harms or trial outcomes. For practice standards and terminology, prefer the relevant professional guidance. The clinician review queue remains unchanged.

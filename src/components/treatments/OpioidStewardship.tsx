@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -245,7 +246,7 @@ function DependenceVsAddictionFigure() {
 
 function OverdoseCombinationsFigure() {
   return (
-    <Figure caption="Why combinations multiply rather than add: opioids, benzodiazepines, alcohol, and sleep medications all press on the same brainstem breathing control. Naloxone is the antidote that lifts the opioid press – every home with opioids should have it.">
+    <Figure sources={figureSources.sedation} caption="Combining opioids with alcohol, benzodiazepines or other sedating medicines can slow breathing dangerously. Naloxone reverses the opioid effect. Other sedatives can still affect breathing.">
       <svg
         role="img"
         aria-labelledby="od-title od-desc"
@@ -273,7 +274,7 @@ function OverdoseCombinationsFigure() {
           Brainstem breathing control
         </text>
         <text x="610" y="136" textAnchor="middle" fontSize="12" fill={FIG.cautionText}>
-          every arrow presses the same button
+          each can slow breathing
         </text>
 
         {/* source cards + arrows */}

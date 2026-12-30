@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -94,7 +95,7 @@ export function SourcesFigure() {
  */
 function PalliativeFigure() {
   return (
-    <Figure caption="The trial that changed the conversation: in metastatic lung cancer, palliative care added from diagnosis improved quality of life and mood, and patients lived longer (median 11.6 vs 8.9 months; Temel 2010, NEJM). Comfort care and cancer care belong together, early.">
+    <Figure sources={figureSources.palliative} caption="In the Temel trial, patients with metastatic non-small-cell lung cancer who received early palliative care alongside oncology care reported better quality of life. Median survival was 11.6 months with early palliative care and 8.9 months with standard care. These group results cannot predict an individual’s survival.">
       <svg
         role="img"
         aria-labelledby="pal-title pal-desc"

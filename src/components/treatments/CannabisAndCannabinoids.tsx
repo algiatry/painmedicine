@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -14,7 +15,7 @@ function BalanceFigure() {
     { label: "Nausea", extra: 5, color: FIG.violet },
   ];
   return (
-    <Figure caption="Estimated extra people per 100 compared with placebo in a 2021 BMJ review. Each dot represents one additional person. Each row measures a separate outcome, and one person can appear in several rows.">
+    <Figure sources={figureSources.cannabinoids} caption="Estimated extra people per 100 compared with placebo in a 2021 BMJ review. Each dot represents one additional person. Each row measures a separate outcome, and one person can appear in several rows.">
       <svg role="img" aria-labelledby="can-title can-desc" viewBox="0 0 400 302"
         className="mx-auto block h-auto w-full max-w-lg">
         <title id="can-title">Benefits and side effects of non-inhaled cannabinoids for chronic pain</title>

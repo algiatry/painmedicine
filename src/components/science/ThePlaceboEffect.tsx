@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import GlossaryLink from "@/components/GlossaryLink";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P, anim } from "./Figure";
@@ -109,7 +110,7 @@ const TRIAL_BARS = [
 
 function OpenLabelFigure() {
   return (
-    <Figure caption="Open-label placebo in chronic low back pain (randomized trial, 83 completers, 3 weeks): pain fell ~30% with an honestly-labeled placebo added to usual care, vs ~9% with usual care alone. A small, short trial, but nobody was deceived.">
+    <Figure sources={figureSources.openPlacebo} caption="Open-label placebo in chronic low back pain (randomized trial, 83 completers, 3 weeks): pain fell ~30% with an honestly-labeled placebo added to usual care, vs ~9% with usual care alone. A small, short trial, but nobody was deceived.">
       <svg
         role="img"
         aria-labelledby="olp-title olp-desc"
