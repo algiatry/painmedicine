@@ -1,3 +1,4 @@
+import { symptomStudies } from "./symptomStudies";
 import { papers } from "./figureSources";
 import type { AnswerBlock, EvidenceTable, StudyTable } from "./evidence";
 import type { PageMeta } from "./schema";
@@ -211,7 +212,7 @@ export const ARTICLES: Article[] = [
     seoTitle: "Why Does My Body Ache All Over?",
     description: "Body aches with or without a fever can have many causes. Compare symptoms after illness, activity or medication changes and learn when to get help.",
     status: "sourced",
-    lastUpdated: "2026-12-22",
+    lastUpdated: "2026-12-29",
     answer: "In adults, aches all over can follow a viral illness, unusual physical effort or a change in medication. The timing and other symptoms help narrow down the cause. Severe muscle pain, new weakness or dark brown urine need emergency assessment.",
     faqs: [
       { question: "Why do I have body aches without a fever?", answer: "Flu can occur without fever. Unfamiliar activity and medication changes can also leave you sore. Check for warning signs even if your temperature is normal." },
@@ -226,7 +227,15 @@ export const ARTICLES: Article[] = [
       { source: "NHS", title: "Polymyalgia rheumatica", url: "https://www.nhs.uk/conditions/polymyalgia-rheumatica/" },
       { source: "NHS", title: "Temporal arteritis", url: "https://www.nhs.uk/conditions/temporal-arteritis/" },
       { source: "FDA", title: "Don’t overuse acetaminophen", url: "https://www.fda.gov/consumers/consumer-updates/dont-overuse-acetaminophen" },
+      ...symptomStudies.bodyAches.references,
     ],
+    answerFirst: [{
+      id: "onset",
+      question: "What changed before the aches started?",
+      answer: "Start with the day the aches began. A cough and chills, an unusually strenuous activity or a recent medication change can each give your clinician a clue. Timing alone cannot identify the cause. Get emergency care for severe muscle pain, new weakness or dark brown urine.",
+      requiredQualifiers: ["Timing alone cannot identify the cause", "Get emergency care"],
+    }],
+    studyTable: symptomStudies.bodyAches.table,
     related: [
       { title: "Fibromyalgia", href: "/conditions/fibromyalgia", blurb: "Learn how clinicians assess long-lasting widespread pain." },
       { title: "Pain and sleep", href: "/understanding-pain/pain-and-sleep", blurb: "Explore the connection between poor sleep and pain." },
@@ -240,7 +249,7 @@ export const ARTICLES: Article[] = [
     seoTitle: "Burning and Tingling: When to Get Help",
     description: "Why do your hands tingle or your feet burn? Compare brief pins and needles with recurring numbness and learn which symptoms need emergency care.",
     status: "sourced",
-    lastUpdated: "2026-12-22",
+    lastUpdated: "2026-12-29",
     answer: "Pins and needles after leaning on an arm often fade within minutes once you shift position. Burning or tingling that persists or keeps coming back deserves a check. Sudden numbness on one side can signal a stroke. Call emergency services immediately, even if it passes.",
     faqs: [
       { question: "Does tingling always mean permanent nerve damage?", answer: "No. Brief pressure from sitting or sleeping in one position can cause temporary tingling. Get recurring or persistent symptoms checked." },
@@ -256,7 +265,15 @@ export const ARTICLES: Article[] = [
       { source: "NHS", title: "Peripheral neuropathy", url: "https://www.nhs.uk/conditions/peripheral-neuropathy/" },
       { source: "NIDDK", title: "Diabetes and foot problems", url: "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems" },
       { source: "NIDDK", title: "Peripheral neuropathy", url: "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/peripheral-neuropathy" },
+      ...symptomStudies.tingling.references,
     ],
+    answerFirst: [{
+      id: "patterns",
+      question: "What can the location of tingling tell me?",
+      answer: "Tell your clinician which fingers or toes tingle, whether both sides are affected and whether you also notice weakness. Location alone cannot identify the cause. Get persistent or recurring symptoms checked. Call emergency services immediately for sudden numbness on one side, even if it passes.",
+      requiredQualifiers: ["Location alone cannot identify the cause", "sudden numbness on one side", "even if it passes"],
+    }],
+    studyTable: symptomStudies.tingling.table,
     related: [
       { title: "Nerve, muscle or joint pain?", href: "/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain", blurb: "Compare common symptoms and triggers." },
       { title: "Neuropathic pain", href: "/conditions/neuropathic-pain", blurb: "Explore how clinicians evaluate and treat nerve pain." },
@@ -270,7 +287,7 @@ export const ARTICLES: Article[] = [
     seoTitle: "Nerve Pain vs. Muscle Pain vs. Joint Pain: Symptoms & Relief | PainMedicine.com",
     description: "Not sure if your pain is from a nerve, muscle, or joint? Compare symptoms, distinguishing features, safe treatment options, and when to seek medical care.",
     status: "sourced",
-    lastUpdated: "2026-12-22",
+    lastUpdated: "2026-12-29",
     answer: "Nerve pain often burns, tingles or shoots along a path. Muscle pain usually feels tender or achy when you use a sore muscle. Joint pain often feels deep and comes with stiffness or swelling around a joint. These patterns can overlap, and the cause helps guide treatment.",
     faqs: [
       { question: "Can nerve pain feel like a pulled muscle?", answer: "Yes. Both can hurt when you move. Tingling, numbness or electric pain traveling down a limb can point toward a nerve problem. A clinician can check strength, sensation and movement." },
@@ -293,7 +310,15 @@ export const ARTICLES: Article[] = [
       { source: "NIDDK", title: "Peripheral neuropathy", url: "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/peripheral-neuropathy" },
       { source: "American Family Physician", title: "Trigger point management", url: "https://www.aafp.org/pubs/afp/issues/2023/0200/trigger-point-management.html" },
       { source: "FDA", title: "Don’t overuse acetaminophen", url: "https://www.fda.gov/consumers/consumer-updates/dont-double-acetaminophen" },
+      ...symptomStudies.painComparison.references,
     ],
+    answerFirst: [{
+      id: "compare",
+      question: "Can I tell nerve, muscle and joint pain apart by how they feel?",
+      answer: "Burning or electric shocks can suggest nerve pain. Tenderness after using a muscle can point to soreness, while stiffness or swelling around a joint can suggest a joint problem. These clues overlap. The sensation alone cannot identify the source. Tell your clinician what brings it on and where it travels.",
+      requiredQualifiers: ["These clues overlap", "alone cannot identify the source"],
+    }],
+    studyTable: symptomStudies.painComparison.table,
     related: [
       { title: "Neuropathic pain", href: "/conditions/neuropathic-pain", blurb: "Learn about nerve symptoms and testing." },
       { title: "Arthritis pain", href: "/conditions/arthritis-pain", blurb: "Compare patterns of joint inflammation." },
@@ -307,7 +332,7 @@ export const ARTICLES: Article[] = [
     seoTitle: "Why Does Pain Come and Go? Flare-Ups",
     description: "Learn why pain comes and goes, how intermittent pain differs from a flare-up, what to track between episodes and when to seek urgent help.",
     status: "sourced",
-    lastUpdated: "2026-12-22",
+    lastUpdated: "2026-12-29",
     answer: "Pain may return with an activity, come in attacks or flare without a clear trigger. Notice whether it disappears completely or settles back to your usual level. Pain that stops can still need urgent attention.",
     faqs: [
       { question: "Can pain be chronic if I have pain-free days?", answer: "Yes. Pain that persists or keeps returning for more than three months can be chronic. You can ask for an assessment before then." },
@@ -324,7 +349,15 @@ export const ARTICLES: Article[] = [
       { source: "NHLBI", title: "Peripheral artery disease symptoms", url: "https://www.nhlbi.nih.gov/health/peripheral-artery-disease/symptoms" },
       { source: "NHS", title: "Migraine", url: "https://www.nhs.uk/conditions/migraine/" },
       { source: "NHS", title: "Osteoarthritis", url: "https://www.nhs.uk/conditions/osteoarthritis/" },
+      ...symptomStudies.intermittentPain.references,
     ],
+    answerFirst: [{
+      id: "between",
+      question: "What should I notice between episodes of pain?",
+      answer: "Notice whether you feel completely well between episodes or return to a familiar ache. Record how long each episode lasts, what you were doing when it began and what changed afterward. Timing alone cannot tell you the cause. Pain that stops can still need urgent care.",
+      requiredQualifiers: ["Timing alone cannot", "still need urgent care"],
+    }],
+    studyTable: symptomStudies.intermittentPain.table,
     related: [
       { title: "Acute vs. chronic pain", href: "/understanding-pain/acute-vs-chronic-pain", blurb: "Explore why pain can persist after healing." },
       { title: "Pacing for pain", href: "/treatments/pacing-for-pain", blurb: "Plan activities around changing symptoms." },
@@ -338,7 +371,7 @@ export const ARTICLES: Article[] = [
     seoTitle: "Why Am I in Pain When Tests Are Normal?",
     description: "Still in pain after normal blood tests or an MRI? Learn what results can tell you, when to get checked again and what to ask at your next visit.",
     status: "sourced",
-    lastUpdated: "2026-12-22",
+    lastUpdated: "2026-12-29",
     answer: "Your pain is real even when tests come back normal. Each test checks for specific findings. A normal result can make some causes less likely while leaving others open. Ask how the result fits your symptoms, what relief you can try and when to follow up.",
     faqs: [
       { question: "Can I have pain with a normal MRI?", answer: "Yes. An MRI shows structures in the area scanned. Your clinician also needs to know where you hurt, how the pain has changed and what you find difficult to do." },
@@ -356,7 +389,15 @@ export const ARTICLES: Article[] = [
       { source: "NHS", title: "Joint pain", url: "https://www.nhs.uk/symptoms/joint-pain/" },
       { source: "NHS", title: "Heart attack", url: "https://www.nhs.uk/conditions/heart-attack/" },
       { source: "NHS", title: "Symptoms of a stroke", url: "https://www.nhs.uk/conditions/stroke/symptoms/" },
+      ...symptomStudies.normalTests.references,
     ],
+    answerFirst: [{
+      id: "results",
+      question: "Why can I still have pain when my tests are normal?",
+      answer: "A normal test can make certain causes less likely. It cannot measure how much pain you feel or rule out every cause. Ask your clinician what the test checked, how it fits your examination and which changes should prompt another visit. Persistent joint swelling deserves assessment even with normal blood tests.",
+      requiredQualifiers: ["cannot measure how much pain", "Persistent joint swelling deserves assessment"],
+    }],
+    studyTable: symptomStudies.normalTests.table,
     related: [
       { title: "Acute vs. chronic pain", href: "/understanding-pain/acute-vs-chronic-pain", blurb: "Explore why pain can persist after healing." },
       { title: "Central sensitization", href: "/understanding-pain/central-sensitization", blurb: "Learn about changes in pain sensitivity." },
@@ -441,7 +482,7 @@ export const ARTICLES: Article[] = [
     seoTitle: "Why Does Pain Move Around My Body?",
     description: "Learn why pain can shift between joints, travel down a leg or affect several areas at once. Compare patterns, warning signs and what to track.",
     status: "sourced",
-    lastUpdated: "2026-12-22",
+    lastUpdated: "2026-12-29",
     answer: "Inflammation can flare in different joints at different times. Nerve pain can travel down a limb, and widespread aches can feel strongest in a different spot each day. A useful clue is whether the first area still hurts when the next one starts.",
     faqs: [
       { question: "What does migratory joint pain mean?", answer: "Pain settles in one joint as another starts to hurt. Tell your clinician whether swelling follows the same pattern and whether you feel well between episodes." },
@@ -458,7 +499,15 @@ export const ARTICLES: Article[] = [
       { source: "NHS", title: "Joint pain", url: "https://www.nhs.uk/symptoms/joint-pain/" },
       { source: "NHS", title: "Sciatica", url: "https://www.nhs.uk/conditions/sciatica/" },
       { source: "NHS", title: "Fibromyalgia", url: "https://www.nhs.uk/conditions/fibromyalgia/" },
+      ...symptomStudies.migratoryPain.references,
     ],
+    answerFirst: [{
+      id: "patterns",
+      question: "Did the first spot stop hurting?",
+      answer: "If one joint feels better as another starts to hurt, describe that sequence. If pain runs down a leg, trace its path. If several places still hurt, note which ones overlap. Location alone cannot identify the cause. Seek urgent care today for a hot, swollen, painful joint.",
+      requiredQualifiers: ["Location alone cannot identify the cause", "Seek urgent care today"],
+    }],
+    studyTable: symptomStudies.migratoryPain.table,
     related: [
       { title: "Arthritis pain", href: "/conditions/arthritis-pain", blurb: "Compare joint pain and stiffness patterns." },
       { title: "Pain on one side", href: "/understanding-pain/pain-on-one-side-of-the-body", blurb: "Describe where pain starts and where it travels." },

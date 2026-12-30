@@ -1,9 +1,12 @@
 import Link from "next/link";
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
+import type { Article } from "@/lib/understanding";
 import { H2, P } from "./Figure";
 
 const link = "font-semibold text-brand-strong underline underline-offset-4";
 
-export default function Tingling() {
+export default function Tingling({ article }: { article: Article }) {
   return (
     <div>
       <H2 id="emergency">When is numbness an emergency?</H2>
@@ -35,7 +38,7 @@ export default function Tingling() {
         arrange a medical assessment. Mention it even if you have no pain.
       </P>
 
-      <H2 id="patterns">What can the location tell me?</H2>
+      <AnswerFirst blocks={article.answerFirst} id="patterns" />
       <P>
         <strong>My hand tingles at night.</strong> Pressure on a nerve at the
         wrist can cause carpal tunnel syndrome. Fingers may tingle or feel numb
@@ -70,6 +73,8 @@ export default function Tingling() {
           possible causes of one-sided pain and when to get help
         </Link>.
       </P>
+
+      <EvidenceTable table={article.studyTable} />
 
       <H2 id="protect">How can I protect numb skin?</H2>
       <P>

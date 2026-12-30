@@ -1,6 +1,217 @@
 {
   "guides": [
     {
+      "id": "/understanding-pain/why-does-my-body-ache-all-over",
+      "url": "https://painmedicine.com/understanding-pain/why-does-my-body-ache-all-over",
+      "title": "Why Does My Body Ache All Over? Common Causes, Warning Signs and Relief",
+      "lastUpdated": "2026-12-29",
+      "reviewStatus": "sourced",
+      "studyTable": [
+        {
+          "topic": "Flu testing",
+          "measure": "Among 119 emergency department patients with respiratory symptoms, muscle aches were more common in those who tested positive for flu.",
+          "limit": "The study involved people with a respiratory illness. Aches alone cannot confirm flu.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/30803847/"
+        },
+        {
+          "topic": "Muscle symptoms during a statin trial",
+          "measure": "In a six-month trial, 19 people taking atorvastatin and 10 taking placebo developed muscle pain.",
+          "limit": "The trial tested one statin in healthy volunteers. Ask your prescriber about new symptoms before changing treatment.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/23183941/"
+        }
+      ],
+      "summary": "In adults, aches all over can follow a viral illness, unusual physical effort or a change in medication. The timing and other symptoms help narrow down the cause. Severe muscle pain, new weakness or dark brown urine need emergency assessment.",
+      "answerFirst": [
+        {
+          "id": "onset",
+          "question": "What changed before the aches started?",
+          "answer": "Start with the day the aches began. A cough and chills, an unusually strenuous activity or a recent medication change can each give your clinician a clue. Timing alone cannot identify the cause. Get emergency care for severe muscle pain, new weakness or dark brown urine.",
+          "requiredQualifiers": [
+            "Timing alone cannot identify the cause",
+            "Get emergency care"
+          ]
+        }
+      ],
+      "evidenceTable": [],
+      "statusQuestions": []
+    },
+    {
+      "id": "/understanding-pain/burning-tingling-pins-and-needles",
+      "url": "https://painmedicine.com/understanding-pain/burning-tingling-pins-and-needles",
+      "title": "Burning, Tingling and Pins and Needles: What Your Symptoms Could Mean",
+      "lastUpdated": "2026-12-29",
+      "reviewStatus": "sourced",
+      "studyTable": [
+        {
+          "topic": "Carpal tunnel syndrome",
+          "measure": "Among 64 people with confirmed carpal tunnel syndrome, changes in sensation were common in the index finger. Some also reported changes in the little finger.",
+          "limit": "These participants already had the condition. A finger pattern alone cannot confirm it.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/21929918/"
+        },
+        {
+          "topic": "Diabetic neuropathy",
+          "measure": "Researchers tested nerve function and recorded pain in 191 people with diabetic peripheral neuropathy. People with more severe neuropathy tended to report more pain.",
+          "limit": "The study compared people at one point in time. It cannot explain tingling in someone without a diagnosis.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/27088890/"
+        }
+      ],
+      "summary": "Pins and needles after leaning on an arm often fade within minutes once you shift position. Burning or tingling that persists or keeps coming back deserves a check. Sudden numbness on one side can signal a stroke. Call emergency services immediately, even if it passes.",
+      "answerFirst": [
+        {
+          "id": "patterns",
+          "question": "What can the location of tingling tell me?",
+          "answer": "Tell your clinician which fingers or toes tingle, whether both sides are affected and whether you also notice weakness. Location alone cannot identify the cause. Get persistent or recurring symptoms checked. Call emergency services immediately for sudden numbness on one side, even if it passes.",
+          "requiredQualifiers": [
+            "Location alone cannot identify the cause",
+            "sudden numbness on one side",
+            "even if it passes"
+          ]
+        }
+      ],
+      "evidenceTable": [],
+      "statusQuestions": []
+    },
+    {
+      "id": "/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain",
+      "url": "https://painmedicine.com/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain",
+      "title": "Nerve Pain vs. Muscle Pain vs. Joint Pain: How to Tell the Difference",
+      "lastUpdated": "2026-12-29",
+      "reviewStatus": "sourced",
+      "studyTable": [
+        {
+          "topic": "Nerve pain assessment",
+          "measure": "In 160 patients, researchers compared descriptions of pain and bedside sensory findings with assessments by two specialists.",
+          "limit": "The DN4 assessment included a physical exam. A checklist of words alone cannot reproduce that assessment.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/15733628/"
+        },
+        {
+          "topic": "Knee pain",
+          "measure": "Of 184 people with knee pain, 32 scored above a screening threshold for symptoms resembling nerve pain.",
+          "limit": "A screening score cannot confirm nerve damage or determine which treatment will help.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/31150093/"
+        }
+      ],
+      "summary": "Nerve pain often burns, tingles or shoots along a path. Muscle pain usually feels tender or achy when you use a sore muscle. Joint pain often feels deep and comes with stiffness or swelling around a joint. These patterns can overlap, and the cause helps guide treatment.",
+      "answerFirst": [
+        {
+          "id": "compare",
+          "question": "Can I tell nerve, muscle and joint pain apart by how they feel?",
+          "answer": "Burning or electric shocks can suggest nerve pain. Tenderness after using a muscle can point to soreness, while stiffness or swelling around a joint can suggest a joint problem. These clues overlap. The sensation alone cannot identify the source. Tell your clinician what brings it on and where it travels.",
+          "requiredQualifiers": [
+            "These clues overlap",
+            "alone cannot identify the source"
+          ]
+        }
+      ],
+      "evidenceTable": [],
+      "statusQuestions": []
+    },
+    {
+      "id": "/understanding-pain/why-does-pain-come-and-go",
+      "url": "https://painmedicine.com/understanding-pain/why-does-pain-come-and-go",
+      "title": "Why Does Pain Come and Go? Intermittent Pain, Flare-Ups and Possible Causes",
+      "lastUpdated": "2026-12-29",
+      "reviewStatus": "sourced",
+      "studyTable": [
+        {
+          "topic": "Facial pain triggers",
+          "measure": "Of 140 people with trigeminal neuralgia, 136 described triggers for their attacks. Common examples included touching the face and talking.",
+          "limit": "Everyone in this study already had a diagnosis. A similar trigger cannot identify the cause of new facial pain.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/28708009/"
+        },
+        {
+          "topic": "Knee pain diaries",
+          "measure": "In a study of people with knee pain or osteoarthritis, 30 of 67 diary keepers recorded a total of 54 flares.",
+          "limit": "Researchers used a specific definition of a flare. Your symptoms may follow a different pattern.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/30995523/"
+        }
+      ],
+      "summary": "Pain may return with an activity, come in attacks or flare without a clear trigger. Notice whether it disappears completely or settles back to your usual level. Pain that stops can still need urgent attention.",
+      "answerFirst": [
+        {
+          "id": "between",
+          "question": "What should I notice between episodes of pain?",
+          "answer": "Notice whether you feel completely well between episodes or return to a familiar ache. Record how long each episode lasts, what you were doing when it began and what changed afterward. Timing alone cannot tell you the cause. Pain that stops can still need urgent care.",
+          "requiredQualifiers": [
+            "Timing alone cannot",
+            "still need urgent care"
+          ]
+        }
+      ],
+      "evidenceTable": [],
+      "statusQuestions": []
+    },
+    {
+      "id": "/understanding-pain/pain-despite-normal-tests",
+      "url": "https://painmedicine.com/understanding-pain/pain-despite-normal-tests",
+      "title": "Why Am I in Pain When All My Tests Are Normal? Understanding Persistent Pain and Next Steps",
+      "lastUpdated": "2026-12-29",
+      "reviewStatus": "sourced",
+      "studyTable": [
+        {
+          "topic": "Blood tests in rheumatoid arthritis",
+          "measure": "At two clinics, some people with rheumatoid arthritis had normal results on both common inflammation tests, ESR and CRP, at their first assessment.",
+          "limit": "Researchers reviewed records of patients with rheumatoid arthritis. The results cannot predict whether you have it.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/19411389/"
+        },
+        {
+          "topic": "Lower back MRI",
+          "measure": "Researchers found at least one bulging disc in 52% of 98 people who had no back pain.",
+          "limit": "A disc bulge can occur without symptoms. The study cannot tell whether a particular finding explains your pain.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/8208267/"
+        }
+      ],
+      "summary": "Your pain is real even when tests come back normal. Each test checks for specific findings. A normal result can make some causes less likely while leaving others open. Ask how the result fits your symptoms, what relief you can try and when to follow up.",
+      "answerFirst": [
+        {
+          "id": "results",
+          "question": "Why can I still have pain when my tests are normal?",
+          "answer": "A normal test can make certain causes less likely. It cannot measure how much pain you feel or rule out every cause. Ask your clinician what the test checked, how it fits your examination and which changes should prompt another visit. Persistent joint swelling deserves assessment even with normal blood tests.",
+          "requiredQualifiers": [
+            "cannot measure how much pain",
+            "Persistent joint swelling deserves assessment"
+          ]
+        }
+      ],
+      "evidenceTable": [],
+      "statusQuestions": []
+    },
+    {
+      "id": "/understanding-pain/why-does-pain-move-around-my-body",
+      "url": "https://painmedicine.com/understanding-pain/why-does-pain-move-around-my-body",
+      "title": "Why Does Pain Move Around My Body? Migratory Pain, Possible Causes and When to Seek Help",
+      "lastUpdated": "2026-12-29",
+      "reviewStatus": "sourced",
+      "studyTable": [
+        {
+          "topic": "Joint flares",
+          "measure": "Researchers used ultrasound to look for inflammation during and between attacks of palindromic rheumatism. They examined 31 of 79 participants during a flare.",
+          "limit": "The study focused on one condition. Pain that shifts between joints can have other causes.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/30297331/"
+        },
+        {
+          "topic": "Pain traveling down a leg",
+          "measure": "Researchers compared pain drawings from 93 people with confirmed compression of one of two lower back nerve roots. The patterns overlapped.",
+          "limit": "Clinicians could not reliably tell which nerve root was affected from a drawing alone.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/31608144/"
+        }
+      ],
+      "summary": "Inflammation can flare in different joints at different times. Nerve pain can travel down a limb, and widespread aches can feel strongest in a different spot each day. A useful clue is whether the first area still hurts when the next one starts.",
+      "answerFirst": [
+        {
+          "id": "patterns",
+          "question": "Did the first spot stop hurting?",
+          "answer": "If one joint feels better as another starts to hurt, describe that sequence. If pain runs down a leg, trace its path. If several places still hurt, note which ones overlap. Location alone cannot identify the cause. Seek urgent care today for a hot, swollen, painful joint.",
+          "requiredQualifiers": [
+            "Location alone cannot identify the cause",
+            "Seek urgent care today"
+          ]
+        }
+      ],
+      "evidenceTable": [],
+      "statusQuestions": []
+    },
+    {
       "id": "/future-of-pain-medicine/vx-993",
       "url": "https://painmedicine.com/future-of-pain-medicine/vx-993",
       "title": "VX-993 and diabetic nerve pain",

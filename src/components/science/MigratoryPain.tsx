@@ -1,9 +1,12 @@
 import Link from "next/link";
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
+import type { Article } from "@/lib/understanding";
 import { H2, P } from "./Figure";
 
 const link = "font-semibold text-brand-strong underline underline-offset-4";
 
-export default function MigratoryPain() {
+export default function MigratoryPain({ article }: { article: Article }) {
   return (
     <div>
       <H2 id="care">When does moving pain need urgent care?</H2>
@@ -25,11 +28,7 @@ export default function MigratoryPain() {
         walk or put weight on the joint.
       </P>
 
-      <H2 id="patterns">Did the first spot stop hurting?</H2>
-      <P>
-        Think back to when the second area started hurting. What was
-        happening in the first area at that moment?
-      </P>
+      <AnswerFirst blocks={article.answerFirst} id="patterns" />
       <dl className="my-6 space-y-4">
         {[
           ["“My ankle got better, then my knee hurt.”",
@@ -92,6 +91,8 @@ export default function MigratoryPain() {
           why pain can come and go
         </Link>.
       </P>
+
+      <EvidenceTable table={article.studyTable} />
 
       <H2 id="track">What should I record for my appointment?</H2>
       <P>

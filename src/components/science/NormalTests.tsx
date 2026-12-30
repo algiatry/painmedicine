@@ -1,12 +1,15 @@
 import Link from "next/link";
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
+import type { Article } from "@/lib/understanding";
 import { H2, P } from "./Figure";
 
 const link = "font-semibold text-brand-strong underline underline-offset-4";
 
-export default function NormalTests() {
+export default function NormalTests({ article }: { article: Article }) {
   return (
     <div>
-      <H2 id="results">What did the test actually check?</H2>
+      <AnswerFirst blocks={article.answerFirst} id="results" />
       <P>
         Hearing “everything looks normal” can be a relief and still leave
         you wondering why it hurts to walk, sleep or get dressed. Ask your
@@ -62,6 +65,8 @@ export default function NormalTests() {
         returning or limits daily activities. Mention what has changed since
         the test, even if you already have a diagnosis.
       </P>
+
+      <EvidenceTable table={article.studyTable} />
 
       <H2 id="testing">Would another test help?</H2>
       <P>
