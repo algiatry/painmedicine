@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import GuideCallout from "@/components/GuideCallout";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
@@ -13,7 +14,8 @@ const link =
  */
 function TargetsFigure() {
   return (
-    <Figure caption="Where the workhorse procedures aim: an epidural injection bathes an irritated nerve root; radiofrequency ablation quiets the small nerves of the facet joints; a stimulator lead sits in the epidural space, talking to the spinal cord itself. Imaging guidance is what makes the addresses precise.">
+    <Figure sources={figureSources.procedureTargets}
+      caption="These procedures have different targets. An epidural injection delivers medicine near a spinal nerve root. Radiofrequency ablation can target small nerves serving a facet joint. A spinal cord stimulator uses leads in the epidural space. The diagram simplifies their positions.">
       <svg
         role="img"
         aria-labelledby="tgt-title tgt-desc"
@@ -87,7 +89,8 @@ function WindowsFigure() {
     { label: "Stimulator (after a trial)", w: 430, note: "benefit may continue for years" },
   ];
   return (
-    <Figure caption="Illustrative time frames for people who experience relief. The bars show possible durations on different time scales. They do not compare success rates or predict individual results.">
+    <Figure sources={figureSources.procedureDuration}
+      caption="The bars illustrate possible time frames for people who experience relief. They use different time scales. Follow-up studies of stimulation track people using a device over time. The bars cannot predict how long relief will last or compare success rates.">
       <svg
         role="img"
         aria-labelledby="win-title win-desc"

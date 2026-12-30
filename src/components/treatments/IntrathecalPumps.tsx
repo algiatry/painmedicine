@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -41,7 +42,8 @@ export default function IntrathecalPumps() {
           </>,
         ]}
       />
-      <Figure caption="A reservoir under the skin, a catheter to the spinal fluid. The point is concentration at the cord, not a new molecule.">
+      <Figure sources={figureSources.intrathecal}
+      caption="A pump under the skin stores medicine. A catheter carries it to the fluid around the spinal cord. The diagram shows the delivery route. The choice of medicine and the balance of benefits and risks depend on the individual.">
         <svg role="img" aria-labelledby="pump-title pump-desc" viewBox="0 0 700 140" className="mx-auto block h-auto w-full max-w-3xl">
           <title id="pump-title">Intrathecal pump</title>
           <desc id="pump-desc">A round pump under the skin connected by a catheter to the spinal canal.</desc>

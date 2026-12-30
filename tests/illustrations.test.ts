@@ -164,6 +164,40 @@ test("mechanism captions retain uncertainty about outcomes and individual respon
   }
 });
 
+test("procedure and rehabilitation illustrations match their guide bibliographies", () => {
+  checkIllustrationSources({
+    "where-interventional-procedures-aim": ["https://www.ncbi.nlm.nih.gov/books/NBK470189/", "https://www.ncbi.nlm.nih.gov/books/NBK482387/", "https://www.ncbi.nlm.nih.gov/books/NBK555994/"],
+    "how-long-relief-might-last": ["26302454", "https://my.clevelandclinic.org/health/treatments/17411-radiofrequency-ablation", "37640452"],
+    "the-trial-first-pathway": ["37001888"],
+    "where-the-evidence-is-strongest": ["33818600", "10965008", "28030470", "31870766", "42742508"],
+    "the-boom-bust-cycle-versus-pacing": ["https://www.merseycare.nhs.uk/chronic-pain/pacing", "31120836"],
+    "three-topical-pain-treatments": ["27103611", "25058164", "28085183", "21852280"],
+    "where-topical-drugs-can-reach": ["31908149", "27103611"],
+    "test-then-treat": ["https://www.nice.org.uk/guidance/ng59", "https://www.ncbi.nlm.nih.gov/books/NBK482387/"],
+    "where-an-epidural-steroid-injection-is-aimed": ["https://www.ncbi.nlm.nih.gov/books/NBK470189/", "https://www.nice.org.uk/guidance/ng59", "26302454"],
+    "two-jobs-sharing-one-name": ["34233900"],
+    "three-evidence-snapshots": ["28192789", "34233900", "26501533"],
+    "joint-injection-versus-epidural": ["26490760", "https://www.ncbi.nlm.nih.gov/books/NBK470189/"],
+    "intrathecal-pump": ["https://www.hopkinsmedicine.org/health/expert-qa/intrathecal-pain-pump", "28042904"],
+    "progressive-loading": ["34580864", "https://www.merseycare.nhs.uk/chronic-pain/pacing"],
+    "boom-bust-versus-pacing": ["https://www.merseycare.nhs.uk/chronic-pain/pacing", "31120836"],
+  });
+});
+
+test("procedure illustrations preserve shared decisions and uncertain outcomes", () => {
+  for (const [title, text, label] of [
+    ["The trial-first pathway", /cannot guarantee lasting relief/, "Discuss risks and goals"],
+    ["Test, then treat", /cannot prove/, "suggest a joint source"],
+  ] as const) {
+    const item = figures.find(f => f.title === title);
+    assert.ok(item, title);
+    assert.match(item.caption, text);
+    const svg = Buffer.from(item.image.split(",")[1], "base64").toString();
+    assert.ok(svg.includes(label), title);
+    assert.equal(item.review, "Not yet medically reviewed");
+  }
+});
+
 test("shingles timeline distinguishes rash healing from persistent pain", () => {
   const item = figures.find(f => f.title === "From shingles to postherpetic neuralgia");
   assert.ok(item);

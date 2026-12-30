@@ -252,4 +252,71 @@ export const figureSources = {
     { label: "Cochrane review of physiotherapy for CRPS · PMID 35579382", href: "https://pubmed.ncbi.nlm.nih.gov/35579382/" },
     { label: "Study of sensory maps in chronic CRPS · PMID 31570533", href: "https://pubmed.ncbi.nlm.nih.gov/31570533/" },
   ],
+  procedureTargets: [
+    { label: "Lumbar epidural anatomy", href: "https://www.ncbi.nlm.nih.gov/books/NBK470189/" },
+    { label: "Radiofrequency ablation overview", href: "https://www.ncbi.nlm.nih.gov/books/NBK482387/" },
+    { label: "Archived StatPearls overview of stimulator placement", href: "https://www.ncbi.nlm.nih.gov/books/NBK555994/" },
+  ],
+  procedureDuration: [
+    { label: "Review of epidural injection outcomes · PMID 26302454", href: "https://pubmed.ncbi.nlm.nih.gov/26302454/" },
+    { label: "Cleveland Clinic on the duration of ablation relief", href: "https://my.clevelandclinic.org/health/treatments/17411-radiofrequency-ablation" },
+    { label: "EVOKE follow-up of two stimulation systems at 36 months · PMID 37640452", href: "https://pubmed.ncbi.nlm.nih.gov/37640452/" },
+  ],
+  stimulatorTrial: [
+    { label: "Consensus guidance on patient selection and trial assessment · PMID 37001888", href: "https://pubmed.ncbi.nlm.nih.gov/37001888/" },
+  ],
+  stimulatorStudies: [
+    { label: "High-frequency stimulation for painful diabetic neuropathy · PMID 33818600", href: "https://pubmed.ncbi.nlm.nih.gov/33818600/" },
+    { label: "Kemler trial in complex regional pain syndrome · PMID 10965008", href: "https://pubmed.ncbi.nlm.nih.gov/10965008/" },
+    { label: "ACCURATE trial of dorsal root ganglion stimulation · PMID 28030470", href: "https://pubmed.ncbi.nlm.nih.gov/28030470/" },
+    { label: "EVOKE trial in chronic back and leg pain · PMID 31870766", href: "https://pubmed.ncbi.nlm.nih.gov/31870766/" },
+    { label: "Review of burst versus tonic stimulation · PMID 42742508", href: "https://pubmed.ncbi.nlm.nih.gov/42742508/" },
+  ],
+  activityPattern: [
+    { label: "NHS guide to activity pacing", href: "https://www.merseycare.nhs.uk/chronic-pain/pacing" },
+    { label: "Review of pacing outcomes in chronic pain · PMID 31120836", href: "https://pubmed.ncbi.nlm.nih.gov/31120836/" },
+  ],
+  topicalOptions: [
+    { label: "Cochrane review of topical NSAIDs · PMID 27103611", href: "https://pubmed.ncbi.nlm.nih.gov/27103611/" },
+    { label: "Cochrane review of topical lidocaine · PMID 25058164", href: "https://pubmed.ncbi.nlm.nih.gov/25058164/" },
+    { label: "Cochrane review of high-concentration capsaicin · PMID 28085183", href: "https://pubmed.ncbi.nlm.nih.gov/28085183/" },
+    { label: "Mechanism of the capsaicin patch · PMID 21852280", href: "https://pubmed.ncbi.nlm.nih.gov/21852280/" },
+  ],
+  topicalDepth: [
+    { label: "ACR and Arthritis Foundation osteoarthritis guideline · PMID 31908149", href: "https://pubmed.ncbi.nlm.nih.gov/31908149/" },
+    { label: "Review of topical NSAIDs for chronic musculoskeletal pain · PMID 27103611", href: "https://pubmed.ncbi.nlm.nih.gov/27103611/" },
+  ],
+  medialBranch: [
+    { label: "NICE guidance on selecting patients for lumbar denervation", href: "https://www.nice.org.uk/guidance/ng59" },
+    { label: "Radiofrequency ablation technique", href: "https://www.ncbi.nlm.nih.gov/books/NBK482387/" },
+  ],
+  epiduralTarget: [
+    { label: "Anatomy of a lumbar epidural injection", href: "https://www.ncbi.nlm.nih.gov/books/NBK470189/" },
+    { label: "NICE guidance on epidurals for sciatica", href: "https://www.nice.org.uk/guidance/ng59" },
+    { label: "Review of epidural injections for radiculopathy and stenosis · PMID 26302454", href: "https://pubmed.ncbi.nlm.nih.gov/26302454/" },
+  ],
+  relaxantGroups: [
+    { label: "BMJ review and classification of muscle relaxants · PMID 34233900", href: "https://pubmed.ncbi.nlm.nih.gov/34233900/" },
+  ],
+  relaxantStudies: [
+    { label: "ACP guideline on low back pain · PMID 28192789", href: "https://pubmed.ncbi.nlm.nih.gov/28192789/" },
+    { label: "BMJ review of benefits and adverse effects · PMID 34233900", href: "https://pubmed.ncbi.nlm.nih.gov/34233900/" },
+    { label: "Emergency department trial of naproxen with cyclobenzaprine · PMID 26501533", href: "https://pubmed.ncbi.nlm.nih.gov/26501533/" },
+  ],
+  jointTarget: [
+    { label: "Review of knee joint steroid injections · PMID 26490760", href: "https://pubmed.ncbi.nlm.nih.gov/26490760/" },
+    { label: "Lumbar epidural injection anatomy", href: "https://www.ncbi.nlm.nih.gov/books/NBK470189/" },
+  ],
+  intrathecal: [
+    { label: "Johns Hopkins guide to pump and catheter placement", href: "https://www.hopkinsmedicine.org/health/expert-qa/intrathecal-pain-pump" },
+    { label: "Consensus recommendations on intrathecal drug delivery · PMID 28042904", href: "https://pubmed.ncbi.nlm.nih.gov/28042904/" },
+  ],
+  progression: [
+    { label: "Exercise review in chronic low back pain · PMID 34580864", href: "https://pubmed.ncbi.nlm.nih.gov/34580864/" },
+    { label: "NHS examples of activity planning", href: "https://www.merseycare.nhs.uk/chronic-pain/pacing" },
+  ],
+  pacing: [
+    { label: "NHS guide to balancing activity and rest", href: "https://www.merseycare.nhs.uk/chronic-pain/pacing" },
+    { label: "Systematic review of pacing in chronic pain · PMID 31120836", href: "https://pubmed.ncbi.nlm.nih.gov/31120836/" },
+  ],
 } satisfies Record<string, FigureSource[]>;

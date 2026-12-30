@@ -17,18 +17,19 @@ function TwoStepFigure() {
     {
       n: "2",
       title: "Read the answer",
-      body: ["Meaningful relief:", "those joints are the source"],
+      body: ["Temporary relief can", "suggest a joint source"],
       x: 250,
     },
     {
       n: "3",
       title: "Radiofrequency",
-      body: ["Heat quiets the same", "nerves for months"],
+      body: ["Discuss the benefits", "and risks of ablation"],
       x: 480,
     },
   ];
   return (
-    <Figure caption="The sequence that makes or breaks the result. A diagnostic block is a question. Ablation is only the next step if the answer was yes. Skipping the question is how the procedure inherits the wrong diagnosis.">
+    <Figure sources={figureSources.medialBranch}
+      caption="For selected people with chronic low back pain, temporary relief after a medial branch block can support considering radiofrequency denervation. A positive block alone cannot prove which joint causes pain or guarantee that ablation will help.">
       <svg
         role="img"
         aria-labelledby="rfa-path-title rfa-path-desc"
@@ -37,9 +38,8 @@ function TwoStepFigure() {
       >
         <title id="rfa-path-title">Test, then treat</title>
         <desc id="rfa-path-desc">
-          Three stages: a diagnostic medial branch block, reading whether
-          relief followed, and radiofrequency ablation of the same nerves
-          only if it did.
+          A medial branch block, assessment of temporary relief and
+          discussion of ablation if the block helped.
         </desc>
         <defs>
           <marker
@@ -85,8 +85,8 @@ function TwoStepFigure() {
               {s.n}
             </text>
             <text
-              x={s.x + 100}
-              y={64}
+              x={s.x + 50}
+              y={63}
               fontSize="13"
               fontWeight="700"
               fill={FIG.ink}
@@ -96,8 +96,8 @@ function TwoStepFigure() {
             {s.body.map((line, j) => (
               <text
                 key={line}
-                x={s.x + 100}
-                y={88 + j * 18}
+                x={s.x + 20}
+                y={94 + j * 18}
                 fontSize="12"
                 fill={FIG.textMid}
               >
@@ -252,9 +252,9 @@ export default function NerveBlocksAndRfa() {
       <KeyTakeaways
         items={[
           <>
-            A diagnostic <strong>medial branch block</strong> asks whether
-            the facet joints are the pain source. Ablation is the next
-            step only if the answer was yes.
+            A <strong>medial branch block</strong> can help assess whether
+            facet joints contribute to pain. A positive result is one factor
+            in deciding whether to consider ablation.
           </>,
           <>
             Relief from radiofrequency typically lasts{" "}

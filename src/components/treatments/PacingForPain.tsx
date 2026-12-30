@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -43,7 +44,8 @@ export default function PacingForPain() {
           </>,
         ]}
       />
-      <Figure caption="Left: spikes and crashes. Right: a staircase. The right-hand version feels slower. It compounds faster than crashing does.">
+      <Figure sources={figureSources.pacing}
+      caption="The left line illustrates alternating bursts of activity and long breaks. The right shows one possible pacing plan. A steadier routine may help with daily activities. The chart cannot predict recovery speed or pain relief.">
         <svg role="img" aria-labelledby="pc-title pc-desc" viewBox="0 0 700 150" className="mx-auto block h-auto w-full max-w-3xl">
           <title id="pc-title">Boom-bust versus pacing</title>
           <desc id="pc-desc">A jagged line versus a rising staircase.</desc>

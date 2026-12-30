@@ -8,7 +8,8 @@ const link =
 
 function AimFigure() {
   return (
-    <Figure caption="The shot is aimed at an irritated nerve root in the epidural space, not at a degenerated disc and not at ordinary back pain. When the pain is in the leg more than the back, that address can be the right one. When it is not, the evidence thins out fast.">
+    <Figure sources={figureSources.epiduralTarget}
+      caption="The diagram shows where an epidural injection delivers medicine near a spinal nerve root. NICE describes this as an option for acute, severe sciatica. A clinician considers the pattern of symptoms, examination findings and risks before recommending a procedure.">
       <svg
         role="img"
         aria-labelledby="esi-aim-title esi-aim-desc"
@@ -39,13 +40,13 @@ function AimFigure() {
           fontWeight="700"
           fill={FIG.ink}
         >
-          The address
+          Injection target
         </text>
         {[0, 1, 2, 3].map((i) => (
           <rect
             key={i}
             x={118}
-            y={70 + i * 28}
+            y={66 + i * 24}
             width="44"
             height="18"
             rx="3"
