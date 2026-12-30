@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "./Figure";
 import { FIG } from "@/lib/fig";
@@ -86,7 +87,8 @@ function DialFigure() {
   );
 
   return (
-    <Figure caption="The same pathway, two settings. Attention in the cortex sets the periaqueductal grey, the brainstem's pain-control hub, which sets how much of the incoming signal the spinal cord passes upward. An absorbing task turns the dial down; watching for pain turns it up. Neither setting is imaginary; both are measured in brain scans.">
+    <Figure sources={figureSources.attention}
+      caption="In imaging studies, people performing a distracting task sometimes reported less pain during a painful stimulus. The dial illustrates a possible role for descending pain control. Scans do not measure a person’s ability to control pain.">
       <svg
         role="img"
         aria-labelledby="dial-title dial-desc"

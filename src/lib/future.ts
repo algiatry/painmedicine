@@ -692,16 +692,20 @@ export const FUTURE_ARTICLES: Article[] = [
     ],
     references: [
       {
+        source: "JAMA Psychiatry / PubMed",
+        title: "Effect of Pain Reprocessing Therapy vs Placebo and Usual Care for Patients With Chronic Back Pain: A Randomized Clinical Trial",
+        url: "https://pubmed.ncbi.nlm.nih.gov/34586357/",
+      },
+      {
+        source: "FDA",
+        title: "De Novo classification request for EaseVRx (DEN210014)",
+        url: "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN210014.pdf",
+      },
+      {
         source: "University of Colorado Boulder",
         title:
           "Pain reprocessing therapy trial (Ashar et al., JAMA Psychiatry, 2021)",
         url: "https://www.colorado.edu/today/2021/09/29/how-therapy-not-pills-can-nix-chronic-pain-and-change-brain",
-      },
-      {
-        source: "AppliedVR / FDA",
-        title:
-          "FDA authorizes RelieVRx – first VR therapeutic for chronic low back pain",
-        url: "https://www.prnewswire.com/news-releases/fda-grants-appliedvr-approval-for-first-virtual-reality-therapeutic-to-treat-chronic-low-back-pain-301426221.html",
       },
       {
         source: "Burns / PubMed",

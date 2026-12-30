@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { JournalFigure } from "@/components/science/JournalFigure";
 import { H2, KeyTakeaways, P } from "./Figure";
@@ -9,6 +10,7 @@ function TimelineFigure() {
     <JournalFigure
       title="Acute versus chronic pain over time"
       description="Two schematic trajectories. The solid acute pain line falls as healing proceeds. The dashed chronic pain line stays elevated beyond about three months."
+      sources={figureSources.duration}
       caption="Two possible courses after injury. The three-month mark helps classify pain. Healing times vary, and chronic pain can still improve."
       height={205}
     >

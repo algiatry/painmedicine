@@ -129,6 +129,41 @@ test("condition and anatomy captions match their guide bibliographies", () => {
   });
 });
 
+test("pain science and mechanism illustrations cite the relevant studies in caption order", () => {
+  checkIllustrationSources({
+    "acute-versus-chronic-pain-over-time": ["https://europeanpainfederation.eu/icd-11-and-chronic-pain/", "33863861"],
+    "the-0-to-10-pain-rating-scale": ["https://www.ncbi.nlm.nih.gov/books/NBK556098/"],
+    "the-dol-scale-1947-a-retired-unit-of-pain": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC439460/", "https://wellcomecollection.org/stories/getting-the-measure-of-pain"],
+    "same-pain-number-different-lives": ["https://www.ncbi.nlm.nih.gov/books/NBK556098/", "https://www.iasp-pain.org/publications/iasp-news/iasp-announces-revised-definition-of-pain/"],
+    "the-pain-and-sleep-cycle": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC4046588/"],
+    "the-pain-system-rested-vs-sleep-deprived": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC6433768/", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6892491/"],
+    "how-expectation-becomes-pain-relief": ["80579", "19833962", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6013051/"],
+    "how-expecting-harm-becomes-more-pain": ["9211474", "17108175", "32023375"],
+    "attention-as-a-dial-on-the-descending-pain-control-pathway": ["11923440", "11844731"],
+    "the-same-input-felt-by-a-typical-and-a-sensitized-pain-system": ["https://www.iasp-pain.org/resources/terminology/", "20961685"],
+    "where-neuromodulation-acts": ["34196698", "33818600", "37640452", "28030470", "30954936"],
+    "retraining-the-brain-that-builds-pain": ["34586357", "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN210014.pdf", "https://www.frontiersin.org/journals/pain-research/articles/10.3389/fpain.2025.1527783/full"],
+    "two-levers-on-the-same-pain-system": ["28436583", "32794606"],
+    "cbt-and-mindfulness": ["27002445"],
+    "how-mirror-therapy-works": ["https://www.ncbi.nlm.nih.gov/books/NBK430719/", "35579382", "31570533"],
+  });
+});
+
+test("mechanism captions retain uncertainty about outcomes and individual responses", () => {
+  const checks = [
+    ["CBT and mindfulness", /does not establish equivalence/],
+    ["How mirror therapy works", /still studying/],
+    ["Retraining the brain that builds pain", /no control group/],
+    ["Where neuromodulation acts", /does not rank/],
+  ] as const;
+  for (const [title, limit] of checks) {
+    const item = figures.find(f => f.title === title);
+    assert.ok(item, title);
+    assert.match(item.caption, limit);
+    assert.equal(item.review, "Not yet medically reviewed");
+  }
+});
+
 test("shingles timeline distinguishes rash healing from persistent pain", () => {
   const item = figures.find(f => f.title === "From shingles to postherpetic neuralgia");
   assert.ok(item);

@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "./Figure";
 import { FIG } from "@/lib/fig";
@@ -13,7 +14,8 @@ function InOutFigure() {
     { y: 232, label: "After it stops", input: 0, normal: 0, sensitized: 70, name: "Lingering pain" },
   ];
   return (
-    <Figure caption="What sensitization changes. The signal coming in is the same; the pain that comes out is not. Touch that should not hurt does, a pinprick hurts more than it should, and pain can outlast its cause.">
+    <Figure sources={figureSources.sensitization}
+      caption="A sensitized nervous system can respond more strongly to the same input. The examples show possible experiences. A pain pattern alone cannot identify the mechanism behind it.">
       <svg
         role="img"
         aria-labelledby="cs-title cs-desc"

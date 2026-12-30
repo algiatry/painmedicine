@@ -1,10 +1,12 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "./Figure";
 import { FIG } from "@/lib/fig";
 
 function CycleFigure() {
   return (
-    <Figure caption="Pain can disturb sleep. In several long-term studies, poor sleep was an even stronger predictor of later pain.">
+    <Figure sources={figureSources.sleepCycle}
+      caption="Pain and sleep problems can occur together. In several studies that followed people over time, poor sleep predicted later pain more strongly than pain predicted later sleep problems. The arrows show associations.">
       <svg
         role="img"
         aria-labelledby="cycle-title cycle-desc"
@@ -121,7 +123,8 @@ const CONSOLE = [
 
 function ConsoleFigure() {
   return (
-    <Figure caption="Laboratory studies found greater sensitivity and weaker pain control after sleep deprivation. The bars illustrate the direction of change only.">
+    <Figure sources={figureSources.sleepLoss}
+      caption="Laboratory studies found greater pain sensitivity and weaker pain inhibition after sleep deprivation. The bars show the direction of group findings. Their heights do not represent measured amounts.">
       <svg
         role="img"
         aria-labelledby="console-title console-desc"

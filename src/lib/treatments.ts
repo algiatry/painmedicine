@@ -3080,7 +3080,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     status: "sourced",
     lastUpdated: "2026-11-27",
     answer:
-      "Cognitive behavioral therapy for pain retrains the thoughts, fears, and behaviors that turn the volume up. Mindfulness-based stress reduction trains attention so a flare is less of an emergency. Cochrane reviews find modest, reliable CBT benefits. Cherkin's JAMA trial found MBSR and CBT both beat usual care for chronic low back pain at one year, with no meaningful difference between them.",
+      "Cognitive behavioral therapy (CBT) can help people practice new responses to pain. Mindfulness-based stress reduction (MBSR) trains attention. In a chronic low back pain trial, more people reported improved function with either program than with usual care at 26 weeks.",
     faqs: [
       {
         question: "Does CBT mean the pain is in my head?",
@@ -3090,7 +3090,7 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         question: "Is mindfulness as good as CBT?",
         answer:
-          "For chronic low back pain, Cherkin found them statistically tied, both beating usual care at 26 and 52 weeks. Pick the format you will attend.",
+          "At 26 weeks, the chronic low back pain trial found no statistically significant difference between CBT and mindfulness-based stress reduction. That leaves room for individual preferences and differences in response.",
       },
       {
         question: "What about ACT or sleep therapy?",

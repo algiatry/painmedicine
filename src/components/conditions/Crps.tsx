@@ -78,12 +78,12 @@ export function SignsFigure() {
 }
 
 /**
- * Figure 2 – mirror therapy: showing the brain two healthy hands to redraw
- * the limb's shrunken map.
+ * Figure 2 shows the mirror setup from above.
  */
 function MirrorFigure() {
   return (
-    <Figure caption="Mirror therapy, from above: the painful hand rests hidden behind a mirror while the healthy hand moves in front of it. The brain watches what looks like two healthy hands moving, and the limb's blurred, shrunken cortical map begins to redraw.">
+    <Figure sources={figureSources.mirror}
+      caption="The mirror hides the painful hand and reflects movement of the other hand. This can create the impression that the hidden hand is moving. Researchers are still studying how mirror therapy works and how much it helps people with CRPS.">
       <svg
         role="img"
         aria-labelledby="mir-title mir-desc"
@@ -176,7 +176,7 @@ export default function Crps() {
           <>CRPS is the rarest condition in this hub – roughly <strong>26 new cases per 100,000 people</strong> each year, most often after a wrist fracture.</>,
           <>The signature is <strong>pain out of proportion</strong> plus a limb that visibly changes in color, temperature, and swelling.</>,
           <>Early recognition matters: treated actively in the first months, many cases improve substantially within the first year.</>,
-          <>The cornerstone of treatment is <strong>rehabilitation that restores movement in graded steps</strong> – hurt does not equal harm.</>,
+          <>The cornerstone of treatment is <strong>rehabilitation that restores movement in graded steps</strong> with a clinician.</>,
         ]}
       />
 
@@ -206,34 +206,17 @@ export default function Crps() {
         nerve endings themselves releasing inflammatory signals into the
         limb. The <strong>small-nerve regulation</strong> of blood vessels
         and sweat glands goes haywire, hence the color, temperature, and
-        sweating changes. And upstream, the <strong>brain
-        reorganizes</strong>: imaging studies show the affected
-        limb&rsquo;s territory in the brain&rsquo;s sensory map shrinking
-        and blurring, which tracks with the strange feelings patients
-        report: a hand that feels foreign, swollen beyond its true size,
-        hard to locate with eyes closed. None of this is psychological in
-        origin, and none of it is the patient&rsquo;s doing. It is{" "}
-        <Link href="/understanding-pain/how-pain-works" className={link}>
-          the nervous system&rsquo;s plasticity
-        </Link>{" "}
-        turned against a limb, which is exactly why treatment aims to
-        turn that same plasticity back.
+        sweating changes. Researchers have also studied how the brain
+        represents the affected hand. One detailed imaging study found
+        that the finger map was largely preserved. A shrinking map cannot
+        be assumed to explain someone’s symptoms.
       </P>
 
       <H2 id="window">Why the first months matter</H2>
       <P>
-        CRPS feeds on protection. Guarding the limb is the natural
-        response to pain this severe, and it is the disease&rsquo;s best
-        friend: disuse worsens the swelling and bone loss, and a limb that
-        stops moving fades further from the brain&rsquo;s map, which
-        deepens the pain, which invites more guarding. Breaking that
-        spiral early is why time-to-treatment matters more here than in
-        almost any pain condition: treated actively in the first months,
-        many cases improve substantially within the first year, while late
-        diagnoses fight the entrenched version. The message patients most
-        need to hear, and most doubt, is this one: in CRPS,{" "}
-        <strong>hurt does not equal harm – guarding is the riskier
-        path</strong>.
+        It is understandable to protect a painful limb. When pain makes
+        everyday movement difficult, ask a clinician familiar with CRPS
+        about rehabilitation and how to adapt activities to your symptoms.
       </P>
 
       <H2 id="treatment">How CRPS is treated today</H2>
@@ -241,14 +224,10 @@ export default function Crps() {
       <P>
         The cornerstone is <strong>rehabilitation that restores movement
         in graded steps</strong>, run by therapists who know this
-        condition. It often begins below the threshold of movement
-        entirely: desensitization to touch, then{" "}
-        <strong>graded motor imagery</strong>, first recognizing left
-        from right hands in photos, then imagining movement, and then{" "}
-        <strong>mirror therapy</strong>, the elegant trick in the figure:
-        the brain watches two healthy hands move, and the shrunken map
-        begins to redraw. Only then does progressive loading of the real
-        limb follow. Everything else supports that arc. Medications are
+        condition. A therapist may suggest exercises such as imagining a
+        movement or using a mirror to watch a reflection of the other limb.
+        The evidence for pain relief from <strong>mirror therapy</strong>
+        remains uncertain. Medications are
         used case by case –{" "}
         <Link href="/treatments/medications-for-pain" className={link}>
           nerve-pain agents

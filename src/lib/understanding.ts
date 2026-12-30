@@ -1072,12 +1072,12 @@ export const ARTICLES: Article[] = [
       {
         question: "What is the nocebo effect, in plain terms?",
         answer:
-          "It is a genuine increase in pain or side effects produced by expecting them, rather than by a treatment's ingredients. The name is Latin for “I shall harm,” the opposite of placebo (“I shall please”). In pain it has a known pathway: expecting harm raises anxiety, which recruits the brain chemical cholecystokinin and turns pain signaling up. Blocking that chemical with proglumide erases the extra pain.",
+          "The nocebo effect describes symptoms that arise or worsen in response to negative expectations. The symptoms are real. New symptoms during treatment can have other causes and deserve attention.",
       },
       {
         question: "What is the difference between placebo and nocebo?",
         answer:
-          "Both are the nervous system responding to expectation. Placebo relief runs on the body's own opioid chemistry and is blocked by naloxone; nocebo pain runs partly on anxiety and cholecystokinin and is blocked by proglumide. They are separate circuits pointed in opposite directions, and both produce real, measurable changes in what you feel.",
+          "Positive expectations may contribute to relief, while negative expectations may make symptoms worse. Research suggests several mechanisms can contribute to these effects.",
       },
       {
         question: "Can expecting side effects really cause them?",
@@ -1100,6 +1100,11 @@ export const ARTICLES: Article[] = [
         source: "N Engl J Med / PubMed",
         title: "Colloca & Barsky – Placebo and Nocebo Effects (2020 review)",
         url: "https://pubmed.ncbi.nlm.nih.gov/32023375/",
+      },
+      {
+        source: "PubMed",
+        title: "The biochemical and neuroendocrine bases of the hyperalgesic nocebo effect",
+        url: "https://pubmed.ncbi.nlm.nih.gov/17108175/",
       },
       {
         source: "PAIN / PubMed",

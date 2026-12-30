@@ -1434,7 +1434,7 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         question: "What causes CRPS?",
         answer:
-          "An injury sets it off, and then several systems misbehave together: an exaggerated, lingering inflammatory response in the limb; disturbed small-nerve and blood-vessel regulation (the color, temperature, and sweating changes); and reorganization in the brain, where the affected limb's map measurably shrinks and blurs. It is not a psychological condition and not something patients cause. Why some people develop it after a routine injury and most do not remains one of pain medicine's open questions.",
+          "CRPS often follows an injury. Inflammation, changes in nerve signaling and changes in blood flow may all play a role. Research has not established a single cause or a consistent change in how the brain represents the affected limb.",
       },
       {
         question: "How is CRPS diagnosed?",
@@ -1449,10 +1449,20 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         question: "Is it safe to move a limb with CRPS?",
         answer:
-          "Not only safe – movement is the cornerstone of treatment. The instinct to guard and immobilize the limb is understandable and counterproductive: disuse feeds the swelling, the bone loss, and the brain's shrinking map of the limb. Rehabilitation is built to make movement possible again in graded steps – desensitization, graded motor imagery, mirror therapy, then progressive loading, with pain control supporting the movement, not replacing it. In CRPS, hurt does not equal harm; guarding is the riskier path.",
+          "Ask your clinician or therapist which movements are appropriate for your injury and symptoms. Rehabilitation may include gradual movement, desensitization or mirror therapy. The plan can change as you recover.",
       },
     ],
     references: [
+      {
+        source: "Cochrane / PubMed",
+        title: "Physiotherapy for pain and disability in adults with complex regional pain syndrome (CRPS) types I and II",
+        url: "https://pubmed.ncbi.nlm.nih.gov/35579382/",
+      },
+      {
+        source: "PubMed",
+        title: "Fine-Grained Mapping of Cortical Somatotopies in Chronic Complex Regional Pain Syndrome",
+        url: "https://pubmed.ncbi.nlm.nih.gov/31570533/",
+      },
       {
         source: "PAIN / PubMed",
         title:

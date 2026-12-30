@@ -16,7 +16,8 @@ function MirrorPathwayFigure() {
   return (
     <Figure
       animate
-      caption="Nocebo hyperalgesia has its own chemistry. Expecting harm raises anxiety, which recruits cholecystokinin (CCK), a brain chemical that amplifies pain signaling. Block CCK with proglumide and the extra pain disappears, while the anxiety itself does not. The relief system and the alarm system are different circuits."
+      sources={figureSources.noceboPath}
+      caption="In experiments, negative expectations sometimes increased pain. Researchers used proglumide to study one possible pathway involving cholecystokinin (CCK). The findings cannot tell you what caused a particular symptom."
     >
       <svg
         role="img"
@@ -58,7 +59,7 @@ function MirrorPathwayFigure() {
         <g className="fig-rise" style={anim(0.6)}>
           <rect x="90" y="128" width="290" height="62" rx="14" fill={FIG.signalGround} stroke={FIG.signalDark} strokeWidth="1.8" />
           <text x="235" y="154" textAnchor="middle" fontSize="14.5" fontWeight="700" fill={FIG.ink}>
-            Anxiety recruits CCK
+            CCK may play a role
           </text>
           <text x="235" y="174" textAnchor="middle" fontSize="12.5" fill={FIG.textMid}>
             a brain chemical that turns pain up
@@ -87,10 +88,10 @@ function MirrorPathwayFigure() {
             The proglumide test
           </text>
           <text x="541" y="166" textAnchor="middle" fontSize="12" fill={FIG.cautionTextDark}>
-            block CCK, and the extra
+            less extra pain with
           </text>
           <text x="541" y="183" textAnchor="middle" fontSize="12" fill={FIG.cautionTextDark}>
-            pain vanishes
+            CCK blockade
           </text>
         </g>
       </svg>
@@ -217,9 +218,8 @@ export default function TheNoceboEffect() {
       <KeyTakeaways
         items={[
           <>
-            Expecting harm can genuinely amplify pain – blocking its brain
-            chemical (CCK) erases the extra pain, so{" "}
-            <strong>nocebo is biology, not attitude</strong>.
+            Negative expectations can increase pain. Researchers have
+            studied several possible explanations.
           </>,
           <>
             Across twelve trials, about <strong>35%</strong> of people who
@@ -239,28 +239,19 @@ export default function TheNoceboEffect() {
       <H2 id="what-it-is">Expectation, running in reverse</H2>
       <P>
         &ldquo;Nocebo&rdquo; is Latin for <em>I shall harm</em>, coined as the
-        mirror image of placebo, <em>I shall please</em>. The mechanism is the
-        same machinery described on the{" "}
+        mirror image of placebo, <em>I shall please</em>. Like the{" "}
         <Link href="/understanding-pain/the-placebo-effect" className={link}>
           placebo effect
-        </Link>{" "}
-        page, pointed the other way: context, words, and prior experience set
-        an expectation, and the brain adjusts what it produces to match. The
-        difference is which chemistry it reaches for. Placebo relief runs on
-        the body&rsquo;s own opioids and can be blocked by naloxone. Nocebo
-        pain runs partly on anxiety and a different messenger,{" "}
-        <strong>cholecystokinin</strong>, and can be blocked by a drug that
-        targets it.
+        </Link>, it can involve expectations shaped by past experience.
+        One proposed pathway involves the messenger cholecystokinin (CCK).
       </P>
       <MirrorPathwayFigure />
       <P>
-        That blocking experiment is the reason nocebo is treated as biology
-        rather than attitude. In 1997, researchers gave post-surgical patients
-        an inert injection while telling them it would increase their pain. It
-        did. Adding proglumide, which blocks cholecystokinin, to the same
-        injection erased the extra pain, even though the patients&rsquo; anxiety
-        stayed. The alarm and the pain it triggers can be separated
-        chemically, which means the pain was a chemical event.
+        In a postoperative study, researchers used proglumide to block
+        CCK signaling and observed less nocebo pain. In a separate
+        experiment, proglumide reduced the extra pain without reducing
+        the measured stress hormone response. These are research findings.
+        Tell your clinician about new or worsening symptoms.
       </P>
 
       <H2 id="same-drug">The same drug, three different results</H2>

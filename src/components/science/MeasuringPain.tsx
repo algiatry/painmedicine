@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "./Figure";
 import { FIG } from "@/lib/fig";
@@ -13,7 +14,8 @@ const FACES = [
 function ScaleFigure() {
   const ticks = Array.from({ length: 11 }, (_, i) => i);
   return (
-    <Figure caption="The 0-to-10 numeric scale, paired with faces. Choose the number that matches how you feel. Your expression may look different from the drawings.">
+    <Figure sources={figureSources.numericPain}
+      caption="Choose the number that best describes your pain. The faces are illustrative. A clinician cannot determine your score from your expression.">
       <svg
         role="img"
         aria-labelledby="scale-title scale-desc"
@@ -73,7 +75,8 @@ function DolFigure() {
   for (let d = 0.5; d <= 10; d += 1) jnds.push(d);
   const evens = [0, 2, 4, 6, 8, 10];
   return (
-    <Figure caption="The dol scale of 1947 – one dol = two just-noticeable differences of pain, topping out at 10.5. Other laboratories couldn't reproduce it, and no unit of pain has entered practice since.">
+    <Figure sources={figureSources.dol}
+      caption="In this historical experiment, researchers defined one dol as two just-noticeable differences in pain intensity. The scale reached 10.5 dols. It used a different method from today’s 0 to 10 self-rating.">
       <svg
         role="img"
         aria-labelledby="dol-title dol-desc"
@@ -166,7 +169,8 @@ const PEOPLE = [
 
 function BeyondNumberFigure() {
   return (
-    <Figure caption="Two people both report a 7, but the number hides how differently pain is shaping their days.">
+    <Figure sources={figureSources.dailyImpact}
+      caption="These two fictional examples show why clinicians may ask about sleep, mood and daily activities alongside a pain score. The same number can mean different things in everyday life.">
       <svg
         role="img"
         aria-labelledby="beyond-title beyond-desc"

@@ -188,4 +188,68 @@ export const figureSources = {
     { label: "NINDS guide to trigeminal nerve branches", href: "https://www.ninds.nih.gov/health-information/disorders/trigeminal-neuralgia" },
     { label: "Clinical review of trigeminal neuralgia · PMID 32813951", href: "https://pubmed.ncbi.nlm.nih.gov/32813951/" },
   ],
+  duration: [
+    { label: "European Pain Federation overview of ICD-11", href: "https://europeanpainfederation.eu/icd-11-and-chronic-pain/" },
+    { label: "Classification of chronic pain · PMID 33863861", href: "https://pubmed.ncbi.nlm.nih.gov/33863861/" },
+  ],
+  numericPain: [
+    { label: "Clinical overview of numeric pain assessment", href: "https://www.ncbi.nlm.nih.gov/books/NBK556098/" },
+  ],
+  dol: [
+    { label: "Hardy, Wolff and Goodell on pain discrimination", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC439460/" },
+    { label: "Wellcome history of the dol scale", href: "https://wellcomecollection.org/stories/getting-the-measure-of-pain" },
+  ],
+  dailyImpact: [
+    { label: "Clinical assessment of pain and daily function", href: "https://www.ncbi.nlm.nih.gov/books/NBK556098/" },
+    { label: "IASP definition of pain and personal experience", href: "https://www.iasp-pain.org/publications/iasp-news/iasp-announces-revised-definition-of-pain/" },
+  ],
+  sleepCycle: [
+    { label: "Review of longitudinal research on sleep and pain", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4046588/" },
+  ],
+  sleepLoss: [
+    { label: "Brain imaging after sleep deprivation", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6433768/" },
+    { label: "Sleep loss and conditioned pain modulation", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6892491/" },
+  ],
+  placeboPath: [
+    { label: "Naloxone and placebo analgesia · PMID 80579", href: "https://pubmed.ncbi.nlm.nih.gov/80579/" },
+    { label: "Spinal cord imaging during placebo analgesia · PMID 19833962", href: "https://pubmed.ncbi.nlm.nih.gov/19833962/" },
+    { label: "Review of learning and expectation in placebo effects", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6013051/" },
+  ],
+  noceboPath: [
+    { label: "Postoperative study of nocebo pain and proglumide · PMID 9211474", href: "https://pubmed.ncbi.nlm.nih.gov/9211474/" },
+    { label: "Experimental pain and stress hormone responses · PMID 17108175", href: "https://pubmed.ncbi.nlm.nih.gov/17108175/" },
+    { label: "Clinical review of placebo and nocebo effects · PMID 32023375", href: "https://pubmed.ncbi.nlm.nih.gov/32023375/" },
+  ],
+  attention: [
+    { label: "Imaging attention and the periaqueductal gray · PMID 11923440", href: "https://pubmed.ncbi.nlm.nih.gov/11923440/" },
+    { label: "Functional MRI study of attention during pain · PMID 11844731", href: "https://pubmed.ncbi.nlm.nih.gov/11844731/" },
+  ],
+  sensitization: [
+    { label: "IASP terminology for pain and sensitization", href: "https://www.iasp-pain.org/resources/terminology/" },
+    { label: "Review of central sensitization · PMID 20961685", href: "https://pubmed.ncbi.nlm.nih.gov/20961685/" },
+  ],
+  stimulationSites: [
+    { label: "Brain stimulation trial in neuropathic pain · PMID 34196698", href: "https://pubmed.ncbi.nlm.nih.gov/34196698/" },
+    { label: "High-frequency spinal stimulation in diabetic neuropathy · PMID 33818600", href: "https://pubmed.ncbi.nlm.nih.gov/33818600/" },
+    { label: "EVOKE study of closed-loop spinal stimulation · PMID 37640452", href: "https://pubmed.ncbi.nlm.nih.gov/37640452/" },
+    { label: "Dorsal root ganglion stimulation trial · PMID 28030470", href: "https://pubmed.ncbi.nlm.nih.gov/28030470/" },
+    { label: "Peripheral stimulation after amputation · PMID 30954936", href: "https://pubmed.ncbi.nlm.nih.gov/30954936/" },
+  ],
+  brainTherapies: [
+    { label: "Pain reprocessing trial in chronic back pain · PMID 34586357", href: "https://pubmed.ncbi.nlm.nih.gov/34586357/" },
+    { label: "FDA decision summary for EaseVRx", href: "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN210014.pdf" },
+    { label: "Open-label pilot of psilocybin-assisted therapy in fibromyalgia", href: "https://www.frontiersin.org/journals/pain-research/articles/10.3389/fpain.2025.1527783/full" },
+  ],
+  rehabilitation: [
+    { label: "Cochrane overview of exercise for chronic pain · PMID 28436583", href: "https://pubmed.ncbi.nlm.nih.gov/28436583/" },
+    { label: "Cochrane review of psychological therapies · PMID 32794606", href: "https://pubmed.ncbi.nlm.nih.gov/32794606/" },
+  ],
+  mindfulness: [
+    { label: "Cherkin trial of mindfulness, CBT and usual care · PMID 27002445", href: "https://pubmed.ncbi.nlm.nih.gov/27002445/" },
+  ],
+  mirror: [
+    { label: "Clinical overview of CRPS rehabilitation", href: "https://www.ncbi.nlm.nih.gov/books/NBK430719/" },
+    { label: "Cochrane review of physiotherapy for CRPS · PMID 35579382", href: "https://pubmed.ncbi.nlm.nih.gov/35579382/" },
+    { label: "Study of sensory maps in chronic CRPS · PMID 31570533", href: "https://pubmed.ncbi.nlm.nih.gov/31570533/" },
+  ],
 } satisfies Record<string, FigureSource[]>;

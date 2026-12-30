@@ -8,7 +8,8 @@ function PathwayFigure() {
   return (
     <Figure
       animate
-      caption="Placebo analgesia is a real neural event: expectation engages the brain's descending pain-control system, releasing the body's own opioids and damping pain signals as far down as the spinal cord. Block those opioids with naloxone, and much of the relief disappears."
+      sources={figureSources.placeboPath}
+      caption="Expectation can influence pain through several pathways. In separate experiments, researchers found that naloxone reduced some placebo relief and that activity in the spinal cord changed during placebo analgesia. This diagram combines findings from different studies."
     >
       <svg
         role="img"
