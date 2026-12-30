@@ -1,7 +1,12 @@
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
+import type { Article } from "@/lib/understanding";
 import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
-import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
+import { Figure, H2, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
+
+const link = "font-semibold text-brand-strong underline underline-offset-4";
 
 const SIGNALS = [
   { title: "Verifiable training", sub: "board-certified physicians you can look up in the ABMS registry" },
@@ -57,133 +62,55 @@ function SignalsFigure() {
   );
 }
 
-export default function PainClinicsVsPainMedicine() {
+export default function PainClinicsVsPainMedicine({ article }: { article: Article }) {
   return (
     <div>
+      <H2 id="the-specialty">Who will see me at the clinic?</H2>
       <P>
-        &ldquo;Pain clinic&rdquo; is a phrase doing two very different jobs in
-        American healthcare. It describes some of the most rigorous,
-        team-based programs in medicine, and it has also hung over storefronts
-        that existed to move prescriptions. The words on the sign carry no
-        licensing weight of their own. What separates the two is everything
-        behind the sign, and all of it is checkable.
+        Ask the scheduler for the name and role of the person doing your
+        assessment. If you are booking a second opinion, ask whether the
+        clinician will review your previous records before the appointment.
       </P>
 
-      <KeyTakeaways
-        items={[
-          <>
-            The words &ldquo;pain clinic&rdquo; carry <strong>no licensing weight</strong>;
-            anyone may use them.
-          </>,
-          <>
-            Ask <strong>who practices here, and what happens inside</strong>, rather than
-            whether it is a pain clinic.
-          </>,
-          <>
-            Look for <strong>five signals</strong>: verifiable training, a real evaluation, a
-            team, safety habits, and open coordination.
-          </>,
-          <>
-            Board certification can be checked in minutes with the ABMS&rsquo;s{" "}
-            <strong>free lookup</strong>.
-          </>,
-        ]}
-      />
+      <AnswerFirst blocks={article.answerFirst} id="training" />
+      <ol className="my-5 list-decimal space-y-3 pl-5">
+        <li>Use the <a className={link} rel="noreferrer" href="https://www.fsmb.org/contact-a-state-medical-board">state medical board directory</a> to
+          find the board where you will receive care. Match the physician’s name and license number.</li>
+        <li>For an ABMS member board, search <a className={link} rel="noreferrer" href="https://www.certificationmatters.org/">Certification Matters</a>.
+          Check the subspecialty as well as the primary specialty.</li>
+        <li>If a record is missing or unclear, confirm the spelling and ask
+          the issuing board directly. See <Link className={link} href="/what-is-pain-medicine/how-pain-physicians-train">how pain physicians train</Link>.</li>
+      </ol>
 
       <SignalsFigure />
-
-      <H2 id="the-specialty">One is a sign; the other is a specialty</H2>
+      <H2 id="evaluation">What will the first visit cover?</H2>
       <P>
-        Pain medicine, the specialty, has a spine you can verify: a 12-month
-        accredited fellowship, a shared national board exam, certification
-        through six ABMS member boards, and a public registry. None of that is
-        conveyed by the phrase &ldquo;pain clinic,&rdquo; which anyone may
-        use. So the productive question is never &ldquo;is this a pain
-        clinic?&rdquo; – it is &ldquo;<strong>who practices here, and what
-        happens inside?</strong>&rdquo; The five signals above are how that
-        question gets answered.
+        Ask which records to send, whether the team offers a range of options
+        and how it arranges care outside the clinic. Some services focus on
+        one treatment. Others bring together a <Link className={link} href="/what-is-pain-medicine/the-pain-team">pain team</Link>.
+        Ask how each option relates to the activity you want to regain.
       </P>
-
-      <H2 id="training">Signal one: training you can verify</H2>
+      <H2 id="safety">How will the team check treatment safety?</H2>
       <P>
-        The physicians should be board-certified, ideally in pain medicine,
-        through the pathway described in{" "}
-        <Link
-          href="/what-is-pain-medicine/how-pain-physicians-train"
-          className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
-        >
-          how pain physicians train
-        </Link>
-        . The ABMS&rsquo;s free lookup settles it in minutes, and your state
-        medical board covers licensure and discipline. Credentials from
-        certifying bodies outside the ABMS system exist; they vary, and they
-        are not the same standard. A practice proud of its training makes it
-        easy to find.
-      </P>
-
-      <H2 id="evaluation">Signals two and three: the evaluation, and the menu</H2>
-      <P>
-        A credentialed practice begins with a real evaluation – the long,
-        records-deep first visit described in{" "}
-        <Link
-          href="/what-is-pain-medicine/your-first-visit"
-          className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
-        >
-          your first visit
-        </Link>{" "}
-        – because treatment follows mechanism, and mechanism takes work to
-        find. And its treatment menu is wide: the IASP&rsquo;s standards for
-        pain treatment services expect physicians, mental-health
-        professionals, and physical therapists working in concert, the model
-        laid out in{" "}
-        <Link
-          href="/what-is-pain-medicine/the-pain-team"
-          className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
-        >
-          the pain team
-        </Link>
-        . A practice offering exactly one thing to every patient, whatever
-        that one thing is, is not practicing pain medicine in the
-        specialty&rsquo;s sense.
-      </P>
-
-      <H2 id="safety">Signal four: safety habits worn openly</H2>
-      <P>
-        Where opioids or other higher-risk medications are part of care, the
-        CDC&rsquo;s 2022 guideline describes what carefulness looks like:
-        risks and benefits discussed before and during treatment, the state
-        prescription-monitoring database reviewed, naloxone offered where it
-        makes sense, sometimes toxicology testing. A good practice applies
-        these as routine safety habits for everyone and pairs careful
-        prescribing with genuine non-drug options. And a line this site
-        repeats wherever opioids come up: if you or someone you love is
-        struggling with opioid or other substance use, the SAMHSA National
-        Helpline is free, confidential, and open 24/7 at{" "}
-        <strong>1-800-662-HELP (4357)</strong>.
-      </P>
-
-      <H2 id="coordination">Signal five: nothing to hide from your other doctors</H2>
-      <P>
-        Real pain medicine plugs into the rest of your care: referrals are
-        normal or required, the treatment plan is shared with your primary
-        care clinician, and insurance is the expected way to pay. Isolation is
-        the anti-signal: a practice that wants no records sent, no plan
-        shared, and cash only is organized around something other than your
-        long-term health. The{" "}
-        <Link
-          href="/find-help"
-          className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
-        >
-          find help
-        </Link>{" "}
-        page carries the full checklist: verification steps, questions to
-        ask, and the red flags in detail.
+        Bring a list of medicines and supplements to <Link className={link} href="/what-is-pain-medicine/your-first-visit">your first visit</Link>.
+        Ask about side effects, interactions, alternatives and what should prompt a call.
+        If opioids are discussed, ask about overdose prevention and whether to carry naloxone.
       </P>
       <P>
-        The encouraging bottom line: the specialty built the tools for exactly
-        this judgment. Five signals, two free lookups, one thorough first
-        visit, and the sign over the door stops mattering.
+        For help with substance use, the SAMHSA National Helpline is available at{" "}
+        <a className={link} href="tel:+18006624357">1-800-662-HELP (4357)</a>.
       </P>
+      <H2 id="coordination">Who will follow up and what will I pay?</H2>
+      <P>
+        Ask for a written estimate of visit fees and any separate facility or procedure charges.
+        Check coverage with your insurer. Before you leave, confirm who handles refills,
+        who will send the plan to your usual clinician and when to expect a call.
+      </P>
+      <P>
+        Use the <Link className={link} href="/visit-checklist">visit checklist</Link> to record your questions.
+        The <Link className={link} href="/find-help#questions">visit planner</Link> can help you choose what to ask first.
+      </P>
+      <EvidenceTable table={article.studyTable} />
     </div>
   );
 }
