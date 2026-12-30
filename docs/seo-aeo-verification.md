@@ -36,35 +36,35 @@ Also review the context of the opioid mention in `/future-of-pain-medicine/neuro
 
 ## Direct identifier gaps
 
-The following 18 guide reference lists have no direct ClinicalTrials.gov study URL or PubMed identifier URL. Some cite full-text PMC articles, agency guidance or other appropriate authorities. A PMID can describe a review and an NCT number identifies a registration. Neither alone establishes a primary result. Verify source type and claim support before adding any identifier.
+After the illustration follow-up, 12 of 97 guide reference lists (previously 18) have no direct ClinicalTrials.gov study URL or PubMed identifier URL. Some cite full-text PMC articles, agency guidance or other appropriate authorities. A PMID can describe a review and an NCT number identifies a registration. Neither alone establishes a primary result. Verify source type and claim support before adding any identifier.
 
-- `/understanding-pain/how-pain-works`
-- `/understanding-pain/types-of-pain`
 - `/understanding-pain/why-does-my-body-ache-all-over`
 - `/understanding-pain/burning-tingling-pins-and-needles`
 - `/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain`
 - `/understanding-pain/why-does-pain-come-and-go`
 - `/understanding-pain/pain-despite-normal-tests`
 - `/understanding-pain/why-does-pain-move-around-my-body`
-- `/understanding-pain/why-does-my-skin-hurt-to-touch`
-- `/understanding-pain/pain-and-emotion`
 - `/what-is-pain-medicine/when-to-see-a-pain-specialist`
 - `/what-is-pain-medicine/what-kind-of-doctor-should-i-see-for-pain`
 - `/what-is-pain-medicine/what-does-a-pain-management-doctor-do`
-- `/what-is-pain-medicine/your-first-visit`
 - `/what-is-pain-medicine/pain-clinics-vs-pain-medicine`
-- `/treatments/medication-organ-safety`
 - `/treatments/pain-medicines-and-kidney-disease`
 - `/treatments/pain-medicines-and-liver-disease`
 
-Only one of 101 captions links directly to PubMed, the disc regression figure (PMID 25009200). The other 100 need a source-to-figure check. Every figure links to the parent guide references. Start with these nine whose parent guide also lacks a direct NCT or PMID URL.
+## Illustration sources after the follow-up
 
-- `/illustrations/peripheral-to-central-pain-signaling-pathway`
-- `/illustrations/the-three-mechanism-based-types-of-pain`
-- `/illustrations/allodynia-and-hyperalgesia`
-- `/illustrations/shared-brain-circuitry-of-pain-and-emotion`
-- `/illustrations/the-fear-avoidance-loop`
-- `/illustrations/the-four-stages-of-a-first-pain-evaluation`
-- `/illustrations/five-signals-of-a-credentialed-pain-practice`
-- `/illustrations/organ-by-organ-safety-map-for-common-pain-medications`
-- `/illustrations/three-dangerous-combination-patterns`
+The nine priority illustrations now link directly to the sources below. The guide, library viewer and individual illustration page share the same caption links. On each illustration page, only external links from the caption enter the ImageObject citations. Internal links still point to the guide and its references.
+
+| Illustration | What the sources cover |
+| --- | --- |
+| [Peripheral-to-central pain signaling pathway](https://painmedicine.com/illustrations/peripheral-to-central-pain-signaling-pathway) | Original gate control theory (PMID 5320816) and historical review |
+| [The three mechanism-based types of pain](https://painmedicine.com/illustrations/the-three-mechanism-based-types-of-pain) | IASP terminology and a proposal for a third descriptor (PMID 26835783) |
+| [Allodynia and hyperalgesia](https://painmedicine.com/illustrations/allodynia-and-hyperalgesia) | IASP definitions and a migraine example (PMID 10805332) |
+| [Shared brain circuitry of pain and emotion](https://painmedicine.com/illustrations/shared-brain-circuitry-of-pain-and-emotion) | Review of pain and emotion and an imaging study of unpleasantness (PMID 9252330) |
+| [The fear-avoidance loop](https://painmedicine.com/illustrations/the-fear-avoidance-loop) | Review of the model and a chronic low back pain trial comparing two approaches (PMID 18242858) |
+| [The four stages of a first pain evaluation](https://painmedicine.com/illustrations/the-four-stages-of-a-first-pain-evaluation) | Stanford visit guidance and validation of one questionnaire (PMID 15042521). Visit formats vary. |
+| [Five signals of a credentialed pain practice](https://painmedicine.com/illustrations/five-signals-of-a-credentialed-pain-practice) | ABMS certification information and IASP practice guidance. These features cannot establish credentials. |
+| [Organ-by-organ safety map for common pain medications](https://painmedicine.com/illustrations/organ-by-organ-safety-map-for-common-pain-medications) | FDA and NIDDK guidance and an NSAID trial meta-analysis (PMID 23726390) |
+| [Three dangerous combination patterns](https://painmedicine.com/illustrations/three-dangerous-combination-patterns) | FDA ingredient and sedative warnings and a kidney injury case-control study (PMID 23299844) |
+
+Across all 101 figures, 11 now have direct external links, including nine with a PubMed link. The other 90 still need a source-to-figure check. Start with diagrams that compare benefits, harms or trial outcomes. For practice standards and terminology, prefer the relevant professional guidance. The clinician review queue remains unchanged.

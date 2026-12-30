@@ -1,10 +1,14 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P, anim } from "./Figure";
 import { FIG } from "@/lib/fig";
 
 function SharedCircuitryFigure() {
   return (
-    <Figure caption="Pain and emotion are processed by overlapping brain regions. The anterior cingulate cortex and insula sit at the heart of both, which is why each can turn the other's volume up or down.">
+    <Figure
+      sources={figureSources.emotion}
+      caption="Pain and emotion involve overlapping brain regions. This simplified diagram highlights the anterior cingulate cortex and the insula."
+    >
       <svg
         role="img"
         aria-labelledby="venn-title venn-desc"
@@ -84,7 +88,8 @@ function FearAvoidanceFigure() {
   return (
     <Figure
       animate
-      caption="The fear-avoidance loop. Each step feels protective in the moment, and each one feeds the next. The green arrow is the evidence-backed way out: gradual, supported return to movement."
+      sources={figureSources.fear}
+      caption="The fear-avoidance loop shows how avoiding movement can reinforce fear. The green arrow shows one possible way to interrupt the cycle with a gradual, supported return to movement."
     >
       <svg
         role="img"

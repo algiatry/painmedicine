@@ -1,3 +1,4 @@
+import { papers } from "./figureSources";
 import type { Article } from "./understanding";
 
 /**
@@ -347,6 +348,7 @@ export const SPECIALTY_ARTICLES: Article[] = [
           "Dowell et al. – CDC Clinical Practice Guideline for Prescribing Opioids for Pain, 2022",
         url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639433/",
       },
+      papers.assessment.reference,
     ],
     related: [
       {
@@ -403,8 +405,8 @@ export const SPECIALTY_ARTICLES: Article[] = [
     references: [
       {
         source: "ABMS",
-        title: "Verify Certification – Is My Doctor Certified?",
-        url: "https://www.abms.org/verify-certification/",
+        title: "What is ABMS Board Certification?",
+        url: "https://abms.org/board-certification/",
       },
       {
         source: "ABMS",

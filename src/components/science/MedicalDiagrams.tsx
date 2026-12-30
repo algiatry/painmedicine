@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import { MedicalFigure } from "./MedicalFigure";
 import type { FigureSource } from "./Figure";
 
@@ -72,7 +73,7 @@ export function PainSignalingFigure() {
     <Plate
       title="Peripheral-to-central pain signaling pathway"
       caption="A simplified pathway from detection in the tissues to processing in the brain."
-      sources={[{ label: "Source: gate control review", href: "#refs-heading" }]}
+      sources={figureSources.signaling}
       sequence
       rows={[
         { name: "Nociceptors", lines: ["Detect a possible threat."], mark: "tissue", tone: "nociceptive" },
@@ -89,7 +90,7 @@ export function PainMechanismsFigure() {
     <Plate
       title="The three mechanism-based types of pain"
       caption="Pain mechanisms can overlap. The three categories describe how pain arises."
-      sources={[{ label: "Sources: pain terminology and mechanism references", href: "#refs-heading" }]}
+      sources={figureSources.mechanisms}
       rows={[
         { name: "Nociceptive", lines: ["Actual or threatened harm", "to non-neural tissue."], mark: "tissue", tone: "nociceptive", examples: "sprains, arthritis, and cuts" },
         { name: "Neuropathic", lines: ["A lesion or disease of the", "somatosensory system."], mark: "nerve", tone: "neuropathic", examples: "sciatica and diabetic neuropathy" },

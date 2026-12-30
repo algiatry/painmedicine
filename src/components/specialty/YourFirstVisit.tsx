@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -11,7 +12,10 @@ const STEPS = [
 
 function VisitFlowFigure() {
   return (
-    <Figure caption="The shape of a first pain-medicine evaluation. It is longer than a routine appointment, often one to three hours, because working out the mechanism of your pain is the whole job.">
+    <Figure
+      sources={figureSources.visit}
+      caption="A first visit may include your history, an exam, a discussion of daily activities and a plan. Ask the clinic how much time to allow."
+    >
       <svg
         role="img"
         aria-labelledby="visit-title visit-desc"

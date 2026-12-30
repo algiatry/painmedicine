@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
@@ -152,7 +153,10 @@ function OrganMapFigure() {
   } as const;
 
   return (
-    <Figure caption="Acetaminophen and NSAIDs have different risks. Product labels and individual limits may be lower than the FDA adult maximum shown here.">
+    <Figure
+      sources={figureSources.organ}
+      caption="Acetaminophen and NSAIDs have different risks. Product labels and individual limits may be lower than the FDA adult maximum shown here."
+    >
       <svg
         role="img"
         aria-labelledby="organ-map-title organ-map-desc"
@@ -201,7 +205,10 @@ function OrganMapFigure() {
 
 function CombinationStackFigure() {
   return (
-    <Figure caption="Three combinations to review with a pharmacist, including products sold without a prescription.">
+    <Figure
+      sources={figureSources.combinations}
+      caption="Three combinations to review with a pharmacist, including products sold without a prescription."
+    >
       <svg
         role="img"
         aria-labelledby="stack-title stack-desc"

@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import { MedicalFigure } from "./MedicalFigure";
 
 const touch = "A light touch that normally would not hurt causes pain.";
@@ -9,10 +10,7 @@ export default function PainResponseFigure() {
       title="Allodynia and hyperalgesia"
       description="A feather touching the skin represents light touch. A starburst represents a painful stimulus. The labels describe how each feels."
       caption="The difference is whether the same stimulus would normally hurt."
-      sources={[{
-        label: "International Association for the Study of Pain terminology",
-        href: "https://www.iasp-pain.org/resources/terminology/",
-      }]}
+      sources={figureSources.touch}
       transcript={
         <ul className="space-y-2">
           <li><strong>Allodynia</strong> — {touch}</li>

@@ -32,6 +32,8 @@ class Page(HTMLParser):
         self.duplicate_ids = set()
         self.missing_alt = 0
         self.illustrations = set()
+        self.in_caption = False
+        self.caption_links = []
         self.downloads = []
         self.social_images = {}
         self.titles = []
@@ -96,7 +98,11 @@ class Page(HTMLParser):
             self.text = []
         if "data-review-state" in a:
             self.review = a["data-review-state"]
+        if tag == "figcaption":
+            self.in_caption = True
         if tag == "a" and "href" in a:
+            if self.in_caption and a["href"].startswith("https://"):
+                self.caption_links.append(a["href"])
             if "download" in a:
                 self.downloads.append(a["href"])
             self.links.append(a["href"])
@@ -121,6 +127,8 @@ class Page(HTMLParser):
             self.text.append(data)
 
     def handle_endtag(self, tag):
+        if tag == "figcaption":
+            self.in_caption = False
         if tag == self.hidden:
             self.hidden = None
         if tag == "article":
@@ -168,7 +176,7 @@ def unrendered_schema(page):
             claims += [node["name"], node["honorificSuffix"]]
         elif kind == "BreadcrumbList":
             claims += [item["name"] for item in node["itemListElement"]]
-        elif kind == "MedicalWebPage":
+        elif kind in {"MedicalWebPage", "ImageObject"}:
             claims += [work["name"] for work in node.get("citation", [])]
             missing = {work["url"] for work in node.get("citation", [])} - set(page.links)
             claims += sorted(missing)
@@ -308,6 +316,8 @@ def check():
                 errors.append(f"{download} expected a 2400px PNG")
         image = SITE + path + ".png"
         objects = [node for node in page.schema if node.get("@type") == "ImageObject"]
+        if len(objects) == 1 and [work["url"] for work in objects[0].get("citation", [])] != page.caption_links:
+            errors.append(f"{path} illustration citations differ from visible caption links")
         if (path + ".png" not in page.illustrations
                 or page.social_images != {"og:image": image, "twitter:image": image}
                 or len(objects) != 1 or objects[0].get("contentUrl") != image

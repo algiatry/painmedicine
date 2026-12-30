@@ -35,6 +35,41 @@ test("illustrations retain source guide, caption, description and isolated SVG a
   assert.ok(figures.some((item) => item.slug === "migraine" && item.legend.includes("CGRP")));
 });
 
+test("priority illustrations cite specific sources from their own guide", () => {
+  const expected: Record<string, string | null> = {
+    "peripheral-to-central-pain-signaling-pathway": "5320816",
+    "the-three-mechanism-based-types-of-pain": "26835783",
+    "allodynia-and-hyperalgesia": "10805332",
+    "shared-brain-circuitry-of-pain-and-emotion": "9252330",
+    "the-fear-avoidance-loop": "18242858",
+    "the-four-stages-of-a-first-pain-evaluation": "15042521",
+    "five-signals-of-a-credentialed-pain-practice": null,
+    "organ-by-organ-safety-map-for-common-pain-medications": "23726390",
+    "three-dangerous-combination-patterns": "23299844",
+  };
+  for (const [slug, pmid] of Object.entries(expected)) {
+    const item = figures.find(f => figurePath(f) === "/illustrations/" + slug);
+    assert.ok(item, slug);
+    const guide = ALL_ARTICLES.find(a => a.slug === item.slug && a.hub === item.hub);
+    assert.ok(guide, slug);
+    const urls = item.sources.map(s => s.href);
+    assert.ok(urls.length >= 2, slug);
+    assert.equal(new Set(urls).size, urls.length, slug);
+    for (const { href, label } of item.sources) {
+      assert.ok(guide.references.some(ref => ref.url === href), href);
+      assert.match(href, /^https:\/\//);
+      assert.ok(label.trim() && !item.caption.includes(label), label);
+    }
+    const records = item.sources.filter(s => s.href.startsWith("https://pubmed.ncbi.nlm.nih.gov/"));
+    assert.deepEqual(records.map(s => s.href), pmid ? ["https://pubmed.ncbi.nlm.nih.gov/" + pmid + "/"] : []);
+    if (pmid) assert.ok(records[0].label.endsWith("PMID " + pmid), slug);
+    else assert.deepEqual(urls, [
+      "https://abms.org/board-certification/",
+      "https://www.iasp-pain.org/resources/guidelines/pain-treatment-services/",
+    ]);
+  }
+});
+
 test("collection steps resolve to distinct figures and search uses guide and figure text", () => {
   for (const { titles } of collections) {
     assert.equal(figures.filter((item) => titles.includes(item.title)).length, titles.length);
