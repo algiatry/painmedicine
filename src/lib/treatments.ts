@@ -1,3 +1,4 @@
+import { papers, sedativeWarning } from "./figureSources";
 import { migraineStudies, migraineReferences } from "./migraineStudies";
 import type { Article } from "./understanding";
 
@@ -811,6 +812,9 @@ export const TREATMENT_ARTICLES: Article[] = [
           "Analgesic Nephropathy, including the NSAID + ACE inhibitor/ARB + diuretic combination",
         url: "https://www.merckmanuals.com/professional/genitourinary-disorders/tubulointerstitial-diseases/analgesic-nephropathy",
       },
+      papers.organ.reference,
+      papers.combinations.reference,
+      sedativeWarning,
     ],
     related: [
       {

@@ -1,3 +1,4 @@
+import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -12,7 +13,10 @@ const SIGNALS = [
 
 function SignalsFigure() {
   return (
-    <Figure caption="Five signals of the real thing. Any single one can be imitated; together they describe a practice organized around medicine rather than volume.">
+    <Figure
+      sources={figureSources.practice}
+      caption="These five features can guide a conversation about a practice. Check an individual physician’s board certification separately."
+    >
       <svg
         role="img"
         aria-labelledby="signals-title signals-desc"

@@ -55,6 +55,9 @@ export default async function FigurePage(props: Props) {
     { name: "Illustration library", path: "/illustrations" },
     { name: item.title, path },
   ];
+  const citation = item.sources
+    .filter(({ href }) => href.startsWith("https://"))
+    .map(({ label, href }) => ({ "@type": "CreativeWork", name: label, url: href }));
   const graph = jsonLdGraph(breadcrumbList(trail), {
     "@type": "ImageObject",
     "@id": SITE.url + path + "#figure",
@@ -63,6 +66,7 @@ export default async function FigurePage(props: Props) {
     encodingFormat: "image/png",
     name: item.title,
     caption: item.caption,
+    ...(citation.length ? { citation } : {}),
     description: item.description,
     isPartOf: { "@type": "WebPage", url: SITE.url + guide, name: item.guide },
   });
@@ -102,7 +106,7 @@ export default async function FigurePage(props: Props) {
             <h2 className="text-xl font-semibold text-ink">Source guide</h2>
             <Link href={guide + "#refs-heading"} prefetch={false} className={link}>{item.guide} · References</Link>
             {item.sources.filter(source => source.href !== guide + "#refs-heading").map((source, index) => (
-              <div key={index}><a href={source.href} className={link}>{source.label}</a></div>
+              <div key={index}><a href={source.href} rel="noreferrer" className={link}>{source.label}</a></div>
             ))}
           </div>
         </figcaption>

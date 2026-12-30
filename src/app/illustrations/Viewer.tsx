@@ -233,7 +233,7 @@ export default function Viewer({
               </Link>
               {item.sources.filter(source => source.href !== href + "#refs-heading").map((source) => (
                 <div key={source.href}>
-                  <a className={link} href={source.href}>
+                  <a className={link} href={source.href} rel="noreferrer">
                     {source.label}
                   </a>
                 </div>

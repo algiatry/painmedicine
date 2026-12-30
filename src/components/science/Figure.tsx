@@ -7,7 +7,7 @@ export type FigureSource = { label: string; href: string };
 export function FigureSourceLink({ source }: { source: FigureSource }) {
   return (
     <span className="mt-1 block">
-      <a href={source.href} className="font-medium text-brand-strong underline underline-offset-2">
+      <a href={source.href} rel="noreferrer" className="font-medium text-brand-strong underline underline-offset-2">
         {source.label}
       </a>
     </span>
@@ -28,6 +28,7 @@ export function Figure({
   label,
   scrollLabel,
   source,
+  sources = [],
 }: {
   caption: string;
   figureTitle?: string;
@@ -39,6 +40,7 @@ export function Figure({
   /** Label a wide figure that requires keyboard scrolling. */
   scrollLabel?: string;
   source?: FigureSource;
+  sources?: readonly FigureSource[];
 }) {
   return (
     <figure data-figure-title={figureTitle} className="my-8 lg:-mx-12">
@@ -58,6 +60,7 @@ export function Figure({
           ) : null}
           {caption}
           {source && <FigureSourceLink source={source} />}
+          {sources.map((item) => <FigureSourceLink key={item.href} source={item} />)}
         </span>
       </figcaption>
     </figure>

@@ -1,3 +1,4 @@
+import { papers } from "./figureSources";
 import type { AnswerBlock, EvidenceTable, StudyTable } from "./evidence";
 import type { PageMeta } from "./schema";
 
@@ -101,6 +102,7 @@ export const ARTICLES: Article[] = [
         title: "Pain – patient information",
         url: "https://www.ninds.nih.gov/health-information/disorders/pain",
       },
+      papers.gate.reference,
     ],
     related: [
       {
@@ -176,6 +178,7 @@ export const ARTICLES: Article[] = [
         title: "Peripheral Neuropathy",
         url: "https://www.ninds.nih.gov/health-information/disorders/peripheral-neuropathy",
       },
+      papers.mechanisms.reference,
     ],
     related: [
       {
@@ -584,6 +587,7 @@ export const ARTICLES: Article[] = [
       { source: "NHS", title: "Shingles", url: "https://www.nhs.uk/conditions/shingles/" },
       { source: "NHS", title: "Post-herpetic neuralgia", url: "https://www.nhs.uk/conditions/post-herpetic-neuralgia/" },
       { source: "NIDDK", title: "Peripheral neuropathy", url: "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/peripheral-neuropathy" },
+      papers.touch.reference,
     ],
     related: [
       { title: "Central sensitization", href: "/understanding-pain/central-sensitization", blurb: "Learn how the nervous system can amplify pain." },
@@ -830,6 +834,8 @@ export const ARTICLES: Article[] = [
           "Williams et al. – Psychological therapies for the management of chronic pain in adults (plain-language summary)",
         url: "https://www.cochrane.org/CD007407/SYMPT_what-are-benefits-and-risks-psychological-therapies-adults-persistent-and-distressing-pain-neither",
       },
+      papers.affect.reference,
+      papers.fear.reference,
     ],
     related: [
       {
