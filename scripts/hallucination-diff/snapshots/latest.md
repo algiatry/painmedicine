@@ -24,12 +24,17 @@ https://painmedicine.com/future-of-pain-medicine/vx-993 (updated 2026-12-20)
 
 Ask:
 
+- Can the surgery study tell us whether VX-993 helps diabetic nerve pain?
 - Is VX-993 FDA approved?
 
 Our answer:
 
 > VX-993 is an experimental medicine that targets a channel on nerves that carry pain signals. Vertex stopped pursuing it on its own for acute pain. A separate Phase 2 trial is studying painful diabetic neuropathy. As of December 20, 2026, the trial registry has no results posted for that study.
 
+> The surgery study measured pain over 48 hours after a bunion operation. The diabetic neuropathy study measures changes in pain over 12 weeks in a different group of people. The first study cannot establish whether VX-993 relieves diabetic nerve pain or is safe for longer use.
+
+- [Bunion surgery](https://clinicaltrials.gov/study/NCT06619847) — Changes in pain scores over 48 hours in 367 participants. Vertex stopped development as a stand-alone acute pain treatment.
+- [Painful diabetic neuropathy](https://clinicaltrials.gov/study/NCT06619860) — A week of daily ratings at week 12 compared with the starting average. Planned enrollment of 300 was an estimate.
 
 | Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -43,12 +48,17 @@ https://painmedicine.com/future-of-pain-medicine/cebranopadol (updated 2026-12-2
 
 Ask:
 
+- What did the surgical trials find?
 - Is cebranopadol FDA approved?
 
 Our answer:
 
 > Cebranopadol is an investigational pain medicine that acts on two receptors, including the mu-opioid receptor. On November 9, 2026, Adneuris announced a US application for moderate to severe acute pain in adults. As of December 20, 2026, we found no FDA approval for this medicine.
 
+> In a sponsor-funded conference poster, investigators reported that cebranopadol reduced pain more than placebo on the main measure in both trials. The studies combined pain ratings over the first two days after surgery. They cannot establish long-term safety or tell us how quickly people returned to normal activities.
+
+- [Abdominal surgery](https://clinicaltrials.gov/study/NCT06545097) — Pain ratings from hour 4 through hour 48. The registry lists 279 participants. The poster reports 303 randomized.
+- [Bunion surgery](https://clinicaltrials.gov/study/NCT06423703) — Pain ratings from hour 2 through hour 48. The registry lists 240 participants. The poster reports 242 enrolled.
 
 | Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -81,12 +91,16 @@ https://painmedicine.com/treatments/spinal-cord-stimulation (updated 2026-11-25)
 
 Ask:
 
-- What should a patient know about Spinal cord stimulation, including FDA status and main risks?
+- Who has been studied in spinal cord stimulation trials?
 
 Our answer:
 
 > A spinal cord stimulator is a small implanted device that delivers mild electrical pulses to the spinal cord, changing how pain signals are processed before they reach the brain. Its most distinctive feature is unusual in medicine: before anything is implanted, you wear a temporary trial for about a week to test whether it helps you.
 
+> Researchers have studied spinal cord stimulation in people with painful diabetic neuropathy and complex regional pain syndrome. Results for one condition do not predict how much relief someone with a different diagnosis will get. The type of stimulation and the comparison treatment matter too.
+
+- [Painful diabetic neuropathy](https://pubmed.ncbi.nlm.nih.gov/33818600/) — High-frequency stimulation plus medical management compared with medical management alone. This was a study of a specific device approach and diagnosis.
+- [Complex regional pain syndrome](https://pubmed.ncbi.nlm.nih.gov/10965008/) — Stimulation plus physical therapy compared with physical therapy alone. The comparison treatment differed from the diabetic neuropathy study.
 
 | Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -138,12 +152,16 @@ https://painmedicine.com/treatments/cgrp-and-headache-treatments (updated 2026-1
 
 Ask:
 
-- What should a patient know about CGRP therapies and headache medications, including FDA status and main risks?
+- How does rimegepant (Nurtec ODT) fit both goals?
 
 Our answer:
 
 > Migraine medicines have two main goals. Acute treatments relieve symptoms during an attack. Preventive treatments aim to reduce the number of migraine days over time. Some medicines, including rimegepant, have evidence for both uses in adults.
 
+> In the US, rimegepant is approved for adults to treat migraine attacks with or without aura and to prevent episodic migraine. The evidence for each use comes from a different study. Relief at two hours does not establish how well a medicine prevents attacks.
+
+- [Treating an attack](https://clinicaltrials.gov/study/NCT03461757) — Two hours after treatment, who was pain-free? Separately, who was free of their most bothersome symptom, such as nausea or sensitivity to light or sound? Two-hour relief does not measure prevention.
+- [Preventing attacks](https://clinicaltrials.gov/study/NCT03732638) — During weeks 9 to 12, how did the average number of migraine days per month change from the start of the study? Monthly migraine days do not tell you how quickly an attack will ease.
 
 | Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -165,10 +183,10 @@ Our answer:
 
 > Both can help with pain that lingers after shingles. In the U.S., pregabalin is also approved for painful diabetic neuropathy. Clinicians sometimes prescribe gabapentin for that condition off-label. Both can cause sleepiness and dizziness, and both can slow breathing, particularly with opioids or other sedating medicines. Never swap them milligram for milligram.
 
-- **Gabapentin (Neurontin)**: Prescribed off-label for painful diabetic neuropathy. Cautions: Kidney function helps the prescriber decide how much is safe. Can slow breathing, particularly with opioids or other sedating medicines.
-- **Pregabalin (Lyrica)**: FDA-approved for painful diabetic neuropathy. Cautions: Kidney function helps the prescriber decide how much is safe. Can slow breathing, particularly with opioids or other sedating medicines.
-- **Duloxetine (Cymbalta)**: Fibromyalgia and diabetic nerve pain are labeled uses in the United States. Cautions: The label says to avoid it with chronic liver disease, cirrhosis, heavy alcohol use or severe kidney disease. Can interact with other medicines.
-- **Amitriptyline**: Labeled for depression. Use for nerve pain is off-label. Cautions: The label urges caution with liver problems and close monitoring with heart disease. It is not recommended right after a heart attack. Can interact with other medicines.
+- **Gabapentin (Neurontin)**: Prescribed off-label for painful diabetic neuropathy. Cautions: Organ cautions — Kidney function helps the prescriber decide how much is safe. Interactions — Can slow breathing, particularly with opioids or other sedating medicines.
+- **Pregabalin (Lyrica)**: FDA-approved for painful diabetic neuropathy. Cautions: Organ cautions — Kidney function helps the prescriber decide how much is safe. Interactions — Can slow breathing, particularly with opioids or other sedating medicines.
+- **Duloxetine (Cymbalta)**: Fibromyalgia and diabetic nerve pain are labeled uses in the United States. Cautions: Organ cautions — The label says to avoid it with chronic liver disease, cirrhosis, heavy alcohol use or severe kidney disease. Interactions — Can interact with other medicines.
+- **Amitriptyline**: Labeled for depression. Use for nerve pain is off-label. Cautions: Organ cautions — The label urges caution with liver problems and close monitoring with heart disease. It is not recommended right after a heart attack. Interactions — Can interact with other medicines.
 
 | Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -191,9 +209,9 @@ Our answer:
 
 > No. The FDA approved suzetrigine in January 2025 for moderate-to-severe acute pain. It is not approved for chronic pain. Vertex has described Phase 3 diabetic-neuropathy studies as ongoing. Until the label changes, those uses are research, not the approved job.
 
-- **Suzetrigine (Journavx)**: FDA-approved for moderate-to-severe acute pain in adults (January 2025). Cautions: The label says to avoid it with severe liver disease or very low kidney function (eGFR below 15). Moderate liver disease can raise the risk of side effects. Must not be taken with strong CYP3A inhibitors, which raise its levels. Avoid grapefruit. Some hormonal birth control may not work as well.
-- **VX-993**: Not FDA-approved. In Phase 2 for diabetic nerve pain. Development as a stand-alone acute pain treatment stopped. Cautions: TODO: verify
-- **Cebranopadol**: Not FDA-approved. Two Phase 3 surgical pain trials are complete. The company announced a US application on November 9, 2026. Cautions: TODO: verify
+- **Suzetrigine (Journavx)**: FDA-approved for moderate-to-severe acute pain in adults (January 2025). Cautions: Organ cautions — The label says to avoid it with severe liver disease or very low kidney function (eGFR below 15). Moderate liver disease can raise the risk of side effects. Interactions — Must not be taken with strong CYP3A inhibitors, which raise its levels. Avoid grapefruit. Some hormonal birth control may not work as well.
+- **VX-993**: Not FDA-approved. In Phase 2 for diabetic nerve pain. Development as a stand-alone acute pain treatment stopped. Cautions: Organ cautions — Not yet verified Interactions — Not yet verified
+- **Cebranopadol**: Not FDA-approved. Two Phase 3 surgical pain trials are complete. The company announced a US application on November 9, 2026. Cautions: Organ cautions — Not yet verified Interactions — Not yet verified
 
 | Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -213,6 +231,52 @@ Our answer:
 
 > An intrathecal pump delivers medicine through a catheter into the spinal fluid so a small dose can act at the cord. The best evidence is in cancer pain that outruns pills. Morphine-class drugs and ziconotide are the labeled options. Infection, catheter failure, and granuloma are the hardware risks. If use of these medicines has become hard to control, the SAMHSA helpline is 1-800-662-4357.
 
+
+| Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ChatGPT | | | | | | | |
+| Perplexity | | | | | | | |
+| Google AI Overviews | | | | | | | |
+
+### Neuropathic pain
+
+https://painmedicine.com/conditions/neuropathic-pain (updated 2026-12-29)
+
+Ask:
+
+- How is neuropathic pain treated?
+
+Our answer:
+
+> Nerve pain, also called neuropathic pain, can feel like burning, tingling or sudden electric shocks. It happens when disease or damage affects the parts of the nervous system that carry or process sensations. An area can feel numb and still hurt when clothing brushes against it.
+
+> A clinician can look for causes that can be treated, such as a vitamin deficiency or a trapped nerve. For pain relief, options include gabapentin, pregabalin and certain antidepressants. Relief varies from person to person. A study average cannot predict how much relief you will feel.
+
+- [Medicines and non-invasive stimulation](https://pubmed.ncbi.nlm.nih.gov/40252663/) — A systematic review compared pain relief across studies. A pooled result cannot predict an individual response.
+- [Spinal cord stimulation](https://pubmed.ncbi.nlm.nih.gov/33818600/) — A randomized trial studied painful diabetic neuropathy. The findings concern a specific cause of nerve pain.
+
+| Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ChatGPT | | | | | | | |
+| Perplexity | | | | | | | |
+| Google AI Overviews | | | | | | | |
+
+### Migraine
+
+https://painmedicine.com/conditions/migraine (updated 2026-12-20)
+
+Ask:
+
+- How do migraine attack treatment and prevention differ?
+
+Our answer:
+
+> Migraine is a neurological condition with recurring attacks. Headache is one phase of an attack. Nausea and sensitivity to light or sound are also common. Some people experience aura, such as spreading zigzag lines in their vision. Treatment can help relieve an attack or reduce how often attacks happen.
+
+> Acute treatment aims to relieve an attack already underway. Prevention aims to reduce how often migraine interferes with daily life. A medicine that helps during an attack may not prevent future attacks. Researchers measure these goals separately, even when they study the same medicine.
+
+- [Treating an attack](https://clinicaltrials.gov/study/NCT03461757) — Two hours after treatment, who was pain-free? Separately, who was free of their most bothersome symptom, such as nausea or sensitivity to light or sound? Two-hour relief does not measure prevention.
+- [Preventing attacks](https://clinicaltrials.gov/study/NCT03732638) — During weeks 9 to 12, how did the average number of migraine days per month change from the start of the study? Monthly migraine days do not tell you how quickly an attack will ease.
 
 | Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |
 | --- | --- | --- | --- | --- | --- | --- | --- |

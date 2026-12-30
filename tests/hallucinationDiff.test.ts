@@ -5,11 +5,17 @@ import { ALL_ARTICLES } from "../src/lib/articles";
 import { CANDIDATES } from "../src/lib/pipeline";
 
 test("the snapshot covers structured guides, drug profiles, devices and the whole pipeline", () => {
-  const { guides, pipeline } = buildSnapshot();
+  const snapshot = buildSnapshot();
+  const { guides, pipeline } = snapshot;
+  const checklist = renderChecklist(snapshot);
   const ids = guides.map(guide => guide.id);
   for (const a of ALL_ARTICLES) if (a.answerFirst || a.evidenceTable) assert.ok(ids.includes(`/${a.hub}/${a.slug}`));
   for (const id of ["/future-of-pain-medicine/vx-993", "/treatments/spinal-cord-stimulation", "/treatments/intrathecal-pumps",
     "/treatments/cgrp-and-headache-treatments", "/future-of-pain-medicine/neuromodulation"]) assert.ok(ids.includes(id), id);
+  for (const guide of guides.filter(g => g.studyTable.length)) {
+    for (const row of guide.studyTable) assert.ok(checklist.includes(row.source));
+  }
+  assert.doesNotMatch(checklist, /\b(?:undefined|null|TODO)\b|\[object Object\]/);
   assert.equal(pipeline.length, CANDIDATES.length);
 });
 

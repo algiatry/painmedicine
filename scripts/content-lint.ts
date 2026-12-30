@@ -19,6 +19,7 @@ import * as fs from "node:fs";
 import * as path from "node:path";
 import { HUBS } from "../src/lib/hubs";
 import { ALL_ARTICLES } from "../src/lib/articles";
+import { findRegisteredStudy } from "../src/lib/researchTopics";
 import { answerProblems, unverifiedFields } from "../src/lib/evidence";
 import type { PageMeta } from "../src/lib/schema";
 import { defaultReviewDue, getReviewer, isEditorialDate } from "../src/lib/reviewers";
@@ -276,15 +277,27 @@ for (const a of ALL_ARTICLES) {
   // Optional structured blocks (see src/lib/evidence.ts)
   for (const block of a.answerFirst ?? []) {
     const { length, missing } = answerProblems(block);
-    if (length) warn(page, `answerFirst #${block.id} is ${length} words — aim for 40–60, 70 at most`);
+    if (length) err(page, 'Answer #' + block.id + ' must be 40–60 words, found ' + length);
+    if (!block.requiredQualifiers?.some(text => text.trim())) err(page, 'Missing caveat for #' + block.id);
     if (missing.length) err(page, `answerFirst #${block.id} dropped a required qualifier: ${missing.join("; ")}`);
+  }
+  for (const row of a.studyTable?.rows ?? []) {
+    if (!/^https:\/\/(?:clinicaltrials\.gov\/study\/NCT\d{8}|pubmed\.ncbi\.nlm\.nih\.gov\/[1-9]\d*\/)$/.test(row.source)
+        || !a.references.some(ref => ref.url === row.source)) {
+      err(page, row.topic + " must link to an exact registry or PubMed citation in the guide");
+    }
   }
   for (const row of a.evidenceTable?.rows ?? []) {
     const fields = unverifiedFields(row);
     if (fields.length) warn(page, `TODO: verify evidence table, ${row.option}: ${fields.join(", ")}`);
-    if (row.status && !/^https:\/\//.test(row.status.source.url)) err(page, `${row.option} status has no https source`);
-    for (const trial of row.status?.trials ?? [])
-      if (!/^NCT\d{8}$/.test(trial)) err(page, `${row.option} has an invalid trial id: ${trial}`);
+    const statusSource = row.status?.source.url;
+    if (row.status && !a.references.some(ref => ref.url === statusSource))
+      err(page, row.option + " status source is missing from the guide references");
+    for (const id of row.status?.trials ?? []) {
+      const record = findRegisteredStudy(id);
+      if (!record || record.study.id !== id || row.option.split(" (")[0] !== record.study.name)
+        err(page, row.option + " has an unknown or mismatched trial: " + id);
+    }
   }
 
   const typedText = allStrings(a).join("\n");

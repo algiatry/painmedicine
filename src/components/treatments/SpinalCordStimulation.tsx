@@ -1,3 +1,6 @@
+import type { Article } from "@/lib/understanding";
+import AnswerFirst from "@/components/AnswerFirst";
+import EvidenceTable from "@/components/EvidenceTable";
 import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
@@ -196,7 +199,7 @@ function EvidenceFigure() {
   );
 }
 
-export default function SpinalCordStimulation() {
+export default function SpinalCordStimulation({ article }: { article: Article }) {
   return (
     <div>
       <P>
@@ -271,7 +274,8 @@ export default function SpinalCordStimulation() {
         why no reputable program skips it.
       </P>
 
-      <H2 id="who-and-evidence">Who it helps, and what the trials show</H2>
+      <AnswerFirst blocks={article.answerFirst} id="who-and-evidence" />
+      <EvidenceTable table={article.studyTable} />
       <EvidenceFigure />
       <P>
         Spinal cord stimulation is a treatment for persistent nerve-related

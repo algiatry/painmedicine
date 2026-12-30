@@ -43,6 +43,7 @@ class Page(HTMLParser):
         self.hidden = None
         self.documents = 0
         self.review = None
+        self.dates = set()
         self.in_head = False
         self.capture = None
         self.text = []
@@ -55,6 +56,8 @@ class Page(HTMLParser):
         a = dict(attrs)
         if tag in {"script", "style"}:
             self.hidden = tag
+        if tag == "time" and a.get("datetime"):
+            self.dates.add(a["datetime"])
         if tag == "html":
             self.lang = a.get("lang", "")
         if tag == "main":
@@ -157,6 +160,10 @@ def unrendered_schema(page):
             claims += [value for key, value in node.items() if not key.startswith("@")]
         elif kind == "MedicalTrial":
             claims += [node["name"], node["description"], node["disambiguatingDescription"], node["code"]["codeValue"]]
+            status = node["status"].removeprefix("https://schema.org/")
+            claims.append("Active, not recruiting" if status == "ActiveNotRecruiting" else status)
+            if node["sameAs"] not in page.links:
+                claims.append(node["sameAs"])
         elif kind == "Person":
             claims += [node["name"], node["honorificSuffix"]]
         elif kind == "BreadcrumbList":
@@ -251,6 +258,9 @@ def discovery(pages, errors):
 
 
 def check():
+    robots = (APP / "robots.txt.body").read_text(encoding="utf-8").splitlines()
+    if [line for line in robots if line.lower().startswith("sitemap:")] != [f"Sitemap: {SITE}/sitemap.xml"]:
+        raise SystemExit("robots.txt must advertise exactly one canonical sitemap")
     sitemap = ElementTree.parse(APP / "sitemap.xml.body")
     dates = {}
     for entry in sitemap.getroot():
@@ -284,6 +294,10 @@ def check():
         if not page or path not in pages["/illustrations"].links:
             errors.append(f"{path} missing from sitemap or gallery")
             continue
+        if "Not yet medically reviewed" not in squash("".join(page.visible)):
+            errors.append(f"{path} missing illustration review notice")
+        if any(n.get("@type") == "Person" or "reviewedBy" in n or "lastReviewed" in n for n in page.schema):
+            errors.append(f"{path} unreviewed illustration claims medical review")
         download = path + "-print.png"
         if download not in page.downloads or "visit-handout" not in page.ids:
             errors.append(f"{path} missing handout or PNG download")
@@ -395,6 +409,14 @@ def check():
                     or node.get("dateModified") != dates[path]
                     or [node.get("description")] != page.descriptions):
                 errors.append(f"{path} inconsistent medical metadata")
+            people = [n for n in page.schema if n.get("@type") == "Person"]
+            if page.review == "reviewed":
+                if (len(people) != 1 or node.get("reviewedBy") != {"@id": people[0].get("@id")}
+                        or node.get("lastReviewed") not in page.dates
+                        or urlsplit(people[0]["url"]).path not in page.links):
+                    errors.append(f"{path} review credit must match a visible date and linked profile")
+            elif people:
+                errors.append(f"{path} unexpected reviewer on unreviewed page")
             for key in ("lastReviewed", "reviewedBy"):
                 if (key in node) != (page.review == "reviewed"):
                     errors.append(f"{path} {key} disagrees with byline")

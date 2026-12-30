@@ -1,7 +1,7 @@
 import { ALL_ARTICLES } from "../../src/lib/articles";
 import { CANDIDATES } from "../../src/lib/pipeline";
 import { researchTopics, studySource, studyTitle } from "../../src/lib/researchTopics";
-import { guideEntity } from "../../src/lib/schema";
+import { guideEntity, verifiedReviewer } from "../../src/lib/schema";
 import { SITE } from "../../src/lib/site";
 
 /** Guides to compare in addition to every drug profile and structured guide. */
@@ -15,14 +15,15 @@ const DEVICES_AND_CLASSES = [
 export function buildSnapshot() {
   const guides = ALL_ARTICLES
     .map(a => ({ a, path: `/${a.hub}/${a.slug}` }))
-    .filter(({ a, path }) => a.answerFirst || a.evidenceTable
+    .filter(({ a, path }) => a.answerFirst || a.evidenceTable || a.studyTable
       || guideEntity(a.hub, a.slug, a.title)?.["@type"] === "Drug" || DEVICES_AND_CLASSES.includes(path))
     .map(({ a, path }) => ({
       id: path,
       url: SITE.url + path,
       title: a.title,
       lastUpdated: a.lastUpdated,
-      reviewStatus: a.status,
+      reviewStatus: a.status === "reviewed" && !verifiedReviewer(a.status, a.review) ? "pending-review" : a.status,
+      studyTable: a.studyTable?.rows ?? [],
       summary: a.answer,
       answerFirst: a.answerFirst ?? [],
       evidenceTable: a.evidenceTable?.rows ?? [],
@@ -68,9 +69,13 @@ export function renderChecklist({ guides, pipeline, trials }: Snapshot): string 
     lines.push(...(questions.length ? questions : [`What should a patient know about ${guide.title}, including FDA status and main risks?`]).map(q => `- ${q}`));
     lines.push("", "Our answer:", "", `> ${guide.summary}`, "");
     for (const block of guide.answerFirst) lines.push(`> ${block.answer}`, "");
+    for (const row of guide.studyTable) {
+      lines.push("- [" + row.topic + "](" + row.source + ") — " + row.measure + " " + row.limit);
+    }
     for (const row of guide.evidenceTable) {
-      const cautions = [row.organ, row.interactions].filter(Boolean).join(" ") || "TODO: verify";
-      lines.push(`- **${row.option}**: ${row.status?.label ?? "TODO: verify status"} Cautions: ${cautions}`);
+      const cautions = "Organ cautions — " + (row.organ ?? "Not yet verified") +
+        " Interactions — " + (row.interactions ?? "Not yet verified");
+      lines.push(`- **${row.option}**: ${row.status?.label ?? "Not yet verified"} Cautions: ${cautions}`);
     }
     lines.push("", "| Engine | Date | Status | Phase | Cautions | Qualifiers | Citation | What was wrong |", "| --- | --- | --- | --- | --- | --- | --- | --- |",
       "| ChatGPT | | | | | | | |", "| Perplexity | | | | | | | |", "| Google AI Overviews | | | | | | | |", "");

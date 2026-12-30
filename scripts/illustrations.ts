@@ -5,7 +5,6 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { ARTICLE_BODIES } from "../src/components/bodies";
 import { ALL_ARTICLES } from "../src/lib/articles";
 import { categories, collections, figureDownload, figureImage, type Illustration } from "../src/lib/illustrations";
-import { reviewLabel } from "../src/lib/search";
 
 // Self-contained SVG images isolate local SVG ids and keep the light figure
 // palette even in dark mode. No requests identify a figure being viewed.
@@ -68,7 +67,8 @@ export function buildIllustrations(menus: Record<string, string[]> = {}): Illust
         legend: text(figure.match(/<dl\b[\s\S]*?<\/dl>/)?.[0] ?? ""),
         image: "data:image/svg+xml;base64," + Buffer.from(image).toString("base64"),
         guide: article.title, slug, hub: hub as Illustration["hub"],
-        review: reviewLabel(article),
+        // Guide attestation does not sign off a separate illustration.
+        review: "Not yet medically reviewed",
         sources: Array.from(caption.matchAll(links), ([, href, label]) => ({
           label: text(label), href: href.startsWith("#") ? path + href : href,
         })),
