@@ -26,6 +26,7 @@ import type { PageMeta } from "../src/lib/schema";
 import { defaultReviewDue, getReviewer, isEditorialDate } from "../src/lib/reviewers";
 import { ALIASES as SEARCH_ALIASES } from "../src/lib/search";
 import { readGlossary } from "./glossary";
+import { GRADE_WARN, proseSentences, readingGrade } from "./readingLevel";
 
 const REPO = path.resolve(__dirname, "..");
 const COMPONENT_DIRS = ["science", "future", "specialty", "conditions", "treatments"].map(
@@ -330,6 +331,12 @@ for (const a of ALL_ARTICLES) {
   const overdoseMentions = (ownText.match(/\b(overdoses?|naloxone)\b/gi) ?? []).length;
   if (opioidMentions >= 3 && overdoseMentions >= 3 && /\boverdoses?\b/i.test(ownText) && !/\b911\b/.test(ownText))
     err(page, `discusses opioid overdose (${overdoseMentions} mentions) without telling the reader to call 911`);
+
+  // Reading level. The target is about 8th grade. Medical terms push the score
+  // up, so this warns only on pages well past it, and never fails.
+  const grade = readingGrade([a.answer, ...a.faqs.map((f) => f.answer), ...proseSentences(prose)]);
+  if (grade > GRADE_WARN)
+    warn(page, `reads at about grade ${grade.toFixed(1)} (warn above ${GRADE_WARN}): shorten sentences and use plainer words`);
 
   // House-style tics. Each is fine once; repeated on every page they read as
   // a formula. Counted over reader-facing content (bibliography excluded).

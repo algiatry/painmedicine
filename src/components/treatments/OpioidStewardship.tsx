@@ -14,16 +14,21 @@ export default function OpioidStewardship() {
       <KeyTakeaways
         items={[
           <>
-            Opioids act on one receptor system with three jobs: it dampens pain, regulates <strong>breathing</strong>, and marks experiences as rewarding.
+            Opioids relieve pain, but they also <strong>slow breathing</strong>.
+            That is how an overdose kills.
           </>,
           <>
-            <strong>Physical dependence</strong> can develop with regular use and is not the same as opioid use disorder, which is a treatable medical condition.
+            <strong>Physical dependence</strong> can happen to anyone who takes
+            opioids regularly. It is not the same as addiction.
           </>,
           <>
-            Overdose is rarely one drug: opioids combined with <strong>benzodiazepines</strong>, alcohol, or sleep medications suppress breathing, and naloxone is the antidote.
+            The danger rises when opioids are mixed with{" "}
+            <strong>alcohol, benzodiazepines or sleep medicines</strong>. Keep
+            naloxone at home.
           </>,
           <>
-            Long-term opioids can be tapered successfully – <strong>gradually, and with support</strong> – while rapid or forced tapers are warned against.
+            Do not stop long-term opioids suddenly. Plan a{" "}
+            <strong>gradual taper</strong> with your prescriber.
           </>,
         ]}
       />
@@ -39,106 +44,96 @@ export default function OpioidStewardship() {
 
       <DependenceVsAddictionFigure />
 
-      <H2 id="how-they-work">One system, three jobs</H2>
+      <H2 id="how-they-work">How opioids work</H2>
       <P>
-        Opioids relieve pain by activating the same receptors your body&rsquo;s
-        own endorphins use. But evolution assigned that receptor system three
-        jobs at once: it dampens pain, it regulates <strong>breathing</strong>,
-        and it marks experiences as <strong>rewarding</strong>. Every opioid
-        effect, wanted and unwanted, flows from that triple assignment.
-        Pain relief is the target; slowed breathing is the overdose mechanism;
-        and the reward signal is why a drug prescribed for a knee can end up
-        mattering to the brain far beyond the knee.
+        Your body makes its own pain-relieving chemicals, called endorphins.
+        Opioids act on the same receptors. Those receptors do more than dull
+        pain. They also help control <strong>breathing</strong> and make some
+        experiences feel <strong>rewarding</strong>. That is why one medicine can
+        ease pain, slow breathing and lead to cravings.
+      </P>
+      <P>
+        Opioids still have an important place. They can help with severe
+        short-term pain, such as after surgery or a major injury. They are also
+        used in cancer care and at the end of life.
+      </P>
+      <P>
+        For most long-term pain, the CDC&rsquo;s 2022 guideline says to try
+        other treatments first. In the year-long SPACE trial, people with chronic
+        back, hip or knee pain took either opioids or other pain medicines. Opioids
+        did no better at helping them function, and they caused more side effects.
       </P>
 
+      <H2 id="dependence">Dependence is not the same as addiction</H2>
       <P>
-        This is not an argument that opioids are always wrong. For severe
-        acute pain, after surgery and major injury, at the end of life, and in
-        cancer care they remain essential tools. The CDC&rsquo;s 2022
-        guideline is more precise than its reputation: it does not ban
-        opioids; it places them late in the ladder for chronic non-cancer
-        pain, after non-opioid options have had a fair trial, and it asks
-        prescribers to start low, reassess often, and pair every prescription
-        with safety planning. The evidence behind that placement is direct:
-        in the year-long SPACE trial, opioids performed no better than
-        non-opioid medications for chronic back and arthritis pain, with
-        more side effects.
+        With regular use, your body can adapt to opioids. This is{" "}
+        <strong>physical dependence</strong>. If you stop suddenly or cut the
+        dose too fast, you can have withdrawal symptoms such as sweating, muscle
+        aches and anxiety. Talk with your prescriber before you change anything.
+      </P>
+      <P>
+        <strong>Opioid use disorder</strong>, or addiction, is a medical
+        condition. Signs include craving, losing control over use, and continuing
+        despite harm. Most people prescribed opioids for pain do not develop it.
+      </P>
+      <P>
+        Opioid use disorder can be treated. Options include buprenorphine,
+        methadone, naltrexone and counseling. The SAMHSA National Helpline,{" "}
+        <strong>1-800-662-HELP (4357)</strong>, is free, confidential and open
+        24/7. Family members can call too.
       </P>
 
-      <H2 id="dependence">Dependence is physiology, not a diagnosis</H2>
+      <H2 id="tolerance">How tolerance raises the risk</H2>
       <P>
-        With regular use, the body can adapt to opioids. This is <strong>physical dependence</strong>. Stopping suddenly or reducing the dose too quickly can cause withdrawal symptoms such as sweating, muscle aches and anxiety. Discuss any change with the prescribing clinician.
+        Over time, the same dose may relieve less pain. This is called{" "}
+        <strong>tolerance</strong>. It can lead to higher doses. But your body may
+        not adapt to the breathing effects as quickly, so each increase can carry
+        more risk.
       </P>
       <P>
-        <strong>Opioid use disorder</strong> is a different thing entirely: a
-        medical condition marked by loss of control, craving, and continued
-        use despite harm. Most people prescribed opioids for pain do not
-        develop it. Keeping the two ideas separate matters in both directions
-        – withdrawal after a taper does not mean you were addicted, and a use
-        disorder, when it does develop, is a treatable illness rather than a
-        character verdict. Effective treatments exist (buprenorphine,
-        methadone, naltrexone, plus behavioral support), and the SAMHSA
-        National Helpline – <strong>1-800-662-HELP (4357)</strong> – is a
-        free, confidential, 24/7 starting point for anyone, including family
-        members.
-      </P>
-
-      <H2 id="tolerance">Tolerance, and the trap at the end of it</H2>
-      <P>
-        Tolerance is dependence&rsquo;s cousin: over time the same dose
-        produces less effect, which invites escalation. Two facts make this
-        dangerous. First, tolerance to pain relief and euphoria rises{" "}
-        <em>faster</em> than tolerance to respiratory depression, so the
-        breathing margin quietly narrows as doses climb. Second, tolerance{" "}
-        <strong>drops after a break</strong>: after detox, incarceration, or a
-        successful taper, the dose a person used to handle can now stop their
-        breathing. Returning to a previous dose after lost tolerance is one of
-        the deadliest patterns in overdose data, and the reason the CDC
-        specifically flags people coming off tapers for naloxone.
+        Tolerance also <strong>drops after a break</strong>. After a taper, detox
+        or time in jail, a dose you once handled can stop your breathing. Never go
+        back to an old dose on your own. The CDC advises offering naloxone to
+        people in this situation.
       </P>
       <P>
-        There is one more twist worth knowing by name:{" "}
-        <strong>opioid-induced hyperalgesia</strong>. In some people on
-        long-term opioids, the exposure itself sensitizes the pain
-        system: pain spreads, light touch starts to hurt, and escalating doses chase a
-        target the medication is helping to move. When pain keeps rising
-        despite rising doses, that pattern is not failure or faking; it is a
-        recognized pharmacological phenomenon, and the evidence-based response
-        is a supervised taper plus non-opioid treatments, not a bigger
-        prescription.
+        Sometimes long-term opioids make pain worse. This is called{" "}
+        <strong>opioid-induced hyperalgesia</strong>. Pain may spread, or a light
+        touch may hurt. If your pain keeps rising as your dose goes up, tell your
+        prescriber. Ask whether a slow taper and other treatments could help.
       </P>
 
       <OverdoseCombinationsFigure />
 
-      <H2 id="overdose">The combinations that kill</H2>
+      <H2 id="overdose">Which combinations are most dangerous?</H2>
       <P>
-        Overdose is rarely one drug. The FDA requires its most serious warning,
-        a boxed warning, on opioids and benzodiazepines (alprazolam,
-        lorazepam, diazepam) precisely because the combination suppresses
-        breathing through converging pathways, and CDC data show most
-        opioid-involved overdose deaths involve multiple substances. Alcohol,
-        sleep medications, and the gabapentinoids (gabapentin, pregabalin)
-        add to the same pile. If you take opioids and anything sedating, prescribed or not, that combination deserves to be named out loud
-        with your prescriber and pharmacist, not discovered in an emergency.
+        Most opioid overdose deaths involve more than one substance. The FDA puts
+        its strongest warning on taking opioids with{" "}
+        <strong>benzodiazepines</strong>, such as alprazolam, lorazepam and
+        diazepam. Both can slow breathing. Alcohol, sleep medicines, gabapentin
+        and pregabalin can add to the effect.
       </P>
       <P>
-        <strong>Naloxone</strong> (Narcan and generics) is the antidote: an
-        opioid blocker that can restore breathing within minutes, available
-        without a prescription in all 50 states, simple enough for a friend or
-        family member to use, and harmless if given to someone who turns out
-        not to have opioids on board. It does not replace a{" "}
-        <strong>911 call</strong>: the opioid can outlast it. The CDC guideline says clinicians should
-        offer it when prescribing opioids, especially with sedative
-        combinations, higher doses, a history of substance use disorder or
-        overdose, sleep-disordered breathing, or after tolerance has dropped, and recommends teaching household members. If opioids live in your
-        home, naloxone should too. That is not pessimism; it is the same logic
-        as owning a fire extinguisher.
+        Tell your prescriber and pharmacist about everything you take that can
+        make you sleepy. Include alcohol and anything you take without a
+        prescription.
       </P>
-
       <P>
-        CDC&rsquo;s provisional counts showed overdose deaths falling by
-        nearly a quarter over the twelve months to September 2024, according to the agency&rsquo;s February 2025 report. Several things
-        may have contributed, including wider naloxone distribution, better
+        <strong>Naloxone</strong> (Narcan and generics) blocks opioids and can
+        restore breathing within minutes. You can buy it without a prescription
+        in all 50 states. Friends and family can use it, and it will not harm
+        someone who has not taken opioids. It does not replace a{" "}
+        <strong>911 call</strong>, because the opioid can outlast it.
+      </P>
+      <P>
+        If there are opioids in your home, keep naloxone there too, and show
+        others where it is. The CDC says clinicians should offer it with opioid
+        prescriptions, especially to people who take sedatives or higher doses, or
+        who have sleep apnea or a past overdose.
+      </P>
+      <P>
+        U.S. overdose deaths fell by nearly a quarter in the year to September
+        2024, the CDC reported in February 2025. Wider access to naloxone, better
         access to{" "}
         <Link
           href="/treatments/buprenorphine-for-pain"
@@ -146,41 +141,45 @@ export default function OpioidStewardship() {
         >
           buprenorphine
         </Link>{" "}
-        and other treatment, and shifts in the illegal drug supply. These
-        counts cannot show how much each one helped. Overdose was still the
-        leading cause of death for Americans ages 18 to 44.
+        and other treatment, and changes in the illegal drug supply may all have
+        helped. Overdose was still the leading cause of death for Americans ages 18
+        to 44.
       </P>
 
-      <H2 id="storage">Storage, disposal, and the medicine cabinet</H2>
+      <H2 id="storage">How to store and dispose of opioids</H2>
       <P>
-        Most diverted prescription opioids do not come from
-        strangers; they come from the medicine cabinets of friends and relatives. The storage
-        rules are unglamorous and real: locked or at least out of casual
-        reach, away from children, teens, and visitors; original containers;
-        a rough count kept. For disposal, DEA Take Back days and year-round
-        drop boxes at pharmacies and police stations are the safest route;
-        the FDA&rsquo;s flush list exists for the most dangerous medications
-        when no take-back option is available. And the leftover principle:
-        do not keep unused opioids &ldquo;just in case.&rdquo; Someone else could take them, by
-        accident or on purpose.
+        Many misused prescription opioids come from friends and relatives, not
+        strangers. Lock yours up, away from children, teens and visitors. Keep
+        them in the original container and count what is left.
+      </P>
+      <P>
+        Do not save leftovers &ldquo;just in case.&rdquo; Take them to a drop box
+        at a pharmacy or police station, or to a DEA Take Back day. If you cannot
+        get to one, check the FDA&rsquo;s flush list. It names the medicines that
+        are dangerous enough to flush.
       </P>
 
-      <H2 id="tapering">If you&rsquo;ve been on them for years</H2>
+      <H2 id="tapering">If you have taken opioids for a long time</H2>
       <P>
-        Long-term opioids can be tapered successfully:
-        gradually, and with support. Guidelines explicitly warn against rapid or forced tapers:
-        they can trigger uncontrolled pain, severe withdrawal, depression,
-        and overdose when a person returns to a previous dose after losing
-        tolerance. A well-run taper goes slowly enough for the nervous system
-        to readapt, and it works best paired with the rest of the toolkit –
-        movement-based care, non-opioid medications where they fit, and
-        behavioral support for the fear that understandably comes with
-        changing a long-standing plan. If stopping feels unmanageable, that is
-        clinical information, not failure, and it is exactly what treatment
-        exists for. SAMHSA&rsquo;s helpline is{" "}
-        <strong>1-800-662-HELP (4357)</strong>, free and confidential, any
-        hour. This page describes; decisions about your medications belong to
-        you and your care team.
+        Many people can lower their dose with time and support. Do not rush it,
+        and do not do it alone. Guidelines warn against fast or forced tapers.
+        They can cause severe withdrawal, uncontrolled pain and depression. They
+        also raise the risk of overdose if you go back to an old dose.
+      </P>
+      <P>
+        A good taper gives your body time to adjust. Movement, other pain
+        medicines and emotional support can help along the way. Our guide to{" "}
+        <Link
+          href="/treatments/tapering-opioids"
+          className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
+        >
+          tapering opioids safely
+        </Link>{" "}
+        explains what to expect.
+      </P>
+      <P>
+        If stopping feels impossible, that is not a failure. Tell your clinician,
+        or call SAMHSA at <strong>1-800-662-HELP (4357)</strong> at any hour.
       </P>
     </div>
   );
