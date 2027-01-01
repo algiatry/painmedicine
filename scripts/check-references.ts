@@ -40,6 +40,7 @@ import { fileURLToPath } from "node:url";
 import { ALL_ARTICLES } from "../src/lib/articles";
 import { researchTopics, studySource } from "../src/lib/researchTopics";
 import { CANDIDATES } from "../src/lib/pipeline";
+import { URGENT_SIGNS } from "../src/lib/urgentSigns";
 import { readGlossary } from "./glossary";
 
 export type Cite = { url: string; label: string; pages: Set<string> };
@@ -75,6 +76,8 @@ for (const a of ALL_ARTICLES) {
   const page = `/${a.hub}/${a.slug}`;
   if (only && page !== `/${only.replace(/^\//, "")}`) continue;
   for (const r of a.references) add(r.url, r.title, page);
+  if (a.hub === "conditions")
+    for (const s of URGENT_SIGNS[a.slug]?.sources ?? []) add(s.href, s.label, page);
 }
 if (!only || only.replace(/^\//, "") === "glossary")
   for (const file of readGlossary())

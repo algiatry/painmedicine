@@ -89,7 +89,11 @@ export default function AboutPage() {
           <Link href="/reviewers" className="text-brand underline underline-offset-2">
             medical review page
           </Link>
-          . Positions are open, paid, remote, and asynchronous. Reviewers
+          . The work is paid, remote and on your own schedule.{" "}
+          {SITE.editorialEmail
+            ? "Applications are open."
+            : "Applications are not open yet."}{" "}
+          Reviewers
           assess pre-drafted, pre-cited educational content against a written
           checklist; they do not write from scratch and never give
           individual medical advice.
@@ -117,7 +121,7 @@ export default function AboutPage() {
           <Link href="/reviewers" className="text-brand underline underline-offset-2">
             medical review page
           </Link>{" "}
-          for the standard we review against and how to get in touch.
+          for the standard we review against and how applications work.
         </p>
       </section>
 

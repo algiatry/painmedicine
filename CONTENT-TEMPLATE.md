@@ -15,6 +15,10 @@ explicit sign-off.**
    A `review` record (`reviewer` slug into src/lib/reviewers.ts, `reviewedAt`, optional `reviewDue` + public `note`) is then required, and the slug must resolve to a registered profile.
 3. Every page renders the footer disclaimer (automatic via layout). Opioid
    content additionally must include the SAMHSA helpline inline.
+4. A page that discusses opioid overdose tells the reader to call 911 in the
+   guide itself. Each condition guide has its own urgent-care signs in
+   `src/lib/urgentSigns.ts`, taken from the guide's urgent-care section or a
+   listed source. `content-lint` enforces both.
 
 ## Voice & tone
 

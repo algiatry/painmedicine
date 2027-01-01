@@ -137,8 +137,7 @@ export default function Sciatica() {
       <P>
         The first-line playbook is patience with structure: stay as active as
         the pain reasonably allows, keep walking, and let the biology above
-        do its work, most sciatica is a condition you outlast, not one you
-        defeat. The medication picture is humbler than most people
+        do its work. Most sciatica eases with time. The medication picture is humbler than most people
         expect. Ordinary anti-inflammatory painkillers help some people but
         have surprisingly thin trial evidence for sciatica specifically, and
         in a rigorous randomized trial, pregabalin, a mainstay for other

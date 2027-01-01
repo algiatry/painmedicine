@@ -25,7 +25,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn when lower back pain needs emergency care, how sciatica and spinal stenosis can affect the legs and when an MRI may help.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2027-01-01",
     answer:
       "Most low back pain improves over days to weeks without a single cause being identified. Pain traveling down a leg can involve a nerve. Seek emergency care for new groin numbness, trouble passing urine, loss of bladder or bowel control or worsening leg weakness.",
     faqs: [
@@ -155,7 +155,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Find out why pain can travel down the leg, how a herniated disc affects nerve roots and when surgery may help.",
     status: "sourced",
-    lastUpdated: "2026-12-29",
+    lastUpdated: "2027-01-01",
     answer:
       "Sciatica often feels like sharp or burning pain traveling from the lower back or buttock down the leg, usually on one side. A herniated disc can irritate a nerve root in the lower back. Many people improve over weeks to months. Sciatica on both sides, new groin numbness, bladder or bowel changes or worsening leg weakness need emergency assessment.",
     faqs: [
@@ -275,7 +275,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn how neuropathic pain can cause burning in numb areas, why symptoms often start in the feet and what treatment options exist.",
     status: "sourced",
-    lastUpdated: "2026-12-29",
+    lastUpdated: "2027-01-01",
     answer:
       "Nerve pain, also called neuropathic pain, can feel like burning, tingling or sudden electric shocks. It happens when disease or damage affects the parts of the nervous system that carry or process sensations. An area can feel numb and still hurt when clothing brushes against it.",
     answerFirst: [{
@@ -421,7 +421,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn how a migraine attack can unfold, when headache or aura needs emergency care and how treating an attack differs from preventing one.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2027-01-01",
     answer:
       "Migraine is a neurological condition with recurring attacks. Headache is one phase of an attack. Nausea and sensitivity to light or sound are also common. Some people experience aura, such as spreading zigzag lines in their vision. Treatment can help relieve an attack or reduce how often attacks happen.",
     answerFirst: [{
@@ -544,7 +544,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Compare osteoarthritis, rheumatoid arthritis and gout. Learn why X-rays may tell only part of the story and how treatments differ.",
     status: "sourced",
-    lastUpdated: "2026-12-23",
+    lastUpdated: "2027-01-01",
     answer:
       "Arthritis can cause aching, stiffness and swelling in one or more joints. The cause matters because treatments differ. Seek urgent care for a painful joint that feels hot and swollen, or for joint pain with fever, chills or a feeling of being generally unwell.",
     faqs: [
@@ -664,7 +664,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn how the nervous system processes widespread pain, how clinicians diagnose fibromyalgia and where sleep, exercise and medicines fit.",
     status: "sourced",
-    lastUpdated: "2026-08-28",
+    lastUpdated: "2027-01-01",
     answer:
       "Fibromyalgia is chronic widespread pain (both sides of the body, above and below the waist) traveling with fatigue, unrefreshing sleep, and thinking difficulties. It affects roughly 2–4% of people, and modern research locates the problem in a sensitized pain system: the nervous system's volume control turned up. That is measurable biology, not imagination, and it points to treatments that retrain the system rather than mask it.",
     faqs: [
@@ -777,7 +777,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn why pain can occur during or after cancer treatment and how palliative care teams approach opioids and other ways to relieve pain.",
     status: "sourced",
-    lastUpdated: "2026-08-28",
+    lastUpdated: "2027-01-01",
     answer:
       "Pain affects roughly half of people during cancer treatment and about two-thirds of those with advanced disease, and it is among the most treatable parts of cancer. With today's tools, most cancer pain can be brought under control. Treating it is part of cancer care, not an afterthought, and reporting it early is the step that makes everything else work.",
     faqs: [
@@ -884,7 +884,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn about persistent postsurgical pain, nerve injury and sensitization, what clinicians check for and how transitional pain clinics help.",
     status: "sourced",
-    lastUpdated: "2026-09-05",
+    lastUpdated: "2027-01-01",
     answer:
       "Persistent postsurgical pain is new pain, or pain made worse by an operation, that continues for at least three months and is localized to the surgical area or a related nerve territory. It is not automatically evidence that the operation failed. Infection, recurrence, mechanical complications, and other causes must be excluded; then treatment is matched to tissue, nerve, and sensitization mechanisms.",
     faqs: [
@@ -984,7 +984,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn why pain can extend beyond visible lesions and how hormones, surgery, pelvic floor care and fertility goals shape treatment decisions.",
     status: "sourced",
-    lastUpdated: "2026-09-05",
+    lastUpdated: "2027-01-01",
     answer:
       "Endometriosis is a chronic inflammatory disease in which tissue similar to the uterine lining grows outside the uterus. It can cause severe menstrual pain, persistent pelvic pain, pain with sex, bowel or bladder symptoms, and infertility. A normal scan does not exclude it, pain severity does not reliably reveal how much disease is visible, and surgery is no longer required before every clinical diagnosis or treatment plan.",
     faqs: [
@@ -1090,7 +1090,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Recognize the signs of diabetic neuropathy, learn why burning and numbness can occur together and explore foot checks and treatment options.",
     status: "sourced",
-    lastUpdated: "2026-12-29",
+    lastUpdated: "2027-01-01",
     answer:
       "Diabetic peripheral neuropathy is nerve damage caused by diabetes, usually beginning in the toes and moving upward in a symmetrical stocking pattern. It can cause burning, shocks, tingling, numbness, or all of them at once. Pain treatment matters, but loss of protective sensation matters just as much: an unnoticed blister or wound can become the more dangerous part of the disease.",
     faqs: [
@@ -1200,7 +1200,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn why leaning forward may ease symptoms, how clinicians interpret MRI findings and how therapy, injections and surgery compare.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2027-01-01",
     answer:
       "Lumbar spinal stenosis is narrowing around the nerves in the lower spine. It becomes a clinical condition when that narrowing produces neurogenic claudication: pain, heaviness, tingling, or weakness in the buttocks or legs brought on by standing or walking and eased by sitting or bending forward. A narrow-looking scan alone is not the disease; the symptoms and image must match.",
     faqs: [
@@ -1311,7 +1311,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Find out when arm symptoms can point to a nerve or spinal cord problem, when imaging helps and how clinicians approach neck pain.",
     status: "sourced",
-    lastUpdated: "2026-09-05",
+    lastUpdated: "2027-01-01",
     answer:
       "Neck pain usually comes from the muscles, joints, discs, and other tissues that support and move the cervical spine, without one structure that can be named with certainty. Most cases are not dangerous. The important divide is between local neck pain, pain from an irritated nerve running into an arm, and rare warning signs of spinal cord, vascular, infectious, cancerous, or traumatic disease.",
     faqs: [
@@ -1426,7 +1426,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn which limb changes can suggest CRPS, how the Budapest criteria guide diagnosis and where movement and mirror therapy fit.",
     status: "sourced",
-    lastUpdated: "2026-12-21",
+    lastUpdated: "2027-01-01",
     answer:
       "Complex regional pain syndrome (CRPS) is severe, persistent limb pain out of proportion to the injury that started it, usually a fracture, surgery, or sprain, in a limb that visibly changes: color, temperature, swelling, sweating, movement. It is rare, real, and time-sensitive: recognized and treated early, with movement at the center, most people improve substantially.",
     faqs: [
@@ -1542,7 +1542,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Explore common sources of jaw pain, what clicking can mean and why clinicians usually start with reversible care for TMD.",
     status: "sourced",
-    lastUpdated: "2026-09-08",
+    lastUpdated: "2027-01-01",
     answer:
       "TMJ is the jaw joint in front of each ear; temporomandibular disorders (TMD) are the pain and movement problems involving that joint, the chewing muscles, or both. About 1 in 20 US adults have it. Muscle pain is the most common form, a clicking jaw by itself is usually harmless, and nearly every authority recommends starting with self-care, physical therapy, and reversible treatments rather than surgery or bite changes.",
     faqs: [
@@ -1648,7 +1648,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn how shared nerves and pelvic floor muscles contribute to pelvic pain, what scans can miss and how clinicians assess symptoms.",
     status: "sourced",
-    lastUpdated: "2026-09-08",
+    lastUpdated: "2027-01-01",
     answer:
       "Chronic pelvic pain is pain below the navel lasting six months or more, in any sex. The pelvis packs bladder, bowel, reproductive organs, and a muscular floor into a small space with shared nerves, so pain usually has more than one source. In women the origin is not gynecologic in about 80% of cases, and pelvic floor muscle pain is found in most. Evaluation sorts contributors by system; treatment addresses each active one, with pelvic floor physical therapy often central.",
     faqs: [
@@ -1761,7 +1761,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Recognize central post-stroke pain, learn how damage to brain pathways changes sensation and explore the evidence for treatment.",
     status: "sourced",
-    lastUpdated: "2026-09-08",
+    lastUpdated: "2027-01-01",
     answer:
       "Central post-stroke pain is burning, aching, or cold-sensitive pain on the side of the body a stroke affected, caused by damage inside the brain's pain pathway itself, classically the thalamus. It affects roughly 1 in 10 stroke survivors, can begin immediately or months later, and follows the map of sensory change rather than a joint or muscle. It is treated with nerve-pain medications and, when refractory, brain stimulation.",
     faqs: [
@@ -1872,7 +1872,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn about rotator cuff pain, frozen shoulder and urgent warning signs. Compare what trials found for cortisone shots and exercise therapy.",
     status: "sourced",
-    lastUpdated: "2026-10-04",
+    lastUpdated: "2027-01-01",
     answer:
       "Most shoulder pain comes from the rotator cuff tendons and bursa under the shoulder's bony roof, from a stiff joint capsule (frozen shoulder), or from worn joint surfaces; some is referred from the neck. It is rarely dangerous. A cortisone shot tends to ease pain faster; exercise therapy tends to hold better over a year. Trauma, deformity, fever, or chest symptoms need urgent care.",
     faqs: [
@@ -2003,7 +2003,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn about early shingles treatment, lingering nerve pain called postherpetic neuralgia and the role of vaccination in prevention.",
     status: "sourced",
-    lastUpdated: "2026-11-20",
+    lastUpdated: "2027-01-01",
     answer:
       "Shingles is a painful rash caused by the chickenpox virus reactivating in a single nerve, so it appears in one band on one side of the body. For most people the pain fades as the skin heals. When it lasts about three months or more, it is called postherpetic neuralgia – nerve pain that can be treated, and that vaccination largely prevents.",
     faqs: [
@@ -2126,7 +2126,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn why a light touch can trigger electric-shock facial pain, how clinicians treat trigeminal neuralgia and when surgery is considered.",
     status: "sourced",
-    lastUpdated: "2026-11-20",
+    lastUpdated: "2027-01-01",
     answer:
       "Trigeminal neuralgia causes sudden, shock-like attacks of severe pain on one side of the face, lasting seconds and set off by light touch, eating, or talking. In most cases a blood vessel is pressing on the trigeminal nerve. Ordinary painkillers rarely help, but specific anti-seizure medicines often do, and surgery is a standard option when they fail.",
     faqs: [
@@ -2234,7 +2234,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Compare headache location, timing and symptoms. Learn about treatments, medication overuse and warning signs that need attention.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2027-01-01",
     answer:
       "Tension-type headache is a mild-to-moderate pressure on both sides of the head, the most common headache there is. Cluster headache is rare and excruciating: one-sided pain around the eye, in attacks of 15 minutes to three hours that return daily for weeks. They are treated very differently, so naming the headache correctly is the first step.",
     faqs: [
@@ -2358,7 +2358,7 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Compare exercise, anti-inflammatory medicines and injections for knee and hip arthritis. Choose questions to ask about joint replacement.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2027-01-01",
     answer:
       "Knee and hip osteoarthritis is a disease of the whole joint that causes pain, stiffness, and loss of function. Exercise, weight loss where relevant, and education are the foundation of treatment at every stage. Anti-inflammatory medicines and steroid injections add shorter-term relief, and joint replacement effectively relieves pain when the disease is advanced.",
     faqs: [
