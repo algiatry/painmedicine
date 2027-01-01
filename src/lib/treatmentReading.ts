@@ -53,9 +53,9 @@ export const readingMap: Record<string, Partial<Record<Focus, Destination>>> = {
     daily: ["acetaminophen", "How can I avoid taking acetaminophen twice?"],
   },
   "interventional-procedures": {
-    evidence: ["the-map", "The precision map"],
+    evidence: ["blocks", "What do injections and nerve blocks do?"],
     benefits: "Do epidural steroid injections work?",
-    daily: ["window-rule", "The window rule"],
+    daily: ["window-rule", "How long might relief last?"],
   },
   "nerve-blocks-and-rfa": {
     evidence: ["mint", "What MINT found, and why the argument continues"],
@@ -82,13 +82,13 @@ export const readingMap: Record<string, Partial<Record<Focus, Destination>>> = {
     safety: ["risks", "What can go wrong"],
   },
   "spinal-cord-stimulation": {
-    evidence: ["who-and-evidence", "Who it helps, and what the trials show"],
+    evidence: ["placebo", "Does it work better than placebo?"],
     benefits: "What is the success rate of a spinal cord stimulator, and does it wear off?",
     safety: "What are the risks?",
-    daily: ["trial-first", "The trial comes first"],
+    daily: ["trial-first", "What happens in the trial period?"],
   },
   "physical-and-behavioral-therapies": {
-    evidence: ["expectations", "Honest expectations, and the active ingredient"],
+    evidence: ["movement", "How can movement help?"],
     benefits: "How can exercise reduce pain when moving is what hurts?",
     daily: "What is pacing, and why do I crash after every good day?",
   },
@@ -127,11 +127,11 @@ export const readingMap: Record<string, Partial<Record<Focus, Destination>>> = {
   },
   "medication-organ-safety": {
     safety: "What medication combinations are most dangerous for pain patients?",
-    daily: ["practical", "The five-minute safety review"],
+    daily: ["practical", "What should I bring to a medication review?"],
   },
   "opioid-stewardship": {
     safety: "What are the most dangerous opioid combinations?",
-    daily: ["storage", "Storage, disposal, and the medicine cabinet"],
+    daily: ["storage", "How to store and dispose of opioids"],
   },
   "opioids-for-acute-pain": {
     evidence: ["what-it-found", "What the overview found, condition by condition"],

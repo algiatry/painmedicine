@@ -169,7 +169,7 @@ test("procedure and rehabilitation illustrations match their guide bibliographie
     "where-interventional-procedures-aim": ["https://www.ncbi.nlm.nih.gov/books/NBK470189/", "https://www.ncbi.nlm.nih.gov/books/NBK482387/", "https://www.ncbi.nlm.nih.gov/books/NBK555994/"],
     "how-long-relief-might-last": ["26302454", "https://my.clevelandclinic.org/health/treatments/17411-radiofrequency-ablation", "37640452"],
     "the-trial-first-pathway": ["37001888"],
-    "where-the-evidence-is-strongest": ["33818600", "10965008", "28030470", "31870766", "42742508"],
+    "where-the-evidence-is-strongest": ["33818600", "10965008", "28030470", "31870766", "42742508", "36255427", "36878313"],
     "the-boom-bust-cycle-versus-pacing": ["https://www.merseycare.nhs.uk/chronic-pain/pacing", "31120836"],
     "three-topical-pain-treatments": ["27103611", "25058164", "28085183", "21852280"],
     "where-topical-drugs-can-reach": ["31908149", "27103611"],

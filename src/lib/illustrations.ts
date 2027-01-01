@@ -270,7 +270,7 @@ export const collections = [
       "Test, then treat",
       "MINT versus NICE",
       "The trial-first pathway",
-      "Where the evidence is strongest",
+      "What stimulator trials have found",
     ],
   },
   {

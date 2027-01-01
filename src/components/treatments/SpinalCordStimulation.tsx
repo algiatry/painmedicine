@@ -118,9 +118,8 @@ function TrialPathwayFigure() {
 }
 
 /**
- * Figure 2 — where the randomized evidence is strongest, each paired with the
- * trial it rests on. Keeps the page honest about which uses have the best
- * support rather than implying the device fits every kind of pain.
+ * Figure 2 — what the trials found, favorable and not, with the comparison
+ * each one made. Placebo-controlled results sit beside the open-label ones.
  */
 function EvidenceFigure() {
   const cards: { title: string; body: [string, string]; x: number; y: number }[] =
@@ -149,24 +148,40 @@ function EvidenceFigure() {
         x: 360,
         y: 150,
       },
+      {
+        title: "Burst vs placebo after surgery",
+        body: ["No clear difference in disability,", "50 people (JAMA, 2022)"],
+        x: 20,
+        y: 270,
+      },
+      {
+        title: "Low back pain vs placebo",
+        body: ["Probably no better at six months", "(Cochrane review, 2023)"],
+        x: 360,
+        y: 270,
+      },
     ];
   return (
     <Figure sources={figureSources.stimulatorStudies}
-      caption="These trials studied different conditions and stimulation methods. The burst comparison pools results across studies. The review found a difference in average pain scores but no clear difference in quality of life. These results cannot rank devices for an individual.">
+      caption="These trials studied different conditions and stimulation methods. Most compared a stimulator with usual care or with another stimulator. Only the last two compared it with placebo. These results cannot rank devices for an individual.">
       <svg
         role="img"
         aria-labelledby="scs-ev-title scs-ev-desc"
-        viewBox="0 0 700 270"
+        viewBox="0 0 700 390"
         className="mx-auto block h-auto w-full max-w-2xl"
       >
-        <title id="scs-ev-title">Where the evidence is strongest</title>
+        <title id="scs-ev-title">What stimulator trials have found</title>
         <desc id="scs-ev-desc">
-          Four cards: painful diabetic neuropathy supported by a 10 kHz
+          Six cards: painful diabetic neuropathy supported by a 10 kHz
           randomized trial; complex regional pain syndrome supported by the
           Kemler and ACCURATE trials; chronic back and leg pain, where
-          closed-loop stimulation beat open-loop in the EVOKE trial; and a
+          closed-loop stimulation beat open-loop in the EVOKE trial; a
           comparison showing burst stimulation about 1.3 points better than
-          conventional on a 10-point scale, with no clear quality-of-life gap.
+          conventional on a 10-point scale, with no clear quality-of-life gap;
+          a placebo-controlled trial of burst stimulation after spine surgery
+          that found no clear difference in disability; and a Cochrane review
+          that found stimulation probably no better than placebo for low back
+          pain at six months.
         </desc>
         {cards.map((c) => (
           <g key={c.title}>
@@ -206,143 +221,167 @@ export default function SpinalCordStimulation({ article }: { article: Article })
   return (
     <div>
       <P>
-        Most pain treatments are something you take or something that is done
-        to you. A spinal cord stimulator is different: it is a small device,
-        implanted under the skin, that sends mild electrical pulses to the
-        spinal cord and changes how pain signals are handled on their way to
-        the brain. It does not repair the injury underneath; it quiets a pain
-        signal that has not switched off on its own. It belongs at the far end
-        of the{" "}
-        <Link href="/treatments/interventional-procedures" className={link}>
-          interventional ladder
-        </Link>
-        , after medication and less involved procedures have been tried.
+        A spinal cord stimulator is a small implanted device. It sends mild
+        electrical pulses to the spinal cord to change pain signals. It does not
+        repair the cause of the pain. It is usually considered only after medicines
+        and simpler treatments have not helped enough.
       </P>
 
       <KeyTakeaways
         items={[
-          <>
-            You <strong>test-drive it before you commit</strong>: a temporary
-            trial can help you and your clinician decide whether to proceed.
-          </>,
-          <>
-            The evidence is strongest for <strong>nerve-type pain</strong>:
-            painful diabetic neuropathy, complex regional pain syndrome, and
-            pain that continues after spine surgery.
-          </>,
-          <>
-            It is a <strong>pain-management tool, not a cure</strong>; benefit
-            can fade over years, and a minority have the device removed.
-          </>,
-          <>
-            Newer designs, including{" "}
-            <strong>high-frequency, burst, DRG, and closed-loop</strong>{" "}
-            stimulation, have been studied in different patient groups.
-          </>,
+          <>You usually <strong>try a temporary version first</strong>, for about a week, before deciding on an implant.</>,
+          <>It has helped some people with <strong>painful diabetic nerve damage</strong> and <strong>complex regional pain syndrome</strong>.</>,
+          <>For <strong>low back pain</strong>, a Cochrane review found that it probably works no better than placebo at six months.</>,
+          <>Relief can fade, and some people need more surgery. In one review, about <strong>12% had it removed within three years</strong>.</>,
         ]}
       />
 
-      <H2 id="how-it-works">What it is and how it works</H2>
+      <H2 id="how-it-works">What is it, and how does it work?</H2>
       <P>
-        The system has two parts. Thin wires called leads sit in the epidural
-        space, the sliver of room just outside the spinal cord, positioned over
-        the segments that carry the pain. The leads connect to a small
-        pulse generator, a battery and computer about the size of a large coin,
-        placed under the skin of the lower back or buttock. The generator sends
-        patterned pulses to the cord, and the long-standing explanation is a
-        version of the gate the{" "}
-        <Link href="/understanding-pain/how-pain-works" className={link}>
-          nervous system already uses
-        </Link>{" "}
-        to turn pain signals up or down. Patients control the therapy with a
-        handheld remote or a phone app.
+        The system has two main parts. Thin wires called <strong>leads</strong> sit in
+        a space just outside the spinal cord. They connect to a small
+        battery-powered <strong>pulse generator</strong> under the skin, often in the
+        lower back or buttock. You adjust it with a remote or a phone app.
+      </P>
+      <P>
+        The pulses seem to change how the{" "}
+        <Link className={link} href="/understanding-pain/how-pain-works">spinal cord passes on pain signals</Link>.
+        Researchers are still learning exactly how.
+      </P>
+      <P>
+        A stimulator is not the same as a{" "}
+        <Link className={link} href="/treatments/intrathecal-pumps">pain pump</Link>, which sends medicine into the
+        fluid around the spinal cord and needs refills.
       </P>
 
-      <P>
-        A stimulator sends electrical pulses. An <Link className={link} href="/treatments/intrathecal-pumps">intrathecal pain pump</Link> delivers medicine into spinal fluid and requires refills. Ask which device your clinician means.
-      </P>
-
-      <H2 id="trial-first">The trial comes first</H2>
+      <H2 id="trial-first">What happens in the trial period?</H2>
       <TrialPathwayFigure />
       <P>
-        The feature that sets this therapy apart is the trial. Before anything
-        permanent is placed, a clinician threads temporary leads through a
-        needle, connects them to an external generator, and sends you home for
-        roughly a week to live with the stimulation during ordinary activity.
-        Before the trial, choose an activity you want to assess, such as
-        walking to a nearby store. Review changes in pain and function
-        together with your clinician. Ask what happens if the trial is
-        uncomfortable or the benefit fades.
+        A clinician places temporary leads through a needle and connects them to a
+        device you wear outside your body. You go home and use it for about a week.
+      </P>
+      <P>
+        Before you start, pick an activity you want to get easier, such as walking to a
+        nearby store. Afterward, go over your pain and what you could do with your
+        clinician. Ask what happens if the trial is uncomfortable.
+      </P>
+      <P>
+        In one review, about 16% of people did not go on to an implant after the trial.
+        A good week cannot promise lasting relief.
       </P>
 
       <AnswerFirst blocks={article.answerFirst} id="who-and-evidence" />
       <EvidenceTable table={article.studyTable} />
       <EvidenceFigure />
       <P>
-        Spinal cord stimulation is a treatment for persistent nerve-related
-        pain, and it reads best against the conditions where randomized trials
-        support it. In{" "}
-        <Link href="/conditions/diabetic-neuropathy" className={link}>
-          painful diabetic neuropathy
-        </Link>
-        , a randomized trial of high-frequency stimulation produced large,
-        sustained relief that medication alone had not reached. In{" "}
-        <Link href="/conditions/crps" className={link}>
-          complex regional pain syndrome
-        </Link>
-        , the therapy earned its reputation through the Kemler trial and, later,
-        dorsal root ganglion stimulation in the ACCURATE study. Pain that
-        continues after spine surgery is the third established territory. The
-        results of a trial in one condition may not apply to another.
+        <strong>Painful diabetic nerve damage.</strong> In a trial of 216 people, 79% of
+        those with a stimulator had at least half their pain relieved after three
+        months. With usual care alone, it was 5%. Read more about{" "}
+        <Link className={link} href="/conditions/diabetic-neuropathy">diabetic neuropathy</Link>.
+      </P>
+      <P>
+        <strong>Complex regional pain syndrome.</strong> In a small trial, pain fell more
+        with a stimulator plus physical therapy than with physical therapy alone. There
+        was no clear gain in what people could do. Read more about{" "}
+        <Link className={link} href="/conditions/crps">CRPS</Link>.
+      </P>
+      <P>
+        In both trials, people knew which treatment they had. Hopes for a new device, and
+        the extra care that comes with it, can affect how people rate their pain.
       </P>
 
-      <H2 id="newer-devices">The newer devices</H2>
+      <H2 id="placebo">Does it work better than placebo?</H2>
       <P>
-        The original systems replaced pain with a buzzing or tingling
-        sensation, and much of the recent engineering has aimed past that.
-        High-frequency stimulation at 10 kHz and burst stimulation relieve pain
-        without the tingling. Dorsal root ganglion stimulation targets a small,
-        specific cluster of nerve cell bodies and does well for focal pain.
-        The most recent shift is closed-loop stimulation: the device measures
-        the spinal cord&rsquo;s own electrical response to each pulse and adjusts the
-        next one in real time, keeping the dose in range as you move, cough, or
-        lie down. In the blinded, randomized EVOKE trial, closed-loop
-        stimulation beat older fixed-output systems, and the advantage held out
-        to three years. A 2026 meta-analysis put burst stimulation about 1.3
-        points ahead of conventional stimulation on a 10-point pain scale, a
-        real but modest edge, with no clear difference in quality of life.
+        In a placebo trial, everyone has the implant, but it is switched on for only part
+        of the time. This helps show what the pulses themselves do.
+      </P>
+      <P>
+        One trial tested 50 people who still had leg pain after back surgery. Their
+        disability improved by about the same amount whether the device was sending
+        burst pulses or not. This trial used one type of stimulation, so others may
+        differ.
+      </P>
+      <P>
+        A 2023 Cochrane review of <strong>low back pain</strong> found that stimulation
+        probably does not improve pain, function or quality of life more than placebo at
+        six months. That result came from the same 50-person trial. The reviewers did not
+        support using stimulators for low back pain outside a clinical trial.
+      </P>
+      <P>
+        Reviews that compare stimulators with usual medical care are more favorable. A
+        2024 review of 13 studies found less back and leg pain at six months. Some of its
+        authors were funded by a device maker, and it did not compare stimulators with
+        placebo.
       </P>
 
-      <H2 id="limits">The limits worth knowing</H2>
+      <H2 id="newer-devices">What are the newer types?</H2>
       <P>
-        Because it is a surgical implant, the stimulator carries the risks of
-        one: infection, bleeding, and leads that drift out of position and need
-        a revision. Hardware can fail, and some people find the benefit slips
-        over time and choose to have the device removed. The implant also shapes
-        whether and how you can have an MRI afterward, so the model placed and
-        its labeling are part of the conversation. None of this argues against
-        the therapy for the right person; it argues for the careful workup and
-        the trial that already sit at the front of the process, and for treating
-        the relief it buys as room to keep moving rather than as the finish
-        line.
+        Older devices cause a tingling feeling where the pain is. Newer types include:
+      </P>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>
+          <strong>High-frequency and burst stimulation</strong>, which can work without
+          tingling. In a 2026 review, burst lowered pain about 1.3 points more than older
+          stimulation on a 10-point scale, but quality of life was not clearly better.
+        </li>
+        <li>
+          <strong>Dorsal root ganglion (DRG) stimulation</strong>, which targets a small
+          cluster of nerve cells. In a trial of leg pain from CRPS or nerve injury, 81% had
+          at least half their pain relieved at three months, compared with 56% with standard
+          stimulation.
+        </li>
+        <li>
+          <strong>Closed-loop stimulation</strong>, which adjusts itself as you move. In a
+          trial of back and leg pain, it helped more people than a device that did not
+          adjust, and the difference lasted three years. Both groups had real stimulation,
+          so the trial cannot show how either compares with placebo.
+        </li>
+      </ul>
+
+      <H2 id="limits">What are the risks and limits?</H2>
+      <P>
+        A stimulator needs surgery. Problems can include infection, bleeding, nerve injury,
+        pain near the device, and leads that move or break. In a 2026 review of 33 studies,
+        24% of people had at least one problem, and 3% had a serious one.
+      </P>
+      <P>
+        <strong>Relief can fade.</strong> Another 2026 review found that after three years,
+        about 12% of people had the device removed. About another third had less than half
+        their pain relieved.
+      </P>
+      <P>
+        <strong>It may not replace other treatment.</strong> A study of insurance records
+        compared 1,260 people who had stimulators with similar people who did not. After two
+        years, they were just as likely to be taking opioids long term.
+      </P>
+      <P>
+        The device can also affect whether you can have an MRI. Ask about this before you
+        choose one. After surgery, call your team right away for fever, spreading redness or
+        fluid from the wound. Get emergency care for new leg weakness, new numbness, or new
+        trouble with your bladder or bowels.
       </P>
 
-      <H2 id="specialist">When to ask about it</H2>
+      <H2 id="specialist">When should I ask about it?</H2>
       <P>
-        A stimulator is worth raising when nerve-type pain has outlasted a fair
-        trial of medication and less involved{" "}
-        <Link href="/treatments/interventional-procedures" className={link}>
-          procedures
-        </Link>
-        , and when it is interfering with sleep, work, and movement. A pain
-        physician can judge whether your pain is the kind these devices help,
-        arrange the evaluation, and set up the temporary trial so the decision
-        rests on evidence from your own body rather than on an average. For a
-        sense of where the field is heading next, the{" "}
-        <Link href="/future-of-pain-medicine/neuromodulation" className={link}>
-          neuromodulation frontier
-        </Link>{" "}
-        covers closed-loop and non-invasive approaches in more depth.
+        It may be worth asking about if you have long-lasting nerve pain that limits your
+        life, and medicines and other{" "}
+        <Link className={link} href="/treatments/interventional-procedures">procedures</Link> have not helped enough. You
+        will usually have a mental health check as part of the process. This is to help plan
+        your care, not because your pain is not real.
+      </P>
+      <P>
+        Questions to ask:
+      </P>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>What is causing my pain, and what do trials show for that cause?</li>
+        <li>Were those trials compared with placebo?</li>
+        <li>How many of your patients need another operation or have the device removed?</li>
+        <li>What other options do I have if I decide not to do this?</li>
+      </ul>
+      <P>
+        Read about{" "}
+        <Link className={link} href="/future-of-pain-medicine/neuromodulation">other kinds of nerve stimulation</Link>{" "}
+        being studied.
       </P>
     </div>
   );

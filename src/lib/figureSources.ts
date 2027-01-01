@@ -300,6 +300,8 @@ export const figureSources = {
     { label: "ACCURATE trial of dorsal root ganglion stimulation · PMID 28030470", href: "https://pubmed.ncbi.nlm.nih.gov/28030470/" },
     { label: "EVOKE trial in chronic back and leg pain · PMID 31870766", href: "https://pubmed.ncbi.nlm.nih.gov/31870766/" },
     { label: "Review of burst versus tonic stimulation · PMID 42742508", href: "https://pubmed.ncbi.nlm.nih.gov/42742508/" },
+    { label: "Burst stimulation versus placebo after spine surgery · PMID 36255427", href: "https://pubmed.ncbi.nlm.nih.gov/36255427/" },
+    { label: "Cochrane review of stimulation for low back pain · PMID 36878313", href: "https://pubmed.ncbi.nlm.nih.gov/36878313/" },
   ],
   activityPattern: [
     { label: "NHS guide to activity pacing", href: "https://www.merseycare.nhs.uk/chronic-pain/pacing" },
