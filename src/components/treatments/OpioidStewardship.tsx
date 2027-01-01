@@ -1,6 +1,6 @@
 import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
-import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
+import { Callout, Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
 
 /**
@@ -27,6 +27,15 @@ export default function OpioidStewardship() {
           </>,
         ]}
       />
+
+      <Callout tone="caution" title="If someone may be overdosing, call 911">
+        Signs include very slow or stopped breathing, blue or purple lips or
+        fingernails, and a person who cannot be woken.{" "}
+        <strong>Call 911, then give naloxone</strong> if you have it. Lay the
+        person on their side and stay until help arrives. Naloxone can wear
+        off before the opioid does, so they still need medical care even if
+        they wake up.
+      </Callout>
 
       <DependenceVsAddictionFigure />
 
@@ -114,10 +123,11 @@ export default function OpioidStewardship() {
       </P>
       <P>
         <strong>Naloxone</strong> (Narcan and generics) is the antidote: an
-        opioid blocker that restores breathing within minutes, available
+        opioid blocker that can restore breathing within minutes, available
         without a prescription in all 50 states, simple enough for a friend or
         family member to use, and harmless if given to someone who turns out
-        not to have opioids on board. The CDC guideline says clinicians should
+        not to have opioids on board. It does not replace a{" "}
+        <strong>911 call</strong>: the opioid can outlast it. The CDC guideline says clinicians should
         offer it when prescribing opioids, especially with sedative
         combinations, higher doses, a history of substance use disorder or
         overdose, sleep-disordered breathing, or after tolerance has dropped, and recommends teaching household members. If opioids live in your
@@ -126,24 +136,19 @@ export default function OpioidStewardship() {
       </P>
 
       <P>
-        The wider picture is, for the first time in a generation, improving.
         CDC&rsquo;s provisional counts showed overdose deaths falling by
-        nearly a quarter over the twelve months to September 2024, and the
-        decline has continued in the releases since. The agency credits
-        exactly the unglamorous measures on this page: naloxone distributed
-        widely, easier access to{" "}
+        nearly a quarter over the twelve months to September 2024, according to the agency&rsquo;s February 2025 report. Several things
+        may have contributed, including wider naloxone distribution, better
+        access to{" "}
         <Link
           href="/treatments/buprenorphine-for-pain"
           className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
         >
           buprenorphine
         </Link>{" "}
-        and other treatment after prescribing restrictions were lifted, and
-        shifts in the illegal
-        supply. Overdose is still the leading cause of death for Americans
-        under 45, so none of this is a reason to relax, but it is proof
-        that the safety habits work at the scale of a country, not only a
-        household.
+        and other treatment, and shifts in the illegal drug supply. These
+        counts cannot show how much each one helped. Overdose was still the
+        leading cause of death for Americans ages 18 to 44.
       </P>
 
       <H2 id="storage">Storage, disposal, and the medicine cabinet</H2>
@@ -156,8 +161,8 @@ export default function OpioidStewardship() {
         drop boxes at pharmacies and police stations are the safest route;
         the FDA&rsquo;s flush list exists for the most dangerous medications
         when no take-back option is available. And the leftover principle:
-        do not keep unused opioids &ldquo;just in case.&rdquo; Much of the
-        crisis began in leftover supplies.
+        do not keep unused opioids &ldquo;just in case.&rdquo; Someone else could take them, by
+        accident or on purpose.
       </P>
 
       <H2 id="tapering">If you&rsquo;ve been on them for years</H2>

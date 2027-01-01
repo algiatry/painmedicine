@@ -251,14 +251,14 @@ export default function LowBackPain() {
         end of the guideline ladder, an option only when other routes have
         failed and after a frank discussion of risks and benefits.
         If you or someone you love is struggling with opioid or other substance use, the SAMHSA National Helpline is free, confidential, and open 24/7 at 1-800-662-HELP (4357). For
-        selected cases there are image-guided procedures – injections,
-        radiofrequency ablation, and surgery has clear value mainly for
-        specific problems like severe or progressive nerve compression, far
-        less for non-specific pain.
+        selected cases there are image-guided procedures such as injections and
+        radiofrequency ablation. Surgery has clear value mainly for specific
+        problems like severe or progressive nerve compression, and far less for
+        non-specific pain.
       </P>
       <P>
-        None of this is one-size-fits-all, and none of it is a prescription, which mix fits your back is exactly the conversation to have with your
-        clinician. What the evidence does say clearly: for most backs, the
+        None of this is one-size-fits-all, and none of it is a prescription.
+        Ask your clinician which mix fits your back. What the evidence does say clearly: for most backs, the
         path runs through movement, time, and confidence, not through the
         strongest available pill.
       </P>

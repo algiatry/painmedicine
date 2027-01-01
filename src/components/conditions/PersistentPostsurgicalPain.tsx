@@ -67,7 +67,7 @@ export default function PersistentPostsurgicalPain() {
         Persistent postsurgical pain affects roughly one person in ten after
         surgery, although risk varies widely by procedure and by how studies
         define it. Operations near major nerves, including thoracic, breast,
-        hernia, amputation, and some joint procedures – carry recognizable risk.
+        hernia, amputation, and some joint procedures, carry recognizable risk.
         A substantial share has a neuropathic component, which changes both the
         symptoms and the treatment map.
       </P>

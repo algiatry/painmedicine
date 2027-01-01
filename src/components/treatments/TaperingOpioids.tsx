@@ -208,7 +208,8 @@ export default function TaperingOpioids() {
         tolerance. A dose the body once handled can become an overdose after a
         taper. The CDC tells clinicians to warn patients about this, to teach
         overdose response, and to offer <GlossaryLink>naloxone</GlossaryLink>, the medicine that reverses
-        an opioid overdose.
+        an opioid overdose. If someone cannot be woken, or is breathing slowly
+        or in gasps, <strong>call 911 and give naloxone</strong> if you have it.
       </P>
 
       <H2 id="outcomes">What happens to pain afterwards</H2>

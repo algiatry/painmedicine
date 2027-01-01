@@ -911,7 +911,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Learn how physical dependence differs from addiction, what increases overdose risk and where naloxone and safe storage fit in opioid safety.",
     status: "sourced",
-    lastUpdated: "2026-10-04",
+    lastUpdated: "2027-01-01",
     answer:
       "Opioids are powerful pain relievers that act on the brain's own opioid system – the same system that governs reward, breathing, and mood, which is why their benefits and their risks travel together. Physical dependence (the body adapts; stopping causes withdrawal) is normal physiology, not addiction; opioid use disorder is a separate, treatable medical condition. Modern guidelines place opioids late in the treatment ladder for chronic non-cancer pain, and the safety essentials are knowable: never combine with sedatives or alcohol, keep naloxone on hand, store securely, and taper rather than stop suddenly.",
     faqs: [
@@ -923,12 +923,12 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         question: "What are the most dangerous opioid combinations?",
         answer:
-          "One pattern kills more than any other: opioids plus another sedative. The FDA requires boxed warnings on combining opioids with benzodiazepines (alprazolam, lorazepam, diazepam) because each suppresses breathing and the effects multiply; alcohol, sleep medications, and gabapentinoids add to the same pile. CDC data show most opioid-involved overdose deaths involve more than one substance. This is also why tolerance loss is dangerous – after a break (detox, incarceration, a taper), the same previous dose can now stop breathing.",
+          "Opioids plus another sedative. The FDA requires boxed warnings on combining opioids with benzodiazepines (alprazolam, lorazepam, diazepam) because both slow breathing and the effects add up; alcohol, sleep medications, and gabapentinoids add to the same pile. CDC data show most opioid-involved overdose deaths involve more than one substance. This is also why tolerance loss is dangerous – after a break (detox, incarceration, a taper), the same previous dose can now stop breathing. If someone taking opioids cannot be woken or is breathing slowly, call 911 and give naloxone if you have it.",
       },
       {
         question: "What is naloxone, and should my household have it?",
         answer:
-          "Naloxone (Narcan and generics) is an opioid antidote: it knocks opioids off their receptors and can restore breathing within minutes of an overdose. It is available without a prescription in all 50 states, safe for laypeople to use, and harmless if given to someone who turns out not to have opioids in their system. The CDC guideline says clinicians should offer it when prescribing opioids, especially with sedative combinations, higher doses, a history of substance use disorder, or sleep-disordered breathing, and recommends teaching household members how to use it. If anyone in your home takes opioids, having naloxone within reach is the single highest-value safety step.",
+          "Naloxone (Narcan and generics) is an opioid antidote: it knocks opioids off their receptors and can restore breathing within minutes of an overdose. Call 911 first, then give it: naloxone can wear off before the opioid does, so the person still needs medical care. It is available without a prescription in all 50 states, safe for laypeople to use, and harmless if given to someone who turns out not to have opioids in their system. The CDC guideline says clinicians should offer it when prescribing opioids, especially with sedative combinations, higher doses, a history of substance use disorder, or sleep-disordered breathing, and recommends teaching household members how to use it. If anyone in your home takes opioids, keep naloxone within reach and make sure others know where it is.",
       },
       {
         question: "Can long-term opioids make pain worse?",
@@ -938,12 +938,12 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         question: "How should opioid medications be stored and disposed of?",
         answer:
-          "Locked, counted, and out of reach, most diverted prescription opioids come from friends' and relatives' medicine cabinets, not from strangers. Keep them in original containers, away from children, teens, and visitors; track how many remain. For disposal, DEA National Take Back Days and year-round pharmacy/police drop boxes are the safest route; the FDA's flush list covers the most dangerous medications (including fentanyl and oxycodone) when no take-back option exists. Never keep leftover opioids “just in case” – the leftover supply is where much of the crisis began.",
+          "Keep them locked, counted, and out of reach. Most diverted prescription opioids come from friends' and relatives' medicine cabinets, not from strangers. Store them in original containers, away from children, teens, and visitors; track how many remain. For disposal, DEA National Take Back Days and year-round pharmacy/police drop boxes are the safest route; the FDA's flush list covers the most dangerous medications (including fentanyl and oxycodone) when no take-back option exists. Never keep leftover opioids “just in case.”",
       },
       {
         question: "If I've been on opioids for years, how do I stop safely?",
         answer:
-          "Slowly, and with help – never abruptly. A medically supervised taper reduces the dose gradually so the nervous system readapts without severe withdrawal; guidelines warn that rapid or forced tapers can trigger uncontrolled pain, withdrawal, depression, and overdose if a person returns to a previous dose after losing tolerance. Successful long-term tapering usually pairs the dose reduction with non-opioid pain treatments and behavioral support. If stopping feels unmanageable, that is not failure – it is a signal that treatment works: the SAMHSA helpline (1-800-662-4357) is free, confidential, and open 24/7.",
+          "Slowly, and with help – never abruptly. A medically supervised taper reduces the dose gradually so the nervous system readapts without severe withdrawal; guidelines warn that rapid or forced tapers can trigger uncontrolled pain, withdrawal, depression, and overdose if a person returns to a previous dose after losing tolerance. Successful long-term tapering usually pairs the dose reduction with non-opioid pain treatments and behavioral support. If stopping feels unmanageable, that is not failure, and treatment can help. The SAMHSA helpline (1-800-662-4357) is free, confidential, and open 24/7.",
       },
     ],
     references: [
@@ -989,6 +989,11 @@ export const TREATMENT_ARTICLES: Article[] = [
         source: "NIH / NIDA",
         title: "Opioid Overdose Reversal Medications (Naloxone, Nalmefene)",
         url: "https://nida.nih.gov/research-topics/overdose-reversal-medications",
+      },
+      {
+        source: "NIH / MedlinePlus",
+        title: "Opioid Overdose: signs and what to do",
+        url: "https://medlineplus.gov/opioidoverdose.html",
       },
     ],
     related: [
@@ -1639,7 +1644,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Learn what CDC guidance says about planning a taper with your clinician, withdrawal symptoms and the risks of sudden dose changes.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2027-01-01",
     answer:
       "Long-term opioids should never be stopped suddenly. The CDC's 2022 guideline says they should not be discontinued abruptly or reduced rapidly, and that a taper should be a shared plan – gradual, individualized, often lasting months to years, with room to pause. Rapid or forced tapers have been linked to withdrawal, overdose, and mental health crises.",
     faqs: [
@@ -1671,7 +1676,7 @@ export const TREATMENT_ARTICLES: Article[] = [
       {
         question: "Why is overdose a risk after tapering?",
         answer:
-          "Because tolerance falls along with the dose. An amount the body once handled can become dangerous after a taper. The CDC advises clinicians to warn patients about returning abruptly to a previous higher dose, to provide overdose education, and to offer naloxone. If opioid use is becoming hard to control, the SAMHSA National Helpline is 1-800-662-HELP (4357).",
+          "Because tolerance falls along with the dose. An amount the body once handled can become dangerous after a taper. The CDC advises clinicians to warn patients about returning abruptly to a previous higher dose, to provide overdose education, and to offer naloxone. If someone cannot be woken or is breathing slowly, call 911 and give naloxone if you have it. If opioid use is becoming hard to control, the SAMHSA National Helpline is 1-800-662-HELP (4357).",
       },
     ],
     references: [

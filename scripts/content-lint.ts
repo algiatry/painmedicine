@@ -19,6 +19,7 @@ import * as fs from "node:fs";
 import * as path from "node:path";
 import { HUBS } from "../src/lib/hubs";
 import { ALL_ARTICLES } from "../src/lib/articles";
+import { GENERAL_URGENT_SIGNS, URGENT_SIGNS } from "../src/lib/urgentSigns";
 import { findRegisteredStudy } from "../src/lib/researchTopics";
 import { answerProblems, unverifiedFields } from "../src/lib/evidence";
 import type { PageMeta } from "../src/lib/schema";
@@ -321,6 +322,15 @@ for (const a of ALL_ARTICLES) {
   else if (opioidMentions > 0 && opioidMentions < 3 && !hasSamhsa)
     warn(page, `mentions opioids (${opioidMentions}×) without inline SAMHSA — verify context (site-wide footer helpline still renders)`);
 
+  // Overdose rule: a page that discusses opioid overdose in substance must
+  // tell the reader to call 911 in the guide itself, not only in the footer.
+  // Related-link blurbs describe other pages, and naloxone alone can be a lab
+  // tool (placebo research), so neither triggers the rule by itself.
+  const ownText = allStrings({ ...a, references: [], related: [] }).join("\n") + "\n" + prose;
+  const overdoseMentions = (ownText.match(/\b(overdoses?|naloxone)\b/gi) ?? []).length;
+  if (opioidMentions >= 3 && overdoseMentions >= 3 && /\boverdoses?\b/i.test(ownText) && !/\b911\b/.test(ownText))
+    err(page, `discusses opioid overdose (${overdoseMentions} mentions) without telling the reader to call 911`);
+
   // House-style tics. Each is fine once; repeated on every page they read as
   // a formula. Counted over reader-facing content (bibliography excluded).
   // Caps sit just above the current worst page, so they hold the line
@@ -357,6 +367,21 @@ for (const a of ALL_ARTICLES) {
   if (a.hub === "treatments" && !NO_CONDITION_LINK.has(a.slug) && !linksTo("conditions"))
     err(page, "related links have no page under /conditions — a treatment page links back to a condition it serves");
 }
+
+// -- urgent-care box: every condition guide has its own signs, backed by its
+// own urgent-care section or a listed source.
+scanText("src/lib/urgentSigns.ts", allStrings([GENERAL_URGENT_SIGNS, URGENT_SIGNS]).join("\n"), "urgent signs");
+const conditionSlugs = new Set(ALL_ARTICLES.filter((a) => a.hub === "conditions").map((a) => a.slug));
+for (const slug of conditionSlugs) {
+  const page = `/conditions/${slug}`;
+  const signs = URGENT_SIGNS[slug];
+  if (!signs || !(signs.now || signs.soon)) err(page, "no urgent-care signs in src/lib/urgentSigns.ts");
+  else if (!signs.section && !signs.sources?.length) err(page, "urgent-care signs need a section or a source");
+  else if (signs.section && !proseFor(slug).includes(`id="${signs.section}"`))
+    err(page, `urgent-care box links to #${signs.section}, which is not a heading in the guide`);
+}
+for (const slug of Object.keys(URGENT_SIGNS))
+  if (!conditionSlugs.has(slug)) err("src/lib/urgentSigns.ts", `signs for ${slug}, which is not a condition guide`);
 
 // -- internal links: every site-relative href in content and components must
 // resolve to a page that exists, so a renamed slug cannot leave a dead link.

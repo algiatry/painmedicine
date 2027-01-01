@@ -470,7 +470,7 @@ export default async function ArticlePage({
         <div className="mx-auto max-w-6xl px-4 pb-6 sm:px-6">
           <div className="guide-notices mt-5 grid gap-3 lg:grid-cols-2 lg:gap-6">
             {hub === "conditions" && (
-              <UrgentNotice />
+              <UrgentNotice slug={a.slug} />
             )}
             {showOverdoseNotice && <AcetaminophenNotice />}
             <div className={hub === "conditions" || showOverdoseNotice ? "" : "lg:col-span-2"}>
