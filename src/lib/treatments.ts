@@ -913,37 +913,37 @@ export const TREATMENT_ARTICLES: Article[] = [
     status: "sourced",
     lastUpdated: "2027-01-01",
     answer:
-      "Opioids are powerful pain relievers that act on the brain's own opioid system – the same system that governs reward, breathing, and mood, which is why their benefits and their risks travel together. Physical dependence (the body adapts; stopping causes withdrawal) is normal physiology, not addiction; opioid use disorder is a separate, treatable medical condition. Modern guidelines place opioids late in the treatment ladder for chronic non-cancer pain, and the safety essentials are knowable: never combine with sedatives or alcohol, keep naloxone on hand, store securely, and taper rather than stop suddenly.",
+      "Opioids can relieve severe pain, but they also slow breathing and can be addictive. To lower the risk, never mix them with alcohol or other sedatives, keep naloxone at home, lock them up, and do not stop long-term use suddenly. Needing opioids to avoid withdrawal is called physical dependence. It is not the same as addiction, which is a treatable condition.",
     faqs: [
       {
         question: "What's the difference between dependence and addiction?",
         answer:
-          "Physical dependence can develop with regular opioid use. Stopping suddenly may then cause withdrawal. Opioid use disorder (addiction) is different: a medical condition marked by loss of control, craving, and continued use despite harm. Most people prescribed opioids for pain do not develop the disorder, and the distinction matters – withdrawal symptoms after a taper do not mean you are addicted, and having a use disorder does not mean you deserve anything less than treatment.",
+          "Physical dependence means your body has adapted to regular opioid use, so stopping suddenly can cause withdrawal. Addiction, also called opioid use disorder, is a medical condition. Signs include craving, losing control over use and continuing despite harm. Having withdrawal does not by itself mean you are addicted. Most people prescribed opioids for pain do not develop the disorder, and it can be treated.",
       },
       {
         question: "What are the most dangerous opioid combinations?",
         answer:
-          "Opioids plus another sedative. The FDA requires boxed warnings on combining opioids with benzodiazepines (alprazolam, lorazepam, diazepam) because both slow breathing and the effects add up; alcohol, sleep medications, and gabapentinoids add to the same pile. CDC data show most opioid-involved overdose deaths involve more than one substance. This is also why tolerance loss is dangerous – after a break (detox, incarceration, a taper), the same previous dose can now stop breathing. If someone taking opioids cannot be woken or is breathing slowly, call 911 and give naloxone if you have it.",
+          "Opioids plus anything else that makes you sleepy. The FDA puts a boxed warning on taking opioids with benzodiazepines, such as alprazolam, lorazepam and diazepam, because both slow breathing. Alcohol, sleep medicines, gabapentin and pregabalin can add to the effect. Most opioid overdose deaths involve more than one substance. If someone taking opioids cannot be woken or is breathing slowly, call 911 and give naloxone if you have it.",
       },
       {
         question: "What is naloxone, and should my household have it?",
         answer:
-          "Naloxone (Narcan and generics) is an opioid antidote: it knocks opioids off their receptors and can restore breathing within minutes of an overdose. Call 911 first, then give it: naloxone can wear off before the opioid does, so the person still needs medical care. It is available without a prescription in all 50 states, safe for laypeople to use, and harmless if given to someone who turns out not to have opioids in their system. The CDC guideline says clinicians should offer it when prescribing opioids, especially with sedative combinations, higher doses, a history of substance use disorder, or sleep-disordered breathing, and recommends teaching household members how to use it. If anyone in your home takes opioids, keep naloxone within reach and make sure others know where it is.",
+          "Naloxone (Narcan and generics) blocks opioids and can restore breathing within minutes of an overdose. Call 911 first, then give it. It can wear off before the opioid does, so the person still needs medical care. You can buy it without a prescription in all 50 states, and it will not harm someone who has not taken opioids. If anyone in your home takes opioids, keep naloxone within reach and make sure others know where it is.",
       },
       {
         question: "Can long-term opioids make pain worse?",
         answer:
-          "Yes – a recognized phenomenon called opioid-induced hyperalgesia, where sustained opioid exposure sensitizes the pain system itself, so pain spreads, thresholds drop, and escalating doses chase diminishing returns. It is one reason the SPACE trial's finding mattered: in a year-long randomized trial for chronic back and arthritis pain, opioids performed no better than non-opioid medications on pain-related function, with more side effects. When pain keeps rising despite rising doses, that pattern itself is information worth bringing to your physician.",
+          "Yes, in some people. This is called opioid-induced hyperalgesia. The nervous system becomes more sensitive, so pain may spread or a light touch may hurt. If your pain keeps rising as your dose goes up, tell your prescriber. Long-term opioids may also help less than people expect. In the year-long SPACE trial, they did no better than other medicines at helping people with chronic back, hip or knee pain function.",
       },
       {
         question: "How should opioid medications be stored and disposed of?",
         answer:
-          "Keep them locked, counted, and out of reach. Most diverted prescription opioids come from friends' and relatives' medicine cabinets, not from strangers. Store them in original containers, away from children, teens, and visitors; track how many remain. For disposal, DEA National Take Back Days and year-round pharmacy/police drop boxes are the safest route; the FDA's flush list covers the most dangerous medications (including fentanyl and oxycodone) when no take-back option exists. Never keep leftover opioids “just in case.”",
+          "Lock them up, keep them in the original container and count what is left. Many misused prescription opioids come from friends and relatives, not strangers. Take leftovers to a drop box at a pharmacy or police station, or to a DEA Take Back day. If you cannot, check the FDA's flush list, which includes fentanyl and oxycodone. Never keep extras “just in case.”",
       },
       {
         question: "If I've been on opioids for years, how do I stop safely?",
         answer:
-          "Slowly, and with help – never abruptly. A medically supervised taper reduces the dose gradually so the nervous system readapts without severe withdrawal; guidelines warn that rapid or forced tapers can trigger uncontrolled pain, withdrawal, depression, and overdose if a person returns to a previous dose after losing tolerance. Successful long-term tapering usually pairs the dose reduction with non-opioid pain treatments and behavioral support. If stopping feels unmanageable, that is not failure, and treatment can help. The SAMHSA helpline (1-800-662-4357) is free, confidential, and open 24/7.",
+          "Slowly, and with your prescriber's help. Never stop suddenly. A gradual taper gives your body time to adjust. Fast or forced tapers can cause severe withdrawal, uncontrolled pain and depression. They also raise the risk of overdose if you return to an old dose. Other pain treatments and emotional support can help. If stopping feels impossible, call the SAMHSA helpline at 1-800-662-4357. It is free, confidential and open 24/7.",
       },
     ],
     references: [

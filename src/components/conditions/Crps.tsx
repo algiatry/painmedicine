@@ -28,7 +28,7 @@ export function SignsFigure() {
       x: 14,
       y: 172,
       title: "Swelling & sweating",
-      lines: ["visible swelling; sweating that is", "asymmetric or simply wrong"],
+      lines: ["visible swelling; more or less", "sweating than the other side"],
     },
     {
       x: 346,
@@ -157,126 +157,134 @@ export default function Crps() {
   return (
     <div>
       <P>
-        Complex regional pain syndrome is the rarest condition in
-        this hub: a large Dutch population study found roughly 26 new cases per 100,000
-        people each year (other studies report fewer), most often in women,
-        most often after a wrist fracture, and
-        the one where early recognition changes the most. It used to go by
-        two older names, reflex sympathetic dystrophy and causalgia, and it
-        still comes in two types: <strong>type I</strong>, after an injury
-        with no identifiable nerve damage (the large majority), and{" "}
-        <strong>type II</strong>, after a documented nerve injury. Both
-        share the same signature, and this page&rsquo;s one job is to make
-        that signature recognizable, because CRPS caught in its first
-        months is a very different disease from CRPS found late.
+        Complex regional pain syndrome (CRPS) is uncommon. A large Dutch study
+        found about 26 new cases per 100,000 people each year, and a U.S. study
+        found fewer. It affects women about three times as often as men. A
+        broken bone is the most common trigger.
+      </P>
+      <P>
+        There are two types. <strong>Type I</strong> follows an injury with no
+        known nerve damage. <strong>Type II</strong> follows a confirmed nerve
+        injury. You may also see the older names, reflex sympathetic dystrophy
+        and causalgia. Both types share the same signs, and this guide can help
+        you recognize them.
       </P>
 
       <KeyTakeaways
         items={[
-          <>CRPS is the rarest condition in this hub – roughly <strong>26 new cases per 100,000 people</strong> each year, most often after a wrist fracture.</>,
-          <>The signature is <strong>pain out of proportion</strong> plus a limb that visibly changes in color, temperature, and swelling.</>,
-          <>Early recognition matters: treated actively in the first months, many cases improve substantially within the first year.</>,
-          <>The cornerstone of treatment is <strong>rehabilitation that restores movement in graded steps</strong> with a clinician.</>,
+          <>CRPS is uncommon. It can follow a <strong>broken bone, surgery or sprain</strong>.</>,
+          <>Look for <strong>pain far greater than the injury explains</strong>, in a limb that changes color, temperature or size.</>,
+          <>Ask about it early. Starting treatment early <strong>may improve symptoms</strong>, though recovery varies.</>,
+          <>Care usually centers on <strong>gradual, guided movement</strong>. The research behind it is still weak.</>,
         ]}
       />
 
       <H2 id="signature">What it looks like</H2>
       <SignsFigure />
       <P>
-        Two features define the picture. First,{" "}
-        <strong>pain out of proportion</strong>: a healed fracture or
-        routine surgery whose pain does not fade on schedule but deepens,
-        spreads beyond the injury, turns burning or squeezing, and makes
-        light touch (a sleeve, a bedsheet) genuinely painful. Second,{" "}
-        <strong>a limb that visibly changes</strong>: color and temperature
-        that differ from the other side, swelling, sweating that is simply
-        wrong, and over time changes in skin, hair, nails, and movement.
-        That visibility matters. If a limb weeks after injury is hurting
-        far more than it should <em>and</em> looks different from its
-        partner, say the letters C-R-P-S to your clinician out loud. The
-        diagnosis is clinical, the <GlossaryLink>Budapest criteria</GlossaryLink> above, and asking
-        the question early is the single highest-value move available.
+        Two things stand out. The first is <strong>pain that does not match the
+        injury</strong>. Instead of fading as you heal, it gets worse or
+        spreads. It may burn or squeeze. Even a sleeve or bedsheet can hurt.
+      </P>
+      <P>
+        The second is <strong>a limb that looks or feels different</strong> from
+        the other side. It may be redder, bluer, warmer or colder. It may swell
+        or sweat more or less than usual. Over time, the skin, hair, nails and
+        movement can change too.
+      </P>
+      <P>
+        If you notice both, ask your clinician, &ldquo;Could this be
+        CRPS?&rdquo; They can check your symptoms against the{" "}
+        <GlossaryLink>Budapest criteria</GlossaryLink>, the four groups of signs
+        shown above. No single test can confirm it.
       </P>
 
       <H2 id="mechanism">What&rsquo;s going on</H2>
       <P>
-        CRPS is best understood as several systems misfiring together
-        after an injury. The <strong>inflammatory response</strong> that
-        should stand down after healing keeps running, driven partly by
-        nerve endings themselves releasing inflammatory signals into the
-        limb. The <strong>small-nerve regulation</strong> of blood vessels
-        and sweat glands goes haywire, hence the color, temperature, and
-        sweating changes. Researchers have also studied how the brain
-        represents the affected hand. One detailed imaging study found
-        that the finger map was largely preserved. A shrinking map cannot
-        be assumed to explain someone’s symptoms.
+        After an injury, <strong>inflammation</strong> should settle as you
+        heal. In CRPS it can keep going, partly because nerve endings release
+        signals that inflame the limb. The <strong>small nerves</strong> that
+        control blood flow and sweating can also stop working normally. That
+        may explain the changes in color, temperature and sweating.
+      </P>
+      <P>
+        Researchers have also studied the brain. One detailed imaging study
+        found that the brain&rsquo;s map of the painful hand was largely normal.
+        So a changed brain map cannot be assumed to explain your symptoms.
       </P>
 
-      <H2 id="window">Why the first months matter</H2>
+      <H2 id="window">Why to ask early</H2>
       <P>
-        It is understandable to protect a painful limb. When pain makes
-        everyday movement difficult, ask a clinician familiar with CRPS
-        about rehabilitation and how to adapt activities to your symptoms.
+        It is natural to protect a limb that hurts. But if pain is keeping you
+        from using it, ask for help soon. A clinician who knows CRPS can suggest
+        safe ways to move and adapt daily tasks. Starting treatment early may
+        improve symptoms.
       </P>
 
       <H2 id="treatment">How CRPS is treated today</H2>
       <MirrorFigure />
       <P>
-        The cornerstone is <strong>rehabilitation that restores movement
-        in graded steps</strong>, run by therapists who know this
-        condition. A therapist may suggest exercises such as imagining a
-        movement or using a mirror to watch a reflection of the other limb.
-        The evidence for pain relief from <strong>mirror therapy</strong>
-        remains uncertain. Medications are
-        used case by case –{" "}
+        Care usually centers on <strong>rehabilitation</strong>. A therapist
+        helps you move and use the limb again in small steps. You might start by
+        imagining a movement, or by watching the other limb in a mirror.
+      </P>
+      <P>
+        Guidelines recommend this approach, but the research is thin. A 2022
+        Cochrane review of 34 trials found the evidence on physical therapy for
+        CRPS very uncertain. The same is true of <strong>mirror therapy</strong>.
+        Ask how you and your therapist will judge whether it is working.
+      </P>
+      <P>
+        No single medicine works for everyone. Your clinician may discuss{" "}
         <Link href="/treatments/medications-for-pain" className={link}>
-          nerve-pain agents
+          nerve pain medicines
         </Link>
-        , short early anti-inflammatory strategies, bone-targeted drugs
-        with promising trial results, with honesty that no single pill
-        has proven itself the answer. Sympathetic nerve blocks can help
-        selected patients, with mixed trial evidence. For persistent lower limb CRPS, the ACCURATE trial found
-        that more people met the three-month pain relief and safety goals with{" "}
+        , a short course of anti-inflammatory treatment or medicines that act on
+        bone. Nerve blocks help some people, but trial results are mixed.
+      </P>
+      <P>
+        If CRPS in a leg or foot persists, an implanted stimulator may be an
+        option. In the ACCURATE trial, 81% of people with{" "}
         <Link href="/future-of-pain-medicine/neuromodulation#precise" className={link}>
           dorsal root ganglion stimulation
         </Link>{" "}
-        than with conventional spinal cord stimulation. Psychological support belongs in the plan
-        too. CRPS is not a psychological condition, but pain this severe
-        deserves every ally, and fear of movement is a treatment
-        target in its own right.
+        met the trial&rsquo;s goal for pain relief and safety at three months.
+        With standard spinal cord stimulation, 56% did.
+      </P>
+      <P>
+        CRPS is not a psychological condition. Still, severe pain is hard to
+        live with, and fear of moving is common. Support for both can be part of
+        your care.
       </P>
 
       <H2 id="whats-coming">What&rsquo;s coming</H2>
       <P>
-        CRPS research now runs along the neuroimmune
-        frontier: the crosstalk between nerves and immune cells that keeps the limb
-        inflamed – alongside refinements in brain-retraining rehabilitation
-        and stimulation. The{" "}
+        Researchers are studying how nerves and immune cells keep a limb
+        inflamed. They are also testing new kinds of rehabilitation and
+        stimulation. Follow the work in{" "}
         <Link href="/future-of-pain-medicine/mind-and-brain" className={link}>
-          mind-and-brain frontier
+          mind, brain and new frontiers
         </Link>{" "}
         and the{" "}
         <Link href="/future-of-pain-medicine/pipeline" className={link}>
           pipeline tracker
-        </Link>{" "}
-        cover the science as it moves.
+        </Link>
+        .
       </P>
 
-      <H2 id="specialist">When to bring in a specialist</H2>
+      <H2 id="specialist">When to see a specialist</H2>
       <P>
-        Immediately, by this hub&rsquo;s standards. Suspected CRPS is a
-        reason to reach{" "}
+        Do not wait months. If you have severe pain after an injury and the limb
+        looks different, ask for an appointment now. Your clinician can refer you to{" "}
         <Link href="/what-is-pain-medicine" className={link}>
           pain medicine
         </Link>{" "}
-        early, for diagnosis by the Budapest criteria, coordinated
-        rehabilitation, and timely escalation if first-line care stalls, rather than after months of watch-and-wait.{" "}
+        to check the diagnosis, plan rehabilitation and discuss other options if
+        the first steps do not help.{" "}
         <Link href="/find-help" className={link}>
           Finding pain care near you
         </Link>{" "}
-        explains how; if a recent injury has left you with pain that is
-        out of proportion in a limb that looks wrong, bring this
-        page&rsquo;s question to an appointment this month, not this year.
+        explains how.
       </P>
     </div>
   );

@@ -27,12 +27,12 @@ export const CONDITION_ARTICLES: Article[] = [
     status: "sourced",
     lastUpdated: "2027-01-01",
     answer:
-      "Most low back pain improves over days to weeks without a single cause being identified. Pain traveling down a leg can involve a nerve. Seek emergency care for new groin numbness, trouble passing urine, loss of bladder or bowel control or worsening leg weakness.",
+      "Most low back pain improves over days to weeks, often without a clear cause. Pain that travels down a leg can involve a nerve. Seek emergency care for new groin numbness, trouble passing urine, loss of bladder or bowel control, or worsening leg weakness.",
     faqs: [
       {
         question: "What causes pain in the lower back?",
         answer:
-          "The lower back is dense with structures that can generate pain: muscles and ligaments, the intervertebral discs, the small facet joints that link each vertebra, the sacroiliac joints, and the nerve roots that exit the spine. In roughly 90% of cases no single structure can be confidently blamed – clinicians call this non-specific low back pain. A minority of cases come from nerve-root irritation (such as sciatica), and a small fraction from serious causes like fracture, infection, inflammatory disease, or cancer.",
+          "Many parts of the lower back can hurt: muscles, ligaments, discs, the small joints of the spine and the nerve roots. In about 90% of cases, no single part can be blamed. Clinicians call this non-specific low back pain. About 5 to 10% of cases come from an irritated nerve root, as in sciatica. About 1% have a serious cause, such as a fracture, infection, inflammatory disease or cancer.",
       },
       {
         question: "How do I know if my back pain is serious?",
@@ -42,17 +42,17 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         question: "Should I get an MRI for low back pain?",
         answer:
-          "Usually not right away. Major guidelines advise against early imaging for low back pain unless red flags or significant nerve symptoms are present, because scans rarely change early treatment and often surface findings that sound alarming but are normal for your age. In pain-free adults, disc degeneration appears in about 37% of 20-year-olds and 96% of 80-year-olds. Your clinician can tell you whether your situation is one where imaging genuinely helps.",
+          "Usually not right away. Major guidelines advise against an early scan unless you have red flags or significant nerve symptoms. Early scans rarely change treatment, and they often show changes that sound alarming but are common at your age. Among adults with no back pain, worn discs show up in about 37% of 20-year-olds and 96% of 80-year-olds. Ask your clinician whether a scan would change your plan.",
       },
       {
         question: "Why does my back still hurt if my scan looks normal?",
         answer:
-          "Because pain is made by the nervous system, not by the scanner. Imaging shows structure, and structure correlates surprisingly loosely with pain in both directions: scans find “damage” in people who feel fine, and find little in people who hurt badly. Persistent pain often involves a sensitized pain system layered on top of whatever started it. The pain is fully real – it is just not always visible.",
+          "A scan shows structure, not pain, and the two often do not match. Some people have worn discs and feel fine. Others hurt badly and have a normal scan. When pain lasts, the nervous system can become more sensitive and keep it going. Your pain is real even when a scan cannot show it.",
       },
       {
         question: "Is bed rest good for a bad back?",
         answer:
-          "No – this is one of the clearest reversals in modern back care. Staying gently active leads to faster recovery than bed rest, which weakens the muscles the spine relies on and tends to prolong the episode. Guidelines now advise continuing ordinary movement as much as the pain reasonably allows. If pain is stopping you from moving at all, that is worth a conversation with your clinician rather than a week in bed.",
+          "Usually no. Staying gently active helps most people recover faster than bed rest. Keep up your normal movement as much as the pain allows. If pain stops you from moving at all, contact your clinician rather than waiting it out in bed.",
       },
     ],
     references: [
@@ -1428,12 +1428,12 @@ export const CONDITION_ARTICLES: Article[] = [
     status: "sourced",
     lastUpdated: "2027-01-01",
     answer:
-      "Complex regional pain syndrome (CRPS) is severe, persistent limb pain out of proportion to the injury that started it, usually a fracture, surgery, or sprain, in a limb that visibly changes: color, temperature, swelling, sweating, movement. It is rare, real, and time-sensitive: recognized and treated early, with movement at the center, most people improve substantially.",
+      "Complex regional pain syndrome (CRPS) is severe, lasting pain in an arm or leg, usually after a fracture, surgery or sprain. The pain is far greater than the injury explains, and the limb may change color, temperature or size. Recovery varies. Starting treatment early may improve symptoms, so ask about CRPS soon if you notice these signs.",
     faqs: [
       {
         question: "What is CRPS and what does it feel like?",
         answer:
-          "CRPS is a regional pain syndrome that usually follows an injury, most often a wrist fracture, surgery, or sprain, in which the pain outlives and outgrows the injury itself. It is typically burning or squeezing, spread beyond the original injury site, and severe out of proportion to what started it; light touch can be intensely painful. What sets CRPS apart is that the limb visibly changes too: color and temperature shifts, swelling, abnormal sweating, and over time changes in skin, hair, nails, and movement.",
+          "CRPS is severe, lasting limb pain that usually follows an injury, such as a wrist fracture or sprain, or surgery. It often burns or squeezes, and it can spread beyond the injured area. Even a light touch can hurt. The limb changes too. It may look redder or bluer, feel warmer or colder, swell, or sweat differently from the other side. Skin, hair, nails and movement can change over time.",
       },
       {
         question: "What causes CRPS?",
@@ -1443,12 +1443,12 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         question: "How is CRPS diagnosed?",
         answer:
-          "Clinically, using the Budapest criteria: continuing pain out of proportion to the injury, plus a required mix of symptoms and examination signs across four categories – sensory (like pain from light touch), vasomotor (color or temperature asymmetry), sweating and swelling, and motor or trophic changes (weakness, tremor, skin, hair, and nail changes). No blood test or scan makes the diagnosis, though tests are sometimes used to rule out mimics. If your limb pain fits this picture, ask the question directly – early recognition is the whole game.",
+          "A clinician asks about your symptoms and examines the limb, using a checklist called the Budapest criteria. It covers pain and sensitivity, color and temperature, swelling and sweating, and movement, skin, hair and nails. No blood test or scan can confirm CRPS, but tests may rule out other causes. If your limb fits this picture, ask, “Could this be CRPS?”",
       },
       {
         question: "Does CRPS go away?",
         answer:
-          "Often, substantially, especially when it is caught and treated in the first months. Many cases improve significantly within the first year with active rehabilitation; a minority persist and need long-term specialist care, and honest medicine holds both facts at once. The variable most within reach is time-to-treatment: the earlier the diagnosis is made and movement-based rehabilitation begins, the better the odds. CRPS caught early is a very different disease from CRPS found late.",
+          "It varies. Pain may ease over time, and daily activities may get easier. Some people still have pain or other symptoms for months or years. Children and younger people may be more likely to recover fully. Starting treatment early may improve symptoms, so do not wait to ask for help.",
       },
       {
         question: "Is it safe to move a limb with CRPS?",

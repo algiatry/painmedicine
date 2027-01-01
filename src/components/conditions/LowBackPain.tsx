@@ -59,7 +59,7 @@ export function GeneratorsFigure() {
  */
 function CausesBarFigure() {
   return (
-    <Figure figureTitle="Causes of low back pain in primary care" caption="What's behind low back pain in primary care, to the nearest honest number: ~90% non-specific, ~5–10% nerve-root (radicular) pain, and roughly 1% serious underlying disease (Hartvigsen 2018).">
+    <Figure figureTitle="Causes of low back pain in primary care" caption="Low back pain in primary care: about 90% has no single identifiable cause, 5–10% comes from a nerve root, and about 1% has a serious cause (Hartvigsen 2018).">
       <svg aria-hidden="true" viewBox="0 0 100 6" className="block h-auto w-full">
         <path d="M0 0H90V6H0Z" fill={FIG.nerve} />
         <path d="M90 0H99V6H90Z" fill={FIG.signal} />
@@ -68,7 +68,7 @@ function CausesBarFigure() {
       <dl className="mt-4 space-y-3 text-sm text-slate-800">
         <div className="border-s-4 ps-3" style={{ borderColor: FIG.nerve }}>
           <dt className="font-semibold">Non-specific · about 9 in 10</dt>
-          <dd>No single structure identifiable. Muscles, ligaments, discs, or joints may be involved. Usually self-limiting.</dd>
+          <dd>No single cause can be found. Muscles, ligaments, discs or joints may be involved. It usually gets better on its own.</dd>
         </div>
         <div className="border-s-4 ps-3" style={{ borderColor: FIG.signal }}>
           <dt className="font-semibold">Nerve-root pain · about 5–10%</dt>
@@ -86,35 +86,31 @@ export default function LowBackPain() {
   return (
     <div>
       <P>
-        If your lower back hurts, the most useful thing to know first is how
-        ordinary that is. The World Health Organization counts low back pain as
-        the single leading cause of disability on Earth – about 619 million
-        people were living with it in 2020, a number projected to reach 843
-        million by 2050. It is not a niche complaint or a personal failing. It
-        is close to a universal human experience, and medicine has learned a
-        great deal about it, including some things that overturn what most of
-        us were taught.
+        Most people have low back pain at some point. The World Health
+        Organization estimates that 619 million people were living with it in
+        2020, and it is the leading cause of disability worldwide. Most new
+        episodes ease within weeks. This guide covers what can hurt, when a
+        scan helps, what you can try and which signs need emergency care.
       </P>
 
       <KeyTakeaways
         items={[
           <>
-            In roughly <strong>90% of cases</strong>, no test can pin low back
-            pain on a single structure, and that is a normal finding, not a
-            missed one.
+            In about <strong>90% of cases</strong>, no single cause can be
+            found. That is a normal result. It does not mean something was
+            missed.
           </>,
           <>
-            Scans often show &ldquo;degeneration&rdquo; in people with no pain
-            at all, so an early MRI usually changes nothing but your worry.
+            Scans often show worn discs in people who have no pain, so an early
+            MRI rarely changes treatment.
           </>,
           <>
-            For most backs the evidence favors{" "}
-            <strong>movement over rest</strong>: staying gently active speeds
-            recovery.
+            <strong>Staying gently active</strong> helps most backs recover
+            faster than bed rest.
           </>,
           <>
-            A short list of red flags, and persistent or nerve-type pain, is
-            what tells you when to seek care.
+            New groin numbness, bladder or bowel trouble, or worsening leg
+            weakness needs <strong>emergency care</strong>.
           </>,
         ]}
       />
@@ -122,71 +118,65 @@ export default function LowBackPain() {
       <H2 id="what-can-hurt">What can hurt in the lower back</H2>
       <GeneratorsFigure />
       <P>
-        The lumbar spine is a load-bearing tower of five vertebrae, cushioned by
-        discs, linked by small facet joints, anchored to the pelvis at the
-        sacroiliac joints, laced with ligaments, moved by deep layers of muscle,
-        and threaded with nerve roots on their way to the legs. Every one of
-        those structures has a nerve supply, and every one of them can generate
-        pain. A strained muscle after unfamiliar lifting, an irritated facet
-        joint, a disc bulge pressing near a nerve root, an arthritic sacroiliac
-        joint – all of them present, from the inside, as the same thing:
-        &ldquo;my lower back hurts.&rdquo;
+        Your lower spine has five bones, called vertebrae. Discs cushion them,
+        and small facet joints link them. Ligaments and deep muscles hold them
+        steady. The sacroiliac joints connect the spine to the pelvis, and
+        nerve roots pass through on their way to the legs.
+      </P>
+      <P>
+        Any of these parts can hurt. A strained muscle, a sore joint and a
+        bulging disc can all feel much the same: &ldquo;my lower back
+        hurts.&rdquo;
       </P>
 
-      <H2 id="non-specific">Why &ldquo;non-specific&rdquo; is the accurate answer</H2>
+      <H2 id="non-specific">Why there is often no single cause</H2>
       <CausesBarFigure />
       <P>
-        Here is the fact that surprises almost everyone: in roughly{" "}
-        <strong>90% of cases</strong>, no test can confidently pin low back pain
-        on one structure. Clinicians call this{" "}
-        <strong>non-specific low back pain</strong> – not because the pain
-        isn&rsquo;t real, but because the back&rsquo;s many pain-capable parts
-        sit millimeters apart, refer pain to the same places, and hurt in the
-        same vocabulary. The Lancet&rsquo;s landmark review of the field is
-        blunt about it: low back pain is a symptom, not a disease, and for most
-        people a precise anatomical diagnosis is neither possible nor necessary
-        for good care.
+        In about <strong>90% of cases</strong>, no test can tie low back pain to
+        one structure. Clinicians call this{" "}
+        <strong>non-specific low back pain</strong>. The pain is real. The parts
+        of the back sit close together and can send pain to the same places, so
+        it is hard to tell them apart.
       </P>
       <PullQuote>
-        Low back pain is a symptom, not a disease, and for most people, a
-        precise anatomical diagnosis is neither possible nor necessary for good
-        care.
+        You can get good care for back pain without knowing exactly which part
+        hurts.
       </PullQuote>
       <P>
-        Non-specific also does not mean mild. It simply means the useful
-        questions change, from &ldquo;which structure?&rdquo; to &ldquo;is
-        anything dangerous going on?&rdquo; (usually no) and &ldquo;what will
-        help this settle?&rdquo;. And when back pain persists, it often stops
-        being one mechanism at all: long-lasting low back pain is the classic{" "}
+        Non-specific pain can still be severe. Two questions matter more than
+        which part hurts: is there a sign of something dangerous, and what will
+        help you recover? Serious causes are uncommon, at about 1% of cases.
+      </P>
+      <P>
+        When back pain lasts for months, it can become{" "}
         <Link href="/understanding-pain/types-of-pain" className={link}>
           mixed pain
-        </Link>{" "}
-        – tissue-driven, nerve-driven, and sensitization-driven features
-        layered together.
+        </Link>
+        . Sore tissue, irritated nerves and a more sensitive nervous system can
+        all add to it.
       </P>
 
       <H2 id="imaging">What an MRI can and can&rsquo;t tell you</H2>
       <P>
-        It feels intuitive that a scan should settle the question. The
-        research says otherwise, and the numbers are worth knowing. In a
-        systematic review of imaging in <em>pain-free</em> adults, disc
-        degeneration was present in <strong>37% of 20-year-olds</strong> and{" "}
-        <strong>96% of 80-year-olds</strong>; disc bulges in 30% of pain-free
-        20-year-olds and 84% of pain-free 80-year-olds. These findings are so
-        common in comfortable backs that researchers describe them as normal
-        features of aging – wrinkles on the inside.
+        A scan shows structure. It cannot show pain. One large review looked at
+        scans of adults with <em>no back pain</em>. It found worn discs in{" "}
+        <strong>37% of 20-year-olds</strong> and{" "}
+        <strong>96% of 80-year-olds</strong>. Bulging discs appeared in 30% of
+        20-year-olds and 84% of 80-year-olds. Many of these changes are a normal
+        part of aging.
       </P>
       <P>
-        That is why major guidelines advise <em>against</em> routine early
-        imaging for low back pain unless red flags or significant nerve
-        symptoms are present. A scan ordered too early rarely changes
-        treatment, but it reliably produces alarming-sounding words (degeneration, bulge, desiccation) that can make a recovering back
-        feel more fragile than it is. The reverse is equally important: a
-        normal scan does not mean the pain isn&rsquo;t real.{" "}
+        That is why major guidelines advise <em>against</em> an early scan
+        unless you have red flags or significant nerve symptoms. An early scan
+        rarely changes treatment. It can also bring worrying words, such as
+        &ldquo;degeneration,&rdquo; into a back that is already healing.
+      </P>
+      <P>
+        A normal scan does not mean your pain isn&rsquo;t real.{" "}
         <Link href="/understanding-pain/how-pain-works" className={link}>
-          Pain is made by the nervous system
+          Your nervous system makes pain
         </Link>
-        , and the scanner photographs structure, not pain.
+        , and a scan cannot picture that.
       </P>
 
       <H2 id="nerve-pain">Could leg pain be sciatica or spinal stenosis?</H2>
@@ -230,56 +220,50 @@ export default function LowBackPain() {
 
       <H2 id="treatment">How low back pain is treated today</H2>
       <P>
-        The modern playbook, distilled from the American College of
-        Physicians&rsquo; guideline, starts somewhere many people
-        don&rsquo;t expect: <strong>movement, not rest</strong>. Bed rest, the standard advice for most of a century, turned out to slow
-        recovery; staying gently active speeds it. For a new episode,
-        guidelines favor non-drug care first: heat, massage, spinal
-        manipulation, and above all reassurance plus a gradual return to
-        normal activity, because most episodes settle substantially within a
-        few weeks.
+        <strong>Movement usually helps more than rest.</strong> Bed rest was
+        once standard advice, but it can slow recovery. For a new episode, the
+        American College of Physicians suggests starting without medicine.
+        Options include heat, massage, acupuncture and spinal manipulation. Most
+        people improve over time whichever they choose. Return to your usual
+        activities step by step.
       </P>
       <P>
-        When pain persists, the evidence supports treatments that rebuild
-        capacity rather than chase the pain: structured exercise therapy,
-        physical therapy, and, because a sensitized pain system responds to
-        brain-targeted care, approaches like cognitive behavioral therapy and
-        mindfulness-based programs. Anti-inflammatory medications are the
-        first-line drug class in guidelines; medication choices beyond that,
-        including nerve-pain agents and duloxetine, are described territory
-        for a conversation with your physician. Opioids sit explicitly at the
-        end of the guideline ladder, an option only when other routes have
-        failed and after a frank discussion of risks and benefits.
-        If you or someone you love is struggling with opioid or other substance use, the SAMHSA National Helpline is free, confidential, and open 24/7 at 1-800-662-HELP (4357). For
-        selected cases there are image-guided procedures such as injections and
-        radiofrequency ablation. Surgery has clear value mainly for specific
-        problems like severe or progressive nerve compression, and far less for
-        non-specific pain.
+        If pain lasts, the guideline still starts without medicine. Options
+        include exercise, a rehabilitation program, yoga, tai chi, mindfulness
+        training and cognitive behavioral therapy. These can build strength and confidence, and help you do
+        more of what matters to you.
       </P>
       <P>
-        None of this is one-size-fits-all, and none of it is a prescription.
-        Ask your clinician which mix fits your back. What the evidence does say clearly: for most backs, the
-        path runs through movement, time, and confidence, not through the
-        strongest available pill.
+        If those do not help enough, anti-inflammatory medicines are the usual
+        first choice of drug. Duloxetine is one second-line option. Opioids come
+        last, only when other treatments have failed and after a clear talk
+        about risks and benefits. If opioid or other substance use is a worry
+        for you or someone you love, the SAMHSA National Helpline is free,
+        confidential and open 24/7 at 1-800-662-HELP (4357).
+      </P>
+      <P>
+        Some people are offered injections or radiofrequency ablation, which are
+        guided by imaging. Surgery helps most with specific problems, such as
+        severe or worsening nerve compression. It helps far less with
+        non-specific pain. Ask your clinician which options fit your back and
+        your health.
       </P>
 
       <H2 id="whats-coming">What&rsquo;s coming</H2>
       <P>
-        Low back pain is one of the frontiers the field is actively working:
-        non-opioid drug candidates in trials, smarter{" "}
+        Researchers are testing non-opioid drugs, new forms of{" "}
         <Link href="/future-of-pain-medicine/neuromodulation" className={link}>
           neuromodulation
         </Link>{" "}
-        for persistent nerve-related pain, and{" "}
+        for lasting nerve pain, and{" "}
         <Link href="/future-of-pain-medicine/mind-and-brain" className={link}>
-          pain-reprocessing research
-        </Link>{" "}
-        aimed at the sensitized pain system itself. The{" "}
+          pain reprocessing therapy
+        </Link>
+        , which aims to calm an oversensitive pain system. The{" "}
         <Link href="/future-of-pain-medicine/pipeline" className={link}>
           pipeline tracker
         </Link>{" "}
-        follows what&rsquo;s in development and what each approach would mean
-        for backs like yours.
+        shows what is being studied and what is approved.
       </P>
 
       <P>
@@ -319,15 +303,14 @@ export default function LowBackPain() {
 
       <H2 id="specialist">When to see a pain specialist</H2>
       <P>
-        If back pain is still limiting your life after six to twelve weeks of
-        first-line care, or sooner, if nerve symptoms are significant – that
-        is squarely the territory of{" "}
+        Ask about{" "}
         <Link href="/what-is-pain-medicine" className={link}>
           pain medicine
-        </Link>
-        . A specialist can sort out the mechanism, coordinate the physical and
-        procedural options, and treat the pain system itself, not just the
-        spine.{" "}
+        </Link>{" "}
+        if back pain still limits your life after six to twelve weeks of care.
+        Ask sooner if you have significant nerve symptoms. A specialist can look
+        for what is driving the pain and coordinate therapy, medicines and
+        procedures.{" "}
         <Link href="/find-help" className={link}>
           Finding pain care near you
         </Link>{" "}
