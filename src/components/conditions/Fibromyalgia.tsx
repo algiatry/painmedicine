@@ -145,70 +145,72 @@ export default function Fibromyalgia() {
   return (
     <div>
       <P>
-        No pain condition has been dismissed longer or harder than
-        fibromyalgia, and few have been more thoroughly vindicated by
-        modern pain science. It affects roughly <strong>2 to 4% of
-        people</strong>, most of those diagnosed are women, and it is now
-        the signature example of the third kind of pain:{" "}
+        If you have been told your tests are normal but you still hurt all over,
+        your pain is real. Fibromyalgia is a common cause of pain throughout the
+        body. Estimates range from <strong>2% to 8% of people</strong>, and it is
+        about twice as common in women.
+      </P>
+      <P>
+        It is a main example of{" "}
         <Link href="/understanding-pain/types-of-pain" className={link}>
           nociplastic pain
         </Link>
-        , from a pain system that has become over-sensitive – the volume
-        knob turned up and stuck there. If you have spent years being told
-        your labs are fine and your scans are clean, this page&rsquo;s
-        message is the site&rsquo;s founding one: you are not imagining your
-        pain. The evidence agrees with you.
+        . This is pain from a nervous system that has become more sensitive, as if
+        its volume were turned up.
       </P>
 
       <KeyTakeaways
         items={[
-          <>Fibromyalgia affects roughly <strong>2 to 4% of people</strong> and is the signature example of nociplastic pain – an over-sensitive pain system.</>,
-          <>Research shows <strong>group differences in pain processing</strong>. Individual results vary.</>,
-          <>Pain rarely travels alone: profound fatigue, unrefreshing sleep, and &ldquo;fibro fog&rdquo; are part of the picture.</>,
-          <>Understanding the condition is itself a treatment, and the strongest evidence belongs to <strong>gentle, gradual movement</strong>.</>,
+          <>Fibromyalgia causes <strong>widespread pain</strong>, often with fatigue, poor sleep and trouble thinking clearly.</>,
+          <>Research points to <strong>differences in how the nervous system handles pain</strong>. No scan or blood test can confirm it.</>,
+          <><strong>Regular, gentle exercise</strong> is a core treatment. Start low and build up slowly.</>,
+          <>Medicines help some people, usually by a modest amount. The FDA has approved <strong>four for fibromyalgia</strong>.</>,
         ]}
       />
 
-      <H2 id="the-map">Pain without a postcode</H2>
+      <H2 id="the-map">What fibromyalgia feels like</H2>
       <WidespreadFigure />
       <P>
-        Fibromyalgia&rsquo;s pain is defined by its geography: both sides of
-        the body, above and below the waist, often deep and aching with
-        burning edges, and mobile, favoring the shoulders one month and the
-        hips the next. Touch that should not hurt sometimes does. And pain
-        never travels alone here: profound <strong>fatigue</strong>, sleep
-        that fails to refresh no matter its length, the cognitive haze
-        patients named <strong>fibro fog</strong>, and a nervous system that
-        finds lights brighter and sounds louder than they should be. It also
-        keeps company – irritable bowel, jaw pain, and frequent headaches
-        overlap so often that researchers group them as related conditions
-        of a sensitized system. If that reads like your chart, the pattern
-        is the point: this is what a pain <em>system</em> problem looks
-        like, as opposed to a pain <em>site</em> problem.
+        The pain is often on both sides of the body, above and below the waist. It
+        may ache, burn or throb. It can move, so your shoulders may hurt one month
+        and your hips the next. Sometimes a light touch hurts.
+      </P>
+      <P>
+        Pain is only part of it. Many people have deep{" "}
+        <strong>fatigue</strong> and wake up tired even after a full night. Some
+        have trouble thinking or remembering, often called{" "}
+        <strong>fibro fog</strong>. Lights may seem brighter and sounds louder.
+        Irritable bowel syndrome, jaw pain and headaches are also common.
       </P>
 
       <H2 id="receipts">What researchers measured</H2>
       <ReceiptsFigure />
       <P>
-        In a brain imaging study, participants with fibromyalgia reported similar pain at lower pressure than controls. Another group of researchers found about three times as much substance P in spinal fluid on average, with only a weak link to tenderness. Tests of the body&rsquo;s{" "}
-        <Link href="/understanding-pain/how-pain-works" className={link}>pain inhibition</Link>{" "}
-        also show differences between groups. Test methods and individual responses vary.
+        In one brain imaging study, people with fibromyalgia felt the same pain as
+        others at a lower pressure. Another study measured substance P, a chemical
+        that helps carry pain signals. On average, its level in spinal fluid was
+        about three times as high, but it had only a weak link to tenderness.
+      </P>
+      <P>
+        Tests of the body&rsquo;s{" "}
+        <Link href="/understanding-pain/how-pain-works" className={link}>own pain control</Link>{" "}
+        also show differences between groups. Results vary from person to person,
+        so none of these tests can tell you whether you have fibromyalgia.
       </P>
 
-      <H2 id="origins">Where it comes from</H2>
+      <H2 id="origins">What causes it</H2>
       <P>
-        No single cause has been found, and the model is a
-        combination: an inherited tendency toward a sensitive pain system (fibromyalgia runs in families) often switched on by stressors such
-        as an infection, an injury, trauma, or a long siege of stress and
-        broken sleep. Sleep deserves special mention because the arrow runs
-        both ways: unrefreshing sleep is a core symptom, and{" "}
+        No one knows the exact cause. It can run in families, so genes may play a
+        part. For some people it starts after an illness, an injury or a long spell
+        of stress.
+      </P>
+      <P>
+        Sleep matters too. Poor sleep is a symptom, and it may also make pain worse.
+        In one kind of study,{" "}
         <Link href="/understanding-pain/pain-and-sleep" className={link}>
-          experimentally disrupting deep sleep
+          disrupting deep sleep
         </Link>{" "}
-        in healthy volunteers produced exactly the widespread tenderness
-        fibromyalgia is known for. A sensitized system is
-        something a body can be talked into, and, the treatment evidence
-        suggests, partially talked out of.
+        made healthy volunteers more tender.
       </P>
 
       <P>
@@ -218,16 +220,14 @@ export default function Fibromyalgia() {
 
       <H2 id="diagnosis">How it&rsquo;s diagnosed</H2>
       <P>
-        The tender-point exam, eleven of eighteen points, belongs to
-        history; the criteria retired it. Today&rsquo;s diagnosis rests on
-        the pattern: how widespread the pain is, how severe the fatigue,
-        sleep, and cognitive symptoms are, and whether the picture has held
-        for at least three months, alongside basic blood work to check the
-        mimics – thyroid disease, inflammatory arthritis, vitamin
-        deficiency. There is no biomarker yet, but fibromyalgia is a
-        diagnosis made on positive grounds, not a consolation prize after
-        every other test, and current criteria explicitly allow it to
-        coexist with other conditions, because it often does.
+        A clinician will ask how widespread your pain is and how badly fatigue,
+        sleep and thinking problems affect you. Symptoms need to have lasted at
+        least three months. They no longer need to count tender points.
+      </P>
+      <P>
+        No blood test can confirm fibromyalgia. You may still have tests to look
+        for other causes, such as thyroid disease or inflammatory arthritis. You
+        can have fibromyalgia and another condition at the same time.
       </P>
 
       <P>
@@ -237,46 +237,59 @@ export default function Fibromyalgia() {
 
       <H2 id="treatment">How fibromyalgia is treated today</H2>
       <P>
-        Treatment starts with something unusual: <strong>understanding the
-        condition is itself a treatment</strong>. Knowing that hurt does not
-        equal harm (that a flare is a sensitized system misfiring, not
-        tissue tearing) is what makes the rest possible. The strongest
-        evidence then belongs to <strong>movement</strong>, started
-        absurdly gently and built gradually, because a sensitized system
-        punishes ambushes but adapts to patience. In a randomized trial,{" "}
-        <strong>tai chi performed as well as or better than aerobic
-        exercise</strong> – gentleness is not a compromise here, it is a
-        mechanism. Sleep care and cognitive behavioral approaches work the
-        same territory from other angles.
+        There is no quick fix, but many people find ways to feel and function
+        better. Treatment usually starts with learning how the condition works.
+        With fibromyalgia, a flare does not mean you have damaged your body.
       </P>
       <P>
-        Medication deserves honest framing. Three drugs are approved for
-        fibromyalgia – two calm overexcited nerve signaling, one
-        strengthens the pain-dampening pathways, and each meaningfully
-        helps a minority of those who try it, usually as a supporting
-        actor rather than the lead.{" "}
+        <strong>Exercise is a core treatment.</strong> A Cochrane review found that
+        aerobic exercise probably improves quality of life and may slightly ease
+        pain. Start with a small amount, even a few minutes, and add to it slowly.
+        Doing too much at once can set off a flare.
+      </P>
+      <P>
+        Choose something you can keep doing. In one trial of 226 people,{" "}
+        <strong>tai chi worked as well as or better than aerobic exercise</strong>.
+        Good sleep habits, pacing and cognitive behavioral therapy can also help.
+      </P>
+      <P>
+        <strong>Four medicines are approved for fibromyalgia</strong> in the
+        United States: duloxetine, milnacipran, pregabalin and, since August 2025,
+        a form of cyclobenzaprine that dissolves under the tongue at bedtime
+        (Tonmya). Each helps some people and not others.
+      </P>
+      <P>
+        In two trials, Tonmya eased pain a little more than placebo, by about half
+        a point on a 10-point scale. A third trial did not show a clear benefit. Numbness in the mouth was the most common side effect.
+        It is not safe for everyone, including people with some heart conditions or
+        an overactive thyroid. It may also harm an unborn baby. Ask your clinician
+        or pharmacist how any of these medicines fits with your health and your
+        other medicines.
+      </P>
+      <P>
         <Link href="/treatments/medications-for-pain" className={link}>
           Ordinary painkillers
         </Link>{" "}
-        underperform because there is no inflamed tissue to treat, and
-        opioids are a specific poor fit – they can deepen the
-        system&rsquo;s sensitivity over time.
-        If you or someone you love is struggling with opioid or other substance use, the SAMHSA National Helpline is free, confidential, and open 24/7 at 1-800-662-HELP (4357). Nobody fails at fibromyalgia
-        by failing a pill; the pills were always the smaller half of the
-        plan.
+        often do little for fibromyalgia. Opioids are usually a poor choice,
+        because they can make the nervous system more sensitive over time. If
+        opioid or other substance use is a worry for you or someone you love, the
+        SAMHSA National Helpline is free, confidential and open 24/7 at
+        1-800-662-HELP (4357).
+      </P>
+      <P>
+        If a medicine does not help you, that is not your failure. Ask what to try
+        next.
       </P>
 
       <H2 id="whats-coming">What&rsquo;s coming</H2>
       <P>
-        Fibromyalgia sits at the center of pain science&rsquo;s newest
-        frontier – therapies aimed at retraining a sensitized system rather
-        than numbing it, from pain-reprocessing approaches to non-invasive
-        brain stimulation, covered in{" "}
+        Researchers are testing ways to calm a sensitive nervous system, such as
+        pain reprocessing therapy and brain stimulation from outside the head. Read
+        more in{" "}
         <Link href="/future-of-pain-medicine/mind-and-brain" className={link}>
           mind, brain, and new frontiers
         </Link>
-        . A condition once defined by dismissal is now defining where the
-        field goes next.
+        .
       </P>
 
       <P>See what <Link className={link} href="/future-of-pain-medicine/glp-1#fibromyalgia">GLP-1 prescription records</Link> can tell us about fibromyalgia symptoms.</P>
@@ -302,20 +315,19 @@ export default function Fibromyalgia() {
         <Link className={link} href="/future-of-pain-medicine/epigenetics#fibromyalgia">Can DNA methylation identify fibromyalgia?</Link>
       </P>
 
-      <H2 id="specialist">When to bring in a specialist</H2>
+      <H2 id="specialist">When to see a specialist</H2>
       <P>
-        Diagnosis often starts with rheumatology, the mimics live there,
-        but long-term care is where{" "}
+        Your primary care clinician can often diagnose and treat fibromyalgia. A
+        rheumatologist can help if inflammatory arthritis is a concern. Ask about{" "}
         <Link href="/what-is-pain-medicine" className={link}>
           pain medicine
         </Link>{" "}
-        and multidisciplinary programs shine: graded movement, sleep,
-        psychology, and medication sequenced as one plan instead of five
-        referrals. If your care so far has been a pill and a shrug,{" "}
+        if pain still limits your life. A specialist or a team program can bring
+        exercise, sleep care, therapy and medicine into one plan.{" "}
         <Link href="/find-help" className={link}>
-          finding pain care near you
+          Finding pain care near you
         </Link>{" "}
-        explains how to reach the coordinated version.
+        explains how to get there.
       </P>
     </div>
   );
