@@ -136,9 +136,9 @@ export default function InterventionalProcedures() {
         rehabilitation. One procedure can serve both purposes.
       </P>
       <KeyTakeaways items={[
-        "A temporary response to a nerve block can help guide a decision about further treatment.",
-        "Epidural steroid injections may offer modest, short-term relief for radiating nerve pain such as sciatica.",
-        "A temporary spinal cord stimulation trial can help assess the benefits and drawbacks before an implant.",
+        "A nerve block can help show where pain comes from. Relief may be brief.",
+        "Epidural steroid injections may ease sciatica a little for a short time. They have not been shown to help spinal stenosis.",
+        "Spinal cord stimulators have helped some kinds of nerve pain. A Cochrane review did not support them for low back pain.",
       ]} />
 
       <GuideCallout
@@ -185,89 +185,89 @@ export default function InterventionalProcedures() {
       <H2 id="the-map">Where do pain procedures work?</H2>
       <TargetsFigure />
       <P>
-        Nearly every procedure in the toolbox aims at one of a few
-        addresses: the <strong>epidural space</strong> around irritated
-        nerve roots; the <strong>small nerves serving the facet
-        joints</strong> that stiffen with age; the{" "}
-        <strong>sympathetic nerve chains</strong> involved in conditions
-        like{" "}
-        <Link href="/conditions/crps" className={link}>
-          CRPS
-        </Link>{" "}
-        and upper-abdominal cancer pain; painful <strong>joints and
-        muscle trigger points</strong>; and, for the implanted devices,
-        the <strong>spinal cord and its nerve-root ganglia</strong>
-        themselves. Clinicians often use live X-ray or ultrasound to guide
-        placement. Sedation and recovery time vary by procedure.
+        Most procedures aim at one of these places:
+      </P>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li><strong>The epidural space</strong>, around irritated nerve roots in the spine.</li>
+        <li><strong>Small nerves</strong> that serve the joints at the back of the spine, called facet joints.</li>
+        <li>
+          <strong>Sympathetic nerves</strong>, which may be involved in{" "}
+          <Link className={link} href="/conditions/crps">CRPS</Link> and some cancer pain in the upper belly.
+        </li>
+        <li><strong>Painful joints or tight spots</strong> in muscles.</li>
+        <li><strong>The spinal cord</strong> or nearby nerve clusters, for implanted devices.</li>
+      </ul>
+      <P>
+        Clinicians often use X-ray or ultrasound to guide the needle. Sedation and
+        recovery time vary.
       </P>
 
-      <H2 id="blocks">Injections and blocks, and the question inside them</H2>
+      <H2 id="blocks">What do injections and nerve blocks do?</H2>
       <P>
-        The most familiar procedure is the{" "}
-        <Link href="/treatments/epidural-steroid-injections" className={link}>
-          epidural steroid injection
-        </Link>
-        : for radiating nerve-root pain like{" "}
-        <Link href="/conditions/sciatica" className={link}>
-          sciatica
-        </Link>
-        , reviews show real but modest, mostly short-term relief, and
-        little benefit for ordinary back pain. A different type of injection,
-        a diagnostic block, can give clues about which nerves are involved.
-        This can help guide a discussion about{" "}
-        <Link href="/treatments/nerve-blocks-and-rfa" className={link}>
-          radiofrequency ablation
-        </Link>
-        .
+        An{" "}
+        <Link className={link} href="/treatments/epidural-steroid-injections">epidural steroid injection</Link>{" "}
+        puts anti-inflammatory medicine near an irritated nerve root. For{" "}
+        <Link className={link} href="/conditions/sciatica">sciatica</Link>, a review of 30 trials found a small
+        benefit that did not last. It found no clear benefit for spinal stenosis.
+      </P>
+      <P>
+        A <strong>diagnostic block</strong> is different. It numbs a nerve for a
+        short time to see if that nerve is carrying your pain. The result can help
+        you decide about{" "}
+        <Link className={link} href="/treatments/nerve-blocks-and-rfa">radiofrequency ablation</Link>.
       </P>
 
-      <H2 id="rfa">Radiofrequency ablation: test, then treat</H2>
+      <H2 id="rfa">What is radiofrequency ablation?</H2>
       <P>
-        For pain from the facet joints, the sequence is a diagnostic
-        medial branch block, then heat to quiet those same nerves if the
-        block answered yes. The{" "}
-        <Link href="/treatments/nerve-blocks-and-rfa" className={link}>
-          nerve blocks and radiofrequency ablation
-        </Link>{" "}
-        page covers that two-step logic, how long relief lasts, what the
-        MINT trials found, and why NICE still considers denervation after
-        a positive block.
+        Radiofrequency ablation uses heat to stop small nerves from sending pain
+        signals. It is mainly used for facet joint pain in the spine. You have a
+        test block first. If that eases your pain, ablation may be an option.
+      </P>
+      <P>
+        Results are mixed. In three trials, adding it to an exercise program did not
+        bring a meaningful extra benefit for long-lasting low back pain. Some
+        guidelines still consider it after a successful test block. Read{" "}
+        <Link className={link} href="/treatments/nerve-blocks-and-rfa">how the evidence compares</Link>.
       </P>
 
-      <H2 id="stimulators">Stimulators: the therapy you can test-drive</H2>
+      <H2 id="stimulators">What is a spinal cord stimulator?</H2>
       <P>
-        Neuromodulation is the interventional world&rsquo;s deepest
-        evidence story. The{" "}
-        <Link href="/treatments/spinal-cord-stimulation" className={link}>
-          spinal cord stimulation
-        </Link>{" "}
-        page covers the trial-first implant, who it helps, the newer
-        waveforms, and the real limits.{" "}
-        <Link href="/future-of-pain-medicine/neuromodulation" className={link}>
-          Next-generation neuromodulation
-        </Link>{" "}
-        is where the hardware is headed.
+        A{" "}
+        <Link className={link} href="/treatments/spinal-cord-stimulation">spinal cord stimulator</Link> is a small
+        implanted device that sends electrical pulses to the spinal cord. You try a
+        temporary version first, to see if it helps in daily life.
+      </P>
+      <P>
+        Trials have found relief for painful diabetic nerve damage and CRPS, though
+        people usually knew which treatment they had. <strong>Low back pain is
+        different.</strong> A 2023 Cochrane review found that a stimulator probably
+        does not ease it more than placebo at six months. Ask which kind of pain
+        you have, and what the studies show for it.
+      </P>
+      <P>
+        Read about{" "}
+        <Link className={link} href="/future-of-pain-medicine/neuromodulation">newer kinds of nerve stimulation</Link>.
       </P>
 
-      <H2 id="pumps">Pumps, and the periphery</H2>
+      <H2 id="pumps">What other procedures are there?</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>
+          <Link className={link} href="/treatments/intrathecal-pumps">Pain pumps</Link> send medicine into the
+          fluid around the spinal cord. They are used mostly for cancer pain when
+          other treatment is not enough.
+        </li>
+        <li>
+          <Link className={link} href="/treatments/vertebroplasty-and-kyphoplasty">Vertebroplasty</Link> puts
+          bone cement into a broken bone in the spine. In trials, it did not work
+          better than a pretend procedure.
+        </li>
+        <li>
+          <Link className={link} href="/treatments/joint-steroid-injections">Joint steroid injections</Link> put
+          anti-inflammatory medicine into a sore joint.
+        </li>
+      </ul>
       <P>
-        <Link href="/treatments/intrathecal-pumps" className={link}>
-          Intrathecal pumps
-        </Link>{" "}
-        deliver medication into the spinal fluid, mostly for cancer pain
-        that outruns pills.{" "}
-        <Link href="/treatments/vertebroplasty-and-kyphoplasty" className={link}>
-          Cement augmentation
-        </Link>{" "}
-        of painful spinal fractures has sham-controlled trials that did
-        not beat a simulated procedure. A useful rule: the clinician who
-        volunteers the evidence&rsquo;s limits is the one to trust with
-        the needle. Joint cortisone shots are a different address, covered
-        under{" "}
-        <Link href="/treatments/joint-steroid-injections" className={link}>
-          joint steroid injections
-        </Link>
-        .
+        Ask your clinician what the evidence does not show, as well as what it does.
       </P>
 
       <H2 id="window-rule">How long might relief last?</H2>

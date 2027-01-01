@@ -67,10 +67,10 @@ export default function MedicationOrganSafety() {
 
       <H2 id="the-map">How can pain medicines affect different organs?</H2>
       <P>
-        The liver processes acetaminophen. Too much can damage liver cells.
-        Nonsteroidal anti-inflammatory drugs (NSAIDs) reduce substances called
-        prostaglandins that contribute to pain but also help protect the stomach
-        lining and maintain blood flow to the kidneys.
+        Your liver breaks down acetaminophen. Too much can damage it.
+        Nonsteroidal anti-inflammatory drugs (NSAIDs) ease pain by lowering
+        chemicals called prostaglandins. Those same chemicals help protect your
+        stomach and keep blood flowing to your kidneys.
       </P>
       <OrganMapFigure />
 
@@ -86,13 +86,15 @@ export default function MedicationOrganSafety() {
 
       <H2 id="kidneys">When can NSAIDs affect kidney function?</H2>
       <P>
-        NSAIDs can reduce blood flow to the kidneys, especially during
-        dehydration or in people with kidney disease or heart failure.
-        A combination sometimes called the <strong>triple whammy</strong>{" "}
-        involves an NSAID, an ACE inhibitor or ARB for blood pressure and
-        a diuretic (water pill). Together they can increase the risk of acute
-        kidney injury. Ask your pharmacist to check your prescriptions alongside
-        over-the-counter products. Learn more about{" "}
+        NSAIDs can reduce blood flow to the kidneys. The risk is higher if you
+        are dehydrated or have kidney disease or heart failure.
+      </P>
+      <P>
+        One risky mix is called the <strong>triple whammy</strong>. It is an
+        NSAID, a blood pressure medicine called an ACE inhibitor or ARB, and a
+        water pill (diuretic). Together they can cause sudden kidney damage. Ask
+        your pharmacist to check your prescriptions along with anything you buy
+        without one. Learn more about{" "}
         <Link href="/treatments/pain-medicines-and-kidney-disease" className={link}>pain medicines and kidney disease</Link>.
       </P>
 
@@ -117,7 +119,9 @@ export default function MedicationOrganSafety() {
       <P>
         Alongside duplicate ingredients and kidney risks, ask about medicines
         that affect alertness and breathing. Combining opioids with alcohol,
-        benzodiazepines or other sedatives can slow or stop breathing.
+        benzodiazepines or other sedatives can slow or stop breathing.{" "}
+        <strong>Call 911 if someone cannot be woken or is breathing slowly, and
+        give naloxone if you have it.</strong>
         <Link href="/treatments/opioid-stewardship" className={link}> Read about opioid safety</Link>.
       </P>
 
