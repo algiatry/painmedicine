@@ -189,7 +189,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Look up a medicine. Compare eight groups of pain relievers, what they treat, common risks and which ingredients to check before combining products.",
     status: "sourced",
-    lastUpdated: "2026-12-23",
+    lastUpdated: "2027-01-01",
     answer:
       "Pain relievers, also called analgesics, work in different ways. Ibuprofen can ease pain and reduce inflammation. Gabapentin can help with some kinds of nerve pain. To compare your options, start with the cause of your pain, the active ingredient on the label and the medicines you already take.",
     faqs: [
@@ -352,39 +352,39 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "What does an interventional pain specialist do? Compare injections, nerve blocks, ablation and stimulators, and prepare questions about risks and recovery.",
     status: "sourced",
-    lastUpdated: "2026-12-29",
+    lastUpdated: "2027-01-01",
     answer:
       "Interventional pain medicine uses procedures to investigate a possible source of pain or relieve symptoms. Examples include injections, nerve blocks, radiofrequency ablation and implanted stimulators. The expected benefit, risks and recovery depend on the diagnosis and the procedure.",
     faqs: [
       {
         question: "What are interventional pain procedures?",
         answer:
-          "A clinician may use an injection, a temporary nerve block, radiofrequency ablation or an implanted device to investigate or treat pain. Many procedures use imaging to guide placement. Ask which structure the clinician plans to target and how the result could change your treatment plan.",
+          "They are treatments such as injections, nerve blocks, radiofrequency ablation and implanted devices. Some help find the source of pain. Others aim to relieve it. Many use X-ray or ultrasound to guide the needle. Ask what the procedure is aimed at, and how the result could change your treatment.",
       },
       {
         question: "Do epidural steroid injections work?",
         answer:
-          "Some people with pain that travels down the leg from an irritated nerve root, such as sciatica, get modest short-term relief. The benefit often fades over weeks to months. Evidence for back pain alone is limited. Ask how an injection might help you work toward a specific goal, such as walking farther.",
+          "They may ease sciatica a little for a short time. A review of 30 trials found a small benefit that did not last. It found no clear benefit for spinal stenosis. Ask how an injection might help you reach a goal, such as walking farther, and what to do if it does not help.",
       },
       {
         question: "What is radiofrequency ablation and how long does it last?",
         answer:
-          "Radiofrequency ablation uses heat to interrupt signals from selected nerves. For suspected facet joint pain, a clinician may first use temporary numbing blocks to help predict whether ablation could help. Some people experience relief for months, while others get little benefit. Pain can return as nerves recover.",
+          "Radiofrequency ablation uses heat to stop small nerves from sending pain signals. It is mainly used for facet joint pain in the spine. You have a temporary numbing block first, to help predict whether it could help. Some people get relief for months. Others get little or none. Pain can return as the nerves recover.",
       },
       {
         question: "What is a spinal cord stimulator and who is it for?",
         answer:
-          "An implanted device that delivers electrical pulses to the spinal cord, changing how pain signals are processed. Candidates are people with persistent nerve-related pain – painful diabetic neuropathy, complex regional pain syndrome, and pain persisting after spine surgery are the territories with the strongest trial evidence. Its most patient-friendly feature is unique in medicine: a temporary externally-worn trial lets you test-drive the therapy for about a week before deciding on the implant. Newer variants (high-frequency, closed-loop, and dorsal-root-ganglion stimulation) have strong randomized-trial results.",
+          "It is a small implanted device that sends electrical pulses to the spinal cord to change pain signals. It may be an option for long-lasting nerve pain, such as painful diabetic nerve damage or complex regional pain syndrome, when other treatment has not helped. A 2023 Cochrane review did not support it for low back pain outside a clinical trial. You usually try a temporary version before deciding on an implant.",
       },
       {
         question: "What percentage of people get relief from a spinal cord stimulator, and does it wear off?",
         answer:
-          "A temporary trial can show whether stimulation helps you in daily life. Studies often define success as at least 50% pain relief. Results vary by condition and device, and benefits can fade over time. Ask when to reassess the device if relief changes.",
+          "It depends on the condition and the device. In one trial of painful diabetic nerve damage, 79% of people with a stimulator had at least half their pain relieved after three months, compared with 5% with usual care. People knew which treatment they had, which can affect results. Relief can fade over time. Ask when your device would be checked and what happens if it stops helping.",
       },
       {
         question: "Are procedures a substitute for physical therapy?",
         answer:
-          "Procedures and rehabilitation have different goals. Temporary relief may help someone participate in therapy, but results vary. Ask which activities are safe during recovery and how the care team will check whether function improves.",
+          "No. They have different goals. A procedure may ease pain for a while, and physical therapy can help you build strength and do more. Ask which activities are safe while you recover, and how you will check whether you can do more.",
       },
     ],
     references: [
@@ -452,6 +452,16 @@ export const TREATMENT_ARTICLES: Article[] = [
         source: "NIH / MedlinePlus",
         title: "Non-drug pain management – patient information",
         url: "https://medlineplus.gov/nondrugpainmanagement.html",
+      },
+      {
+        source: "Cochrane / PubMed",
+        title: "Spinal cord stimulation for low back pain",
+        url: "https://pubmed.ncbi.nlm.nih.gov/36878313/",
+      },
+      {
+        source: "JAMA / PubMed",
+        title: "Effect of Radiofrequency Denervation on Pain Intensity Among Patients With Chronic Low Back Pain: The Mint Randomized Clinical Trials",
+        url: "https://pubmed.ncbi.nlm.nih.gov/28672319/",
       },
     ],
     related: [
@@ -645,34 +655,34 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "See how physical therapy, CBT, mindfulness and activity pacing fit into chronic pain care and what clinical trials have found.",
     status: "sourced",
-    lastUpdated: "2026-12-29",
+    lastUpdated: "2027-01-01",
     answer:
-      "Physical and behavioral therapies are the active half of pain medicine – graded movement that rebuilds the body's capacity, and brain-targeted approaches like CBT and mindfulness that turn down the pain system's amplification. Their effects are modest on average but durable, side-effect-free, and compounding, which is why they hold the strongest recommendations in most chronic pain guidelines.",
+      "Exercise, physical therapy, cognitive behavioral therapy (CBT) and mindfulness are often suggested first for long-lasting pain. They can help you move more, cope better and sometimes hurt less. The average benefit is small, and it varies from person to person. Many people combine them with other treatments.",
     faqs: [
       {
         question: "How can exercise reduce pain when moving is what hurts?",
         answer:
-          "Because in most chronic pain, hurt does not equal harm, and movement treats the pain system itself. Exercise triggers the body's own pain-dampening chemistry, gradual loading rebuilds the strength that protects joints and spine, and each safe repetition teaches a sensitized nervous system that movement is not a threat, unwinding the fear-avoidance cycle that keeps pain loud. The craft is in the dose: started below the flare threshold and progressed gradually, movement is treatment; started with an ambush, it is a setback.",
+          "With long-lasting pain, moving may hurt without causing damage. Exercise can build strength and confidence, and help you do more. Its effect on pain itself varies. Start with an amount that feels manageable and add to it slowly. Ask a clinician first if you have a new injury, new weakness or pain that is getting worse.",
       },
       {
         question: "Why would I see a psychologist for pain? My pain isn't in my head.",
         answer:
-          "Correct, and that is not what the referral means. Pain-processing and emotion-processing circuits overlap in the brain, so therapies that work those circuits can genuinely turn pain's volume down. Across dozens of randomized trials, cognitive behavioral therapy produces reliable, usually modest reductions in pain and disability, by changing how the nervous system handles the signal, not by talking you out of a real experience. Seeing a pain psychologist is using every lever on real biology.",
+          "Your pain is real, and seeing a psychologist does not mean otherwise. Pain, stress and mood affect each other in the brain. Cognitive behavioral therapy teaches skills for coping with pain and doing more of what matters to you. A Cochrane review of 75 studies found that it eases pain, disability and distress a little compared with usual care.",
       },
       {
         question: "What is pacing, and why do I crash after every good day?",
         answer:
-          "The crash has a name: the boom-bust cycle. On a good day you do everything, the sensitized system flares, and the next days are lost to recovery – teaching the nervous system that activity is dangerous. Pacing replaces it: find the amount you can do even on a bad day, do that amount consistently, and increase by plan rather than by how you feel. Progress by schedule, not by symptoms. It feels slower and compounds much faster than the sawtooth it replaces.",
+          "On a good day it is easy to do too much, then need days to recover. Pacing means doing a steadier amount, even on good days, and adding to it slowly. One review found that it can make activity more even and ease joint stiffness and the effects of fatigue. It did not lower pain.",
       },
       {
         question: "Does mindfulness help pain?",
         answer:
-          "In good trials, yes – modestly. In a randomized trial for chronic low back pain, mindfulness-based stress reduction improved pain and function more than usual care and performed on par with cognitive behavioral therapy, with gains persisting at one year. Mindfulness does not make pain vanish; it changes the relationship between the signal and the suffering, and it trains the attention and threat systems that set pain's volume. As one tool in an active plan, it earns its place.",
+          "It helps some people. In a trial of 342 adults with long-lasting low back pain, 44% of those in a mindfulness program had a meaningful drop in how much pain bothered them, compared with 27% with usual care. It worked about as well as cognitive behavioral therapy, and the benefit was still there after a year.",
       },
       {
         question: "What should good physical therapy for chronic pain look like?",
         answer:
-          "Active, graded, and yours. A good program is built around things you do – progressive exercise, movement retraining, a home plan that advances, with passive treatments like heat or massage in supporting roles at most. It starts where you are, progresses by plan, treats flares as information rather than failure, and has a graduation goal: you, running your own program. Passive-only care that never changes and never ends is the pattern to walk away from.",
+          "It should start with what you can do now and build up slowly. Look for active exercise, a home program that changes as you improve, and clear goals. Heat or massage may feel good, but should not be the whole plan. If nothing changes after several visits, ask your therapist what to try next.",
       },
     ],
     references: [
@@ -778,7 +788,7 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Practice reading two Drug Facts labels. Spot duplicate acetaminophen and overlapping NSAIDs and learn about liver, kidney, heart and stomach risks.",
     status: "sourced",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2027-01-01",
     answer:
       "Check the active ingredients on each package. Pain and cold medicines can both contain acetaminophen, which can damage the liver in excess. Ibuprofen and naproxen have different names but belong to the same drug class, NSAIDs. Both can affect the kidneys, heart and stomach.",
     faqs: [

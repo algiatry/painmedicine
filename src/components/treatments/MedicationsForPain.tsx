@@ -52,7 +52,7 @@ function MatchFigure() {
     },
   ];
   return (
-    <Figure caption="Match the mechanism: what tends to help each pain type, and the famous poor fit in each column. Mixed pain is common, which is why real regimens are often combinations (Finnerup 2015; ACP; CDC 2022).">
+    <Figure caption="Different types of pain tend to respond to different treatments. Each column also shows one that is usually a poor fit. Many people have more than one type of pain, so a plan may combine treatments (Finnerup 2015; ACP; CDC 2022).">
       <dl className="grid gap-3 text-sm text-slate-800 sm:grid-cols-3">
         {cols.map(({ title, sub, fits, miss }) => (
           <div key={title} className="rounded-md border border-slate-300 bg-white/60 p-3">
@@ -122,22 +122,21 @@ export default function MedicationsForPain() {
       </P>
       <TreatmentPathwayInteractive />
 
-      <H2 id="the-map">The map: where each family acts</H2>
+      <H2 id="the-map">Where do pain medicines work?</H2>
       <MapFigure />
       <P>
-        Reading the map from top to bottom: at the <strong>tissue</strong>,
-        anti-inflammatory drugs blunt the chemical alarm of injury. At the{" "}
-        <strong>nerve</strong>, local anesthetics, and now a new drug class,
-        quiet the signal in transit. At the <strong>spinal cord</strong>, some
-        medications calm sensitized signaling while others strengthen the
-        body&rsquo;s own descending &ldquo;brakes.&rdquo; And in the{" "}
-        <strong>brain</strong>, opioids and acetaminophen work on how loudly
-        the alarm is experienced. The stations are the same ones described in{" "}
-        <Link href="/understanding-pain/how-pain-works" className={link}>
-          how pain works
-        </Link>{" "}
-        – every pain medication ever made is an intervention somewhere on that
-        pathway.
+        Pain signals travel from the body, along nerves, to the spinal cord and
+        brain. Medicines can act at different points:
+      </P>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li><strong>In the sore area:</strong> anti-inflammatory medicines lower the chemicals that cause pain and swelling.</li>
+        <li><strong>In the nerves:</strong> numbing medicines and suzetrigine block signals on the way.</li>
+        <li><strong>In the spinal cord:</strong> gabapentin and pregabalin calm signals. Some antidepressants boost the body&rsquo;s own pain control.</li>
+        <li><strong>In the brain:</strong> opioids change how pain feels. Acetaminophen seems to work here too, but how is not fully understood.</li>
+      </ul>
+      <P>
+        Learn more about{" "}
+        <Link className={link} href="/understanding-pain/how-pain-works">how pain works</Link>.
       </P>
 
       <H2 id="everyday">Which pain relievers reduce inflammation?</H2>
@@ -161,14 +160,13 @@ export default function MedicationsForPain() {
 
       <H2 id="topicals">How do topical pain medicines work?</H2>
       <P>
-        Some of the most quietly useful pain medications never have to
-        travel through the stomach. The{" "}
-        <Link href="/treatments/topicals-for-pain" className={link}>
-          topical treatments
-        </Link>{" "}
-        page covers diclofenac gel, lidocaine, and capsaicin in depth:
-        which joints they can reach, what the osteoarthritis trials add
-        over rubbing, and why a hip is not a knee.
+        You put a topical medicine on the skin over the sore area. Less of it
+        reaches the rest of your body than with a pill. It works best for joints
+        near the surface, such as a knee or hand. A hip is too deep.
+      </P>
+      <P>
+        Read about{" "}
+        <Link className={link} href="/treatments/topicals-for-pain">diclofenac gel, lidocaine and capsaicin</Link>.
       </P>
 
       <H2 id="nerve-pain">Which medicines can help nerve pain?</H2>
@@ -233,97 +231,71 @@ export default function MedicationsForPain() {
 
       <H2 id="good-pain-reliever">What is a good pain reliever?</H2>
       <P>
-        A good pain reliever is defined by three things, and none of them is
-        potency. It <strong>matches the mechanism</strong> of your pain: for a
-        sprain, a sore joint, a dental ache, or a back strain, that is usually
-        acetaminophen or an NSAID – the American College of Physicians lists
-        them first among medications for low back pain, and nothing stronger
-        does that job better. For burning, shooting, or electric nerve pain it
-        is usually a nerve-pain medication, and the everyday painkillers
-        underperform. It carries the <strong>lowest risk for your body</strong>{" "}
-        – which depends on your liver, kidneys, heart, stomach, and the other
-        medicines you take, not on the drug alone. And it is used{" "}
-        <strong>for a defined purpose and period</strong>, with a plan for
-        what &ldquo;working&rdquo; looks like and when to stop. A modest drug
-        that fits all three beats a powerful one that fits none.
+        A good pain reliever is not simply the strongest one. It should:
+      </P>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>
+          <strong>Fit your type of pain.</strong> An anti-inflammatory may help a
+          sprain or sore joint. Burning or shooting nerve pain often needs a
+          different medicine.
+        </li>
+        <li>
+          <strong>Be safe enough for you.</strong> This depends on your liver,
+          kidneys, heart and stomach, and on your other medicines.
+        </li>
+        <li>
+          <strong>Have a clear goal and end point.</strong> Know what should
+          improve, and when to stop if it does not.
+        </li>
+      </ul>
+      <P>
+        For <strong>new low back pain</strong>, the American College of Physicians
+        suggests starting with heat, massage or other care without medicine. If you
+        want a medicine, it lists anti-inflammatories or muscle relaxants. For back
+        pain that has lasted more than 12 weeks, it suggests exercise and other care
+        first, then anti-inflammatories.
       </P>
 
       <H2 id="right-for-you">Which pain reliever is right for you?</H2>
       <P>
-        This page can describe the match; only a clinician or pharmacist who
-        knows your history can make it. But the questions they will ask are
-        knowable in advance, and arriving with the answers makes the
-        conversation better.
+        Only a clinician or pharmacist who knows your history can help you choose.
+        Think about these questions before you talk with them:
       </P>
-      <ul className="mt-4 mb-6 space-y-3 text-body">
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-          <strong>What kind of pain is it?</strong> Aching, throbbing,
-          swollen, worse with use – that points to tissue and inflammation,
-          where acetaminophen and the NSAIDs fit. Burning, shooting, electric,
-          with numbness or tingling – that points to{" "}
-          <Link href="/conditions/neuropathic-pain" className={link}>
-            nerve pain
-          </Link>
-          , where the nerve-pain medications fit. Widespread, exhausting,
-          worse with poor sleep – that points to a{" "}
-          <Link href="/understanding-pain/types-of-pain" className={link}>
-            sensitized pain system
-          </Link>
-          , where movement and brain-targeted care outperform any pill.
-          </span>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>
+          <strong>What kind of pain is it?</strong> Aching and swelling can point to
+          inflammation. Burning, shooting or tingling can point to{" "}
+          <Link className={link} href="/conditions/neuropathic-pain">nerve pain</Link>. Pain all over, with poor
+          sleep and fatigue, may come from a{" "}
+          <Link className={link} href="/understanding-pain/types-of-pain">sensitive nervous system</Link>, and
+          movement may help more than medicine.
         </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-          <strong>What does your health history rule out?</strong> Liver
-          disease or regular alcohol use argues for caution with
-          acetaminophen. Kidney disease, heart disease, high blood pressure,
-          a history of ulcers or stomach bleeding, or a blood thinner argues
-          for caution with NSAIDs. Age past the mid-sixties raises both sets of
-          cautions. If you have{" "}
-          <Link href="/treatments/pain-medicines-and-kidney-disease" className={link}>kidney disease</Link>{" "}
-          or <Link href="/treatments/pain-medicines-and-liver-disease" className={link}>liver disease</Link>,
-          use the relevant guide to prepare questions for your pharmacist.
-          </span>
+        <li>
+          <strong>What is your health history?</strong> Liver disease or regular
+          alcohol use can make acetaminophen riskier. Kidney or heart disease, high
+          blood pressure, past ulcers, blood thinners and older age can make NSAIDs
+          riskier. See our guides to{" "}
+          <Link className={link} href="/treatments/pain-medicines-and-kidney-disease">kidney disease</Link> and{" "}
+          <Link className={link} href="/treatments/pain-medicines-and-liver-disease">liver disease</Link>.
         </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-          <strong>Where is the pain?</strong> One findable place (a knee, a
-          patch of post-shingles skin) may suit a topical, which keeps the
-          risk local. Pain that is everywhere does not.
-          </span>
+        <li>
+          <strong>Where is the pain?</strong> A gel or patch may suit one small area,
+          such as a knee. It will not help pain all over.
         </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-          <strong>What else are you taking?</strong> Acetaminophen hides in
-          hundreds of combination products; NSAIDs interact with blood
-          pressure medicines, blood thinners, and each other. A pharmacist
-          can check this in minutes.
-          </span>
+        <li>
+          <strong>What else do you take?</strong> Many products contain
+          acetaminophen. NSAIDs can interact with blood pressure medicines and blood
+          thinners. A pharmacist can check.
         </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-          <strong>How long has it hurt?</strong> A short course for a new
-          injury and a plan for a problem that has lasted months are different
-          decisions. Pain that persists past three months deserves a
-          mechanism-based look, not a longer prescription of the same thing.
-          </span>
+        <li>
+          <strong>How long has it hurt?</strong> If pain has lasted more than three
+          months, ask for a fresh look at the cause.
         </li>
       </ul>
       <P>
-        If the answers point in different directions (nerve-type pain in
-        someone who cannot use NSAIDs and has not responded to a first
-        nerve-pain drug, for example) that is not a dead end. It is the
-        situation a{" "}
-        <Link href="/what-is-pain-medicine" className={link}>
-          pain physician
-        </Link>{" "}
-        exists to work through.
+        If your first choices are not safe or have not helped, you still have
+        options. A{" "}
+        <Link className={link} href="/what-is-pain-medicine">pain specialist</Link> can help you work through them.
       </P>
 
       <H2 id="strongest">Does a stronger painkiller give more relief?</H2>
@@ -338,22 +310,18 @@ export default function MedicationsForPain() {
         </Link>, ask which symptom each treatment aims to improve.
       </P>
 
-      <H2 id="ask">Questions worth bringing to your clinician</H2>
+      <H2 id="ask">Questions to ask your clinician</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>What do you think is causing my pain, and does this medicine treat it?</li>
+        <li>What should get better, and by when?</li>
+        <li>What are the risks with my health and my other medicines?</li>
+        <li>Could a gel or patch work instead?</li>
+        <li>How and when would I stop?</li>
+      </ul>
       <P>
-        This page describes; your clinician prescribes. The conversation goes
-        further if you arrive with the right questions: <em>Which mechanism
-        do you think is driving my pain, and does this medication target
-        it? What should improve, by when, and how will we decide whether
-        it&rsquo;s working? What are the risks with my other medications and
-        my health history? Is a topical option worth trying first? What is
-        the plan for stopping?</em> A medication trial with a defined goal
-        and an exit plan is modern pain medicine working as designed, and if
-        your current regimen has grown without ever being re-examined, that
-        review is exactly what{" "}
-        <Link href="/what-is-pain-medicine" className={link}>
-          a pain specialist
-        </Link>{" "}
-        is for.
+        If you have taken the same medicines for a long time, ask for a review. They
+        may no longer be the right fit. Do not stop a prescribed medicine suddenly
+        without advice.
       </P>
     </div>
   );

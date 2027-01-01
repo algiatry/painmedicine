@@ -156,143 +156,118 @@ export default function PhysicalBehavioralTherapies() {
   return (
     <div>
       <P>
-        Here is a strange fact about chronic pain treatment: the approaches
-        holding the <strong>strongest recommendations in guideline after
-        guideline</strong> (graded exercise, physical therapy, cognitive
-        behavioral therapy) are the ones patients are most likely to hear
-        offered as an afterthought, or receive as a photocopied sheet on
-        the way out. This page gives the active therapies their real
-        standing. They are not consolation prizes for pain that pills
-        couldn&rsquo;t fix. They are the treatments that{" "}
-        <strong>retrain the pain system rather than mask its output</strong>
-        – modest on average, durable, side-effect-free, and compounding, and for most chronic pain they are where the evidence says to
-        start, not where to end up.
+        Exercise, physical therapy and talking therapies are often suggested first
+        for long-lasting pain. The average benefit is small, and results vary from
+        person to person. But they can help you do more, and serious harms appear to
+        be uncommon.
       </P>
 
       <KeyTakeaways
         items={[
-          <>
-            Graded exercise, physical therapy, and cognitive behavioral therapy hold the <strong>strongest recommendations in guideline after guideline</strong>.
-          </>,
-          <>
-            These therapies <strong>retrain the pain system</strong> rather than mask its output – modest on average, durable, and side-effect-free.
-          </>,
-          <>
-            Pacing – increasing activity <strong>by plan, not by pain</strong> – is the escape from the boom-bust cycle.
-          </>,
-          <>
-            <strong>Multidisciplinary rehabilitation</strong> beat usual care and nearly doubled the odds of returning to work versus physical treatment alone.
-          </>,
+          <><strong>Exercise</strong> can help you move and function better. Its effect on pain is less consistent.</>,
+          <><strong>Cognitive behavioral therapy (CBT)</strong> can ease pain and distress a little. Being offered it does not mean your pain is not real.</>,
+          <><strong>Pacing</strong> can make activity steadier. Studies have not found that it lowers pain.</>,
+          <>Programs that <strong>combine these therapies</strong> helped long-lasting back pain a little more than usual care.</>,
         ]}
       />
 
-      <H2 id="two-levers">Two levers on the same dial</H2>
+      <H2 id="two-levers">Why combine physical and behavioral care?</H2>
       <LeversFigure />
       <P>
-        Why do a strengthening program and a psychologist&rsquo;s office
-        belong on one page? Because chronic pain is a{" "}
-        <Link href="/understanding-pain/how-pain-works" className={link}>
-          nervous-system volume problem
-        </Link>{" "}
-        as much as a tissue problem, and these therapies attack it from
-        both sides. Movement raises what the body can do – strength,
-        capacity, confidence, while brain-targeted work turns down the
-        amplification that{" "}
-        <Link href="/understanding-pain/pain-and-emotion" className={link}>
-          stress, fear, and vigilance
-        </Link>{" "}
-        add to every signal. Neither lever is imaginary; both act on
-        measured biology. And the plans that change lives usually pull
-        both.
+        Long-lasting pain can involve both the body and the{" "}
+        <Link className={link} href="/understanding-pain/how-pain-works">nervous system</Link>. Movement can build
+        strength and confidence. Behavioral care can help with the{" "}
+        <Link className={link} href="/understanding-pain/pain-and-emotion">stress, fear and worry</Link> that can
+        make pain feel worse. Many people use both.
       </P>
 
-      <H2 id="movement">Movement as medicine</H2>
+      <H2 id="movement">How can movement help?</H2>
       <P>
-        The{" "}
-        <Link href="/treatments/movement-as-medicine" className={link}>
-          movement as medicine
-        </Link>{" "}
-        page covers Hayden&rsquo;s Cochrane review, why guidelines put
-        exercise first, and the menu from loading to tai chi. Heat and
-        massage stay supporting roles.
+        A Cochrane overview looked at 21 reviews of exercise for long-lasting pain.
+        Most of the reviews found better physical function, with small to moderate
+        gains. Changes in pain were mixed, and much of the evidence was low quality.
+      </P>
+      <P>
+        Walking, strength training, tai chi, yoga and water exercise are all options.
+        Choose one you can keep doing. Read more about{" "}
+        <Link className={link} href="/treatments/movement-as-medicine">movement and pain</Link>.
       </P>
 
-      <H2 id="pacing">The skill that changes everything: pacing</H2>
+      <H2 id="pacing">What is pacing?</H2>
       <PacingFigure />
       <P>
-        The{" "}
-        <Link href="/treatments/pacing-for-pain" className={link}>
-          pacing
-        </Link>{" "}
-        page is the boom-bust escape: a bad-day baseline, increased by
-        plan not by pain.
+        Some people do too much on a good day, then need days to recover. Pacing means
+        doing a steadier amount and adding to it slowly.
+      </P>
+      <P>
+        One review found that pacing can make activity more even, and can ease joint
+        stiffness and the effects of fatigue. It did not lower pain. Learn{" "}
+        <Link className={link} href="/treatments/pacing-for-pain">how to find your starting point</Link>.
       </P>
 
-      <H2 id="brain-side">The brain-side toolbox</H2>
+      <H2 id="brain-side">How can CBT and mindfulness help?</H2>
       <P>
-        The{" "}
-        <Link href="/treatments/cbt-and-mindfulness-for-pain" className={link}>
-          CBT and mindfulness
-        </Link>{" "}
-        page covers the Cochrane CBT review and Cherkin&rsquo;s JAMA
-        trial of MBSR versus CBT versus usual care for chronic low back
-        pain.
+        <strong>CBT</strong> teaches ways to respond to pain, stress and unhelpful
+        thoughts. A Cochrane review found a small benefit for pain, disability and
+        distress compared with usual care. Compared with other active treatments, the
+        benefit was very small.
+      </P>
+      <P>
+        <strong>Mindfulness</strong> trains your attention. In a trial of 342 people
+        with long-lasting low back pain, about 44% of those who did mindfulness or CBT
+        had a meaningful drop in how much pain bothered them. With usual care, it was
+        27%.
+      </P>
+      <P>
+        Read more about{" "}
+        <Link className={link} href="/treatments/cbt-and-mindfulness-for-pain">CBT and mindfulness for pain</Link>.
       </P>
 
-      <H2 id="together">When the levers pull together</H2>
+      <H2 id="together">What are team-based pain programs?</H2>
       <P>
-        The strongest version of this page is all of it at once:{" "}
-        <strong>multidisciplinary rehabilitation</strong>, where physical
-        therapy, psychology, and medical care run as one coordinated
-        program. The Cochrane evidence for chronic low back pain shows
-        such programs beat usual care for pain and disability, and
-        nearly doubled the odds of returning to work compared with
-        physical treatment alone. That is the model{" "}
-        <Link href="/what-is-pain-medicine/the-pain-team" className={link}>
-          the pain team
-        </Link>{" "}
-        page describes, and it exists because the levers reinforce each
-        other: confidence makes movement possible, movement makes
-        confidence honest.
+        Some clinics offer physical therapy, psychology and medical care in one
+        program. This is called <strong>multidisciplinary rehabilitation</strong>.
+      </P>
+      <P>
+        A review of 41 trials looked at these programs for long-lasting low back pain.
+        Compared with usual care, they lowered pain by about half a point on a 10-point
+        scale and eased disability a little. People were more likely to be working a
+        year later than those who had physical treatment alone, but not more likely
+        than those who had usual care.
+      </P>
+      <P>
+        Meet the people who may be on <Link className={link} href="/what-is-pain-medicine/the-pain-team">your pain team</Link>.
       </P>
 
-      <H2 id="expectations">Honest expectations, and the active ingredient</H2>
+      <H2 id="expectations">What can I expect?</H2>
       <P>
-        Read the trials plainly and a pattern emerges: average effects
-        are <strong>modest</strong>, durability is <strong>good</strong>,
-        harms are <strong>near zero</strong>, and benefits{" "}
-        <strong>stack</strong> – with each other, with{" "}
-        <Link href="/treatments/medications-for-pain" className={link}>
-          sensible medication
-        </Link>
-        , with{" "}
-        <Link href="/treatments/interventional-procedures" className={link}>
-          the windows procedures buy
-        </Link>
-        . The catch is equally plain: these therapies only work performed.
-        The dose is the doing, adherence is the active ingredient, and
-        the promise is not a switch flipped but a trajectory
-        bent, usually the thing chronic pain care is trying to
-        achieve.
+        These therapies take practice, and change is often slow. You may notice that
+        you can do more before you notice less pain. Pick one activity that matters to
+        you, and track it.
+      </P>
+      <P>
+        You may be sore when you start. Tell your therapist if an exercise makes you
+        much worse. You can also use these therapies alongside{" "}
+        <Link className={link} href="/treatments/medications-for-pain">medicines</Link> or{" "}
+        <Link className={link} href="/treatments/interventional-procedures">procedures</Link>. If one approach does
+        not help, that is not your failure. Ask what else you can try.
       </P>
 
-      <H2 id="finding">Finding the good version</H2>
+      <H2 id="finding">How do I find good care?</H2>
       <P>
-        Quality varies, so know the marks of the real thing: a program
-        built around what <em>you do</em> – progressive, planned, with a
-        home program that advances and a graduation goal, rather than
-        passive treatments repeating indefinitely; a therapist
-        comfortable with the words &ldquo;sensitized nervous
-        system&rdquo;; a psychologist who treats pain specifically.
-        Multidisciplinary programs cluster around{" "}
-        <Link href="/what-is-pain-medicine" className={link}>
-          pain medicine
-        </Link>{" "}
-        centers, and{" "}
-        <Link href="/find-help" className={link}>
-          finding pain care near you
-        </Link>{" "}
-        explains how to locate and vet them.
+        Look for a physical therapist who:
+      </P>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>starts with what you can do now</li>
+        <li>gives you a home program and updates it</li>
+        <li>focuses on active exercise, not only heat or massage</li>
+        <li>agrees on goals and an end point with you</li>
+      </ul>
+      <P>
+        For behavioral care, ask if the therapist has experience with long-lasting
+        pain. Many{" "}
+        <Link className={link} href="/what-is-pain-medicine">pain medicine</Link> centers offer team programs. <Link className={link} href="/find-help">Finding pain care near you</Link>{" "}
+        explains how to look.
       </P>
     </div>
   );
