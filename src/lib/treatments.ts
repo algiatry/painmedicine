@@ -516,9 +516,9 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Learn who may benefit from spinal cord stimulation, what happens during a trial and how to interpret success rates and device risks.",
     status: "sourced",
-    lastUpdated: "2026-12-29",
+    lastUpdated: "2027-01-01",
     answer:
-      "A spinal cord stimulator is a small implanted device that delivers mild electrical pulses to the spinal cord, changing how pain signals are processed before they reach the brain. Its most distinctive feature is unusual in medicine: before anything is implanted, you wear a temporary trial for about a week to test whether it helps you.",
+      "A spinal cord stimulator is a small implanted device that sends mild electrical pulses to the spinal cord to change pain signals. You usually try a temporary version for about a week first. It has helped some people with certain kinds of nerve pain. For low back pain, it probably works no better than placebo.",
     answerFirst: [{
       id: "who-and-evidence",
       question: "Who has been studied in spinal cord stimulation trials?",
@@ -528,42 +528,43 @@ export const TREATMENT_ARTICLES: Article[] = [
     studyTable: {
       kind: "studies",
       id: "stimulation-studies",
-      caption: "Two randomized studies of spinal cord stimulation",
+      caption: "Three randomized studies of spinal cord stimulation",
       rows: [
         { topic: "Painful diabetic neuropathy", measure: "High-frequency stimulation plus medical management compared with medical management alone.", limit: "This was a study of a specific device approach and diagnosis.", source: "https://pubmed.ncbi.nlm.nih.gov/33818600/" },
         { topic: "Complex regional pain syndrome", measure: "Stimulation plus physical therapy compared with physical therapy alone.", limit: "The comparison treatment differed from the diabetic neuropathy study.", source: "https://pubmed.ncbi.nlm.nih.gov/10965008/" },
+        { topic: "Leg pain after spine surgery", measure: "Burst stimulation compared with placebo in the same people.", limit: "It tested one type of stimulation in 50 people and found no clear difference in disability.", source: "https://pubmed.ncbi.nlm.nih.gov/36255427/" },
       ],
     },
     faqs: [
       {
         question: "What is a spinal cord stimulator and how does it work?",
         answer:
-          "It is an implanted device with two parts: thin leads placed in the space just outside the spinal cord, and a small battery-powered pulse generator under the skin. The leads deliver gentle electrical pulses that change how pain signals travel up the cord, so less pain reaches the brain. It does not fix the original problem; it turns down the volume on a pain signal that has not switched off on its own.",
+          "It has two main parts: thin wires placed just outside the spinal cord, and a small battery-powered device under the skin. It sends mild electrical pulses that change how pain signals are passed on. It does not repair the cause of the pain.",
       },
       {
         question: "Who is a spinal cord stimulator for?",
         answer:
-          "It is for people with persistent nerve-related pain that medication and other measures have not controlled. The conditions with the strongest trial evidence are painful diabetic neuropathy, complex regional pain syndrome, and pain that continues after spine surgery. It is a later step, not a first one, and a careful evaluation, usually including a psychological assessment, comes before the trial.",
+          "It may be an option for long-lasting nerve pain when medicines and simpler treatments have not helped enough. Trials have found benefits for painful diabetic nerve damage and complex regional pain syndrome. Results after back surgery are mixed. A 2023 Cochrane review did not support it for low back pain outside a clinical trial.",
       },
       {
         question: "What is the trial, and why does it come first?",
         answer:
-          "A temporary trial lets you assess pain and everyday activities while using the stimulator. A reduction in pain of at least 50% is a common goal. Discuss function, side effects, risks and personal goals before deciding whether to proceed.",
+          "You wear a temporary version for about a week, to see if it eases your pain and helps you do more. A common goal is at least 50% less pain. In one review, about 16% of people did not go on to an implant. A good trial cannot promise lasting relief.",
       },
       {
         question: "What is the success rate of a spinal cord stimulator, and does it wear off?",
         answer:
-          "Success rates depend on the condition, device, outcome measured and length of follow-up. Some people lose benefit over time. A helpful trial cannot predict exactly how long relief will last.",
+          "It depends on the cause of pain, the device and what the study compared it with. In one trial of painful diabetic nerve damage, 79% had at least half their pain relieved at three months, compared with 5% with usual care. Relief can fade. In a 2026 review, after three years about 12% had the device removed, and about another third had less than half their pain relieved.",
       },
       {
         question: "What are the newer types: high-frequency, burst, DRG, and closed-loop?",
         answer:
-          "Conventional stimulation replaces pain with a tingling sensation. Newer approaches aim to do better. High-frequency (10 kHz) and burst stimulation relieve pain without the tingling. Dorsal root ganglion stimulation targets a specific nerve cluster and has strong trial results in complex regional pain syndrome. Closed-loop systems read the spinal cord's own response and adjust every pulse in real time; in a blinded randomized trial they beat older open-loop devices, with the advantage holding out to three years.",
+          "High-frequency and burst stimulation can work without the tingling that older devices cause. Dorsal root ganglion (DRG) stimulation targets a small cluster of nerve cells. Closed-loop devices adjust themselves as you move. Some did better than older devices in trials, but those trials did not compare them with placebo. Ask what has been shown for your kind of pain.",
       },
       {
         question: "What are the risks?",
         answer:
-          "Because it is a surgical implant, the main risks are infection, bleeding, and leads that shift out of position and need revision; these are usually manageable but sometimes mean another procedure. Hardware can fail, and some people simply stop getting enough benefit and choose removal. The device also affects whether and how you can have an MRI later, so the type implanted and its labeling matter. Your team weighs all of this against how much the trial helped.",
+          "The main risks are infection, bleeding, nerve injury, pain near the device, and leads that move or break. Some people need another operation. In a 2026 review, 24% of people had at least one problem and 3% had a serious one. The device can also affect whether you can have an MRI.",
       },
     ],
     references: [
@@ -612,6 +613,36 @@ export const TREATMENT_ARTICLES: Article[] = [
         title:
           "Aldehri et al. – Burst vs Tonic Spinal Cord Stimulation for Chronic Neuropathic Pain: A Systematic Review and Meta-Analysis (2026)",
         url: "https://pubmed.ncbi.nlm.nih.gov/42742508/",
+      },
+      {
+        source: "Cochrane / PubMed",
+        title: "Spinal cord stimulation for low back pain",
+        url: "https://pubmed.ncbi.nlm.nih.gov/36878313/",
+      },
+      {
+        source: "JAMA / PubMed",
+        title: "Effect of Spinal Cord Burst Stimulation vs Placebo Stimulation on Disability in Patients With Chronic Radicular Pain After Lumbar Spine Surgery: A Randomized Clinical Trial",
+        url: "https://pubmed.ncbi.nlm.nih.gov/36255427/",
+      },
+      {
+        source: "JAMA Network Open / PubMed",
+        title: "Spinal Cord Stimulation vs Medical Management for Chronic Back and Leg Pain: A Systematic Review and Network Meta-Analysis",
+        url: "https://pubmed.ncbi.nlm.nih.gov/39541119/",
+      },
+      {
+        source: "JAMA Neurology / PubMed",
+        title: "Long-term Outcomes in Use of Opioids, Nonpharmacologic Pain Interventions, and Total Costs of Spinal Cord Stimulators Compared With Conventional Medical Therapy for Chronic Pain",
+        url: "https://pubmed.ncbi.nlm.nih.gov/36441532/",
+      },
+      {
+        source: "Neuromodulation / PubMed",
+        title: "Complication Rates of Spinal Cord Stimulation: A Systematic Review and Meta-Analysis",
+        url: "https://pubmed.ncbi.nlm.nih.gov/42383966/",
+      },
+      {
+        source: "Neuromodulation / PubMed",
+        title: "Long Term Pain Reduction and Explantation Rates of Spinal Cord Stimulation: A Systematic Review and Meta-Analysis",
+        url: "https://pubmed.ncbi.nlm.nih.gov/42573547/",
       },
     ],
     related: [

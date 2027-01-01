@@ -307,13 +307,13 @@ export const HUBS: Hub[] = [
       {
         title: "Spinal cord stimulation",
         blurb:
-          "The implanted stimulator, the test-first trial, success rates, the newer closed-loop devices, and the real limits.",
+          "What the trial period involves, which kinds of pain it has helped, how it compares with placebo, and the risks.",
         href: "/treatments/spinal-cord-stimulation",
       },
       {
         title: "Physical & behavioral therapies",
         blurb:
-          "The active half of pain medicine: movement as medicine, the pacing skill that ends the boom-bust cycle, and what CBT and mindfulness deliver.",
+          "What exercise, pacing, CBT, mindfulness and team programs can do for long-lasting pain, and how much they help.",
         href: "/treatments/physical-and-behavioral-therapies",
       },
       {
