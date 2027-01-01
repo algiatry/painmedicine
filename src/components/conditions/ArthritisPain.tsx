@@ -186,41 +186,47 @@ export default function ArthritisPain() {
         separately from the pain that may linger.
       </P>
 
-      <H2 id="xray-paradox">The X-ray paradox</H2>
+      <H2 id="xray-paradox">Why X-rays and pain may not match</H2>
       <P>
-        Arthritis is where imaging honesty matters as much as anywhere on
-        this site. Studies comparing knee X-rays with knee pain find the
-        two <strong>discordant in both directions</strong> – plenty of
-        rough-looking joints that feel fine, plenty of painful joints with
-        modest films. Structure is one input into pain, not a verdict; the
-        nervous system, sleep, mood, and a joint&rsquo;s inflammatory state
-        all set the volume, and in long-standing arthritis a{" "}
-        <Link href="/understanding-pain/types-of-pain" className={link}>
-          sensitized pain system
-        </Link>{" "}
-        can join the original disease. The practical upshot cuts both ways:
-        an alarming report does not doom you to the pain it seems to
-        predict, and a clean film does not mean your pain is imaginary or
-        untreatable.
+        An X-ray cannot show how much you hurt. Studies of knee arthritis have
+        found people with clear changes on X-ray and little pain. They have also
+        found people with knee pain and few changes.
+      </P>
+      <P>
+        Sleep, mood, swelling and the nervous system all affect pain. After years
+        of arthritis, the nervous system can become{" "}
+        <Link className={link} href="/understanding-pain/types-of-pain">more sensitive to pain</Link>. So a
+        worrying X-ray does not mean you will always be in pain, and a normal one
+        does not mean your pain is not real.
       </P>
 
-      <H2 id="window">The window of opportunity</H2>
+      <H2 id="window">Why early treatment matters in rheumatoid arthritis</H2>
       <P>
-        Here is why the mechanical-versus-inflammatory question carries
-        urgency. Untreated rheumatoid arthritis damages joints early, and
-        modern rheumatology has learned that starting{" "}
-        <strong>disease-modifying treatment promptly</strong>, then
-        adjusting it until the inflammation is suppressed, prevents
-        most of the destruction that once defined the disease. The
-        deformities older generations associate with rheumatoid arthritis
-        have become largely a story of the pre-treatment era. That
-        transformation only works for people who get through the door in
-        months, not years, which is exactly what the inflammatory pattern
-        above is for. Swollen, warm, symmetric small joints with long
-        morning stiffness are not a wait-and-see situation.
+        Rheumatoid arthritis can damage joints if it is not treated. Medicines
+        called <strong>disease-modifying drugs</strong> can slow or prevent that
+        damage, and they work best when started early. Your team may change your
+        treatment until the swelling is under control.
+      </P>
+      <P>
+        Do not wait to see if it passes when small joints stay swollen, warm and
+        stiff for a long time in the morning, especially on both sides. Ask for a
+        prompt appointment.
       </P>
 
       <H2 id="treatment">How arthritis pain is treated today</H2>
+      <P>
+        <strong>Osteoarthritis.</strong> Exercise is a main treatment. A 2024
+        Cochrane review of knee osteoarthritis found that it probably improves
+        movement and may ease pain slightly. Some soreness when you start is
+        common. A physical therapist can help you build up slowly. For knee or hip
+        arthritis, losing weight can also help if you weigh more than is healthy
+        for you.
+      </P>
+      <P>
+        Anti-inflammatory gels can help painful knees and hands. Other options
+        include anti-inflammatory tablets, braces, a cane and steroid injections,
+        which give short-term relief. Opioids are usually not recommended. If you or someone you love is struggling with opioid or other substance use, the SAMHSA National Helpline is free, confidential, and open 24/7 at 1-800-662-HELP (4357).
+      </P>
       <P>
         <Link className={link} href="/treatments/acetaminophen-and-nsaids#compare">
           How do ibuprofen, naproxen and acetaminophen differ?
@@ -229,79 +235,49 @@ export default function ArthritisPain() {
         your pharmacist before choosing a pain reliever.
       </P>
       <P>
-        For <strong>osteoarthritis</strong>, the guideline hierarchy
-        surprises almost everyone: the most strongly recommended treatment
-        is <strong>exercise</strong> – strengthening the muscles that
-        cushion the joint, with weight management close behind for knees and
-        hips. Movement nourishes cartilage rather than grinding it; the
-        soreness of starting is adaptation, not damage. Around that core:
-        topical anti-inflammatories first for knees and hands (relief where
-        the risks stay local), oral NSAIDs in sensible courses, steroid
-        injections for flares, honest about their short-term horizon, and
-        braces, canes, and activity tweaks that quietly earn their keep.
-        Opioids are specifically discouraged in the guidelines.
-        If you or someone you love is struggling with opioid or other substance use, the SAMHSA National Helpline is free, confidential, and open 24/7 at 1-800-662-HELP (4357). And when a
-        joint is truly end-stage, <strong>replacement</strong> is among the
-        most effective operations in all of surgery – a genuine finish line,
-        best timed with your surgeon.
+        If other treatment is not enough, <strong>joint replacement</strong> may be
+        an option. In one trial of knee replacement, people who had surgery had more
+        pain relief after a year than those who did not. They also had more serious
+        complications. Your surgeon can help you weigh the two.
       </P>
       <P>
-        For <strong>inflammatory arthritis</strong>, the deepest pain
-        relief is not a painkiller at all: it is turning off the
-        inflammation. Methotrexate and the biologic revolution that
-        followed, TNF blockers and their successors, treat the disease,
-        and the pain follows it down; anti-inflammatories bridge flares
-        while the disease-modifiers take hold. <strong>Gout</strong> is the
-        happiest version of this logic: flares are quenched with
-        anti-inflammatory treatment, and daily urate-lowering therapy can
-        make future flares, and the joint damage of untreated gout,
-        essentially preventable. Which medications, in which order, is
-        rheumatology&rsquo;s craft and your clinician&rsquo;s call; the
-        principle to hold onto is that in inflammatory disease,{" "}
-        <em>the disease is the target</em>.
+        <strong>Rheumatoid arthritis.</strong> Controlling the disease is the main
+        way to control the pain. Treatment often starts with a medicine such as
+        methotrexate. Biologic medicines are an option if that is not enough. They
+        can take weeks or months to work, so you may need something else for pain in
+        the meantime.
+      </P>
+      <P>
+        <strong>Gout.</strong> Anti-inflammatory treatment can calm an attack. If
+        attacks keep coming back, a daily medicine that lowers urate can help
+        prevent them and protect your joints.
       </P>
 
       <H2 id="whats-coming">What&rsquo;s coming</H2>
       <P>
-        Inflammatory arthritis already had its revolution; osteoarthritis is
-        still waiting for one. The field&rsquo;s open hunt is a{" "}
-        <strong>disease-modifying osteoarthritis drug</strong> – something
-        that changes the joint&rsquo;s trajectory rather than muting its
-        signal, with candidates aimed at cartilage biology and at the
-        nerve-growth-factor pathway in trials now. The{" "}
-        <Link href="/future-of-pain-medicine/pipeline" className={link}>
-          pipeline tracker
-        </Link>{" "}
-        follows them, and the{" "}
-        <Link href="/future-of-pain-medicine/biologics-and-gene-therapy" className={link}>
-          biologics story
-        </Link>{" "}
-        explains why the last attempt at that pathway taught the field so
-        much.
+        Medicines can slow rheumatoid arthritis, but no approved medicine has been
+        shown to slow osteoarthritis. Researchers are looking for one, and testing
+        new ways to ease the pain. Follow them in the{" "}
+        <Link className={link} href="/future-of-pain-medicine/pipeline">pipeline tracker</Link>, or read{" "}
+        <Link className={link} href="/future-of-pain-medicine/biologics-and-gene-therapy">what happened to an earlier group of arthritis pain drugs</Link>.
       </P>
 
-      <P>See why researchers studied <Link className={link} href="/future-of-pain-medicine/glp-1#tirzepatide">tirzepatide alongside psoriatic arthritis treatment</Link> and what improved.</P>
+<P>See why researchers studied <Link className={link} href="/future-of-pain-medicine/glp-1#tirzepatide">tirzepatide alongside psoriatic arthritis treatment</Link> and what improved.</P>
 
       <P>
         <Link className={link} href="/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain#joint">Compare joint stiffness with muscle soreness and nerve pain</Link>
       </P>
 
-      <H2 id="specialist">When to bring in a specialist</H2>
+      <H2 id="specialist">When to see a specialist</H2>
       <P>
-        The inflammatory pattern buys a prompt <strong>rheumatology</strong>{" "}
-        referral – that is the specialty that owns the window of
-        opportunity. For osteoarthritis that keeps hurting despite
-        exercise-first care, or arthritis pain that has outgrown its joint,{" "}
-        <Link href="/what-is-pain-medicine" className={link}>
-          pain medicine
-        </Link>{" "}
-        adds the next layer: injections done with imaging guidance,
-        radiofrequency options for selected joints, and treatment of the
-        sensitized pain system itself.{" "}
-        <Link href="/find-help" className={link}>
-          Finding pain care near you
-        </Link>{" "}
-        explains how to navigate both doors.
+        If you may have rheumatoid arthritis or another inflammatory type, ask for
+        a prompt referral to a <strong>rheumatologist</strong>.
+      </P>
+      <P>
+        For osteoarthritis that still hurts after exercise and other first steps,
+        ask about <Link className={link} href="/what-is-pain-medicine">pain medicine</Link>. A specialist can offer injections, a nerve treatment called
+        radiofrequency ablation for some joints, and help for a sensitive nervous
+        system. <Link className={link} href="/find-help">Finding pain care near you</Link> explains how to get there.
       </P>
     </div>
   );

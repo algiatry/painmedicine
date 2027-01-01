@@ -162,12 +162,12 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         question: "What causes sciatica?",
         answer:
-          "About 90% of sciatica comes from a herniated disc compressing and chemically irritating one of the nerve roots in the lower spine that merge to form the sciatic nerve. Less common causes include spinal stenosis (age-related narrowing of the nerve passages), spondylolisthesis (a slipped vertebra), and, rarely, irritation of the nerve further down its course. The pain is felt in the leg, but the problem almost always sits at the spine.",
+          "The most common cause is a herniated disc that presses on a nerve root in the lower back and can inflame it. Other causes are spinal stenosis, which narrows the space around the nerves, and a bone in the spine that has slipped forward. Less often, the nerve is irritated outside the spine. You feel the pain in your leg, but the problem is usually in your back.",
       },
       {
         question: "How long does sciatica take to go away?",
         answer:
-          "Most episodes improve substantially within four to six weeks, and the majority resolve within about three months without surgery. That said, recovery is not always linear, a minority of cases persist longer, and worsening weakness or numbness at any point deserves prompt medical attention rather than more waiting.",
+          "Most people improve within a few weeks to a few months without surgery. For some it lasts longer, and it can come back. See a clinician if it is not improving after a few weeks, is getting worse or stops you doing normal activities. Some signs need emergency care: worsening leg weakness, pain down both legs, groin numbness, or new bladder or bowel trouble.",
       },
       {
         question: "Can a herniated disc heal on its own?",
@@ -177,12 +177,12 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         question: "Do I need surgery for sciatica?",
         answer:
-          "Usually not. In a landmark randomized trial, early surgery relieved leg pain faster than continued conservative care, but by one year both groups had recovered at essentially the same high rate. Surgery earns its place for specific situations: progressive or severe leg weakness, signs of cauda equina syndrome (an emergency), or disabling pain that has not responded to months of well-run non-surgical care. Whether faster relief is worth an operation's risks is a personal decision to make with your clinicians.",
+          "Most people do not. In one trial of people with severe sciatica, early surgery eased leg pain faster, but after a year 95% of both groups said they had recovered. Of those who waited, 39% had surgery in the end. Surgery may be an option if severe pain does not improve with other care. Worsening leg weakness, groin numbness, or bladder or bowel trouble needs emergency assessment.",
       },
       {
         question: "How can I tell sciatica from ordinary back pain?",
         answer:
-          "The signature of sciatica is leg-dominant pain: it radiates below the knee, often into the foot, and feels electric, burning, or shooting rather than achy. Numbness or tingling may trace the same line, and coughing or sneezing can fire it. Ordinary low back pain stays centered on the back. Clinicians confirm the picture with the story, a nerve exam, and tests like the straight-leg raise; imaging is reserved for red flags or when results would change the plan.",
+          "With sciatica, the leg often hurts more than the back. The pain may run below the knee and feel electric, burning or shooting. You may also have numbness or tingling, and coughing or sneezing can make it worse. Ordinary back pain mostly stays in the back. A clinician can usually tell by asking about your symptoms and examining you. Most people do not need a scan right away.",
       },
     ],
     references: [
@@ -222,6 +222,16 @@ export const CONDITION_ARTICLES: Article[] = [
         source: "NIH / MedlinePlus",
         title: "Sciatica – patient information",
         url: "https://medlineplus.gov/sciatica.html",
+      },
+      {
+        source: "Cochrane / PubMed",
+        title: "Oliveira et al. – Epidural corticosteroid injections for lumbosacral radicular pain",
+        url: "https://pubmed.ncbi.nlm.nih.gov/32271952/",
+      },
+      {
+        source: "Cochrane / PubMed",
+        title: "Rasmussen-Barr et al. – Non-steroidal anti-inflammatory drugs for sciatica",
+        url: "https://pubmed.ncbi.nlm.nih.gov/27743405/",
       },
     ],
     related: [
@@ -302,7 +312,7 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         question: "What causes neuropathic pain?",
         answer:
-          "Anything that injures sensory nerves or their pathways. The most common causes are diabetes (the leading cause of peripheral neuropathy), shingles (postherpetic neuralgia), chemotherapy, nerve compression or injury, including sciatica, and alcohol-related and inherited neuropathies. Central causes include stroke, multiple sclerosis, and spinal cord injury. Sometimes no cause is found even after a careful workup; that is common and does not make the pain less real.",
+          "Damage or disease that affects the nerves, spinal cord or brain. Diabetes is the most common cause of nerve damage in the feet and hands. Other causes include shingles, some chemotherapy medicines, a pressed nerve (as in sciatica), heavy alcohol use, low vitamin B12 and inherited conditions. A stroke, multiple sclerosis or a spinal cord injury can also cause it. Sometimes no cause is found. That does not make the pain less real.",
       },
       {
         question: "Why do my feet burn at night?",
@@ -363,6 +373,11 @@ export const CONDITION_ARTICLES: Article[] = [
         source: "IASP",
         title: "IASP Terminology – neuropathic pain definition",
         url: "https://www.iasp-pain.org/resources/terminology/",
+      },
+      {
+        source: "NHS",
+        title: "Peripheral neuropathy",
+        url: "https://www.nhs.uk/conditions/peripheral-neuropathy/",
       },
     ],
     related: [
@@ -435,27 +450,27 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         question: "Is migraine just a bad headache?",
         answer:
-          "No. Migraine is a neurological disease with a strong genetic basis, and the headache is only one phase of an attack that also brings sensory amplification (light, sound, and smell become painful), nausea, thinking changes, and often a day of “hangover” afterward. The Global Burden of Disease studies rank migraine second among all causes of disability worldwide, and first among young women. Taking it seriously is not dramatizing; it is reading the data.",
+          "No. Migraine is a condition of the brain and nerves, and the headache is only one part of an attack. You may also have nausea, trouble thinking, and pain or discomfort from light, sound or smells. Many people feel drained the next day. In a 2019 worldwide study, migraine was the second leading cause of disability, and the first among young women.",
       },
       {
         question: "What causes migraine?",
         answer:
-          "An inherited tendency toward a hypersensitive brain, plus an attack mechanism science can now trace: the trigeminal nerve, the head's main sensory nerve, activates and releases CGRP, a peptide that inflames the brain's pain-sensitive coverings and drives the throbbing pain. Attacks often begin in deep brain regions like the hypothalamus hours before any pain, which is why warning symptoms such as yawning and cravings arrive first. Triggers matter, but they act on this underlying biology – they are sparks, not the engine.",
+          "The exact cause is not fully known, but migraine often runs in families. During an attack, a nerve that carries feeling from the head and face becomes active and releases a chemical messenger called CGRP, which helps drive the pain. Stress, poor sleep, skipped meals or hormone changes can set off an attack in some people. Early signs such as yawning or cravings can start hours before the pain.",
       },
       {
         question: "What is a migraine aura, and how do I know it isn't a stroke?",
         answer:
-          "Aura is a slow electrical wave moving across the brain's surface, experienced by about one in three people with migraine, most often as shimmering zigzags or blind spots that can spread gradually and then fade. An individual aura symptom typically lasts 5 to 60 minutes, though some can last longer. Timing alone cannot reliably distinguish aura from stroke. Any first-ever aura, aura that includes weakness or trouble speaking, or a sudden thunderclap headache deserves emergency evaluation – this is one place not to self-diagnose.",
+          "Aura is a set of short-lived symptoms that about one in three people with migraine get. Many see zigzag lines or a blind spot that slowly spreads and fades. Each symptom usually lasts 5 to 60 minutes, though some last longer. You cannot reliably tell aura from a stroke by timing alone. Get emergency care for a first aura, for weakness or trouble speaking, or for a sudden, severe headache.",
       },
       {
         question: "Can taking painkillers make migraine worse?",
         answer:
-          "Yes – this is the medication-overuse trap, and it is one of the most important facts in headache medicine. Using acute pain relievers on too many days per month, over months, can convert episodic migraine into a near-daily headache that the same medications no longer help. It happens with ordinary painkillers as well as migraine-specific ones. If you are reaching for relief more days than not, that is not a willpower problem – it is a recognized, treatable condition to bring to a clinician.",
+          "Yes. Taking headache medicine on too many days can lead to more headaches. This is called medication-overuse headache. The usual mark is 10 or more days a month for triptans, opioids or combination painkillers, or 15 or more for acetaminophen or anti-inflammatory medicines, for over three months. It is not your fault, and it can be treated. Talk to your clinician before you stop a medicine you take often.",
       },
       {
         question: "What are the new migraine treatments?",
         answer:
-          "Migraine is pain medicine's biggest recent success story. The CGRP era began in 2018: monoclonal antibodies given monthly or quarterly to prevent attacks, followed by gepants – CGRP-blocking tablets, some usable both to treat an attack and to prevent the next ones, and lasmiditan, an acute option without triptans' vascular constraints. None is universal, but for many people these drugs, the first ever designed from migraine's own mechanism to prevent it, have changed what living with migraine means. Whether one fits you is a conversation for your clinician.",
+          "Since 2018, several medicines that block CGRP, a messenger involved in migraine pain, have been approved. Antibodies are given by injection or infusion to prevent attacks. Gepants are used to treat an attack, and some can also prevent them. Another newer medicine, lasmiditan, treats attacks without narrowing blood vessels the way triptans can. They do not work for everyone. Your clinician can help you compare benefits and risks.",
       },
     ],
     references: [
@@ -496,6 +511,21 @@ export const CONDITION_ARTICLES: Article[] = [
         source: "NIH / MedlinePlus",
         title: "Migraine – patient information",
         url: "https://medlineplus.gov/migraine.html",
+      },
+      {
+        source: "Nat Rev Neurol / PubMed",
+        title: "Global epidemiology of migraine and its implications for public health and health policy",
+        url: "https://pubmed.ncbi.nlm.nih.gov/36693999/",
+      },
+      {
+        source: "Nat Rev Neurol / PMC",
+        title: "Diagnosis and management of migraine in ten steps",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8321897/",
+      },
+      {
+        source: "NEJM / PubMed",
+        title: "Ashina et al. – A Monoclonal Antibody to PACAP for Migraine Prevention",
+        url: "https://pubmed.ncbi.nlm.nih.gov/39231342/",
       },
     ],
     related: [
@@ -611,6 +641,21 @@ export const CONDITION_ARTICLES: Article[] = [
         source: "NHS",
         title: "Joint pain – when to get urgent help",
         url: "https://www.nhs.uk/symptoms/joint-pain/",
+      },
+      {
+        source: "Cochrane / PubMed",
+        title: "Lawford et al. – Exercise for osteoarthritis of the knee",
+        url: "https://pubmed.ncbi.nlm.nih.gov/39625083/",
+      },
+      {
+        source: "NEJM / PubMed",
+        title: "Skou et al. – A Randomized, Controlled Trial of Total Knee Replacement",
+        url: "https://pubmed.ncbi.nlm.nih.gov/26488691/",
+      },
+      {
+        source: "NHS",
+        title: "Rheumatoid arthritis – treatment",
+        url: "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/",
       },
     ],
     related: [

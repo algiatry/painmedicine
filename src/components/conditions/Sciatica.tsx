@@ -32,88 +32,72 @@ export default function Sciatica() {
   return (
     <div>
       <P>
-        Sciatica is not a disease – it is a description, and a precise one:
-        pain running along the territory of the sciatic nerve, the largest
-        nerve in the body, from the lower back or buttock down the back of
-        the leg. People who have had it rarely need the definition. The pain
-        has a character all its own – electric, shooting, sometimes
-        breathtaking, and it obeys a line, tracing the leg like a wire. That
-        line is the clue to everything else on this page.
+        Sciatica is pain that starts in the lower back or buttock and runs down the
+        leg. It can feel sharp, burning or like an electric shock. Most people get
+        better over weeks to months without surgery. A few signs need emergency care.
       </P>
 
       <KeyTakeaways
         items={[
-          <>In roughly <strong>nine cases out of ten</strong>, a herniated disc presses on a nerve root where it leaves the spinal canal.</>,
-          <>The leg is where sciatica is felt, <strong>not where it lives</strong> – treating the leg misses the address.</>,
-          <>In one review, <strong>96%</strong> of free disc fragments shrank and <strong>43%</strong> disappeared completely.</>,
-          <>Most episodes improve substantially within <strong>four to six weeks</strong> and resolve within about three months.</>,
+          <>A <strong>herniated disc</strong> pressing on a nerve in the lower back is the most common cause.</>,
+          <>Most people improve within <strong>a few weeks to a few months</strong>. It can last longer or come back.</>,
+          <>Keep moving as much as you can. <strong>Medicines often help less than people expect.</strong></>,
+          <>Pain down <strong>both legs</strong>, groin numbness, or new bladder or bowel trouble is an emergency.</>,
         ]}
       />
 
       <H2 id="where-it-starts">Where sciatica starts</H2>
       <PathFigure />
       <P>
-        The sciatic nerve is built from nerve roots that exit the lowest
-        levels of the spine and merge in the pelvis before traveling down the
-        leg. And that is where sciatica almost always begins: in roughly{" "}
-        <strong>nine cases out of ten</strong>, a herniated disc is pressing
-        on one of those roots where it leaves the spinal canal. Less often
-        the culprit is spinal stenosis – an age-related narrowing of the
-        nerve&rsquo;s exit passages, or a vertebra that has slipped forward
-        on its neighbor. Rarely, the nerve is irritated further along its
-        course. The practical point is counterintuitive and important:{" "}
-        <strong>the leg is where sciatica is felt, not where it lives</strong>.
-        Treating the leg misses the address.
+        The sciatic nerve is formed by nerve roots that leave the lower spine and join
+        together. It then runs down the back of each leg. The pain is in your leg, but
+        the problem is usually in your back.
+      </P>
+      <P>
+        The most common cause is a <strong>herniated disc</strong>. This is when the
+        soft center of a disc pushes out and presses on a nerve root. Other causes are{" "}
+        <Link className={link} href="/conditions/spinal-stenosis">spinal stenosis</Link>, which narrows the space
+        around the nerves, and a bone in the spine that has slipped forward. Less
+        often, the nerve is irritated outside the spine.
       </P>
 
-      <H2 id="pinch-plus-fire">Why it hurts: pinch plus fire</H2>
+      <H2 id="pinch-plus-fire">Why it hurts</H2>
       <P>
-        For decades sciatica was explained as pure mechanics – a disc
-        physically squashing a nerve. The modern picture is richer. Herniated
-        disc material does press, but it also <em>leaks</em>: the disc&rsquo;s
-        inner core is chemically inflammatory, and when it escapes it bathes
-        the nerve root in irritant molecules that make the nerve fire at
-        provocations it would normally ignore. This is why imaging finds disc
-        herniations in plenty of people with no pain at all (compression
-        without inflammation can be silent) and why a modest-looking
-        herniation can hurt ferociously. It also explains sciatica&rsquo;s
-        character: this is{" "}
-        <Link href="/understanding-pain/types-of-pain" className={link}>
-          neuropathic pain
-        </Link>{" "}
-        – pain from an irritated nerve itself, which is why it burns and
-        shoots rather than aches, and why it answers to different treatments
-        than ordinary back pain.
+        Pressure is only part of it. Material from inside a disc can also inflame the
+        nerve root. An inflamed nerve can send pain signals very easily.
+      </P>
+      <P>
+        This helps explain why some people have a herniated disc on a scan and no pain,
+        while a small one can hurt a lot. It is a type of{" "}
+        <Link className={link} href="/understanding-pain/types-of-pain">nerve pain</Link>, which is why it can burn
+        or shoot.
       </P>
 
       <H2 id="recognizing">How clinicians recognize it</H2>
       <P>
-        The diagnosis usually rests on the story and the exam, not the
-        scanner. Leg-dominant pain radiating below the knee is the core
-        feature; which line it follows tells the examiner which root is
-        involved – pain into the big toe and the top of the foot points to
-        one level, pain along the outer foot and calf to another. Numbness
-        and tingling trace the same map, coughing or sneezing can fire the
-        pain, and raising the straightened leg while lying down, the
-        straight-leg-raise test, stretches the inflamed root and reproduces
-        it. Imaging is not needed to recognize sciatica; per the same logic
-        as{" "}
-        <Link href="/conditions/low-back-pain" className={link}>
-          low back pain
-        </Link>
-        , scans are reserved for red flags, significant weakness, or the
-        point where their result would change the plan.
+        Your clinician will ask where the pain goes and examine you. With sciatica, leg
+        pain is often worse than back pain and may go below the knee. You may also have
+        numbness or tingling. Coughing or sneezing can make it worse.
+      </P>
+      <P>
+        The path of the pain can show which nerve root is affected. Your clinician may
+        raise your straight leg while you lie down, to see if that brings on the pain.
+      </P>
+      <P>
+        Most people do not need a scan right away. As with{" "}
+        <Link className={link} href="/conditions/low-back-pain">low back pain</Link>, scans are mainly for
+        emergency signs, marked weakness, or when the result would change your
+        treatment.
       </P>
 
       <H2 id="disappearing-disc">How often do herniated discs shrink?</H2>
       <ResorptionFigure />
       <P>
-        A disc fragment can get smaller without disappearing. In the review,{" "}
-        <strong>96%</strong> of free fragments shrank and <strong>43%</strong>
-        {" "}disappeared completely. For extrusions, the corresponding figures
-        were <strong>70%</strong> and <strong>15%</strong>. The smaller group
-        is included in the larger one. These scans cannot tell you how soon
-        your symptoms will improve.
+        Many do. In one review, <strong>96%</strong> of disc pieces that had broken
+        off got smaller on later scans, and <strong>43%</strong> disappeared. When the
+        disc had pushed out but was still attached, <strong>70%</strong> got smaller
+        and <strong>15%</strong> disappeared. Smaller bulges were less likely to
+        shrink. A scan cannot tell you how soon you will feel better.
       </P>
 
       <H2 id="red-flags">When is sciatica an emergency?</H2>
@@ -135,34 +119,33 @@ export default function Sciatica() {
 
       <H2 id="treatment">How sciatica is treated today</H2>
       <P>
-        The first-line playbook is patience with structure: stay as active as
-        the pain reasonably allows, keep walking, and let the biology above
-        do its work. Most sciatica eases with time. The medication picture is humbler than most people
-        expect. Ordinary anti-inflammatory painkillers help some people but
-        have surprisingly thin trial evidence for sciatica specifically, and
-        in a rigorous randomized trial, pregabalin, a mainstay for other
-        nerve pain, worked no better than placebo for sciatica while causing
-        more dizziness. Clinicians still use{" "}
-        <Link href="/treatments/medications-for-pain" className={link}>
-          nerve-pain medications
-        </Link>{" "}
-        case by case, but nobody should feel like a failure when pills
-        underwhelm; for this condition, they often do.
+        <strong>Keep moving.</strong> Carry on with normal activities as much as you
+        can, and start gentle exercise when you are able.
       </P>
       <P>
-        When pain is severe or persistent, an epidural steroid injection can
-        deliver anti-inflammatory medication directly to the inflamed root –
-        trials show modest, mostly short-term relief, which can still matter
-        if it carries you through the worst weeks. And then there is surgery,
-        where a landmark randomized trial produced one of the most useful
-        results in spine medicine: early microdiscectomy relieved leg pain{" "}
-        <strong>faster</strong> than continued conservative care, but by one
-        year, <strong>both groups had recovered at essentially the same
-        rate</strong>. These group results cannot predict your recovery.
-        If pain remains disabling, discuss the possible benefit of earlier relief,
-        surgical risks and expected recovery time with your care team.
+        <strong>Medicines</strong> often help less than people expect. A Cochrane
+        review could not show that anti-inflammatory medicines ease sciatica pain
+        better than placebo, and it rated the evidence very low quality. In another
+        trial, pregabalin worked no better than placebo and caused more dizziness.
+        Your clinician may still suggest{" "}
+        <Link className={link} href="/treatments/medications-for-pain">a nerve pain medicine</Link>. If it does not
+        help, tell them.
+      </P>
+      <P>
+        <strong>Steroid injections</strong> near the nerve probably ease leg pain a
+        little in the short term. The average benefit was about 5 points on a
+        100-point scale.
+      </P>
+      <P>
+        <strong>Surgery</strong> can relieve leg pain faster. In one trial, people with
+        severe sciatica had either early surgery or continued care without it. After a
+        year, 95% of both groups said they had recovered. But 39% of the group that
+        waited had surgery in the end. Talk with your care team about how much faster
+        relief matters to you, and about the risks.
+      </P>
+      <P>
         The <a href="#red-flags" className={link}>emergency signs above</a>{" "}
-        need immediate assessment.
+        need care right away.
       </P>
 
       <P>

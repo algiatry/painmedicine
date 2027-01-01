@@ -75,61 +75,57 @@ export default function Migraine({ article }: { article: Article }) {
       <H2 id="phases">An attack is more than a headache</H2>
       <PhasesFigure />
       <P>
-        A migraine attack is a sequence, and the headache is its loudest
-        middle chapter. Many attacks announce themselves a day early in the{" "}
-        <strong>prodrome</strong> (yawning, food cravings, mood shifts,
-        neck stiffness) driven by deep brain regions like the hypothalamus
-        waking up first. About one in three people then experience{" "}
-        <strong>aura</strong>: a slow electrical wave crossing the
-        brain&rsquo;s surface, felt most often as shimmering zigzags or a
-        growing blind spot. Visual symptoms can spread gradually. An
-        individual aura symptom typically lasts 5 to 60 minutes, though some
-        can last longer. The <strong>headache phase</strong> brings the signature:
-        throbbing, often one-sided pain lasting hours to days, with a
-        nervous system so amplified that light, sound, smells, and ordinary
-        movement all hurt. And then the <strong>postdrome</strong> – the
-        migraine hangover of fog and fatigue that costs many people another
-        day. The prodrome hides a useful insight: some famous
-        &ldquo;triggers&rdquo; are really early symptoms. Craving chocolate
-        may not cause the attack; the attack, already underway, may be
-        causing the craving.
+        An attack can have up to four phases. You may not have all of them.
       </P>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>
+          <strong>Prodrome:</strong> early signs, such as yawning, food cravings,
+          mood changes or a stiff neck. They can start hours or even a day or more
+          before the headache.
+        </li>
+        <li>
+          <strong>Aura:</strong> about one in three people get this. Many see zigzag
+          lines or a blind spot that slowly spreads. Each symptom usually lasts 5 to
+          60 minutes, though some last longer.
+        </li>
+        <li>
+          <strong>Headache:</strong> often throbbing and on one side, lasting hours
+          to days. Light, sound, smells and movement can make it worse.
+        </li>
+        <li>
+          <strong>Postdrome:</strong> tiredness and trouble thinking clearly after
+          the pain eases. It can last up to a day.
+        </li>
+      </ul>
 
-      <H2 id="engine">The engine: a nerve, a peptide, a sensitive brain</H2>
+      <H2 id="engine">What happens in the brain and nerves</H2>
       <EngineFigure />
       <P>
-        For most of a century migraine was blamed on blood vessels
-        stretching. The modern picture is neurological. The inherited part
-        is a brain whose sensory networks sit closer to their tipping point.
-        The attack part is traceable: the <strong>trigeminal nerve</strong>
-        (the great sensory nerve of the head) activates and releases{" "}
-        <strong>CGRP</strong>, a peptide that inflames the brain&rsquo;s
-        pain-sensitive coverings and drives the throbbing, movement-hating
-        pain, while brainstem and thalamic circuits amplify every other
-        sense. That specificity is the story: CGRP is not a metaphor but a
-        molecule, and blocking it works, the arc told in full in{" "}
-        <Link href="/future-of-pain-medicine/biologics-and-gene-therapy" className={link}>
-          biologics &amp; gene-targeted therapy
-        </Link>
-        .
+        Migraine is a condition of the brain and nerves. It often runs in families.
+        During an attack, the <strong>trigeminal nerve</strong>, which carries
+        feeling from the head and face, becomes active. It releases a chemical
+        messenger called <strong>CGRP</strong> that helps drive the pain.
+      </P>
+      <P>
+        Some newer medicines work by blocking CGRP. Read{" "}
+        <Link className={link} href="/future-of-pain-medicine/biologics-and-gene-therapy">how these medicines were developed</Link>.
       </P>
 
-      <H2 id="triggers">Triggers</H2>
+      <H2 id="triggers">What can trigger an attack?</H2>
       <P>
-        Trigger lists are where migraine advice usually goes to die:
-        everything from weather to wine gets blamed, and patients end up
-        policing their lives. The evidence supports a humbler model:
-        triggers are probabilistic, they stack, and they act on a brain
-        whose threshold is already set by sleep, stress, hormones, and
-        routine. The highest-yield moves are unglamorous:{" "}
-        <strong>regularity</strong> (of sleep, meals, hydration, caffeine,
-        and exercise) raises the threshold an attack has to clear.{" "}
-        <Link href="/understanding-pain/pain-and-sleep" className={link}>
-          Sleep
-        </Link>{" "}
-        earns special mention: it is one of the few levers with mechanism
-        and evidence on its side. A diary can help you spot patterns.
-        Something that seems to trigger an attack may actually be an early symptom.
+        Common triggers include stress, too much or too little sleep, skipped meals,
+        hormone changes and bright light. Triggers differ from person to person, and
+        the same one may not cause an attack every time.
+      </P>
+      <P>
+        You do not need to avoid everything on a list. Start with a regular routine
+        for meals, exercise and{" "}
+        <Link className={link} href="/understanding-pain/pain-and-sleep">sleep</Link>. A diary can help you see
+        patterns.
+      </P>
+      <P>
+        Some “triggers” may be early signs of an attack. If you crave chocolate
+        before a headache, the craving may be part of the migraine, not the cause.
       </P>
 
       <H2 id="diagnosis">How is migraine diagnosed? When is a headache an emergency?</H2>
@@ -181,15 +177,12 @@ export default function Migraine({ article }: { article: Article }) {
 
       <H2 id="whats-coming">What&rsquo;s coming</H2>
       <P>
-        The CGRP era proved that decoding a mechanism yields drugs; the
-        field is now working the next peptides, with{" "}
-        <strong>PACAP</strong>-blocking antibodies furthest along in trials
-        for people CGRP drugs miss. The{" "}
-        <Link href="/future-of-pain-medicine/pipeline" className={link}>
-          pipeline tracker
-        </Link>{" "}
-        follows the candidates; migraine research remains the clearest
-        demonstration in all of pain medicine that the frontier pays out.
+        Researchers are testing medicines that block another messenger, called{" "}
+        <strong>PACAP</strong>. In an early trial, one given by IV reduced migraine
+        days a little more than placebo over four weeks. Larger trials are planned or
+        under way. It is not approved. The{" "}
+        <Link className={link} href="/future-of-pain-medicine/pipeline">pipeline tracker</Link> follows new pain
+        treatments.
       </P>
 
       <P>See how researchers used headache diaries to <Link className={link} href="/future-of-pain-medicine/psychedelics#headaches">compare psilocybin with an active placebo</Link>.</P>
@@ -228,20 +221,13 @@ export default function Migraine({ article }: { article: Article }) {
         <Link className={link} href="/future-of-pain-medicine/mitochondria#migraine">How many people had fewer attacks with CoQ10?</Link>
       </P>
 
-      <H2 id="specialist">When to bring in a specialist</H2>
+      <H2 id="specialist">When to see a specialist</H2>
       <P>
-        If migraine is costing you multiple days a month despite a fair
-        acute-treatment plan, if prevention has never been discussed, or if
-        you suspect the medication-overuse trap has already closed,
-        that is the moment for{" "}
-        <Link href="/what-is-pain-medicine" className={link}>
-          specialist care
-        </Link>
-        : headache medicine and pain medicine both live here.{" "}
-        <Link href="/find-help" className={link}>
-          Finding pain care near you
-        </Link>{" "}
-        explains how to start looking.
+        Ask about{" "}
+        <Link className={link} href="/what-is-pain-medicine">specialist care</Link> if migraine still costs you
+        several days a month, if no one has talked with you about prevention, or if
+        you take medicine for headaches on many days. A headache or pain specialist
+        can help. <Link className={link} href="/find-help">Finding pain care near you</Link> explains how to start looking.
       </P>
     </div>
   );

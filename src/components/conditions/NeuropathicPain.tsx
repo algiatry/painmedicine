@@ -68,60 +68,58 @@ export default function NeuropathicPain({ article }: { article: Article }) {
         Learn what to try when pain wakes you and when to get help.
       </P>
 
-      <H2 id="feet-first">Why feet first</H2>
+      <H2 id="feet-first">Why it often starts in the feet</H2>
       <StockingGloveFigure />
       <P>
-        The nerves serving your toes are the longest cells in your body –
-        single fibers running from the spine to the foot. Length is
-        vulnerability: a nerve struggling metabolically fails from its
-        farthest tip backward, the way a city&rsquo;s outermost suburbs lose
-        power first. So peripheral neuropathy classically announces itself in
-        the toes and soles: burning, tingling, numbness, often worst at
-        night, and creeps upward, with the hands joining once the damage
-        reaches nerves of <em>their</em> length. <strong>Diabetes</strong> is
-        the leading cause of this pattern in the developed world. But the
-        list is long: shingles can leave lasting nerve pain in its wake
-        (postherpetic neuralgia), chemotherapy agents injure nerve endings,
-        alcohol and B-vitamin deficiency take their toll, compression does it
-        locally –{" "}
-        <Link href="/conditions/sciatica" className={link}>
-          sciatica
-        </Link>{" "}
-        is neuropathic pain of a single nerve root, and central causes like
-        stroke, multiple sclerosis, and spinal cord injury generate it from
-        inside the cord and brain. And in a meaningful minority, a careful
-        workup finds no cause at all. That is frustrating, common, and not a
-        verdict on the pain&rsquo;s reality.
+        The nerves that reach your toes are the longest in your body. When an
+        illness affects many nerves, the longest are often damaged first. Burning,
+        tingling or numbness may start in the toes and soles, then move up the legs.
+        The hands may be affected later.
       </P>
-
-      <H2 id="recognizing">How it&rsquo;s recognized</H2>
       <P>
-        The diagnosis starts with vocabulary: burning, shooting, electric,
-        pins and needles are pointing words, and with geography: neuropathic
-        pain lives in nerve territory, whether a stocking, a single root&rsquo;s
-        line down a leg, or a band of old shingles rash. The exam maps where
-        sensation is heightened, lost, or both. Testing then works backward
-        toward a cause: nerve-conduction studies assess the large, insulated
-        fibers; a small skin biopsy can count the small fibers those studies
-        miss; and blood work screens the treatable drivers: glucose,
-        vitamin B12, thyroid, and others. The cause hunt matters, because
-        the most effective move against neuropathic pain is often aimed at the cause
-        rather than the pain.
+        <strong>Diabetes</strong> is the most common cause of this pattern. Others
+        include some chemotherapy medicines, heavy alcohol use over many years and
+        low vitamin B12. Sometimes no cause is found, even after careful testing.
+        That does not make the pain less real.
       </P>
-
-      <H2 id="prompt-care">When to move quickly</H2>
       <P>
-        Most neuropathy evolves slowly, but some presentations deserve
-        prompt medical attention: weakness that is new or spreading,
-        symptoms advancing over days rather than months, trouble with
-        balance out of proportion to numbness, or autonomic signs like
-        fainting on standing. And numbness itself carries a quiet danger –
-        feet that cannot feel are feet that get injured without noticing,
-        which is why foot care and regular checks are a standing part of
-        diabetic neuropathy care, pain or no pain.
+        Nerve pain can also affect one area. A pressed nerve in the back can cause{" "}
+        <Link className={link} href="/conditions/sciatica">sciatica</Link>. Shingles can leave pain where the
+        rash was. A stroke, multiple sclerosis or a spinal cord injury can cause
+        nerve pain too.
       </P>
 
-      <AnswerFirst blocks={article.answerFirst} id="treatment" />
+      <H2 id="recognizing">How it&rsquo;s diagnosed</H2>
+      <P>
+        Your clinician will ask what the pain feels like and where it is. Burning,
+        shooting, electric shocks and pins and needles can all point to a nerve. They
+        will also check where you feel too much, too little or nothing at all.
+      </P>
+      <P>
+        Blood tests can look for causes such as diabetes and low vitamin B12. You may
+        also have a <strong>nerve conduction test</strong>. It checks large nerve
+        fibers, so it can be normal when only small fibers are damaged. A small skin
+        sample can help in that case. Finding the cause matters, because some causes
+        can be treated.
+      </P>
+
+      <H2 id="prompt-care">When to get help quickly</H2>
+      <P>
+        Nerve damage often develops slowly. Get medical help promptly if you have:
+      </P>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>new or spreading weakness</li>
+        <li>symptoms that get worse over days, not months</li>
+        <li>new trouble with balance</li>
+        <li>fainting when you stand up</li>
+        <li>a wound on a numb foot that is not healing</li>
+      </ul>
+      <P>
+        If your feet are numb, you can hurt them without noticing. Check them every
+        day, and ask about regular foot checks if you have diabetes.
+      </P>
+
+<AnswerFirst blocks={article.answerFirst} id="treatment" />
       <EvidenceTable table={article.studyTable} />
       <P>
         <Link href="/treatments/antidepressants-and-anticonvulsants#compare" className={link}>
@@ -143,32 +141,26 @@ export default function NeuropathicPain({ article }: { article: Article }) {
         If you or someone you love is struggling with opioid or other substance use, the SAMHSA National Helpline is free, confidential, and open 24/7 at 1-800-662-HELP (4357).
       </P>
       <P>
-        For painful diabetic neuropathy, high-frequency{" "}
-        <strong>spinal cord stimulation</strong> was tested in a randomized
-        trial against continued medical management: about eight in ten
-        stimulator patients achieved substantial relief at six months,
-        versus roughly one in twenty with medication alone – among the
-        clearest device results in pain medicine, and the reason neuropathic
-        pain is now a leading destination for{" "}
-        <Link href="/future-of-pain-medicine/neuromodulation" className={link}>
-          neuromodulation
-        </Link>
-        .
+        <strong>Spinal cord stimulation</strong> uses a small implanted device to
+        change pain signals. One trial tested it in people with painful diabetic
+        nerve damage who had not had enough relief from medicines. After three
+        months, 79% of people with the device had at least half their pain relieved.
+        With usual care alone, it was 5%.
+      </P>
+      <P>
+        Everyone in the trial knew which treatment they had, which can affect how
+        people rate their pain. The device also needs surgery, and 2% had it removed
+        because of infection. Learn more about{" "}
+        <Link className={link} href="/future-of-pain-medicine/neuromodulation">neuromodulation</Link>.
       </P>
 
       <H2 id="whats-coming">What&rsquo;s coming</H2>
       <P>
-        Neuropathic pain sits at the center of the field&rsquo;s most
-        exciting science, because its mechanism names its target: the sodium
-        channels that make damaged nerves fire. The first selective
-        sodium-channel blocker reached patients in 2025 for acute pain, and
-        successors aimed squarely at nerve pain are in trials – alongside
-        gene-targeted approaches to the channel that, when mutated, can
-        abolish or ignite pain on its own. The{" "}
-        <Link href="/future-of-pain-medicine/pipeline" className={link}>
-          pipeline tracker
-        </Link>{" "}
-        follows all of it.
+        Damaged nerves send pain signals through tiny gates called sodium channels.
+        A medicine that blocks one of these gates was approved in 2025, but for
+        short-term pain, not nerve pain. Researchers are testing similar medicines
+        for nerve pain. The{" "}
+        <Link className={link} href="/future-of-pain-medicine/pipeline">pipeline tracker</Link> follows them.
       </P>
 
       <P><Link className={link} href="/treatments/cannabis-and-cannabinoids#evidence">How much nerve pain relief did THC and CBD trials find?</Link></P>
@@ -180,21 +172,12 @@ export default function NeuropathicPain({ article }: { article: Article }) {
         <Link className={link} href="/understanding-pain/nerve-pain-vs-muscle-pain-vs-joint-pain#nerve">How nerve pain differs from muscle and joint pain</Link>
       </P>
 
-      <H2 id="specialist">When to bring in a specialist</H2>
+      <H2 id="specialist">When to see a specialist</H2>
       <P>
-        If nerve pain is still running your nights after a cause hunt and a
-        fair first-line trial, or if the diagnosis itself is unclear, this
-        is core{" "}
-        <Link href="/what-is-pain-medicine" className={link}>
-          pain medicine
-        </Link>{" "}
-        territory: sorting mechanism, sequencing the medication trials,
-        delivering the topical and procedural options, and judging when a
-        stimulator conversation is warranted.{" "}
-        <Link href="/find-help" className={link}>
-          Finding pain care near you
-        </Link>{" "}
-        explains where to start.
+        Ask about <Link className={link} href="/what-is-pain-medicine">pain medicine</Link> if nerve pain still keeps you up at night after you have
+        tried treatment, or if the cause is not clear. A specialist can review your
+        medicines, offer skin patches or procedures, and discuss whether a
+        stimulator makes sense. <Link className={link} href="/find-help">Finding pain care near you</Link> explains where to start.
       </P>
     </div>
   );
