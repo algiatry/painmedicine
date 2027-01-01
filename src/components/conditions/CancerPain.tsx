@@ -1,6 +1,6 @@
 import { figureSources } from "@/lib/figureSources";
 import Link from "next/link";
-import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
+import { Callout, Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
 
 const link =
@@ -140,163 +140,182 @@ export default function CancerPain() {
   return (
     <div>
       <P>
-        Two facts about cancer pain belong side by side, because either one
-        alone misleads. The first: pain is common: studies find it in about{" "}
+        Cancer pain is common. Studies find it in about{" "}
         <strong>55% of people during cancer treatment</strong> and{" "}
-        <strong>66% of those with advanced disease</strong>. The second, and
-        the one this page exists for: cancer pain is among the{" "}
-        <strong>most treatable</strong> problems in all of pain medicine.
-        The tools are strong, the evidence is deep, and the field&rsquo;s
-        hardest-won lesson is organizational, not pharmacological: pain that
-        goes unreported goes untreated, and for decades studies found a
-        substantial minority of patients undertreated, mostly for reasons
-        that dissolve once they are said out loud. Treating pain is part of
-        treating cancer. You never have to earn relief by suffering first.
+        <strong>66% of those with advanced disease</strong>. It can also be
+        treated, and treating it is part of treating cancer. You do not have to
+        put up with pain before you ask for help.
       </P>
 
       <KeyTakeaways
         items={[
           <>Pain affects about <strong>55% of people during cancer treatment</strong> and <strong>66% of those with advanced disease</strong>.</>,
-          <>Cancer pain is among the <strong>most treatable</strong> problems in all of pain medicine.</>,
-          <>Pain that goes unreported goes untreated: <strong>say when it hurts</strong>, early and exactly.</>,
-          <>Palliative care is specialist symptom care delivered <strong>alongside cancer treatment, at any stage</strong>.</>,
+          <><strong>Tell your team early.</strong> Pain that no one knows about often goes untreated.</>,
+          <>Opioids are a standard treatment for stronger cancer pain. Your team can plan for side effects and <strong>watch for addiction</strong>.</>,
+          <>Palliative care eases symptoms <strong>alongside cancer treatment, at any stage</strong>.</>,
+          <><strong>New pain after cancer</strong> should be checked. Do not assume it is left over from treatment.</>,
         ]}
       />
 
       <H2 id="sources">Where cancer pain comes from</H2>
       <SourcesFigure />
       <P>
-        Cancer pain is really three problems wearing one name. The{" "}
-        <strong>disease</strong> causes pain most often through bone –
-        metastases remodel and weaken bone, which aches deeply and can flare
-        sharply with movement, and by pressing on or invading nerves, or
-        stretching organs and their coverings. The{" "}
-        <strong>treatment</strong> causes its own: pain around surgical
-        sites, chemotherapy&rsquo;s nerve damage in the hands and feet –
-        classic{" "}
+        The <strong>cancer</strong> itself can cause pain. Cancer that spreads
+        to bone can ache deeply and hurt more when you move. A tumor can also
+        press on nerves or stretch an organ.
+      </P>
+      <P>
+        <strong>Treatment</strong> can hurt too. Surgery can leave a sore area,
+        and radiation can irritate nearby tissue. Some chemotherapy damages
+        nerves in the hands and feet. This is a type of{" "}
         <Link href="/conditions/neuropathic-pain" className={link}>
-          neuropathic pain
+          nerve pain
         </Link>
-        , glove-and-stocking included, and radiation&rsquo;s local
-        effects. And the <strong>years after</strong> bring the newest
-        chapter: a large and growing population of survivors whose cancer is
-        gone but whose pain is not. Most cancer pain mixes mechanisms, tissue-driven and nerve-driven at once, which is exactly why the
-        toolbox below is wider than any single drug class.
+        .
+      </P>
+      <P>
+        Some people still have pain <strong>years after treatment</strong>. Many
+        have more than one kind of pain at once, so a plan often combines
+        several treatments.
       </P>
 
-      <H2 id="the-plan">The plan: relief by the clock, not by the crisis</H2>
+      <H2 id="the-plan">Making a pain plan</H2>
       <P>
-        Modern cancer pain care descends from a genuinely great idea: the
-        World Health Organization&rsquo;s 1986 cancer pain program, which
-        taught the world that most cancer pain could be controlled with a
-        few principles: treat <strong>by the clock</strong> rather than
-        chasing pain after it peaks, prefer simple routes, and match the
-        strength of treatment to the severity of pain. Today&rsquo;s WHO
-        guidance keeps the spirit and drops the rigidity: treatment is
-        individualized from the start. Two practical habits carry most of
-        the value. Report pain early, specifically, and every visit, where
-        it is, what it feels like, what it stops you doing (
+        It is easier to keep pain under control than to catch up once it gets
+        bad. If you have pain most of the time, your team may suggest medicine{" "}
+        <strong>on a regular schedule</strong>. They will match the plan to your
+        pain and change it as your needs change.
+      </P>
+      <P>
+        You may also have <strong>“breakthrough” pain</strong>. This is a
+        sudden flare that comes through even when your usual medicine is
+        working. Ask what to do when it happens, and who to call if the plan
+        stops working.
+      </P>
+      <P>
+        At each visit, say where it hurts, what it feels like and what it stops
+        you from doing. Our guide on{" "}
         <Link href="/understanding-pain/measuring-pain" className={link}>
           how to describe pain
         </Link>{" "}
-        helps). And expect a plan for <strong>“breakthrough” pain</strong> –
-        the fast, sharp spikes through otherwise controlled background pain,
-        because scheduled control plus a rescue plan is the standard, and
-        a good plan includes both halves.
+        can help.
       </P>
 
-      <H2 id="opioids">About opioids: a different conversation here</H2>
+      <H2 id="opioids">What to know about opioids</H2>
       <P>
-        Elsewhere on this site, opioids appear late in treatment ladders and
-        wrapped in caution. Cancer pain is the context those medicines were
-        made for: for moderate-to-severe cancer pain, opioids are the{" "}
-        <strong>backbone of treatment</strong> and sit on the WHO&rsquo;s
-        list of essential medicines. The distinctions that get blurred
-        everywhere else matter most here. <strong>Tolerance</strong> –
-        needing adjustment over time, and <strong>physical
-        dependence</strong> (the body adapting, needing a taper to stop)
-        are expected biology that your team plans for.{" "}
-        <strong>Addiction</strong> (use escaping control despite harm) is
-        a different phenomenon, and it is uncommon in monitored cancer pain
-        care. Research on undertreatment keeps finding the same barrier:
-        fear of addiction, held by patients and families, quietly trading
-        real relief for imagined safety. Take the medicine your pain
-        requires; let your team manage the side effects
-        proactively; constipation, notably, is expected and treatable from
-        day one. And if opioid use ever does feel like it is escaping the
-        plan (yours or a loved one&rsquo;s), say so early: the SAMHSA
-        helpline, 1-800-662-4357, is free, confidential, and always open.
+        Opioids are a standard treatment for moderate to severe cancer pain.
+        Many people worry about taking them. That worry is one reason cancer
+        pain goes untreated, so talk about it openly with your team.
+      </P>
+      <P>
+        Over time, you may need a higher dose for the same relief. This is{" "}
+        <strong>tolerance</strong>. Your body may also get used to the medicine,
+        so stopping suddenly causes withdrawal. This is{" "}
+        <strong>physical dependence</strong>. Neither one means you are
+        addicted.
+      </P>
+      <P>
+        <strong>Addiction</strong> means you cannot control your use, even when
+        it causes harm. Most people with cancer use opioids safely. But it can
+        happen to anyone. One study estimated that up to 8% of people with
+        cancer may be addicted to opioids. That is why your team will check in
+        with you.
+      </P>
+      <P>
+        Take opioids only as prescribed, and do not stop them suddenly. Ask how
+        to prevent constipation from the start. Ask about keeping naloxone at
+        home, too. If you cannot wake someone who takes opioids, or they are
+        breathing slowly, call 911 and give naloxone if you have it.
+      </P>
+      <P>
+        If you are worried about your own use, or someone else&rsquo;s, tell the
+        team early. You can also call the SAMHSA helpline at 1-800-662-4357. It
+        is free, confidential and always open.
       </P>
 
-      <H2 id="toolbox">Beyond the pill bottle</H2>
+      <H2 id="toolbox">Other ways to treat cancer pain</H2>
       <P>
-        The rest of the toolbox is broad, and much of it is underused
-        simply because patients don&rsquo;t know to ask.{" "}
-        <Link href="/treatments/medications-for-pain" className={link}>
-          Nerve-pain medications
-        </Link>{" "}
-        treat the neuropathic share, chemotherapy neuropathy especially.
-        Steroids shrink painful swelling around tumors and nerves.
-        Bone-targeted drugs strengthen bone under attack, and{" "}
-        <strong>radiation</strong> deserves special mention: for a painful
-        bone metastasis, even a single treatment session relieves pain in
-        the majority of patients, one of oncology&rsquo;s quiet triumphs.
-        Interventional pain medicine adds precision tools: nerve blocks
-        such as the celiac plexus block for pancreatic and upper-abdominal
-        cancer pain, a procedure with decades of track record, and
-        implanted pumps that deliver medication directly to the spinal
-        fluid when pills reach their limits. Psychology, physical therapy,
-        and good sleep care round out a plan that treats the person, not
-        the number.
+        Opioids are only one option. Depending on the cause, your team may
+        suggest:
       </P>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>
+          <Link href="/treatments/medications-for-pain" className={link}>
+            Nerve pain medicines
+          </Link>
+          , such as duloxetine for nerve damage from chemotherapy.
+        </li>
+        <li>Steroids, or medicines that protect bone.</li>
+        <li>
+          <strong>Radiation</strong> for painful cancer in bone. In a review of
+          11 trials, about 6 in 10 people had less pain. One session worked about
+          as well as several, but more people needed treatment again later.
+        </li>
+        <li>
+          A <strong>nerve block</strong>, such as a celiac plexus block for
+          pancreatic cancer pain.
+        </li>
+        <li>
+          An{" "}
+          <Link href="/treatments/intrathecal-pumps" className={link}>
+            implanted pump
+          </Link>{" "}
+          that sends medicine into the fluid around the spine, when other
+          treatment is not enough.
+        </li>
+        <li>Physical therapy, counseling and help with sleep.</li>
+      </ul>
 
       <H2 id="palliative">Palliative care is not giving up</H2>
       <PalliativeFigure />
       <P>
-        The word &ldquo;palliative&rdquo; scares people into refusing one
-        of the most valuable services in medicine, so the record needs
-        stating plainly. Palliative care is <strong>specialist symptom and
-        quality-of-life care delivered alongside cancer treatment, at any
-        stage</strong> – not instead of treatment, and not a signal about
-        prognosis. In the landmark randomized trial above, patients with
-        metastatic lung cancer who received palliative care from diagnosis
-        had better quality of life, less depression, and lived longer.
-        Comfort turned out to be not the opposite of fighting, but part of
-        how the fight goes better. If pain or symptoms are a daily
-        presence, asking for a palliative care referral early is one of
-        the strongest moves available to you.
+        Palliative care treats symptoms and supports your quality of life. You
+        can have it <strong>alongside cancer treatment, at any stage</strong>.
+        Being offered it does not mean your team has given up.
+      </P>
+      <P>
+        One trial followed 151 people newly diagnosed with advanced lung cancer.
+        Those who got palliative care early had better quality of life and were
+        less likely to have symptoms of depression. They also lived longer on
+        average. One trial in one kind of cancer cannot tell you what will happen
+        for you.
+      </P>
+      <P>
+        If pain or other symptoms trouble you most days, ask for a palliative
+        care referral.
       </P>
 
-      <H2 id="after">Pain after cancer</H2>
+      <H2 id="after">Pain after cancer treatment</H2>
       <P>
-        Survivorship is oncology&rsquo;s success story, and it has a pain
-        chapter that deserves daylight: lasting chemotherapy neuropathy,
-        pain around surgical sites, joint pain from hormone-blocking
-        therapy. Enough survivors live with pain that oncology publishes
-        its own guideline for managing it. If your treatment ended years
-        ago and pain remains, two things are true: it is common, and it is
-        treatable, generally with the same approaches used for other
-        chronic pain, sized to the mechanism. Mentioning it to your care
-        team is not ingratitude for your recovery; it is the next step of
-        the same care.
+        About 39% of people have pain after treatment meant to get rid of
+        their cancer. Common causes are nerve damage from chemotherapy, pain near a
+        surgery site, and joint pain from hormone therapy.
+      </P>
+      <Callout tone="caution" title="Tell your team about any new pain">
+        New pain can be a late effect of treatment. It can also be a sign that
+        cancer has come back, or of a new cancer. It needs to be checked, even if
+        your treatment ended years ago.
+      </Callout>
+      <P>
+        Long-lasting pain after cancer can be treated. Options include exercise,
+        physical therapy, counseling and medicines. Asking for help does not mean
+        you are ungrateful for your recovery.
       </P>
 
       <H2 id="team">Who treats cancer pain</H2>
       <P>
-        Your oncology team leads, and for most pain that is enough. The
-        reinforcements are worth knowing by name: <strong>palliative
-        care</strong> for symptom expertise at any stage, and{" "}
+        Start with your cancer team. They can treat most pain and refer you when
+        you need more help. <strong>Palliative care</strong> specialists focus on
+        symptoms at any stage.{" "}
         <Link href="/what-is-pain-medicine" className={link}>
-          pain medicine
+          Pain medicine
         </Link>{" "}
-        for the interventional tools: blocks, pumps, and the management of
-        survivor pain.{" "}
+        specialists can offer nerve blocks and pumps, and can help with pain that
+        lasts after treatment.{" "}
         <Link href="/find-help" className={link}>
           Finding pain care near you
         </Link>{" "}
-        explains how to reach them. The single most important instruction
-        on this page remains the simplest: say when it hurts, early and
-        exactly. Everything in modern cancer pain care starts there.
+        explains how to reach them.
       </P>
     </div>
   );

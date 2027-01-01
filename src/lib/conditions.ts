@@ -666,7 +666,7 @@ export const CONDITION_ARTICLES: Article[] = [
     status: "sourced",
     lastUpdated: "2027-01-01",
     answer:
-      "Fibromyalgia is chronic widespread pain (both sides of the body, above and below the waist) traveling with fatigue, unrefreshing sleep, and thinking difficulties. It affects roughly 2–4% of people, and modern research locates the problem in a sensitized pain system: the nervous system's volume control turned up. That is measurable biology, not imagination, and it points to treatments that retrain the system rather than mask it.",
+      "Fibromyalgia causes chronic widespread pain, often with fatigue, poor sleep and trouble thinking clearly. Estimates range from 2% to 8% of people. Research points to a nervous system that has become more sensitive to pain. Exercise that builds up slowly is a core treatment. Sleep care, therapy and medicines can also help.",
     faqs: [
       {
         question: "Is fibromyalgia a real disease or is it in my head?",
@@ -676,22 +676,22 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         question: "What causes fibromyalgia?",
         answer:
-          "No single cause is known. The picture the evidence supports: an inherited tendency toward a sensitive pain system, often switched on or worsened by stressors – an illness, an injury, trauma, or a long stretch of poor sleep and stress. Once sensitized, the system amplifies signals that would not normally register as pain. Disrupted deep sleep appears to be both a symptom and a driver, which is one reason sleep is treated as a core target rather than a side issue.",
+          "No one knows the exact cause. It can run in families, so genes may play a part. For some people it starts after an illness, an injury or a long spell of stress. The nervous system seems to become more sensitive, so things that would not usually hurt can cause pain. Poor sleep is a symptom, and it may also make pain worse.",
       },
       {
         question: "How is fibromyalgia diagnosed?",
         answer:
-          "By modern criteria, not by pressing tender points – that method was retired. Clinicians assess how widespread the pain is and how severe the accompanying symptoms are (fatigue, unrefreshing sleep, cognitive difficulty) over at least three months, and run basic blood work to check for mimics like thyroid disease or inflammatory arthritis. There is no blood test for fibromyalgia itself, but it is a recognized diagnosis made on positive grounds, not a label of last resort, and a diagnosis you are allowed to have alongside other conditions.",
+          "A clinician asks how widespread your pain is and how badly fatigue, sleep and thinking problems affect you. Symptoms need to have lasted at least three months. No blood test can confirm it, but you may have tests to look for other causes, such as thyroid disease or inflammatory arthritis. Counting tender points is no longer required. You can have fibromyalgia and another condition at the same time.",
       },
       {
         question: "What is fibro fog?",
         answer:
-          "The cognitive side of fibromyalgia: trouble concentrating, finding words, and holding a thread, often as disabling as the pain. It appears to arise from the same sources as the rest of the condition: a nervous system spending resources on amplified pain traffic, plus unrefreshing sleep compounding everything. It is not dementia and does not progress like one. The treatments that calm the overall condition (sleep, graded activity, pacing) are the ones that thin the fog.",
+          "Fibro fog is a name for trouble with thinking, memory and focus. You may lose your train of thought or struggle to find a word. Poor sleep and constant pain can make it worse. Sleep care, pacing and gentle exercise may help. Tell your clinician if your thinking or memory gets worse or changes suddenly, because something else could be the cause.",
       },
       {
         question: "What helps fibromyalgia?",
         answer:
-          "The strongest evidence belongs to things that retrain the system: graded exercise, with tai chi performing as well as or better than aerobic exercise in a randomized trial – good sleep care, education about how the condition works, and cognitive behavioral approaches. Three medications are approved for fibromyalgia; framed, each meaningfully helps a minority of the people who try it. Opioids are a specific poor fit and can worsen the underlying sensitivity. The realistic goal is a system turned down and a life built back up, most people can improve.",
+          "Exercise is a core treatment. Start with a small amount and build up slowly. In one trial, tai chi worked as well as or better than aerobic exercise. Good sleep habits, pacing and cognitive behavioral therapy can also help. Four medicines are approved for fibromyalgia in the United States: duloxetine, milnacipran, pregabalin and Tonmya, a form of cyclobenzaprine taken at bedtime. Each helps some people, usually by a modest amount. Opioids are usually a poor choice.",
       },
     ],
     references: [
@@ -729,6 +729,46 @@ export const CONDITION_ARTICLES: Article[] = [
         source: "NIH / MedlinePlus",
         title: "Fibromyalgia – patient information",
         url: "https://medlineplus.gov/fibromyalgia.html",
+      },
+      {
+        source: "Cochrane / PubMed",
+        title: "Bidonde et al. – Aerobic exercise training for adults with fibromyalgia",
+        url: "https://pubmed.ncbi.nlm.nih.gov/28636204/",
+      },
+      {
+        source: "Pain Medicine / PubMed",
+        title: "Pain relief by targeting nonrestorative sleep in fibromyalgia: a phase 3 randomized trial of bedtime sublingual cyclobenzaprine",
+        url: "https://pubmed.ncbi.nlm.nih.gov/40627411/",
+      },
+      {
+        source: "Arthritis Care Res / PubMed",
+        title: "Efficacy and Safety of Sublingual Cyclobenzaprine for the Treatment of Fibromyalgia: Results From a Randomized, Double-Blind, Placebo-Controlled Trial",
+        url: "https://pubmed.ncbi.nlm.nih.gov/37165930/",
+      },
+      {
+        source: "Ann Med / PubMed",
+        title: "Sublingual cyclobenzaprine for fibromyalgia: a critical evaluation of clinical development and therapeutic positioning",
+        url: "https://pubmed.ncbi.nlm.nih.gov/43017918/",
+      },
+      {
+        source: "FDA label / DailyMed",
+        title: "Tonmya (cyclobenzaprine sublingual tablets)",
+        url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa59588-ce9b-48cf-8c5f-725a448f8571",
+      },
+      {
+        source: "FDA label / DailyMed",
+        title: "Savella (milnacipran)",
+        url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8b720a1e-034b-4583-b80d-105a794cce74",
+      },
+      {
+        source: "FDA label / DailyMed",
+        title: "Lyrica (pregabalin)",
+        url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d4734e7d-5079-455e-8ff5-8f4539c998a9",
+      },
+      {
+        source: "NIH / MedlinePlus",
+        title: "Duloxetine",
+        url: "https://medlineplus.gov/druginfo/meds/a604030.html",
       },
     ],
     related: [
@@ -779,32 +819,32 @@ export const CONDITION_ARTICLES: Article[] = [
     status: "sourced",
     lastUpdated: "2027-01-01",
     answer:
-      "Pain affects roughly half of people during cancer treatment and about two-thirds of those with advanced disease, and it is among the most treatable parts of cancer. With today's tools, most cancer pain can be brought under control. Treating it is part of cancer care, not an afterthought, and reporting it early is the step that makes everything else work.",
+      "Pain affects about half of people during cancer treatment and about two-thirds of those with advanced disease. It can be treated, and treating it is part of cancer care. Tell your team about pain early. Options include medicines, radiation, nerve blocks and palliative care, which you can have at any stage.",
     faqs: [
       {
         question: "Is pain an inevitable part of cancer?",
         answer:
-          "No. Pain is common in cancer – studies find it in about 55% of people during treatment and 66% with advanced disease, but common is not the same as untreatable. With the modern toolbox, most cancer pain can be controlled well. The biggest obstacle is silence: pain that goes unreported goes untreated, and studies have long found a substantial minority of patients undertreated. Reporting pain early and specifically is not complaining – it is giving your team the information treatment runs on.",
+          "No. Pain is common, but not everyone has it. Studies find it in about 55% of people during treatment and 66% of those with advanced disease. There are many ways to treat it. The first step is to tell your team, because pain that no one knows about often goes untreated. Say where it hurts, what it feels like and what it stops you from doing.",
       },
       {
         question: "Will I get addicted to pain medicine during cancer treatment?",
         answer:
-          "For people taking opioids as prescribed for cancer pain, with a team monitoring, addiction is uncommon, and fear of it is one of the best-documented reasons cancer pain goes undertreated. Physical dependence (the body adapting, needing a taper to stop) and tolerance (needing adjustment over time) are expected biology, not addiction. Your team plans for both. If use ever feels like it is escaping the plan, yours or a loved one's, say so early; confidential help exists, including the SAMHSA helpline at 1-800-662-4357.",
+          "Most people with cancer use opioids safely, but addiction can happen to anyone. One study estimated that up to 8% of people with cancer may be addicted to opioids. Needing a higher dose over time, or having withdrawal if you stop suddenly, is not the same as addiction. Tell your team early if you are worried. You can also call the SAMHSA helpline at 1-800-662-4357, which is free and confidential.",
       },
       {
         question: "What is “breakthrough” pain?",
         answer:
-          "Pain that spikes through otherwise controlled background pain, typically fast-rising, severe, and short-lived, sometimes triggered by movement or an activity, sometimes arriving unprovoked. It is common in cancer and it is planned for: alongside regular, scheduled pain control, your team can provide a separate fast-acting rescue plan. Tracking when breakthrough episodes happen, what triggers them, and how long they last helps your team tune both halves of the plan.",
+          "Breakthrough pain is a sudden flare that comes through even when your usual medicine is working. It can be intense but usually passes quickly. Moving may set it off, or it may come without warning. Ask your team for a plan to treat it. Note when it happens, what set it off and how long it lasts, so they can adjust your treatment.",
       },
       {
         question: "Is palliative care the same as giving up?",
         answer:
-          "No – this is one of medicine's most costly misunderstandings. Palliative care is specialist care for symptoms and quality of life, delivered alongside cancer treatment, at any stage. In a landmark randomized trial in metastatic lung cancer, people who received palliative care from diagnosis had better quality of life, less depression, and lived longer than those receiving standard care alone. Asking for palliative care early is not surrender; it is choosing the version of treatment with more support in it.",
+          "No. Palliative care treats symptoms and supports your quality of life. You can have it alongside cancer treatment, at any stage. In one trial of people newly diagnosed with advanced lung cancer, those who got it early had better quality of life and fewer symptoms of depression. They also lived longer on average, though one trial cannot predict what will happen for you.",
       },
       {
         question: "Why do I still have pain years after beating cancer?",
         answer:
-          "Because treatment itself can leave durable marks: chemotherapy-induced nerve damage in the hands and feet, pain around surgical sites, joint pain from hormone-blocking therapy, and radiation's late effects. Millions of survivors live with pain after successful treatment – enough that oncology has its own guideline for it. Survivor pain is real, common, and treatable, usually with the same approaches used for other chronic pain. It deserves care, not gratitude-guilt about mentioning it.",
+          "Treatment can have lasting effects. Common causes are nerve damage from chemotherapy, pain near a surgery site, joint pain from hormone therapy and late effects of radiation. About 39% of people have pain after treatment meant to get rid of their cancer. Tell your team about any new pain, even years later. It needs to be checked, because it can be a sign that cancer has come back.",
       },
     ],
     references: [
@@ -841,6 +881,11 @@ export const CONDITION_ARTICLES: Article[] = [
         source: "NIH / NCI",
         title: "Cancer pain – patient information",
         url: "https://www.cancer.gov/about-cancer/treatment/side-effects/pain",
+      },
+      {
+        source: "NIH / NCI",
+        title: "Cancer Pain (PDQ) – health professional version",
+        url: "https://www.cancer.gov/about-cancer/treatment/side-effects/pain/pain-hp-pdq",
       },
     ],
     related: [
