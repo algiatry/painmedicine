@@ -6,6 +6,12 @@ import type { TrialRecord, TrialRegistrySnapshot } from "@/lib/trials/types";
 const platforms = ["All platforms", "SCS", "DRG", "PNS", "Other"] as const;
 const designs = ["All designs", "Randomized", "Sham-controlled", "Active-comparator", "Single-arm", "Observational", "Mechanistic", "Feasibility"] as const;
 
+function dateLabel(value: TrialRecord["startDate"]) {
+  if (!value) return "Not reported";
+  const qualifier = value.type === "ESTIMATED" ? "Estimated" : value.type === "ACTUAL" ? "Actual" : "Date type not stated";
+  return `${value.date} (${qualifier.toLowerCase()})`;
+}
+
 function prettyStatus(status: string) {
   return status.replaceAll("_", " ").toLowerCase().replace(/\b\w/g, (letter) => letter.toUpperCase());
 }
@@ -26,6 +32,7 @@ function TrialRow({ trial }: { trial: TrialRecord }) {
         <p className="text-sm text-body">{trial.conditions.slice(0, 3).join(" · ") || "Condition not reported"}</p>
         <p className="text-xs text-muted">{trial.interventions.slice(0, 3).join(" · ") || "Intervention details not listed"}</p>
         <p className="text-xs text-muted">NCT ID: {trial.nctId} · Editorial platform label: {trial.platform}</p>
+        <p className="text-xs text-muted">Start: {dateLabel(trial.startDate)} · Primary completion: {dateLabel(trial.primaryCompletionDate)} · Completion: {dateLabel(trial.completionDate)}</p>
       </div>
       <dl className="grid grid-cols-2 gap-3 text-sm sm:grid-cols-1">
         <div><dt className="text-xs uppercase tracking-wide text-muted">Recruitment</dt><dd className="font-medium text-ink">{prettyStatus(trial.status)}</dd></div>
