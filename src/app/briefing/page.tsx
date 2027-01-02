@@ -13,6 +13,8 @@ export const metadata = pageMetadata({
 
 const linkClass = "font-semibold text-brand-strong underline underline-offset-4";
 
+const linkClass = "font-semibold text-brand-strong underline underline-offset-4";
+
 const lenses = [
   {
     number: "01",
