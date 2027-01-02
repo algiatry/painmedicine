@@ -37,152 +37,182 @@ export default function PersistentPostsurgicalPain() {
   return (
     <div>
       <P>
-        Surgery deliberately injures tissue in order to repair, remove, replace,
-        or reconstruct something deeper. Acute pain is therefore expected. The
-        important signal is its direction: as healing advances, pain and
-        interference should generally recede. When new or worsened pain remains
-        beyond three months, medicine recognizes a distinct condition, not a
-        character flaw, and not automatically a failed operation.
+        Pain after surgery is expected. It should ease as you heal. If new or worse pain
+        is still there after three months, doctors call it persistent, or chronic,
+        postsurgical pain. It is a real condition. It does not always mean that the
+        operation failed.
       </P>
 
       <KeyTakeaways
         items={[
-          <>New or worsened pain that remains <strong>beyond three months</strong> is a recognized condition, not a character flaw.</>,
-          <>It affects roughly <strong>one person in ten</strong> after surgery, with risk varying widely by procedure.</>,
-          <>Risk factors are information, <strong>not blame</strong> – they do not mean the pain is psychological.</>,
-          <>Ask for help early: there is <strong>no advantage in waiting</strong> for exactly three months to plan better care.</>,
+          <>New or worse pain that lasts <strong>three months or more</strong> after surgery is a recognized condition.</>,
+          <>It affects <strong>about 1 in 10 people</strong> who have surgery. It is severe in about 1 in 100.</>,
+          <>A clinician should first <strong>check for a problem that needs its own treatment</strong>, such as an infection.</>,
+          <>You <strong>do not have to wait three months</strong> to ask for help.</>,
         ]}
       />
 
-      <H2 id="transition">When recovery takes a different path</H2>
+      <H2 id="transition">How long should pain last after surgery?</H2>
       <TransitionFigure />
       <P>
-        The ICD-11 definition requires pain that developed or increased after a
-        surgical procedure, persists for at least three months, and sits in the
-        surgical field or a referred nerve territory. Other explanations (infection, recurrent disease, an unstable implant, poor healing, or a
-        separate pain condition) must be considered. The three-month line is a
-        definition, not permission to ignore severe or worsening pain before it.
-      </P>
-      <P>
-        Persistent postsurgical pain affects roughly one person in ten after
-        surgery, although risk varies widely by procedure and by how studies
-        define it. Operations near major nerves, including thoracic, breast,
-        hernia, amputation, and some joint procedures, carry recognizable risk.
-        A substantial share has a neuropathic component, which changes both the
-        symptoms and the treatment map.
-      </P>
-
-      <H2 id="mechanisms">A healed incision can still hurt</H2>
-      <P>
-        A small skin nerve may be cut, stretched, trapped in scar, or sensitized.
-        The result can be burning, shocks, numb-yet-painful skin, or pain from
-        clothing brushing the scar. Other people develop guarded movement,
-        muscle weakness, or an altered load pattern around the operated area.
-        Repeated signaling can also sensitize spinal and brain circuits so that
-        the alarm remains louder than the tissue state alone would predict.
-      </P>
-      <P>
-        Those mechanisms can overlap. That is why another scan or another
-        operation is not automatically the answer, but neither is
-        &ldquo;everything healed&rdquo; an adequate dismissal. A useful assessment
-        maps the pain, sensation, strength, movement, scar, function, and the
-        original surgical goal, then asks what mechanism now explains the
-        pattern.
+        It depends on the operation. What matters most is the direction. Week by week,
+        you should hurt less and do more.
       </P>
 
       <P>
-        <Link className={link} href="/understanding-pain/acute-vs-chronic-pain#hope">How to track recovery when pain lasts longer than expected</Link>
+        Doctors use three months as the cutoff for a diagnosis. The pain must be new, or
+        worse than before surgery. It must be in the area of the operation, or in an
+        area served by a nerve there. Other causes must also be ruled out.
       </P>
 
-      <H2 id="risk">Risk is information, not blame</H2>
       <P>
-        The most consistent risks include pain before surgery, another chronic
-        pain condition, severe or prolonged acute postoperative pain, nerve
-        injury, repeated procedures, and the type of operation. Anxiety,
-        depression, sleep disruption, fear of movement, and social stress can
-        raise risk too. They do not mean the pain is psychological. They affect
-        immune, endocrine, behavioral, and nervous-system recovery and identify
-        people who may need more support before and after surgery.
-      </P>
-      <P>
-        Prevention therefore starts before the incision: set realistic recovery
-        expectations, identify high-risk patients, plan multimodal analgesia,
-        protect nerves where possible, and arrange follow-up when pain is not
-        following the expected curve. No single perioperative drug has
-        consistently erased the risk across operations; individualized systems
-        of care matter more than one supposed protective medication.
+        Three months is a definition, not a reason to wait. Call your surgical team
+        sooner if your pain is severe, getting worse or not easing as they said it
+        would.
       </P>
 
-      <H2 id="treatment">How persistent postsurgical pain is treated</H2>
+      <H2 id="mechanisms">Why does it still hurt after the wound has healed?</H2>
       <P>
-        First, make sure a treatable surgical problem has not been missed. The
-        surgical team may need to evaluate fever, drainage, swelling, mechanical
-        symptoms, recurrence, implant problems, or new neurological loss. Once
-        those are addressed, treatment is mechanism-based: graded physical
-        rehabilitation for lost movement and capacity; scar mobilization and
-        desensitization; and the{" "}
-        <Link href="/conditions/neuropathic-pain" className={link}>neuropathic-pain toolbox</Link>{" "}
-        when injured nerves dominate.
-      </P>
-      <P>
-        Psychological pain therapies can reduce fear, distress, and disability
-        while sleep treatment removes a powerful amplifier. Selected nerve
-        blocks or other procedures may clarify and treat a focal generator, but
-        temporary numbness is not proof that repeated procedures will create
-        durable recovery. The right outcome measures include function, sleep,
-        medication burden, and participation, not only the pain score.
+        There can be more than one reason:
       </P>
 
-      <H2 id="transitional">The missing bridge: transitional pain care</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li><strong>An injured nerve.</strong> A small nerve may be cut, stretched or caught in scar tissue. This can cause burning, electric shocks, or skin that is numb but still hurts. Even clothing may hurt.</li>
+        <li><strong>A change in how you move.</strong> You may guard the area. Muscles then get weak and stiff.</li>
+        <li><strong>A more sensitive nervous system.</strong> Nerves, spinal cord and brain can keep reacting strongly after the tissue has healed.</li>
+      </ul>
+
       <P>
-        Surgical care can end just as chronic-pain care becomes necessary. A
-        transitional pain service bridges that handoff: anesthesiology and pain
-        medicine work with surgery, rehabilitation, psychology, and primary care
-        to follow high-risk patients, identify neuropathic pain early, restore
-        activity, and manage medication safely. The model is promising because
-        it treats the transition itself rather than waiting months for a new
-        referral after recovery has stalled.
-      </P>
-      <P>
-        If opioid pain medicine remains part of recovery, it should be reviewed
-        against current function, benefit, adverse effects, and a clinician-led
-        plan rather than stopped abruptly or allowed to drift indefinitely. If
-        opioid use is becoming hard to control, confidential help is available
-        from the SAMHSA National Helpline at <strong>1-800-662-HELP (4357)</strong>.
+        Nerve pain is more common after some operations. One review looked at people
+        whose pain had lasted. Nerve injury was a likely cause in about two-thirds of
+        them after chest or breast surgery. It was about 1 in 3 after hernia repair, and
+        1 in 17 after a hip or knee replacement.
       </P>
 
-      <H2 id="urgent">When postoperative pain is urgent</H2>
       <P>
-        Follow the operation-specific instructions from the surgical team. Seek
-        urgent care for trouble breathing, chest pain, fainting, sudden
-        confusion, uncontrolled bleeding, new one-sided leg swelling, rapidly
-        worsening pain, fever with spreading redness or drainage, a cold or pale
-        limb, new weakness or sensory loss, or loss of bladder or bowel control.
-        These are not symptoms to relabel as chronic pain from a distance.
+        Learn about{" "}
+        <Link href="/understanding-pain/acute-vs-chronic-pain#hope" className={link}>how to track your recovery</Link>{" "}
+        when pain lasts longer than expected.
       </P>
 
-      <H2 id="whats-coming">What&rsquo;s coming</H2>
+      <H2 id="risk">Who is more likely to have lasting pain?</H2>
       <P>
-        The field is moving toward risk prediction before surgery, procedure-
-        specific prevention, sensory mapping that identifies injured nerves, and
-        wider transitional pain services. Better trials must separate ordinary
-        pain intensity from neuropathic symptoms and functional interference.
-        The site&rsquo;s guides to{" "}
+        Your risk may be higher if you have:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>pain before the operation, or another long-term pain condition</li>
+        <li>severe pain in the days after surgery, or pain that stays strong for longer than expected</li>
+        <li>taken opioids before surgery</li>
+        <li>had a nerve injured, or had repeat operations</li>
+        <li>anxiety, depression or poor sleep</li>
+      </ul>
+
+      <P>
+        A risk factor is not your fault, and it does not mean that the pain is in your
+        head. It tells your team that you may need more support.
+      </P>
+
+      <P>
+        If you are planning surgery, tell the team about these risks. Ask how they will
+        treat your pain and whom to call if it does not ease.
+      </P>
+
+      <P>
+        <strong>No medicine reliably prevents lasting pain.</strong> Ketamine given
+        around surgery may help a little, but most of the trials were small. Gabapentin
+        and pregabalin did not prevent it. Numbing blocks may help after some
+        operations.
+      </P>
+
+      <H2 id="treatment">How is it treated?</H2>
+      <P>
+        First, your surgical team should check for a problem they can fix. Examples are
+        an infection, a loose implant, or a hernia or tumor that has come back.
+      </P>
+
+      <P>
+        After that, care depends on the likely cause. It may include:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li><strong>Physical therapy</strong> to build strength and movement in small steps.</li>
+        <li><strong>Treatment for nerve pain</strong>, if a nerve was injured. See the guide to <Link href="/conditions/neuropathic-pain" className={link}>neuropathic pain</Link>.</li>
+        <li><strong>Pain coping skills and sleep treatment</strong>, which can make it easier to live with pain.</li>
+        <li><strong>A nerve block</strong> for some people. Short relief from a block does not prove that more blocks will work.</li>
+      </ul>
+
+      <P>
+        One trial tested a care plan for people who still had pain three months after a
+        knee replacement. Each person was checked, sent to the right services and
+        followed up by phone. A year later, they had less pain than people who got usual
+        care. The difference was small: less than 1 point on a 10-point scale.
+      </P>
+
+      <P>
+        Judge treatment by more than your pain score. Also ask whether you are sleeping
+        better and doing more.
+      </P>
+
+      <H2 id="transitional">What is a transitional pain service?</H2>
+      <P>
+        It is a team that follows people with a high risk of lasting pain from surgery
+        through recovery at home. The team may include pain doctors, surgeons, physical
+        therapists and psychologists. Not every hospital has one.
+      </P>
+
+      <P>
+        These services may help people use fewer opioids after surgery. We do not know
+        yet whether they prevent lasting pain. A 2025 review found only one randomized
+        trial.
+      </P>
+
+      <P>
+        If you still take an opioid, review it with your clinician. Ask how well it is
+        helping and how to lower it safely. Do not stop suddenly if you have taken it
+        for more than a short time. If your use feels hard to control, call the SAMHSA
+        National Helpline at <strong>1-800-662-HELP (4357)</strong>. It is free and
+        confidential.
+      </P>
+
+      <H2 id="urgent">When is pain after surgery an emergency?</H2>
+      <P>
+        <strong>Call 911</strong> for trouble breathing, chest pain, fainting, sudden
+        confusion or bleeding that will not stop.
+      </P>
+
+      <P>
+        <strong>Go to an emergency department</strong> for:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>a cold or pale arm or leg</li>
+        <li>new weakness or loss of feeling</li>
+        <li>new loss of bladder or bowel control</li>
+        <li>pain that is quickly getting worse</li>
+      </ul>
+
+      <P>
+        <strong>Get care the same day</strong> for new swelling in one leg, or for a
+        fever with spreading redness or fluid from the wound. Follow the instructions
+        your surgical team gave you too.
+      </P>
+
+      <H2 id="whats-coming">What are researchers studying?</H2>
+      <P>
+        Researchers are trying to predict who will have lasting pain, so that care can
+        start before surgery. They are also testing ways to find injured nerves and
+        match treatment to the cause. Read more about{" "}
         <Link href="/future-of-pain-medicine/precision-pain-medicine" className={link}>precision pain medicine</Link>{" "}
-        and <Link href="/future-of-pain-medicine/neuromodulation" className={link}>neuromodulation</Link>{" "}
-        track two parts of that mechanism-matching future.
+        and{" "}
+        <Link href="/future-of-pain-medicine/neuromodulation" className={link}>neuromodulation</Link>.
       </P>
 
-      <H2 id="specialist">When to see a pain specialist</H2>
+      <H2 id="specialist">When should I see a pain specialist?</H2>
       <P>
-        Ask for help early when pain is severe, neuropathic, requiring ongoing
-        high-risk medication, or blocking rehabilitation – there is no advantage
-        in waiting for exactly three months to plan better care. A pain
-        specialist or transitional service can work alongside the surgeon to
-        exclude complications, identify the dominant mechanism, and coordinate
-        rehabilitation and medication. Persistent pain after technically
-        successful surgery is a recognized diagnosis, not proof that the patient
-        or surgeon imagined the problem.
+        Ask early if your pain is severe, feels like nerve pain, keeps you from doing
+        physical therapy, or means you still need opioids. A pain specialist can work
+        with your surgeon to look for the cause and plan your care.
       </P>
     </div>
   );

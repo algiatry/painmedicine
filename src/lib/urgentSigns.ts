@@ -131,11 +131,13 @@ export const URGENT_SIGNS: Record<string, UrgentSigns> = {
     ],
   },
   "persistent-postsurgical-pain": {
-    now: "Get urgent care after surgery for trouble breathing, chest pain, fainting, sudden confusion, uncontrolled bleeding, new one-sided leg swelling, rapidly worsening pain, fever with spreading redness or drainage, a cold or pale limb, new weakness or numbness, or loss of bladder or bowel control.",
+    now: "After surgery, call 911 for trouble breathing, chest pain, fainting, sudden confusion or bleeding that will not stop. Go to an emergency department for a cold or pale arm or leg, new weakness or loss of feeling, new loss of bladder or bowel control, or pain that is quickly getting worse.",
+    soon: "Get care the same day for new swelling in one leg, or a fever with spreading redness or fluid from the wound.",
     section: "urgent",
   },
   endometriosis: {
-    now: "Get urgent care for sudden severe pelvic pain, fainting, heavy bleeding, fever, persistent vomiting, a rigid or rapidly swelling abdomen, or pain when you could be pregnant.",
+    now: "Go to an emergency department for sudden severe pelvic pain, fainting, very heavy bleeding, a hard or quickly swelling belly, or pelvic pain when you are or could be pregnant.",
+    soon: "Get care the same day for pelvic pain with a fever, or if you keep vomiting.",
     section: "urgent",
   },
   "chronic-pelvic-pain": {

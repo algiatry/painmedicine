@@ -418,7 +418,8 @@ for (const file of sourceFiles(path.join(REPO, "src"))) {
   for (const m of src.matchAll(/\bhref(?:=|:\s*)["'](\/[^"'#?]*)/g)) {
     const target = m[1].length > 1 ? m[1].replace(/\/$/, "") : m[1];
     if (target.startsWith("/reviewers/") || target.startsWith("/brand/")) continue;
-    if (!routes.has(target))
+    // Downloads are served from public/, so a link to one is good if the file is there.
+    if (!routes.has(target) && !fs.existsSync(path.join(REPO, "public", target)))
       err(path.relative(REPO, file), `internal link to ${target}, which is not a page on the site`);
   }
 }

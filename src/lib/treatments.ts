@@ -26,39 +26,39 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Review the evidence for kratom and pain, how mitragynine affects opioid receptors and what to know about dependence, contamination and 7-OH.",
     status: "sourced",
-    lastUpdated: "2026-12-10",
+    lastUpdated: "2027-01-02",
     answer:
-      "Kratom is a Southeast Asian tree whose leaves contain mitragynine, a compound that acts on the same opioid receptors as prescription painkillers, though not in the same way. Roughly 1.7 million Americans use it each year, many for pain. It is not FDA-approved, the products are largely unregulated, and the evidence for pain relief, while real, is early and thin.",
+      "Kratom is a tree from Southeast Asia. Its leaves contain mitragynine, which acts on the same receptors in the brain as opioid medicines. Some people use it for pain, but it has not been proven to help chronic pain. It can cause dependence and is most dangerous when mixed with opioids, alcohol or sedatives. The FDA has not approved it for any use.",
     faqs: [
       {
         question: "Is kratom an opioid?",
         answer:
-          "Not botanically – the kratom tree is in the coffee family. But its main active compound, mitragynine, is a partial agonist at mu-opioid receptors, the same receptors morphine acts on. Scientists often call it an “atypical opioid”: opioid-receptor activity is central to how it works, which is also why dependence and withdrawal are real risks.",
+          "It acts partly like one. The tree is in the coffee family, not the poppy family. But its main chemical, mitragynine, partly turns on the same receptors as morphine. Some scientists call it an “atypical opioid”. This is why people can become dependent on it and have withdrawal.",
       },
       {
         question: "Does kratom work for chronic pain?",
         answer:
-          "Nobody knows yet with the kind of evidence pain medicine relies on. Millions of users report relief in surveys, and one small placebo-controlled trial found kratom significantly increased pain tolerance. But no large randomized trial has ever tested kratom in people with chronic pain, so its true benefit, and how it compares to proven treatments, remains unmeasured.",
+          "We do not know. Many users say it helps. In one small trial, 26 men who used kratom every day could hold a hand in ice water longer after a kratom drink. But no large trial has tested it in people with chronic pain.",
       },
       {
         question: "Is kratom legal in the United States?",
         answer:
-          "Leaf kratom is not a federally controlled substance, but it is not FDA-approved for any use, and a handful of states ban it while others regulate it under Kratom Consumer Protection Acts. The concentrated-7-OH corner of the market is now different: on December 9, 2026, the DEA placed 7-hydroxymitragynine and a related compound, mitragynine pseudoindoxyl, into Schedule I whenever either is present above a set threshold, alongside two other synthetic relatives, MGM-15 and MGM-16, which remain in Schedule I from their original August 26, 2026 placement. None of this touches the traditional leaf.",
+          "It depends on the product and the state. Kratom leaf with only its natural trace of 7-OH is not a controlled drug under federal law. But the FDA says it cannot legally be sold as a medicine or supplement, or added to food. Products with more than a set level of 7-OH have been in Schedule I since December 9, 2026. In December 2026, the DEA counted 11 states that ban 7-OH. Some of these laws also ban the leaf. Check the law where you live.",
       },
       {
         question: "Is kratom addictive?",
         answer:
-          "It can be. Regular use can produce physical dependence, and stopping can cause an opioid-like withdrawal – irritability, muscle aches, insomnia, runny nose, low mood. Risk appears higher with frequent use and with concentrated extracts. If stopping feels hard, treatment approaches used for opioid dependence can help; the SAMHSA helpline (1-800-662-4357) is a free, confidential place to start.",
+          "It can be. If you use it often, your body can come to depend on it. Stopping can then cause muscle aches, poor sleep, a runny nose, irritability and low mood. Do not stop suddenly if you use it every day. Talk to a clinician about cutting down. For free, confidential help, call SAMHSA at 1-800-662-HELP (4357).",
       },
       {
         question: "What is 7-OH, and why is it treated differently?",
         answer:
-          "7-hydroxymitragynine (7-OH) is a minor alkaloid in kratom leaf – present only in traces, but far more potent at opioid receptors than mitragynine. Manufacturers began selling concentrated or synthetic 7-OH tablets that the FDA says are “not kratom” but effectively novel opioid products, and the DEA moved against them through 2026. On December 9, 2026 it issued a temporary order placing 7-OH and mitragynine pseudoindoxyl into Schedule I whenever either substance, or their combined amount, is present above roughly 1 mg per gram (or per mL for liquids), or when the mitragynine-to-7-OH ratio falls below 100 to 1. A companion order keeps two synthetic relatives, MGM-15 and MGM-16, in Schedule I as well.",
+          "7-OH is short for 7-hydroxymitragynine. Kratom leaf has only tiny amounts. It is much stronger at opioid receptors than mitragynine, the main chemical in the leaf. Companies sell it in concentrated tablets, gummies and drinks. Since December 9, 2026, products with more than 1 milligram per gram, or per milliliter of liquid, have been in Schedule I. So have products with less than 100 times as much mitragynine as 7-OH.",
       },
       {
         question: "Can I use kratom alongside my pain medications?",
         answer:
-          "Talk with your physician before combining kratom with anything, and tell them if you already use it. Kratom is processed by the same liver enzymes as many common drugs, and nearly all kratom-involved deaths involved other substances, most often opioids or sedatives. It also matters before surgery or anesthesia. This is a conversation worth having openly; a good clinician will not dismiss it.",
+          "Talk to your doctor or pharmacist first. Mixing kratom with opioids, alcohol, sleep medicines or anti-anxiety medicines such as benzodiazepines is especially dangerous. It can also change how your body handles other drugs. About 4 in 5 kratom deaths reported to poison centers involved other substances. Call 911 if someone cannot be woken or is breathing slowly, and give naloxone if you have it.",
       },
     ],
     references: [
@@ -130,19 +130,24 @@ export const TREATMENT_ARTICLES: Article[] = [
           "Kratom safety and toxicology in the public health context: research needs to better inform regulation (2024)",
         url: "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2024.1403140/full",
       },
+      {
+        source: "J Addict Med / PubMed",
+        title: "Weiss & Douglas – Treatment of kratom withdrawal and dependence with buprenorphine/naloxone: a case series and systematic review",
+        url: "https://pubmed.ncbi.nlm.nih.gov/32858563/",
+      },
     ],
     related: [
       {
         title: "The pain treatment pipeline",
         href: "/future-of-pain-medicine/pipeline",
         blurb:
-          "The regulated route to new non-opioid relief – every notable candidate by phase.",
+          "New pain medicines that are being tested, and how far along they are.",
       },
       {
         title: "How pain works",
         href: "/understanding-pain/how-pain-works",
         blurb:
-          "The receptors and pathways any analgesic, plant or pharmaceutical, has to work through.",
+          "How pain signals travel, and where medicines act.",
       },
       {
         title: "Cannabis and cannabinoids for pain",
@@ -1184,34 +1189,34 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Learn why piriformis syndrome can feel like sciatica, which signs clinicians look for and how targeted physical therapy fits into care.",
     status: "sourced",
-    lastUpdated: "2026-09-10",
+    lastUpdated: "2027-01-02",
     answer:
-      "Piriformis syndrome is buttock and leg pain caused when the piriformis (a small, deep hip muscle) presses on or irritates the sciatic nerve that passes beneath it. It is an uncommon but real cause of sciatica, recognized by a pattern of four features rather than any single test. First-line care is physical therapy aimed at the muscle, the hips around it, and the nerve; injections and, rarely, surgery are reserved for cases that do not settle.",
+      "Piriformis syndrome is pain in the buttock, and sometimes down the leg, that starts when a small, deep hip muscle irritates the sciatic nerve. It is often worse when you sit. No single test can prove it, so a clinician looks for a pattern and checks for other causes. Physical therapy is usually tried first. Some people have an injection. Surgery is rare.",
     faqs: [
       {
         question: "How is piriformis syndrome different from ordinary sciatica?",
         answer:
-          "Ordinary sciatica starts at the spine, where a disc or narrowing presses on a nerve root. Piriformis syndrome starts lower and further out, in the buttock, where the piriformis muscle irritates the sciatic nerve as it leaves the pelvis. The felt pain overlaps, buttock and back of the thigh, but the pattern differs: piriformis pain is centered in the buttock rather than the back, is worse with sitting, and is reproduced by pressing over the greater sciatic notch or by positions that tension the muscle. Clinicians must rule out the spine, hip joint, and sacroiliac joint before settling on it.",
+          "Most sciatica starts in the lower back, where a disc or narrowing presses on a nerve. Piriformis syndrome starts in the buttock, where a muscle irritates the sciatic nerve. The pain is often centered in the buttock and gets worse when you sit. The two can feel alike, so your clinician should check your back, hip and pelvis.",
       },
       {
         question: "Is there a test that proves I have it?",
         answer:
-          "No. There is no blood test or imaging finding that confirms piriformis syndrome, and the accuracy of the physical tests has not been established in properly designed studies. Clinicians diagnose it by the quartet of features found in two systematic reviews – buttock pain, worse with sitting, tenderness at the greater sciatic notch, and pain on maneuvers that tension the muscle, and by excluding other causes. A positive straight-leg raise does not rule it out.",
+          "No. No blood test, scan or exam can prove it. Clinicians look for four signs: buttock pain, pain that gets worse when you sit, a tender spot deep in the buttock, and pain when the muscle is stretched or tightened. They also check for other causes. Studies have not shown how accurate these signs are.",
       },
       {
         question: "What does physical therapy for piriformis syndrome involve?",
         answer:
-          "A program typically works on three fronts: easing and lengthening the piriformis and neighboring hip rotators, strengthening the hip muscles whose weakness let it overwork, especially the gluteal abductors and rotators, and gently mobilizing the sciatic nerve, alongside changes to the sitting habits that provoke it. Reviews recommend physical therapy as first-line care; the specific exercises are chosen by the therapist for the person in front of them and progressed by plan rather than by pain.",
+          "It may include stretches for the muscle, exercises to make your hips stronger, gentle movements for the sciatic nerve, and changes to how you sit. Reviews advise starting with physical therapy. But few studies have tested exercise for this condition, so we do not know which exercises work best.",
       },
       {
         question: "Do I have the anatomical variant where the nerve goes through the muscle?",
         answer:
-          "About one person in six does – a pooled analysis of more than six thousand cadavers found the variant in about 17%. But the same review found it no more common in people operated on for piriformis syndrome than in everyone else, so the variant is mostly not the cause. What the muscle is doing (spasm, thickening, shortening, irritation) matters more than the nerve's exact route.",
+          "You might. In about 1 in 6 people, the sciatic nerve takes a different path, such as through the muscle. But it is probably not the cause of your pain. It is about as common in people who had surgery for piriformis syndrome as in everyone else.",
       },
       {
         question: "Will I need an injection or surgery?",
         answer:
-          "Most people do not. In the largest published series, 79% of patients treated with an injection plus physical therapy improved by half or more, and only about one in fifteen went on to surgery. Injections into the muscle (anesthetic with steroid, or botulinum toxin) are used when a well-run program stalls, and the treatment trials suggest their benefit is modest. Surgical release is reserved for chronic cases that have exhausted everything else.",
+          "Surgery is rare. In the largest study, about 1 in 15 people had it. An injection may be offered if physical therapy has not helped enough. In that study, people got an injection along with physical therapy, and about 8 in 10 of those with a positive nerve test improved by at least half. There was no comparison group, so we cannot tell how much was due to the injection.",
       },
     ],
     references: [
@@ -1268,19 +1273,19 @@ export const TREATMENT_ARTICLES: Article[] = [
         title: "Sciatica",
         href: "/conditions/sciatica",
         blurb:
-          "The nine-in-ten story, where sciatica usually starts, and why the spine is checked first.",
+          "What causes most sciatica, and how it usually gets better.",
       },
       {
         title: "Physical & behavioral therapies",
         href: "/treatments/physical-and-behavioral-therapies",
         blurb:
-          "The active-care principles every deep-hip program is built on: graded, paced, yours.",
+          "How to build up activity in small steps.",
       },
       {
         title: "Interventional procedures",
         href: "/treatments/interventional-procedures",
         blurb:
-          "The guided-injection layer, for when a well-run program stalls.",
+          "What injections and other procedures can and cannot do.",
       },
     ],
   },
