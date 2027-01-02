@@ -95,7 +95,7 @@ export default function CollaboratePage() {
             </ul>
             <p className="text-sm text-muted">
               Scientific contributors do not provide clinical sign-off unless
-              they separately meet the site's clinical reviewer criteria and
+              they separately meet the site&rsquo;s clinical reviewer criteria and
               complete that verification process.
             </p>
           </section>
