@@ -39,6 +39,15 @@ const resources = [
     href: "/resources/evidence-brief-template.md",
     filename: "evidence-brief-template.md",
   },
+  {
+    number: "04",
+    title: "Professional collaboration inquiry",
+    format: "One-page outline · editable",
+    description:
+      "A concise prompt sheet for introducing your expertise, suggesting a project and making the first conversation specific without preparing a formal proposal.",
+    href: "/resources/collaboration-inquiry-brief.md",
+    filename: "collaboration-inquiry-brief.md",
+  },
 ];
 
 export default function ResourcesPage() {
