@@ -57,13 +57,13 @@ export const HUBS: Hub[] = [
       {
         title: "The pain team",
         blurb:
-          "Why good pain care combines medical, physical, and behavioral expertise – the biopsychosocial model, and the evidence for team-based care.",
+          "Who may be on your team, how they work together, and how much team care helps.",
         href: "/what-is-pain-medicine/the-pain-team",
       },
       {
         title: "Your first visit",
         blurb:
-          "What to expect, what to bring, how long it takes, and the safety habits that mark a careful clinic.",
+          "What to bring, how long it takes, what happens, and what to ask before you leave.",
         href: "/what-is-pain-medicine/your-first-visit",
       },
       {
@@ -377,13 +377,13 @@ export const HUBS: Hub[] = [
       {
         title: "Opioids for acute pain",
         blurb:
-          "What the largest evidence overview found: real relief after procedures and in abdominal emergencies, very little for sprains and strains, none for acute back or neck pain, and why ibuprofen is often the evidence working.",
+          "Which kinds of short-term pain opioids help, when ibuprofen works as well, and how to stay safe if you need one.",
         href: "/treatments/opioids-for-acute-pain",
       },
       {
         title: "Ketamine",
         blurb:
-          "The anesthetic now sold by mail: what blocking NMDA receptors does to amplified pain, what infusion trials show, and why a monitored clinic differs from a lozenge at home.",
+          "What trials show about ketamine for chronic pain, why home use is riskier, and what to ask a clinic.",
         href: "/treatments/ketamine",
       },
       {
@@ -646,7 +646,7 @@ export const HUBS: Hub[] = [
       {
         title: "Biologics & gene-targeted therapy",
         blurb:
-          "How do antibody treatments for migraine work, and what are researchers studying in gene therapy for pain?",
+          "Which targeted treatments work now for migraine, and what trials show so far for arthritis and gene therapy.",
         href: "/future-of-pain-medicine/biologics-and-gene-therapy",
       },
       {

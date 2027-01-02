@@ -16,225 +16,180 @@ const link =
 export default function OpioidsForAcutePain() {
   return (
     <div>
+      <P>
+        It depends on the cause of the pain. Opioids can help after some painful
+        procedures and with severe belly pain. They help only a little with sprains and
+        strains. In a large trial, they did not help new back or neck pain.
+      </P>
+
       <KeyTakeaways
         items={[
-          <>
-            For some acute conditions opioids help modestly, for others the benefit is very small, and <strong>the harms are not small</strong>.
-          </>,
-          <>
-            For acute musculoskeletal pain, oral opioids lowered pain by only about <strong>9 points on a 100-point scale</strong> while raising side effects by roughly 10 percentage points.
-          </>,
-          <>
-            In the OPAL trial, opioids gave <strong>no significant benefit</strong> for acute low back or neck pain at six weeks.
-          </>,
-          <>
-            For acute abdominal pain and after painful procedures, the same evidence says opioids <strong>earn their place</strong>.
-          </>,
+          <>For a hurt arm or leg, <strong>ibuprofen with acetaminophen worked as well</strong> as an opioid combination in one trial.</>,
+          <>For new back or neck pain, an opioid did <strong>no better than a placebo</strong> after six weeks.</>,
+          <>Opioids can still be <strong>the right choice for severe pain</strong>, such as after major surgery or a serious injury.</>,
+          <>Never mix opioids with <strong>alcohol or sedatives</strong>. Together they can stop your breathing.</>,
         ]}
       />
 
-      <H2 id="the-question">A fair question, finally answered at scale</H2>
+      <H2 id="the-question">How much do opioids help?</H2>
       <P>
-        If you have ever left an urgent care or emergency department with a
-        sprained ankle, a wrenched back, or a fresh set of stitches and been
-        handed ibuprofen rather than a &ldquo;strong&rdquo; painkiller, you
-        may have wondered whether you were being short-changed. It is a fair
-        question, and until recently nobody had pulled together the whole
-        answer. In 2026 a University of Sydney team published the largest
-        attempt so far: an <strong>overview of systematic reviews</strong>{" "}
-        – a review of reviews – that gathered 59 systematic reviews of
-        randomized trials comparing opioids with placebo for short-term,
-        non-cancer pain. The headline is more interesting than either
-        &ldquo;opioids work&rdquo; or &ldquo;opioids don&rsquo;t&rdquo;: for
-        some acute conditions they help, modestly; for others the benefit is
-        very small; and the harms are not small.
-      </P>
-
-      <P>
-        This page walks through what that overview and the two trials behind
-        its most-quoted findings report. It describes; it does not
-        prescribe. Nothing here is an argument against opioids after major
-        surgery, serious injury, or in cancer care, where they remain
-        essential, and decisions about your own pain plan belong to you and
-        your clinician.
+        In 2026, researchers at the University of Sydney pulled together 59 reviews of
+        studies. The studies compared opioids with a placebo or no treatment for
+        short-term pain. The chart shows the main results, plus one trial of back and
+        neck pain.
       </P>
 
       <BenefitByConditionFigure />
 
-      <H2 id="what-it-found">What the overview found, condition by condition</H2>
+      <H2 id="what-it-found">Which kinds of pain do they help?</H2>
       <P>
-        The reviewers measured pain on a 0–100 scale and asked how much lower
-        it was with an opioid than with placebo. Their main time point was the
-        first three hours after a dose. For <strong>acute abdominal pain</strong>{" "}
-        (the belly pain of appendicitis, kidney stones, and similar
-        emergencies, usually treated with injected morphine or oxycodone in
-        hospital), opioids lowered pain by about 18 points – high-certainty
-        evidence, though the trials did not report harms. For{" "}
-        <strong>dental surgery</strong> the drop was about 20 points, and for{" "}
-        <strong>myringotomy</strong> (ear-tube surgery in children) about 15
-        points – both moderate certainty. Those are real, meaningful effects
-        in the hours after a painful procedure.
-      </P>
-      <P>
-        The picture changes for <strong>acute musculoskeletal pain</strong> –
-        the sprains, strains, and back and neck injuries that account for most
-        opioid prescriptions outside hospital. Here, oral opioids lowered pain
-        by only about 9 points on the 100-point scale between six and 48
-        hours, which the authors describe as &ldquo;very small.&rdquo; At the
-        same time they raised the chance of a side effect by roughly 10
-        percentage points: about one extra person in ten experiencing nausea,
-        drowsiness, dizziness, or constipation. The authors&rsquo; own
-        conclusion is careful and worth quoting: opioids &ldquo;are
-        efficacious in reducing pain in some acute conditions.&rdquo; Some, not all, and not equally.
+        The researchers scored pain from 0 to 100. In the first three hours, compared
+        with a placebo, opioids lowered pain by:
       </P>
 
-      <H2 id="back-and-neck">Back and neck pain: the OPAL trial</H2>
-      <P>
-        The clearest single test of opioids for the most common acute
-        complaint came from the same Sydney group in 2023. The{" "}
-        <strong>OPAL trial</strong>, published in <em>The Lancet</em>,
-        randomized 347 adults with recent low back or neck pain to a short,
-        carefully managed course of an opioid or an identical placebo, both on
-        top of standard care. At six weeks, pain scores were essentially the
-        same – 2.8 out of 10 with the opioid, 2.3 with placebo, a difference
-        that did not reach statistical significance and, if anything, leaned
-        the wrong way. More people on the opioid reported opioid-type side
-        effects such as constipation. The investigators concluded that
-        opioids should not be recommended for acute non-specific back or neck
-        pain.
-      </P>
-      <P>
-        That finding is now built into how clinicians approach{" "}
-        <Link href="/conditions/low-back-pain" className={link}>
-          low back pain
-        </Link>
-        : the pain is real and often severe, but the medication that sounds
-        strongest does not beat a sugar pill for this particular problem.
-        Staying gently active, heat, short courses of an NSAID where safe, and
-        time do most of the work.
-      </P>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li><strong>about 20 points</strong> after dental surgery</li>
+        <li><strong>about 18 points</strong> for sudden, severe belly pain</li>
+        <li><strong>about 15 points</strong> in children after ear surgery</li>
+      </ul>
 
-      <H2 id="ibuprofen">&ldquo;They only gave me ibuprofen&rdquo;</H2>
       <P>
-        For a broken arm or a badly sprained ankle, is ibuprofen really in the
-        same league? A 2017 randomized trial in two New York emergency
-        departments, published in <em>JAMA</em>, tested exactly that. Over
-        400 adults with moderate-to-severe arm or leg injuries (mostly
-        fractures, sprains, and soft-tissue injuries) received a single dose
-        of either <strong>ibuprofen plus acetaminophen</strong> or one of
-        three opioid-plus-acetaminophen combinations (oxycodone, hydrocodone,
-        or codeine). Two hours later, pain had fallen by about four points on
-        a 10-point scale in every group, and none of the differences came
-        close to the threshold patients notice. The non-opioid pair matched
-        the opioids.
-      </P>
-      <P>
-        There is a mechanism behind that result, explained on our{" "}
-        <Link href="/treatments/medications-for-pain" className={link}>
-          medications map
-        </Link>
-        . Injury pain is largely <strong>inflammatory</strong>: damaged tissue
-        releases chemicals that sensitize nerve endings. NSAIDs act at that
-        source; acetaminophen works higher up through a different route; used
-        together they cover two mechanisms at once. Opioids act mainly in the
-        spinal cord and brain and leave the inflammation untouched. So when a
-        clinician reaches for the NSAID-and-acetaminophen combination first,
-        that is usually not the system failing you. It is the evidence
-        working, with the side effects of sedation, nausea, and constipation
-        left out. (NSAIDs carry their own cautions, for the stomach, kidneys,
-        and heart, which is why they are not right for everyone either; your
-        clinician and pharmacist weigh that for you.)
-      </P>
-
-      <H2 id="where-opioids-belong">Where opioids still have a clear place</H2>
-      <P>
-        None of this means opioids are the wrong answer for acute pain in
-        general. The overview found real benefit in the hours after painful
-        procedures and in acute abdominal emergencies, and the trials it
-        gathered largely excluded the situations where opioids matter most:
-        major trauma, burns, large operations, sickle-cell crises, and cancer
-        pain. In those settings the CDC&rsquo;s 2022 guideline is explicit
-        that opioids remain appropriate, and it is equally explicit that its
-        recommendations are not meant to be applied as rigid limits or to
-        deny needed pain relief. What the guideline does ask, for acute pain,
-        is that non-opioid treatments be used wherever they are at least as
-        effective, that opioids be prescribed at the lowest effective dose for
-        no longer than the expected duration of severe pain, and that
-        clinicians reassess rather than renew on autopilot.
-      </P>
-      <P>
-        The reason for that caution is also in the data. A short prescription
-        is where most long-term use begins, and the pain that outlasts an
-        operation – covered on our page about{" "}
-        <Link href="/conditions/persistent-postsurgical-pain" className={link}>
-          persistent postsurgical pain
-        </Link>{" "}
-        – is easier to prevent with a planned, multimodal approach than to
-        treat afterward.
+        For <strong>sprains, strains and other muscle or joint injuries</strong>, opioid
+        pills lowered pain by about 9 points between 6 and 48 hours. The researchers
+        called this &ldquo;very small&rdquo;. About 1 in 10 more people had side
+        effects.
       </P>
 
       <P>
-        How do researchers measure relief after surgery? Compare the{" "}
-        <Link className={link} href="/research-observatory/pain-after-surgery">four trials after abdominal or bunion surgery</Link>{" "}
-        and see why the <Link className={link} href="/future-of-pain-medicine/cebranopadol">cebranopadol studies</Link>{" "}
-        cannot tell us whether it works better than suzetrigine. The trials
-        did not compare the two medicines directly.
+        These are averages, so some people get more relief and some get less. The belly
+        pain and ear surgery studies did not report side effects.
       </P>
 
-      <H2 id="harms">The harms column</H2>
+      <H2 id="back-and-neck">Do opioids help new back or neck pain?</H2>
       <P>
-        Side effects from a short opioid course are common and usually
-        unpleasant rather than dangerous: constipation, nausea, drowsiness,
-        dizziness, itching, and a foggy head that makes driving unsafe. The
-        rarer harms are the serious ones. Opioids slow breathing, and that
-        effect multiplies with alcohol, benzodiazepines, sleep medications,
-        and gabapentinoids – the combinations behind most overdose deaths.
-        Older adults, people with sleep apnea or lung disease, and anyone
-        who has had a prior substance use problem are at higher risk from
-        even a few days of use. And leftover tablets in a cabinet are the
-        most common source of misused prescription opioids.
-      </P>
-      <P>
-        If you or someone you love is struggling with opioid use, that is a
-        medical condition with effective treatment, not a character verdict –
-        the SAMHSA helpline, <strong>1-800-662-4357</strong>, is free,
-        confidential, and answers around the clock. Our page on{" "}
-        <Link href="/treatments/opioid-stewardship" className={link}>
-          opioids, honestly
-        </Link>{" "}
-        covers naloxone, safe storage, and disposal in detail.
-      </P>
-
-      <H2 id="urgent">When pain after an injury needs urgent care</H2>
-      <P>
-        Whatever you were prescribed, some patterns should not wait for a
-        follow-up appointment: pain that keeps escalating despite medication;
-        a limb that is numb, cold, pale, or cannot be moved; new weakness in
-        the legs, or new trouble controlling the bladder or bowels after a
-        back injury; a fever with worsening pain; a wound that is spreading
-        red or draining; or, if an opioid was prescribed, extreme sleepiness,
-        slow or shallow breathing, or being hard to wake – that is an
-        emergency, and naloxone and a 911 call come first. Go to an emergency
-        department or call your clinician the same day.
+        Probably not. The OPAL trial tested this in 347 adults who had been in pain for
+        12 weeks or less. All of them got standard care. Half also took an opioid, and
+        half took a placebo, for up to six weeks.
       </P>
 
       <P>
-        If you are still taking an opioid regularly, ask your prescriber whether you need a <Link className={link} href="/treatments/tapering-opioids#how">plan for gradually reducing it</Link> before changing your dose.
+        At six weeks, average pain was 2.8 out of 10 with the opioid and 2.3 with the
+        placebo. That was not a clear difference. More people who took the opioid had
+        constipation. The researchers said that opioids should not be used for this kind
+        of pain.
       </P>
 
-      <H2 id="takeaway">What to take from this</H2>
       <P>
-        You are not imagining your pain, and you are not being fobbed off
-        when a sprain, a strain, or a sore back gets ibuprofen and
-        acetaminophen rather than an opioid. The largest overview of the
-        evidence says the opioid would, on average, buy you very little extra
-        relief for that kind of pain and a meaningfully higher chance of
-        feeling worse in other ways. For acute belly pain and painful
-        procedures, the same evidence says opioids earn their place. The
-        useful question to bring to your clinician is not &ldquo;why
-        didn&rsquo;t I get something stronger?&rdquo; but &ldquo;what kind of
-        pain is this, and what works for that kind?&rdquo;
+        See what can help with{" "}
+        <Link href="/conditions/low-back-pain" className={link}>low back pain</Link> and{" "}
+        <Link href="/conditions/neck-pain" className={link}>neck pain</Link>.
       </P>
+
+      <H2 id="ibuprofen">Why was I only given ibuprofen?</H2>
+      <P>
+        It may be just as good for your kind of pain. A 2017 trial tested this in 416
+        adults who came to an emergency department with a painful arm or leg. They got
+        one dose of ibuprofen with acetaminophen, or one of three opioid combinations.
+      </P>
+
+      <P>
+        Two hours later, pain had dropped by about 4 points out of 10 in every group.
+        There was no important difference between them. The trial looked only at the
+        first two hours, and it did not measure side effects.
+      </P>
+
+      <P>
+        Injuries cause swelling, and ibuprofen acts on the chemicals behind it.
+        Acetaminophen works in a different way, so the two are often used together. See{" "}
+        <Link href="/treatments/medications-for-pain" className={link}>how pain medicines work</Link>.
+      </P>
+
+      <P>
+        Ibuprofen is not safe for everyone. Ask first if you are pregnant, take a blood
+        thinner, or have had a stomach ulcer, kidney disease or heart disease. If your
+        pain is not under control, say so.
+      </P>
+
+      <H2 id="where-opioids-belong">When are opioids the right choice?</H2>
+      <P>
+        They may be needed when pain is severe and other medicines are not enough or not
+        safe for you. Examples are major surgery, a serious injury or a bad burn.
+      </P>
+
+      <P>
+        The Centers for Disease Control and Prevention (CDC) says that other treatments
+        work at least as well for many common types of short-term pain. If an opioid is
+        needed, it should be used only for as long as the pain is expected to be severe.
+        This CDC advice does not cover cancer care, sickle cell disease or end-of-life
+        care. People with those conditions may need a different plan.
+      </P>
+
+      <P>
+        <strong>After you go home from surgery,</strong> you may not need one. A 2022
+        review of 47 trials looked at small and medium operations, including many dental
+        ones. Opioids did not ease pain more than other medicines did, and they caused
+        more vomiting. None of the trials covered major surgery.
+      </P>
+
+      <P>
+        Ask about your pain plan before an operation. You can also read about{" "}
+        <Link href="/conditions/persistent-postsurgical-pain" className={link}>pain that lasts after surgery</Link>,
+        and{" "}
+        <Link href="/research-observatory/pain-after-surgery" className={link}>compare trials of pain medicines after surgery</Link>.
+        Researchers are also testing a new opioid called{" "}
+        <Link href="/future-of-pain-medicine/cebranopadol" className={link}>cebranopadol</Link>.
+      </P>
+
+      <H2 id="harms">What are the risks?</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li><strong>Common:</strong> constipation, nausea, sleepiness, dizziness and itching. Do not drive until you know how the medicine affects you.</li>
+        <li><strong>Dangerous:</strong> slow breathing. The risk is higher if you are older, or have sleep apnea or lung disease. It is much higher if you also take alcohol, sleep medicines, benzodiazepines such as Xanax, or gabapentin or pregabalin.</li>
+        <li><strong>Long-term use:</strong> in a US study of about 36,000 adults who were given opioids around surgery, about 6 in 100 were still filling opioid prescriptions three to six months later. It was less than 1 in 100 among similar people who had no surgery.</li>
+      </ul>
+
+      <P>
+        Ask for <strong>naloxone</strong>, a medicine that can reverse an opioid
+        overdose. Lock up your opioids. Take leftovers to a drug take-back site, such as
+        a pharmacy. Read more about{" "}
+        <Link href="/treatments/opioid-stewardship" className={link}>using opioids safely</Link>.
+      </P>
+
+      <P>
+        If you have taken an opioid every day, do not stop suddenly. Ask for a{" "}
+        <Link href="/treatments/tapering-opioids#how" className={link}>plan to lower it slowly</Link>.
+        If your use, or someone else&rsquo;s, feels hard to control, call the SAMHSA
+        National Helpline at <strong>1-800-662-HELP (4357)</strong>. It is free and
+        confidential.
+      </P>
+
+      <H2 id="urgent">When should I get help right away?</H2>
+      <P>
+        <strong>Call 911 and give naloxone if you have it</strong> if someone who took
+        an opioid cannot be woken, is breathing slowly or gasping, or has blue lips.
+      </P>
+
+      <P>
+        <strong>Go to an emergency department</strong> for:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>an injured arm or leg that is numb, cold or pale, or that you cannot move</li>
+        <li>new leg weakness, or new loss of bladder or bowel control</li>
+        <li>pain that keeps getting worse even with medicine</li>
+      </ul>
+
+      <P>
+        <strong>Get care the same day</strong> for a fever with pain that is getting
+        worse, or a wound that is red, spreading or leaking fluid.
+      </P>
+
+      <H2 id="takeaway">What should I ask my clinician?</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>What kind of pain is this, and what works best for it?</li>
+        <li>Can I take ibuprofen and acetaminophen safely?</li>
+        <li>If I need an opioid, how many days should I need it?</li>
+        <li>What should I do if the pain is not under control?</li>
+      </ul>
     </div>
   );
 }
@@ -255,7 +210,7 @@ function BenefitByConditionFigure() {
   }[] = [
     {
       label: "Acute abdominal pain",
-      sub: "injected opioids, first 3 h",
+      sub: "first 3 h",
       value: 18.4,
       note: "about 18 points lower",
       certainty: "high certainty",
@@ -295,7 +250,7 @@ function BenefitByConditionFigure() {
       value: 0,
       note: "no significant benefit",
       certainty: "randomized trial",
-      harm: "more opioid-type side effects",
+      harm: "more constipation",
       harmTone: "more",
     },
   ];

@@ -134,14 +134,14 @@ export const readingMap: Record<string, Partial<Record<Focus, Destination>>> = {
     daily: ["storage", "How to store and dispose of opioids"],
   },
   "opioids-for-acute-pain": {
-    evidence: ["what-it-found", "What the overview found, condition by condition"],
+    evidence: ["what-it-found", "Which kinds of pain do they help?"],
     benefits: "Do opioids work for acute pain?",
-    safety: ["harms", "The harms column"],
+    safety: ["harms", "What are the risks?"],
   },
   "ketamine": {
-    evidence: ["evidence", "What the evidence shows, and doesn’t"],
+    evidence: ["evidence", "Does it help chronic pain?"],
     benefits: "Does ketamine infusion work for pain?",
-    safety: ["risks", "Risks with repeated use"],
+    safety: ["risks", "What are the risks?"],
   },
   "buprenorphine-for-pain": {
     evidence: ["the-trial", "What the 2025 trial showed"],

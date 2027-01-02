@@ -119,8 +119,10 @@ export default function PersistentPostsurgicalPain() {
       </P>
 
       <P>
-        <strong>No medicine reliably prevents lasting pain.</strong> Ketamine given
-        around surgery may help a little, but most of the trials were small. Gabapentin
+        <strong>No medicine reliably prevents lasting pain.</strong> Early,
+        small trials of ketamine looked hopeful. But in a 2026 trial of more than
+        4,800 people, ketamine given around surgery did not clearly lower the chance
+        of pain three months later. Gabapentin
         and pregabalin did not prevent it. Numbing blocks may help after some
         operations.
       </P>

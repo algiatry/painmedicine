@@ -6,7 +6,7 @@ export const VISIT_QUESTIONS = [
   "What are the risks, benefits, and alternatives for anything you recommend?",
 ] as const;
 
-// Short labels from the first visit guide’s “Before you go” section.
+// Short labels from the first visit guide’s “What should I do before the visit?” section.
 export const VISIT_ITEMS = [
   "A complete medication list with doses, including what you’ve tried and how it went",
   "Records and imaging, or contact information for the clinicians who have them",

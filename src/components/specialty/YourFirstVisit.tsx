@@ -3,6 +3,9 @@ import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "../science/Figure";
 import { FIG } from "@/lib/fig";
 
+const link =
+  "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
+
 const STEPS = [
   { n: 1, title: "Your story", sub: "a detailed history of the pain; and everything it touches", x: 105 },
   { n: 2, title: "The exam", sub: "physical & neurological exam,; records and imaging reviewed", x: 262 },
@@ -82,150 +85,127 @@ export default function YourFirstVisit() {
       <VisitFlowFigure />
 
       <P>
-        A first appointment with a pain specialist is a different kind of
-        medical visit, and knowing that in advance changes how well it goes.
-        You are not there for a quick look at one body part. You are there so a
-        specialist can work out which pain mechanisms are in play, and that
-        takes time, records, and questions that may surprise you.
+        At your first visit, a pain specialist will ask about your pain, examine you and
+        talk with you about what to do next. It is often longer than a regular checkup.
+        A little planning can help you get more from it.
       </P>
 
       <KeyTakeaways
         items={[
-          <>
-            Expect an evaluation of <strong>one to three hours</strong>, substantially longer
-            than a routine appointment.
-          </>,
-          <>
-            Most centers require a <strong>referral</strong>; bring your medication list,
-            records and imaging, and any pain diary.
-          </>,
-          <>
-            Questions about sleep, mood, and work are part of the <strong>whole-picture</strong>{" "}
-            evaluation, not detours.
-          </>,
-          <>
-            You should leave with a <strong>plan built with you</strong>, shared with your
-            primary care clinician.
-          </>,
+          <><strong>Ask how long to allow.</strong> One large US pain center says 60 to 120 minutes.</>,
+          <>Bring a <strong>medicine list, test results, insurance card and photo ID</strong>.</>,
+          <>Expect questions about <strong>sleep, mood and work</strong>, as well as pain.</>,
+          <>You may not get a procedure or a new prescription that day. You should leave knowing <strong>what happens next</strong>.</>,
         ]}
       />
 
-      <H2 id="before">Before you go</H2>
+      <H2 id="before">What should I do before the visit?</H2>
       <P>
-        Most pain centers require a <strong>referral</strong> from your primary
-        care clinician or another physician, and many ask you to complete a
-        detailed questionnaire before or at the visit – expect questions about
-        your pain&rsquo;s history, past treatments, sleep, mood, and daily
-        life. Filling it out carefully is not paperwork for its own sake; it is
-        the first draft of your evaluation. Worth gathering ahead of time:
+        <strong>Call the clinic</strong> and ask:
       </P>
-      <ul className="mt-4 space-y-3 text-body">
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>A complete medication list with doses</strong> – including
-            everything already tried for this pain, and what happened with each.
-          </span>
-        </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>Records and imaging</strong> – prior notes, MRI/CT results,
-            or the contact details of the clinicians who hold them so they can
-            be sent ahead.
-          </span>
-        </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>Your referring doctor&rsquo;s information</strong> and your
-            insurance card.
-          </span>
-        </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>A pain diary or notes</strong>, if you keep them, even a
-            week of entries on flares, triggers, and what pain stops you from
-            doing.{" "}
-            <Link
-              href="/understanding-pain/measuring-pain"
-              className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
-            >
-              Measuring pain
-            </Link>{" "}
-            covers how to describe pain in the terms clinicians can use.
-          </span>
-        </li>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>Do I need a referral from my doctor, for the clinic or for my insurance?</li>
+        <li>How long will the visit take, and what will it cost me?</li>
+        <li>Are there forms to fill out first?</li>
+        <li>Is this only a talk and an exam, or is a procedure planned? If there is a procedure, should I change how I eat or take my medicines, and do I need a ride home?</li>
       </ul>
 
-      <H2 id="during">What happens in the room</H2>
       <P>
-        Plan for an evaluation that is substantially longer than a routine
-        appointment, often <strong>one to three hours</strong>; major centers
-        tell patients to expect two to three when testing is involved. The
-        visit typically moves through a long conversation about your pain and
-        its history, a physical and neurological exam, and a careful review of
-        your imaging and records. Expect questions about sleep, mood, work,
-        and relationships. Those are not detours: as the science in{" "}
-        <Link
-          href="/understanding-pain/pain-and-emotion"
-          className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
-        >
-          pain and emotion
-        </Link>{" "}
-        explains, they are part of the pain system itself, and a good
-        evaluation measures the whole picture.
-      </P>
-      <P>
-        Along the way you may fill out standard assessment tools – a 0-to-10
-        scale, the McGill Pain Questionnaire, the Brief Pain Inventory, or the
-        short PEG scale. Each is a validated way of turning your experience
-        into something the team can track over time.
+        Keep taking your medicines as usual unless the clinic or your prescriber tells
+        you to change something.
       </P>
 
       <P>
-        See how a pain doctor{" "}
-        <Link className="text-brand underline underline-offset-2" href="/what-is-pain-medicine/what-does-a-pain-management-doctor-do#tests">
-          decides whether another test could help
-        </Link>.
+        <strong>Bring these with you:</strong>
       </P>
 
-      <H2 id="safety">Safety habits you might notice</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>a list of all your medicines and doses, including ones you buy without a prescription</li>
+        <li>a list of what you have tried for this pain, and what happened</li>
+        <li>records and scan results, or the names of the clinics that have them</li>
+        <li>your insurance card, photo ID and your referring doctor&rsquo;s details</li>
+        <li>notes on when the pain comes, what makes it better or worse, and what it stops you from doing</li>
+      </ul>
+
       <P>
-        If medications with risks are on the table, a careful clinic follows
-        the CDC&rsquo;s 2022 prescribing guideline: discussing risks and
-        benefits openly, checking the state prescription-monitoring database,
-        sometimes offering naloxone or using toxicology testing. These are{" "}
-        <strong>signs of a guideline-following practice</strong> – routine
-        safety habits applied to everyone, not suspicion aimed at you. And one
-        line that belongs wherever opioids are mentioned: if you or someone you
-        love is struggling with opioid or other substance use, the SAMHSA
-        National Helpline is free, confidential, and open 24/7 at{" "}
-        <strong>1-800-662-HELP (4357)</strong>.
+        Not sure how to describe your pain? See{" "}
+        <Link href="/understanding-pain/measuring-pain" className={link}>how pain is measured</Link>.
+        You can also bring someone to help you listen and take notes.
       </P>
 
-      <H2 id="the-plan">Leaving with a plan</H2>
       <P>
-        A first visit should end with something concrete: a working assessment
-        of what kind of pain you have, a treatment plan built{" "}
-        <em>with</em> you, often spanning several of the{" "}
-        <Link
-          href="/what-is-pain-medicine/the-pain-team"
-          className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
-        >
-          pain team&rsquo;s
-        </Link>{" "}
-        disciplines, and a copy shared with your primary care clinician.
-        Bring your own questions too; the{" "}
-        <Link
-          href="/find-help"
-          className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
-        >
-          find help
-        </Link>{" "}
-        page has a list worth printing, along with how to verify a
-        specialist&rsquo;s credentials before you ever book.
+        New or worsening symptoms may not be safe to leave until your visit. Check the{" "}
+        <Link href="/conditions#urgent-care" className={link}>signs that need urgent care</Link>.
+      </P>
+
+      <H2 id="during">What happens at the visit?</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li><strong>Your story.</strong> You will be asked when the pain started, what it feels like and what you have tried.</li>
+        <li><strong>An exam.</strong> The specialist may check how you move, your strength, your reflexes and your sense of touch.</li>
+        <li><strong>Your records.</strong> They will look at your past tests. You may not need new ones.</li>
+        <li><strong>Your daily life.</strong> They will ask about sleep, mood, work and home. These can affect pain, and pain can affect them. Read more about <Link href="/understanding-pain/pain-and-emotion" className={link}>pain and emotion</Link>.</li>
+      </ul>
+
+      <P>
+        You may fill out a form that asks you to score your pain and how much it gets in
+        the way of your life. Filling it out again later can show whether treatment is
+        helping.
+      </P>
+
+      <P>
+        Here is how a pain doctor{" "}
+        <Link href="/what-is-pain-medicine/what-does-a-pain-management-doctor-do#tests" className={link}>decides whether another test could help</Link>.
+      </P>
+
+      <H2 id="safety">Why might they check my prescriptions or ask for a urine test?</H2>
+      <P>
+        These are safety checks that the Centers for Disease Control and Prevention
+        (CDC) recommends when a clinician is thinking about prescribing an opioid. Being
+        asked does not mean that you did anything wrong.
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li><strong>Prescription check:</strong> a state database shows opioids and other controlled medicines you have been given. It helps to spot unsafe combinations.</li>
+        <li><strong>Urine test:</strong> this shows some of the medicines and drugs in your body. The CDC says that clinicians should consider it, and that it should not be used to punish you. Tell them first about everything you take.</li>
+        <li><strong>Naloxone:</strong> you may be offered this medicine, which can reverse an opioid overdose.</li>
+      </ul>
+
+      <P>
+        The CDC says that clinicians should not drop patients because of what these
+        checks show. If a result looks wrong, ask to talk about it.
+      </P>
+
+      <P>
+        If your use of opioids or any other drug feels hard to control, tell the clinic.
+        You can also call the SAMHSA National Helpline at{" "}
+        <strong>1-800-662-HELP (4357)</strong>. It is free and confidential.
+      </P>
+
+      <H2 id="the-plan">What should I know before I leave?</H2>
+      <P>
+        The cause of your pain may not be clear after one visit. You should still know
+        what comes next. Ask:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>What do you think is causing my pain?</li>
+        <li>What are my choices, and what are the risks of each?</li>
+        <li>What should I be able to do if the treatment works?</li>
+        <li>When is my next visit, and who do I call before then?</li>
+        <li>Will you send the plan to my primary care clinician?</li>
+      </ul>
+
+      <P>
+        The plan may include other people on the{" "}
+        <Link href="/what-is-pain-medicine/the-pain-team" className={link}>pain team</Link>.
+        If something does not feel right to you, say so. You can ask for time to think,
+        or for a second opinion.
+      </P>
+
+      <P>
+        Our <Link href="/find-help#questions" className={link}>find help</Link> page has
+        more questions to ask, and shows how to check a doctor&rsquo;s training.
       </P>
     </div>
   );

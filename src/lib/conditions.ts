@@ -1055,6 +1055,11 @@ export const CONDITION_ARTICLES: Article[] = [
         title: "Chaparro et al. – Pharmacotherapy for the prevention of chronic pain after surgery in adults",
         url: "https://pubmed.ncbi.nlm.nih.gov/23881791/",
       },
+      {
+        source: "The Lancet / PubMed",
+        title: "Peyton et al. – Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial (ROCKet, 2026)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/43132082/",
+      },
     ],
     related: [
       {

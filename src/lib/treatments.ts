@@ -1298,34 +1298,34 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "Compare evidence for short-term pain relief after procedures, sprains and strains, and episodes of back or neck pain.",
     status: "sourced",
-    lastUpdated: "2026-10-04",
+    lastUpdated: "2027-01-02",
     answer:
-      "Sometimes, and less than most people expect. The largest overview of the evidence found opioids clearly reduce pain after painful procedures and in acute abdominal pain, but give only very small relief for sprains and strains, with about one extra person in ten getting side effects. For acute back and neck pain, a short course did no better than placebo. After surgery or major injury they remain essential.",
+      "It depends on the cause. Opioids can ease pain after some procedures and sudden, severe belly pain. They help only a little with sprains and strains. In a large trial, they were no better than a placebo for new back or neck pain. They may still be needed for severe pain, such as after major surgery or a serious injury.",
     faqs: [
       {
         question: "Do opioids work for acute pain?",
         answer:
-          "For some kinds, yes. A 2026 overview of 59 systematic reviews found opioids lowered pain by roughly 15–20 points on a 100-point scale in the first hours after dental surgery, ear-tube surgery, and in acute abdominal pain. For acute musculoskeletal pain (sprains, strains, back and neck injuries) oral opioids gave only about 9 points of relief between six and 48 hours, which the authors called very small, and raised the risk of side effects. The summary is the authors' own: opioids are effective in some acute conditions, not all.",
+          "For some kinds. In a 2026 review, they lowered pain by about 15 to 20 points out of 100 in the first hours after dental or ear surgery and for sudden, severe belly pain. For sprains, strains and similar injuries, they lowered it by only about 9 points and caused more side effects.",
       },
       {
         question: "Are opioids stronger than ibuprofen?",
         answer:
-          "Not for most injury pain, when ibuprofen is paired with acetaminophen. In a 2017 randomized emergency-department trial of more than 400 adults with fractures, sprains, and other arm or leg injuries, a single dose of ibuprofen plus acetaminophen relieved pain as much at two hours as oxycodone, hydrocodone, or codeine combined with acetaminophen. Injury pain is largely inflammatory, and NSAIDs act on that inflammation at its source; opioids do not. Strength on paper and relief in practice are different things.",
+          "Not always. In a 2017 trial, 416 adults with a painful arm or leg got either ibuprofen with acetaminophen or an opioid with acetaminophen. Two hours later, pain had dropped by about the same amount. The trial did not measure side effects.",
       },
       {
         question: "Why did my doctor only give me ibuprofen after my injury?",
         answer:
-          "Most likely because the evidence says it works as well for your kind of pain with fewer side effects. For sprains, strains, and non-specific back or neck pain, trials show an NSAID with acetaminophen matches opioid combinations, while opioids add nausea, drowsiness, constipation, and a small but real risk of longer-term use. If an NSAID is not safe for you, because of your stomach, kidneys, heart, or other medications – your clinician or pharmacist can explain the alternatives. If your pain is not controlled, say so; that is information they need.",
+          "It may work just as well for your kind of pain, and it avoids the risks of an opioid. Ibuprofen is not safe for everyone. Ask first if you are pregnant, take a blood thinner, or have had a stomach ulcer, kidney disease or heart disease. If your pain is not under control, tell your clinician.",
       },
       {
         question: "When are opioids appropriate for short-term pain?",
         answer:
-          "When pain is severe and non-opioid options are not enough or not possible: after major surgery, serious trauma or burns, in acute abdominal emergencies, sickle-cell crises, and cancer pain. The CDC's 2022 guideline supports opioids in those settings and states its recommendations should never be used to deny needed relief. It asks prescribers to use non-opioid treatments first where they work at least as well, to prescribe the lowest effective dose for no longer than severe pain is expected to last, and to reassess rather than renew automatically.",
+          "When pain is severe and other medicines are not enough or not safe for you. Examples are major surgery, a serious injury or a bad burn. They should be used only for as long as the pain is expected to be severe. The CDC’s general advice does not cover cancer, sickle cell disease or end-of-life care, where the plan may be different.",
       },
       {
         question: "What are the risks of a short opioid prescription?",
         answer:
-          "Common and usually mild: constipation, nausea, drowsiness, dizziness, itching, and impaired driving. Rare and serious: slowed breathing, especially combined with alcohol, benzodiazepines, sleep medications, or gabapentinoids, and a higher risk in older adults and people with sleep apnea or lung disease. A few days of use can also be where long-term use begins, and leftover tablets are the main source of misused prescription opioids. If opioid use has become a problem for you or someone close to you, the SAMHSA helpline (1-800-662-4357) is free and confidential, any hour.",
+          "Common side effects are constipation, nausea, sleepiness and dizziness. The most dangerous is slow breathing, above all with alcohol, sleep medicines or sedatives. Some people go on to use opioids long term. Ask for naloxone, and take leftovers to a drug take-back site. For free, confidential help, call SAMHSA at 1-800-662-HELP (4357).",
       },
     ],
     references: [
@@ -1368,25 +1368,35 @@ export const TREATMENT_ARTICLES: Article[] = [
         title: "National Helpline – 1-800-662-HELP (4357)",
         url: "https://www.samhsa.gov/find-help/helplines/national-helpline",
       },
+      {
+        source: "The Lancet / PubMed",
+        title: "Fiore et al. – Opioid versus opioid-free analgesia after surgical discharge: a systematic review and meta-analysis",
+        url: "https://pubmed.ncbi.nlm.nih.gov/35717988/",
+      },
+      {
+        source: "JAMA Surgery / PubMed",
+        title: "Brummett et al. – New persistent opioid use after minor and major surgical procedures in US adults",
+        url: "https://pubmed.ncbi.nlm.nih.gov/28403427/",
+      },
     ],
     related: [
       {
         title: "Medications for pain",
         href: "/treatments/medications-for-pain",
         blurb:
-          "The class map behind this page – why NSAIDs act on injury pain at its source and what each family is matched to.",
+          "How each type of pain medicine works, and what it is used for.",
       },
       {
         title: "Opioids, honestly",
         href: "/treatments/opioid-stewardship",
         blurb:
-          "Dependence versus addiction, the combinations that kill, naloxone, safe storage, and disposal – the safety side of any opioid prescription.",
+          "Dependence and addiction, dangerous combinations, naloxone, and safe storage.",
       },
       {
         title: "Persistent postsurgical pain",
         href: "/conditions/persistent-postsurgical-pain",
         blurb:
-          "Why pain can outlast an operation, and how a planned multimodal approach prevents a short prescription from becoming a long one.",
+          "Why pain can last after an operation, and what can help.",
       },
       {
         title: "Suzetrigine (Journavx)",
@@ -1404,34 +1414,34 @@ export const TREATMENT_ARTICLES: Article[] = [
     description:
       "See what trials show about ketamine for pain, how monitored infusions differ from at-home use and why safety precautions matter.",
     status: "sourced",
-    lastUpdated: "2026-10-04",
+    lastUpdated: "2027-01-02",
     answer:
-      "Ketamine is a surgical anesthetic, approved since 1970, that blocks NMDA receptors – the docking sites that help pain signals grow louder in the spinal cord. Monitored IV infusions can bring short-term relief in some neuropathic and CRPS pain, but long-term evidence is weak and it is not FDA-approved for pain. At-home lozenges carry the same effects without anyone watching.",
+      "Ketamine is a medicine used to put people to sleep for surgery. Some clinics give smaller amounts through a vein for chronic pain. It may bring short-term relief for some people, but the proof is weak, and the FDA has not approved it for pain. It can make you very sleepy and slow your breathing, so someone trained should watch you.",
     faqs: [
       {
         question: "Is ketamine used for chronic pain?",
         answer:
-          "Yes, off-label. Pain specialists sometimes give ketamine as a monitored IV infusion for pain that has not responded to other treatments, most often complex regional pain syndrome (CRPS) and some nerve pain. The FDA has approved ketamine only as an anesthetic, so every use for chronic pain is outside its label, and professional guidelines describe it as a specialist option rather than a routine one.",
+          "Yes, but it is not approved for this. Some pain specialists give it through a vein when other treatments have not helped enough. It is used most often for complex regional pain syndrome (CRPS) and some kinds of nerve pain.",
       },
       {
         question: "Does ketamine infusion work for pain?",
         answer:
-          "Sometimes, for a while. A 2019 meta-analysis of seven small trials found a modest drop in pain – about 1.8 points on a 10-point scale – lasting up to two weeks after infusion. The 2025 Cochrane review was more cautious, finding no clear evidence of benefit and rating the studies low to very low certainty. Durable relief has not been shown, and responses vary a great deal between people.",
+          "We do not know for sure. A 2019 review of seven small trials found that pain was about 2 points lower out of 10 for up to two weeks. A stricter 2025 Cochrane review found no clear evidence that it helps. We do not know whether relief lasts longer.",
       },
       {
         question: "Is ketamine addictive?",
         answer:
-          "It can be. Ketamine is a Schedule III controlled substance with recognized misuse potential; tolerance builds with repeated use, and some people come to seek its dissociative effects. Frequent use is also linked to bladder injury. A short, supervised course for pain is very different from daily use at home. If use has become hard to control, the SAMHSA helpline (1-800-662-4357) is free and confidential.",
+          "It can be. You may need more to get the same effect, and find it hard to stop. Using it often can also damage your bladder. If your use feels hard to control, call the SAMHSA National Helpline at 1-800-662-HELP (4357). It is free and confidential.",
       },
       {
         question: "Is at-home ketamine safe?",
         answer:
-          "Regulators and anesthesiologists say the setting is the problem. Ketamine causes sedation, dissociation, and blood-pressure rises whether it arrives by IV or by mail; at home there is no monitor, no trained clinician, and no rescue equipment. The FDA warned in 2023 that compounded at-home ketamine carries added risk for exactly that reason, and in 2026 the ASA asked states to require in-person physician supervision.",
+          "It is riskier than at a clinic. Ketamine can make you very sleepy, raise your blood pressure and slow your breathing. At home, no one trained is there to help. In 2023, the FDA warned that taking compounded ketamine at home is especially risky for this reason. It does not check the quality of these products before they are sold.",
       },
       {
         question: "What conditions is ketamine infusion used for?",
         answer:
-          "The 2018 consensus guidelines found the clearest support for complex regional pain syndrome (CRPS) and some neuropathic pain, with weaker evidence for fibromyalgia, headache, and spinal pain. Separately, a ketamine-derived nasal spray (esketamine) is FDA-approved for treatment-resistant depression under supervision in certified clinics – a different indication with its own rules.",
+          "For pain, it is used most often for complex regional pain syndrome (CRPS) and some kinds of nerve pain. There is less support for using it for fibromyalgia, headache or back pain. Some clinics also give ketamine for depression. A related nasal spray, esketamine, is approved for some types of depression and is given in certified clinics.",
       },
     ],
     references: [
@@ -1481,25 +1491,35 @@ export const TREATMENT_ARTICLES: Article[] = [
         title: "Ketamine – research topic overview",
         url: "https://nida.nih.gov/research-topics/ketamine",
       },
+      {
+        source: "Cureus / PubMed",
+        title: "Use of ketamine infusions for treatment of complex regional pain syndrome: a systematic review (2021)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/34820225/",
+      },
+      {
+        source: "Hong Kong Med J / PubMed",
+        title: "Systematic review and meta-analysis of ketamine-associated uropathy (2022)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/36464318/",
+      },
     ],
     related: [
       {
         title: "Complex regional pain syndrome",
         href: "/conditions/crps",
         blurb:
-          "The condition with the clearest, still limited, evidence for ketamine infusion, and why catching it early matters more.",
+          "What CRPS is, and why early treatment matters.",
       },
       {
         title: "Neuropathic pain",
         href: "/conditions/neuropathic-pain",
         blurb:
-          "Nerve-damage pain and the amplified signaling that NMDA blockers aim at.",
+          "What nerve pain feels like, and what can help.",
       },
       {
         title: "Medications for pain",
         href: "/treatments/medications-for-pain",
         blurb:
-          "The first-line and nerve-pain medications ketamine is usually tried after.",
+          "Medicines that are usually tried before ketamine.",
       },
     ],
   },
