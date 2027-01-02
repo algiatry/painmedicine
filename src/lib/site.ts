@@ -75,6 +75,8 @@ export const SUPPORT_LINKS = [
   { label: "Find help", href: "/find-help" },
   { label: "Glossary", href: "/glossary" },
   { label: "About & editorial policy", href: "/about" },
+  { label: "Research briefing", href: "/briefing" },
+  { label: "Professional collaboration", href: "/collaborate" },
   { label: "Medical review", href: "/reviewers" },
   { label: "Medical disclaimer", href: "/medical-disclaimer" },
   { label: "Terms of use", href: "/terms" },
