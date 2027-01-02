@@ -1,0 +1,31 @@
+name: Neuromodulation trial registry snapshot
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 10 * * 1-5"
+permissions:
+  contents: write
+concurrency:
+  group: trial-registry-snapshot
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Capture registry snapshot and observed changes
+        run: node scripts/snapshot-trial-registry.mjs
+      - name: Commit changed snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/neuromodulation-change-ledger.json
+          if git diff --cached --quiet; then
+            echo "No registry changes to record."
+          else
+            git commit -m "chore: update neuromodulation trial registry snapshot"
+            git push
+          fi
