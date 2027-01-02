@@ -41,6 +41,15 @@ const resources = [
   },
   {
     number: "04",
+    title: "Neuromodulation trial registry methodology",
+    format: "Markdown methodology · editable",
+    description:
+      "Explains the ClinicalTrials.gov discovery strategy, inclusion rules, editorial classifications, data freshness and safeguards against over-interpreting registry records.",
+    href: "/resources/neuromodulation-trial-registry-methodology.md",
+    filename: "neuromodulation-trial-registry-methodology.md",
+  },
+  {
+    number: "05",
     title: "Professional collaboration inquiry",
     format: "One-page outline · editable",
     description:
