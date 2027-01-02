@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Breadcrumbs, { breadcrumbTrail } from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
 import { pageMetadata } from "@/lib/metadata";
@@ -22,8 +23,8 @@ export default function TrialRegistryPage() {
         <p className="max-w-3xl text-lg text-body">A searchable view of registered clinical research involving spinal cord stimulation, dorsal root ganglion stimulation and peripheral nerve stimulation.</p>
         <p className="max-w-3xl text-body">Explore study records by platform, design and recruitment status. Each record links directly to ClinicalTrials.gov. The registry is a discovery and tracking tool, not an evidence rating or treatment recommendation.</p>
         <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
-          <a className="font-semibold text-brand-strong underline underline-offset-4" href="https://clinicaltrials.gov/">ClinicalTrials.gov</a>
-          <a className="font-semibold text-brand-strong underline underline-offset-4" href="/research-dossiers/neuromodulation">Read the neuromodulation evidence dossier</a>
+          <a className="font-semibold text-brand-strong underline underline-offset-4" href="https://clinicaltrials.gov/" target="_blank" rel="noreferrer">ClinicalTrials.gov</a>
+          <Link className="font-semibold text-brand-strong underline underline-offset-4" href="/research-dossiers/neuromodulation">Read the neuromodulation evidence dossier</Link>
           <a className="font-semibold text-brand-strong underline underline-offset-4" href="/resources/neuromodulation-trial-registry-methodology.md" download>Download methodology</a>
         </div>
       </header>
