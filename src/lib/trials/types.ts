@@ -9,6 +9,8 @@ export type StudyDesign =
   | "Feasibility"
   | "Not classified";
 
+export type TrialDate = { date: string; type: "ACTUAL" | "ESTIMATED" | null };
+
 export type TrialRecord = {
   nctId: string;
   title: string;
@@ -24,9 +26,9 @@ export type TrialRecord = {
   enrollmentType: string | null;
   firstPosted: string | null;
   lastUpdated: string | null;
-  startDate: string | null;
-  primaryCompletionDate: string | null;
-  completionDate: string | null;
+  startDate: TrialDate | null;
+  primaryCompletionDate: TrialDate | null;
+  completionDate: TrialDate | null;
   hasResults: boolean;
   platform: NeuromodulationPlatform;
   platformRationale: string;
