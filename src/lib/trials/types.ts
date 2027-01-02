@@ -14,9 +14,14 @@ export type TrialDate = { date: string; type: "ACTUAL" | "ESTIMATED" | null };
 export type TrialPublicationReference = {
   pmid: string | null;
   citation: string | null;
-  isResultsReference: boolean | null;
+  referenceType: "BACKGROUND" | "RESULT" | "DERIVED" | null;
   pubmedUrl: string | null;
-  relationshipLabel: "Registry-designated results reference" | "Registry-listed related citation";
+  relationshipLabel:
+    | "Registry-designated results reference"
+    | "Registry-listed background citation"
+    | "Registry-listed derived citation"
+    | "Registry-listed related citation";
+  retractions: { pmid: string | null; source: string | null; pubmedUrl: string | null }[];
 };
 
 export type TrialRecord = {
