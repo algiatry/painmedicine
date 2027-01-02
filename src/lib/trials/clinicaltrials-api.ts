@@ -24,6 +24,13 @@ const list = (value: unknown): unknown[] => Array.isArray(value) ? value : [];
 const asString = (value: unknown): string | null =>
   typeof value === "string" && value.trim() ? value.trim() : null;
 
+function toReferenceType(value: string | null): "BACKGROUND" | "RESULT" | "DERIVED" | null {
+  if (value === "BACKGROUND" || value === "RESULT" || value === "DERIVED") {
+    return value;
+  }
+  return null;
+}
+
 const asDate = (value: unknown): TrialDate | null => {
   const dateStruct = record(value);
   const date = asString(dateStruct.date);
@@ -53,10 +60,8 @@ function normalizeStudy(study: JsonRecord): TrialRecord | null {
     const pmid = typeof rawPmid === "number" && Number.isInteger(rawPmid) && rawPmid > 0
       ? String(rawPmid)
       : asString(rawPmid);
-    const rawType = asString(reference.type)?.toUpperCase();
-    const referenceType = rawType === "BACKGROUND" || rawType === "RESULT" || rawType === "DERIVED"
-      ? rawType
-      : null;
+    const rawType = asString(reference.type)?.toUpperCase() ?? null;
+    const referenceType = toReferenceType(rawType);
     const relationshipLabel = referenceType === "RESULT"
       ? "Registry-designated results reference" as const
       : referenceType === "BACKGROUND"
