@@ -57,13 +57,13 @@ export const HUBS: Hub[] = [
       {
         title: "The pain team",
         blurb:
-          "Why good pain care combines medical, physical, and behavioral expertise – the biopsychosocial model, and the evidence for team-based care.",
+          "Who may be on your team, how they work together, and how much team care helps.",
         href: "/what-is-pain-medicine/the-pain-team",
       },
       {
         title: "Your first visit",
         blurb:
-          "What to expect, what to bring, how long it takes, and the safety habits that mark a careful clinic.",
+          "What to bring, how long it takes, what happens, and what to ask before you leave.",
         href: "/what-is-pain-medicine/your-first-visit",
       },
       {

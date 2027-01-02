@@ -17,7 +17,6 @@ import type { Article } from "./understanding";
  */
 
 const HUB = "what-is-pain-medicine" as const;
-const LAST_UPDATED = "2026-08-27";
 
 export const SPECIALTY_ARTICLES: Article[] = [
   {
@@ -263,24 +262,24 @@ export const SPECIALTY_ARTICLES: Article[] = [
     description:
       "Meet the professionals involved in pain care and learn how multidisciplinary and interdisciplinary teams coordinate treatment.",
     status: "sourced",
-    lastUpdated: LAST_UPDATED,
+    lastUpdated: "2027-01-02",
     answer:
-      "Modern pain care is built around a team – physician, nurse, physical therapist, pain psychologist, and often a pharmacist and social worker, because chronic pain involves biology, psychology, and life circumstances together. Randomized-trial evidence shows this coordinated, biopsychosocial approach improves pain and function more than usual care for chronic low back pain.",
+      "A pain team may include a doctor, nurse, physical or occupational therapist, psychologist, pharmacist and social worker. They work on different parts of life that pain can affect, such as movement, sleep, mood and work. For long-term low back pain, team care eases pain and helps people do more than usual care does, but the gains are small.",
     faqs: [
       {
         question: "Why does my pain clinic want me to see a psychologist?",
         answer:
-          "Because pain is defined as a sensory and emotional experience, and pain-processing and emotion-processing brain circuits overlap. A pain psychologist works on that circuitry – sleep, stress, fear of movement, pacing, with evidence-based tools. It is a standard part of good pain care, not a suggestion that your pain is imaginary.",
+          "It does not mean that your pain is imagined. Stress, poor sleep and fear of movement can make pain worse and daily life harder. A pain psychologist teaches skills that can help with these. In a 2020 review, one common type of therapy, called CBT, brought small improvements in pain, daily activities and distress.",
       },
       {
         question: "Does team-based pain care work better?",
         answer:
-          "For chronic low back pain, a large systematic review found moderate-quality evidence that multidisciplinary biopsychosocial rehabilitation improves pain and day-to-day function more than usual care, and roughly doubles the odds of being at work compared with physical treatment alone. The effects are meaningful but modest – a team is an advantage, not a magic wand.",
+          "It can, but the gains are usually small. A review of 41 trials looked at low back pain that had lasted more than three months. With team care, pain was about half a point lower out of 10 than with usual care, and daily activities were slightly easier. People were no more likely to be at work than with usual care.",
       },
       {
         question: "What is the difference between “multidisciplinary” and “interdisciplinary” care?",
         answer:
-          "Same professions, different wiring. Multidisciplinary means several disciplines treat you, possibly separately. Interdisciplinary, the aspirational standard, means they meet regularly, share one biopsychosocial assessment and one set of goals, and include you in the decisions. When you're evaluating a program, it is fair to ask which one it really is.",
+          "Multidisciplinary means that people from different fields treat you, but each may have their own goals. Interdisciplinary means that they assess you together, share one plan and work toward the same goals. Clinics do not always use the words in the same way. Ask whether the people treating you meet to talk about your care.",
       },
     ],
     references: [
@@ -322,22 +321,27 @@ export const SPECIALTY_ARTICLES: Article[] = [
         title: "Pain Management – who is on a pain management team",
         url: "https://my.clevelandclinic.org/health/treatments/21514-pain-management",
       },
+      {
+        source: "Cochrane Database Syst Rev / PubMed",
+        title: "Williams et al. – Psychological therapies for the management of chronic pain (excluding headache) in adults (2020)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/32794606/",
+      },
     ],
     related: [
       {
         title: "Your first visit",
         href: "/what-is-pain-medicine/your-first-visit",
-        blurb: "What meeting this team for the first time looks like.",
+        blurb: "What to bring and what happens.",
       },
       {
         title: "Pain and emotion",
         href: "/understanding-pain/pain-and-emotion",
-        blurb: "The shared circuitry that makes the psychologist part of pain care.",
+        blurb: "How pain affects mood, and how mood affects pain.",
       },
       {
         title: "Find help",
         href: "/find-help",
-        blurb: "How to find and verify a credentialed pain specialist.",
+        blurb: "How to find a pain specialist and check their training.",
       },
     ],
   },
@@ -350,30 +354,35 @@ export const SPECIALTY_ARTICLES: Article[] = [
     description:
       "Find out what to bring, how long the appointment may take and what to expect from the questionnaires, medical history and physical exam.",
     status: "sourced",
-    lastUpdated: LAST_UPDATED,
+    lastUpdated: "2027-01-02",
     answer:
-      "A first pain-medicine evaluation is longer and more thorough than a routine appointment, often one to three hours. Expect a detailed history, a physical and neurological exam, review of your records and imaging, and questions about sleep, mood, and daily function. It ends with a treatment plan built with you and shared with your primary care clinician.",
+      "At a first pain clinic visit, expect questions about your pain, an exam and a talk about what to do next. Allow extra time. One large US pain center says 60 to 120 minutes. Bring a list of your medicines, your test results, your insurance card and photo ID. You should leave knowing the next step, even if the cause is not clear yet.",
     faqs: [
       {
         question: "How long will my first pain appointment take?",
         answer:
-          "Plan for substantially longer than a routine visit, often one to three hours. Major centers tell patients to expect two to three, especially if testing is involved. The length is the point: a thorough first evaluation is how a pain specialist works out which mechanisms are driving your pain.",
+          "It depends on the clinic, so ask when you book. Emory’s pain center in Atlanta says that its new patient visits take 60 to 120 minutes on average. A visit that includes a procedure may take longer, and you may need a ride home.",
       },
       {
         question: "What should I bring to a pain clinic appointment?",
         answer:
-          "A complete medication list with doses (including what you've already tried), records and imaging from other clinicians or contact details so they can be sent, your referring doctor's information, your insurance card, and any pain diary or notes on how pain affects your days. Many clinics also ask you to complete a detailed questionnaire before or at the visit.",
+          "Bring a list of all your medicines and doses, and notes on what you have tried. Bring your records and scan results, or the names of the clinics that have them. You will also need your insurance card, photo ID and any referral. Notes on how pain affects your days can help too.",
       },
       {
         question: "Why did they check a prescription database and ask about a urine test?",
         answer:
-          "Those are safety practices recommended by the CDC's 2022 prescribing guideline – reviewing state prescription-monitoring data, discussing risks, offering naloxone, and sometimes toxicology testing. They are signs of a careful, guideline-following clinic and are applied as routine safety habits, not as accusations.",
+          "These are safety checks. The CDC recommends checking the database, and considering a urine test, when a clinician is thinking about prescribing an opioid. They help to spot unsafe combinations. Being asked does not mean that you did anything wrong. Tell the clinic first about everything you take.",
       },
     ],
     references: [
       {
+        source: "Emory Healthcare",
+        title: "Emory Pain Center – make an appointment (visit length and what to bring)",
+        url: "https://www.emoryhealthcare.org/centers-programs/pain-center/make-an-appointment",
+      },
+      {
         source: "Cleveland Clinic",
-        title: "Pain Management – what to expect at your appointment",
+        title: "Pain Management – what to expect, including visits with a procedure",
         url: "https://my.clevelandclinic.org/departments/anesthesiology/depts/pain-management/patient-education/what-to-expect",
       },
       {
@@ -408,17 +417,17 @@ export const SPECIALTY_ARTICLES: Article[] = [
       {
         title: "The pain team",
         href: "/what-is-pain-medicine/the-pain-team",
-        blurb: "The people you'll meet, and why each one is there.",
+        blurb: "Who you may meet, and how each person can help.",
       },
       {
         title: "Measuring pain",
         href: "/understanding-pain/measuring-pain",
-        blurb: "How to describe your pain so the evaluation really captures it.",
+        blurb: "How to describe your pain.",
       },
       {
         title: "Find help",
         href: "/find-help",
-        blurb: "Questions worth asking, and how to verify credentials first.",
+        blurb: "Questions to ask, and how to check a doctor’s training.",
       },
       {
         title: "Choosing a pain clinic",
