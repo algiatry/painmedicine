@@ -25,6 +25,7 @@ export default function TrialRegistryPage() {
         <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
           <a className="font-semibold text-brand-strong underline underline-offset-4" href="https://clinicaltrials.gov/" target="_blank" rel="noreferrer">ClinicalTrials.gov</a>
           <Link className="font-semibold text-brand-strong underline underline-offset-4" href="/research-dossiers/neuromodulation">Read the neuromodulation evidence dossier</Link>
+          <Link className="font-semibold text-brand-strong underline underline-offset-4" href="/trial-registry/evidence-graph">Explore trial-to-publication relationships</Link>
           <a className="font-semibold text-brand-strong underline underline-offset-4" href="/resources/neuromodulation-trial-registry-methodology.md" download>Download methodology</a>
         </div>
       </header>
