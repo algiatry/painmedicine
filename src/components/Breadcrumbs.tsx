@@ -6,7 +6,6 @@ const labels = new Map(
 );
 
 labels.set("research-observatory", "Pain Research Observatory");
-labels.set("research-briefings", "Research briefings");
 
 type Props = {
   segments: [string, ...string[]];

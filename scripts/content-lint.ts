@@ -392,7 +392,7 @@ for (const slug of Object.keys(URGENT_SIGNS))
 
 // -- internal links: every site-relative href in content and components must
 // resolve to a page that exists, so a renamed slug cannot leave a dead link.
-const STATIC_ROUTES = ["/", "/about", "/collaborate", "/briefing", "/resources", "/research-dossiers/neuromodulation", "/trial-registry", "/trial-registry/evidence-graph", "/trial-registry/change-ledger", "/research-briefings/neuromodulation-updates", "/illustrations", "/pain-toolkit", "/pain-relief-by-situation", "/research-observatory", "/visit-checklist", "/headache-diary", "/pain-diary", "/find-help", "/glossary", "/medical-disclaimer", "/privacy", "/reviewers", "/search", "/terms", "/llms.txt"];
+const STATIC_ROUTES = ["/", "/about", "/collaborate", "/briefing", "/resources", "/research-dossiers/neuromodulation", "/trial-registry", "/trial-registry/evidence-graph", "/trial-registry/change-ledger", "/trial-registry/publication-watch", "/research-briefings/neuromodulation-updates", "/research-briefings/neuromodulation-provenance", "/illustrations", "/pain-toolkit", "/pain-relief-by-situation", "/research-observatory", "/visit-checklist", "/headache-diary", "/pain-diary", "/find-help", "/glossary", "/medical-disclaimer", "/privacy", "/reviewers", "/search", "/terms", "/llms.txt"];
 const routes = new Set<string>([
   ...STATIC_ROUTES,
   ...researchTopics.map(topic => topic.path),
