@@ -30,6 +30,7 @@ const STATIC_PAGES: { path: string; lastModified: string }[] = [
   { path: "/resources", lastModified: "2027-01-01" },
   { path: "/research-dossiers/neuromodulation", lastModified: "2027-01-01" },
   { path: "/trial-registry", lastModified: "2027-01-01" },
+  { path: "/trial-registry/evidence-graph", lastModified: "2027-01-01" },
   { path: "/privacy", lastModified: "2026-12-26" },
   { path: "/terms", lastModified: "2026-12-23" },
 ];
