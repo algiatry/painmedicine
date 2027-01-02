@@ -8,11 +8,30 @@ import { breadcrumbList, jsonLdGraph } from "@/lib/schema";
 export const metadata = pageMetadata({
   title: "Research and Professional Collaboration",
   description:
-    "Explore research, scientific, educational and clinical collaboration with PainMedicine.com. Learn how contributors and medical reviewers work with the independent education site.",
+    "Explore research, scientific, educational and clinical collaboration with PainMedicine.com. Find clear project scopes, contribution pathways and a concise inquiry guide.",
   path: "/collaborate",
 });
 
 const linkClass = "text-brand underline underline-offset-2";
+const inquirySubject = "Professional collaboration — PainMedicine.com";
+const inquiryBody = [
+  "Hello PainMedicine.com editorial team,",
+  "",
+  "I would like to explore a professional collaboration.",
+  "",
+  "Professional pathway (clinical review / scientific contribution / other):",
+  "Area of expertise:",
+  "Relevant credentials or experience:",
+  "Project or topic of interest:",
+  "Potential contribution or deliverable:",
+  "Public professional profile or relevant work:",
+  "Potential conflicts or relevant interests:",
+  "",
+  "I understand that clinical review and scientific contribution are distinct roles, and that no affiliation or public attribution is implied without agreement.",
+].join("\n");
+const inquiryHref = SITE.editorialEmail
+  ? `mailto:${SITE.editorialEmail}?subject=${encodeURIComponent(inquirySubject)}&body=${encodeURIComponent(inquiryBody)}`
+  : "";
 
 export default function CollaboratePage() {
   const trail = breadcrumbTrail({
@@ -41,6 +60,14 @@ export default function CollaboratePage() {
           that a medical board, institutional affiliation or formal advisory
           panel already exists.
         </p>
+        <div className="flex flex-wrap gap-x-5 gap-y-2 pt-1">
+          <a href="#start" className="font-semibold text-brand-strong underline underline-offset-4">
+            Start a project conversation
+          </a>
+          <Link href="/resources" className="font-semibold text-brand-strong underline underline-offset-4">
+            Explore professional resources
+          </Link>
+        </div>
       </header>
 
       <section aria-labelledby="pathways-heading" className="space-y-5">
@@ -149,37 +176,51 @@ export default function CollaboratePage() {
         </p>
       </section>
 
-      <section aria-labelledby="contact-heading" className="rounded-lg border border-line bg-well p-5 sm:p-7 space-y-3">
+      <section id="start" aria-labelledby="contact-heading" className="scroll-mt-28 rounded-lg border border-line bg-well p-5 sm:p-7 space-y-4">
+        <p className="text-xs font-bold uppercase tracking-widest text-brand-strong">
+          The first conversation
+        </p>
         <h2 id="contact-heading" className="text-2xl font-bold tracking-tight text-ink">
-          Start a professional conversation
+          Bring a question, not a polished proposal.
         </h2>
+        <p className="max-w-3xl text-body">
+          A short introduction is enough. Tell us what you know, what you would
+          like to help build and which professional pathway best describes your
+          interest. We can define a practical first assignment together.
+        </p>
+        <div className="space-y-2">
+          <h3 className="font-semibold text-ink">A useful introduction includes</h3>
+          <ul className="list-disc space-y-1 pl-6 text-body">
+            <li>Your professional area and relevant credentials or experience.</li>
+            <li>A topic, research question or resource you would like to work on.</li>
+            <li>The contribution you have in mind and a realistic availability window.</li>
+            <li>A public professional profile or example of relevant work.</li>
+            <li>Any relevant conflicts or interests.</li>
+          </ul>
+        </div>
+        <p className="text-sm text-muted">
+          The <Link href="/resources/collaboration-inquiry-brief.md" className={linkClass}>one-page inquiry brief</Link>{" "}
+          provides a simple outline you can use before reaching out.
+        </p>
         {SITE.editorialEmail ? (
-          <>
-            <p className="text-body">
-              Send a short introduction with your professional area, the kind
-              of contribution you have in mind and a link to a public
-              professional profile or relevant work. Please do not include
-              patient information or sensitive personal documents.
-            </p>
-            <a
-              href={`mailto:${SITE.editorialEmail}?subject=${encodeURIComponent("Professional collaboration — PainMedicine.com")}`}
-              className="inline-flex min-h-11 items-center rounded-md bg-brand-strong px-4 py-2 font-semibold text-white hover:underline"
-            >
-              Contact the editorial team
-            </a>
-          </>
+          <a
+            href={inquiryHref}
+            className="inline-flex min-h-11 items-center rounded-md bg-brand-strong px-4 py-2 font-semibold text-white hover:underline"
+          >
+            Prepare a collaboration email
+          </a>
         ) : (
-          <p className="text-body">
-            The professional contact inbox has not yet been configured. This
-            page describes the collaboration pathways, but applications are
-            not being collected here yet. We will publish a monitored contact
-            route when it is ready; please do not send credentials, identity
-            documents or patient information through public issue trackers.
+          <p className="rounded-md border border-line bg-surface px-4 py-3 text-body">
+            The professional contact inbox has not yet been configured, so
+            inquiries are not being collected. The pathway and inquiry brief
+            are available for planning; a monitored contact route will be
+            published when it is ready.
           </p>
         )}
-        <p className="text-sm text-muted">
-          For clinical review specifically, see the{" "}
-          <Link href="/reviewers" className={linkClass}>medical review process</Link>.
+        <p className="text-xs text-muted">
+          Do not send patient information, identity documents or sensitive
+          personal records. A draft email opens in your own mail application;
+          nothing is submitted by this website.
         </p>
       </section>
     </article>
