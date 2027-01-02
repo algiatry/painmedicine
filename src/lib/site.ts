@@ -80,6 +80,7 @@ export const SUPPORT_LINKS = [
   { label: "Research dossier: neuromodulation", href: "/research-dossiers/neuromodulation" },
   { label: "Neuromodulation trial registry", href: "/trial-registry" },
   { label: "Trial-to-publication evidence graph", href: "/trial-registry/evidence-graph" },
+  { label: "Neuromodulation research change ledger", href: "/trial-registry/change-ledger" },
   { label: "Professional collaboration", href: "/collaborate" },
   { label: "Medical review", href: "/reviewers" },
   { label: "Medical disclaimer", href: "/medical-disclaimer" },
