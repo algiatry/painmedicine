@@ -50,6 +50,15 @@ const resources = [
   },
   {
     number: "05",
+    title: "Trial-to-publication linkage methodology",
+    format: "Markdown methodology · editable",
+    description:
+      "Defines how registry-listed citations are linked, how results-reference flags are represented, and why those relationships are not independent publication verification.",
+    href: "/resources/trial-publication-linkage-methodology.md",
+    filename: "trial-publication-linkage-methodology.md",
+  },
+  {
+    number: "06",
     title: "Professional collaboration inquiry",
     format: "One-page outline · editable",
     description:

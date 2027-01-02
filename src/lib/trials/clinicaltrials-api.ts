@@ -43,10 +43,47 @@ function normalizeStudy(study: JsonRecord): TrialRecord | null {
   const outcomesModule = record(protocol.outcomesModule);
   const conditionsModule = record(protocol.conditionsModule);
   const sponsorModule = record(protocol.sponsorCollaboratorsModule);
+  const referencesModule = record(protocol.referencesModule);
   const enrollmentInfo = record(design.enrollmentInfo);
   const leadSponsor = record(sponsorModule.leadSponsor);
   const interventions = list(armsModule.interventions).map(record);
   const outcomes = list(outcomesModule.primaryOutcomes).map(record);
+  const publications = list(referencesModule.references).map(record).map((reference) => {
+    const rawPmid = reference.pmid;
+    const pmid = typeof rawPmid === "number" && Number.isInteger(rawPmid) && rawPmid > 0
+      ? String(rawPmid)
+      : asString(rawPmid);
+    const rawType = asString(reference.type)?.toUpperCase();
+    const referenceType = rawType === "BACKGROUND" || rawType === "RESULT" || rawType === "DERIVED"
+      ? rawType
+      : null;
+    const relationshipLabel = referenceType === "RESULT"
+      ? "Registry-designated results reference" as const
+      : referenceType === "BACKGROUND"
+        ? "Registry-listed background citation" as const
+        : referenceType === "DERIVED"
+          ? "Registry-listed derived citation" as const
+          : "Registry-listed related citation" as const;
+    const retractions = list(reference.retractions).map(record).map((retraction) => {
+      const rawRetractionPmid = retraction.pmid;
+      const retractionPmid = typeof rawRetractionPmid === "number" && Number.isInteger(rawRetractionPmid) && rawRetractionPmid > 0
+        ? String(rawRetractionPmid)
+        : asString(rawRetractionPmid);
+      return {
+        pmid: retractionPmid,
+        source: asString(retraction.source),
+        pubmedUrl: retractionPmid ? "https://pubmed.ncbi.nlm.nih.gov/" + encodeURIComponent(retractionPmid) + "/" : null,
+      };
+    });
+    return {
+      pmid,
+      citation: asString(reference.citation),
+      referenceType,
+      pubmedUrl: pmid ? "https://pubmed.ncbi.nlm.nih.gov/" + encodeURIComponent(pmid) + "/" : null,
+      relationshipLabel,
+      retractions,
+    };
+  }).filter((reference) => reference.pmid || reference.citation);
   const classification = classifyPlatform(study);
   const nctId = asString(identification.nctId);
   if (!nctId || !/^NCT\d{8}$/.test(nctId)) return null;
@@ -61,6 +98,7 @@ function normalizeStudy(study: JsonRecord): TrialRecord | null {
     conditions: list(conditionsModule.conditions).filter((item): item is string => typeof item === "string"),
     interventions: interventions.map((item) => asString(item.name)).filter((item): item is string => Boolean(item)),
     primaryOutcomes: outcomes.map((item) => asString(item.measure)).filter((item): item is string => Boolean(item)),
+    publications,
     sponsor: asString(leadSponsor.name),
     enrollment: typeof enrollmentInfo.count === "number" ? enrollmentInfo.count : null,
     enrollmentType: asString(enrollmentInfo.type),
