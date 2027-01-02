@@ -59,6 +59,14 @@ const resources = [
   },
   {
     number: "06",
+    title: "Neuromodulation research change ledger methodology",
+    format: "Markdown methodology · editable",
+    description: "Defines the snapshot baseline, observed-change event model, retained fields and limits of a project-maintained ClinicalTrials.gov archive.",
+    href: "/resources/neuromodulation-change-ledger-methodology.md",
+    filename: "neuromodulation-change-ledger-methodology.md",
+  },
+  {
+    number: "07",
     title: "Professional collaboration inquiry",
     format: "One-page outline · editable",
     description:
