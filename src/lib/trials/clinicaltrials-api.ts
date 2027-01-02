@@ -53,17 +53,35 @@ function normalizeStudy(study: JsonRecord): TrialRecord | null {
     const pmid = typeof rawPmid === "number" && Number.isInteger(rawPmid) && rawPmid > 0
       ? String(rawPmid)
       : asString(rawPmid);
-    const isResultsReference = typeof reference.isResultsReference === "boolean"
-      ? reference.isResultsReference
+    const rawType = asString(reference.type)?.toUpperCase();
+    const referenceType = rawType === "BACKGROUND" || rawType === "RESULT" || rawType === "DERIVED"
+      ? rawType
       : null;
+    const relationshipLabel = referenceType === "RESULT"
+      ? "Registry-designated results reference" as const
+      : referenceType === "BACKGROUND"
+        ? "Registry-listed background citation" as const
+        : referenceType === "DERIVED"
+          ? "Registry-listed derived citation" as const
+          : "Registry-listed related citation" as const;
+    const retractions = list(reference.retractions).map(record).map((retraction) => {
+      const rawRetractionPmid = retraction.pmid;
+      const retractionPmid = typeof rawRetractionPmid === "number" && Number.isInteger(rawRetractionPmid) && rawRetractionPmid > 0
+        ? String(rawRetractionPmid)
+        : asString(rawRetractionPmid);
+      return {
+        pmid: retractionPmid,
+        source: asString(retraction.source),
+        pubmedUrl: retractionPmid ? "https://pubmed.ncbi.nlm.nih.gov/" + encodeURIComponent(retractionPmid) + "/" : null,
+      };
+    });
     return {
       pmid,
       citation: asString(reference.citation),
-      isResultsReference,
+      referenceType,
       pubmedUrl: pmid ? "https://pubmed.ncbi.nlm.nih.gov/" + encodeURIComponent(pmid) + "/" : null,
-      relationshipLabel: isResultsReference === true
-        ? "Registry-designated results reference" as const
-        : "Registry-listed related citation" as const,
+      relationshipLabel,
+      retractions,
     };
   }).filter((reference) => reference.pmid || reference.citation);
   const classification = classifyPlatform(study);
