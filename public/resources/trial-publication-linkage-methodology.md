@@ -6,14 +6,16 @@
 
 ## Source fields
 
-The registry reads the study record's references module. Each reference may contain a PubMed identifier (PMID), a bibliographic citation and a Boolean indication of whether the reference reports results from the clinical study.
+The registry reads `protocolSection.referencesModule.references`. A reference may contain a PubMed identifier (`pmid`), a bibliographic citation (`citation`), a reference-type enum (`type`) and retraction metadata (`retractions`).
 
 ## Relationship labels
 
-- **Registry-designated results reference:** the ClinicalTrials.gov record marks the citation as reporting results from that study.
-- **Registry-listed related citation:** the record lists a citation but does not mark it as a results reference, or the results-reference flag is unavailable.
+- **Registry-designated results reference:** the API reference type is `RESULT`.
+- **Registry-listed background citation:** the API reference type is `BACKGROUND`.
+- **Registry-listed derived citation:** the API reference type is `DERIVED`.
+- **Registry-listed related citation:** the reference type is absent or not recognized.
 
-These labels describe the registry record. They are not editorial determinations that an article is the primary publication, a secondary analysis, a protocol, or a statistical analysis plan.
+These labels describe the ClinicalTrials.gov record. They are not editorial determinations that an article is the primary publication, a secondary analysis, a protocol, or a statistical analysis plan.
 
 ## Linking rules
 
@@ -21,14 +23,15 @@ These labels describe the registry record. They are not editorial determinations
 - A citation without a PMID is displayed as text, not assigned an inferred URL.
 - No relationship is created from title similarity alone.
 - A registry-listed reference is not described as independently verified or peer-reviewed by PainMedicine.com.
-- The presence or absence of a citation is not evidence that a trial has or has not been published elsewhere.
+- A missing registry citation is not evidence that no publication exists elsewhere.
+- Retraction metadata supplied in the study record is displayed as a warning and linked by PMID when available.
 
 ## Interpretation safeguards
 
-- A results-reference flag is submitted as part of the ClinicalTrials.gov record.
+- The `RESULT` type is a registry classification of the reference, not an independent editorial assessment.
 - A citation does not establish that findings are positive, clinically important or reproducible.
 - A publication relationship does not establish efficacy or safety.
-- Corrections, retractions and subsequent publications require separate source review and are not inferred from this registry field.
+- A retraction notice should prompt review of the linked publication and retraction record; the graph does not adjudicate the reason or scope of the retraction.
 
 ## Limitations
 
