@@ -1225,46 +1225,46 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Recognize the signs of diabetic neuropathy, learn why burning and numbness can occur together and explore foot checks and treatment options.",
     status: "sourced",
-    lastUpdated: "2027-01-01",
+    lastUpdated: "2027-01-02",
     answer:
-      "Diabetic peripheral neuropathy is nerve damage caused by diabetes, usually beginning in the toes and moving upward in a symmetrical stocking pattern. It can cause burning, shocks, tingling, numbness, or all of them at once. Pain treatment matters, but loss of protective sensation matters just as much: an unnoticed blister or wound can become the more dangerous part of the disease.",
+      "Diabetic neuropathy is nerve damage caused by diabetes. It usually starts in the toes or feet on both sides and moves up. It can cause burning, tingling, shocks, numbness, or all of these. Medicines can ease the pain. Checking your feet every day matters just as much, because you may not feel a cut or blister.",
     faqs: [
       {
         question: "What does diabetic neuropathy feel like?",
         answer:
-          "Common symptoms include burning, electric shocks, stabbing pain, pins and needles, unusual sensitivity to light touch, or numbness. They usually begin in both toes or feet and spread upward over time; the hands may become involved later. Some people feel no warning symptoms even while protective sensation is fading, which is why screening matters.",
+          "It may burn, tingle, stab or feel like an electric shock. A light touch may hurt. Your feet may also be numb. It usually starts in the toes or feet on both sides and moves up. Your hands may become involved later. Some people notice nothing, so a yearly foot exam matters.",
       },
       {
         question: "Why is diabetic neuropathy worse at night?",
         answer:
-          "Neuropathic pain often becomes more noticeable when the day is quiet and there are fewer competing sensations. Bed sheets may also trigger pain in sensitized skin, while sleep disruption and pain reinforce each other. Night pain is common, but a hot, swollen, discolored foot or an open wound needs examination rather than being assumed to be ordinary neuropathy.",
+          "At night there is less to take your mind off the pain. Bedsheets may also hurt skin that is too sensitive, and poor sleep can make pain worse. Pain at night is common. But a hot, red or swollen foot, or an open sore, needs care the same day.",
       },
       {
         question: "Can diabetic neuropathy be reversed?",
         answer:
-          "Established nerve loss is often not fully reversible, but progression is not inevitable. Managing glucose and other metabolic and cardiovascular risks can reduce future nerve damage, especially when started early. A clinician should also look for treatable contributors such as vitamin B12 deficiency, thyroid disease, kidney disease, alcohol exposure, or a medication effect instead of assuming every neuropathy in a person with diabetes comes only from diabetes.",
+          "No treatment can repair the nerve damage yet. Good blood sugar control helps prevent it in type 1 diabetes and may slow it in type 2. Ask about other causes too. Low vitamin B12, thyroid disease, alcohol and some medicines can also damage nerves, and some of these can be treated.",
       },
       {
         question: "What treatments help painful diabetic neuropathy?",
         answer:
-          "Guidelines support several medication classes rather than one universal winner: serotonin-norepinephrine reuptake inhibitors, gabapentinoids, tricyclic antidepressants, and sodium-channel blockers, plus selected topical options. Choice depends on side effects, other conditions, sleep, mood, cost, and prior response. Switching classes is reasonable when one fails; opioid pain medicines are not recommended for this condition. If opioid use is becoming hard to control, confidential help is available from the SAMHSA National Helpline at 1-800-662-HELP (4357).",
+          "Medicines to try first include gabapentin or pregabalin, duloxetine, and older antidepressants such as amitriptyline. They work about equally well, so side effects often decide the choice. If one does not help, another may, or two together. A strong capsaicin patch is another option. Opioids, including tramadol, are not recommended. For free, confidential help with opioid use, call SAMHSA at 1-800-662-HELP (4357).",
       },
       {
         question: "Why should I check my feet if they do not hurt?",
         answer:
-          "Because numbness removes the alarm. A blister, cut, burn, pressure spot, or object in a shoe can worsen without being felt, particularly when diabetes also impairs circulation and healing. Daily visual checks and regular professional foot examinations are prevention, not housekeeping. Broken skin, drainage, spreading redness, swelling, black tissue, or a hot foot needs prompt medical attention.",
+          "You may not feel a cut, blister or burn if your feet are numb. Diabetes can also make wounds slow to heal, so a small sore can become a serious infection. Look at your feet every day. Get care the same day for an open sore or a hot, red, swollen foot.",
       },
       {
         question: "How is diabetic neuropathy diagnosed?",
         answer:
-          "Diagnosis usually starts with the symptom pattern and a bedside examination of pinprick or temperature, vibration, reflexes, and pressure sensation using a 10-gram monofilament. The ADA recommends assessment beginning at type 2 diabetes diagnosis and five years after type 1 diagnosis, then at least annually. Nerve-conduction or specialist testing is usually reserved for rapid, asymmetric, motor-predominant, or otherwise atypical cases.",
+          "Usually with your history and a simple foot exam that checks whether you can feel pressure, sharpness and vibration. You should be checked when you are told you have type 2 diabetes, or five years after you are told you have type 1. After that, get checked every year. Most people do not need nerve tests.",
       },
     ],
     references: [
       {
         source: "American Diabetes Association / Diabetes Care",
-        title: "Standards of Care in Diabetes—2026: Retinopathy, Neuropathy, and Foot Care",
-        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690177/",
+        title: "Standards of Care in Diabetes—2027: Retinopathy, Neuropathy, and Foot Care",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13875137/",
       },
       {
         source: "American Academy of Neurology / PubMed",
@@ -1291,6 +1291,21 @@ export const CONDITION_ARTICLES: Article[] = [
         title: "Diabetic nerve problems – patient information",
         url: "https://medlineplus.gov/diabeticnerveproblems.html",
       },
+      {
+        source: "The Lancet / PubMed",
+        title: "Tesfaye et al. – Comparison of amitriptyline, pregabalin and duloxetine pathways for diabetic peripheral neuropathic pain (OPTION-DM)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/36007534/",
+      },
+      {
+        source: "Cochrane / PubMed",
+        title: "Callaghan et al. – Enhanced glucose control for preventing and treating diabetic neuropathy",
+        url: "https://pubmed.ncbi.nlm.nih.gov/22696371/",
+      },
+      {
+        source: "Pain Manag Nurs / PubMed",
+        title: "Shen et al. – Efficacy of exercise for pain management in diabetic peripheral neuropathy: network meta-analysis (2026)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/42173777/",
+      },
     ],
     related: [
       {
@@ -1301,12 +1316,12 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         title: "Neuropathic pain",
         href: "/conditions/neuropathic-pain",
-        blurb: "The larger nerve-pain map, and why numbness and burning can coexist.",
+        blurb: "What nerve pain is, and why numb skin can also burn.",
       },
       {
         title: "Medications for pain",
         href: "/treatments/medications-for-pain",
-        blurb: "How the major nerve-pain medication classes work and where their limits lie.",
+        blurb: "How common pain medicines work, and what they cannot do.",
       },
       {
         title: "Antidepressants and anticonvulsants for pain",
@@ -1316,13 +1331,13 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         title: "Next-generation neuromodulation",
         href: "/future-of-pain-medicine/neuromodulation",
-        blurb: "The device evidence for carefully selected refractory diabetic nerve pain.",
+        blurb: "New devices that are being tested for nerve pain.",
       },
       {
         title: "The three types of pain",
         href: "/understanding-pain/types-of-pain",
         blurb:
-          "Neuropathic pain is one of three mechanism types – why that label shapes which treatments tend to help.",
+          "Nerve pain is one of three types. The type affects which treatments may help.",
       },
     ],
   },

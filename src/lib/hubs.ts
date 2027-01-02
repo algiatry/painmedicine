@@ -51,7 +51,7 @@ export const HUBS: Hub[] = [
       {
         title: "How pain physicians train",
         blurb:
-          "The nine-year road: six residency doors, one 12-month accredited fellowship, one shared board exam, and how to verify the credential.",
+          "How long pain doctors train, what board-certified means, and how to check a doctor yourself.",
         href: "/what-is-pain-medicine/how-pain-physicians-train",
       },
       {
@@ -488,7 +488,7 @@ export const HUBS: Hub[] = [
       {
         title: "Diabetic neuropathy",
         blurb:
-          "Toes first, stocking pattern: how diabetes damages nerves, how feet can be numb and painful at once, and why daily foot checks are treatment, not housekeeping.",
+          "Why feet can burn and be numb at the same time, which medicines can help, and how to protect your feet.",
         href: "/conditions/diabetic-neuropathy",
       },
       {

@@ -89,7 +89,8 @@ export const URGENT_SIGNS: Record<string, UrgentSigns> = {
     ],
   },
   "diabetic-neuropathy": {
-    soon: "Get prompt care for broken skin, drainage, spreading redness, swelling, dark tissue, a bad smell or fever. If a foot becomes hot, red and swollen, stay off it and get care, even if it hardly hurts.",
+    now: "Go to an emergency department for a foot wound or infection with fever, chills or feeling very sick, redness or swelling that is spreading quickly, skin that is turning black, or a foot that is suddenly cold, pale or blue.",
+    soon: "Get care the same day for an open sore, or fluid or a bad smell from a wound. If a foot is hot, red and swollen, stay off it and get care the same day, even if it hardly hurts.",
     section: "feet",
   },
   "shingles-pain": {
