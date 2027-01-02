@@ -12,6 +12,9 @@ const FEEDERS = [
   "Radiology",
 ];
 
+const link =
+  "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
+
 function PathwayFigure() {
   return (
     <Figure
@@ -113,116 +116,118 @@ function PathwayFigure() {
 export default function HowPainPhysiciansTrain() {
   return (
     <div>
-      <PathwayFigure />
-
       <P>
-        Physicians can enter pain medicine from different specialties. Fellowship training and board certification are separate steps. You can check both when choosing a specialist.
+        Doctors can come to pain medicine from several fields. Most do a year of extra
+        training, called a fellowship. Many then pass an exam to become board-certified.
+        These are two separate steps, and you can check whether your doctor is
+        certified.
       </P>
+
+      <PathwayFigure />
 
       <KeyTakeaways
         items={[
-          <>
-            After residency, physicians can pursue a <strong>12-month ACGME-accredited
-            fellowship</strong> devoted to pain medicine.
-          </>,
-          <>
-            <strong>Six</strong> ABMS member boards send physicians through the same exam to
-            the same passing standard.
-          </>,
-          <>
-            Certification is time-limited and <strong>kept current</strong> through continuing
-            assessment.
-          </>,
-          <>
-            You can verify a physician for free with the ABMS <strong>Is My Doctor
-            Certified?</strong> lookup.
-          </>,
+          <>An accredited pain medicine fellowship lasts <strong>12 months</strong>. It comes after residency.</>,
+          <><strong>Six national boards</strong> certify doctors in pain medicine. They all use the same exam.</>,
+          <>A fellowship or a job at a pain clinic <strong>does not prove</strong> that a doctor is certified.</>,
+          <>You can <strong>look up</strong> a doctor&rsquo;s certification and license online.</>,
         ]}
       />
 
-      <H2 id="the-road">How long training takes</H2>
+      <H2 id="the-road">How long does training take?</H2>
       <P>
-        Four years of medical school and a four-year residency are one example. Residency length varies by specialty. The next step in this pathway is a{" "}
-        <strong>12-month fellowship devoted entirely to pain medicine</strong>,
-        accredited by the ACGME, the body that accredits US physician
-        training. Fellows spend that year across the full territory (evaluation, medications, procedures, rehabilitation, and the
-        psychological dimensions of pain) before they can sit for boards.
+        Often about nine years after college:
       </P>
 
-      <H2 id="one-standard">Many doors, one standard</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li><strong>Medical school:</strong> four years.</li>
+        <li><strong>Residency:</strong> often four years. This is training in one field, such as anesthesiology or neurology. Some fields take less time, and some take more.</li>
+        <li><strong>Pain medicine fellowship:</strong> one year.</li>
+      </ul>
+
       <P>
-        Certification has an unusual and rather elegant structure. Since{" "}
-        <strong>1993</strong>, the American Board of Anesthesiology has
-        developed and administered the pain medicine exam, but it does not
-        keep the credential to itself. Today <strong>six</strong> member boards
-        of the American Board of Medical Specialties – anesthesiology, physical
-        medicine &amp; rehabilitation, psychiatry &amp; neurology, emergency
-        medicine, family medicine, and radiology – send their physicians
-        through the same exam and certify them to the same passing standard.
-        The subspecialty was approved by the ABMS in 1991, accredited by the
-        ACGME in 1992, and renamed from &ldquo;pain management&rdquo; to{" "}
-        <strong>pain medicine</strong> in 2002 – a small change of words that
-        captured a real change of ambition, from managing symptoms to a full
-        medical discipline.
-      </P>
-      <P>
-        The pipeline is substantial but selective: roughly{" "}
-        <strong>over 100 accredited fellowship programs</strong> train about{" "}
-        <strong>400 fellows a year</strong> nationwide. When you meet a
-        board-certified pain physician, you are meeting someone who chose this
-        field twice – once at residency, and again when they gave it a
-        dedicated year and an exam.
+        During the fellowship, doctors learn to examine the nerves, muscles and joints
+        and to read scans. They also learn to do procedures, plan rehabilitation, and
+        spot mental health needs that affect pain. The program must meet rules set by
+        the ACGME, the group that accredits doctor training in the United States.
       </P>
 
-      <H2 id="kept-current">A credential that has to be kept</H2>
       <P>
-        Board certification in pain medicine is not a plaque earned once. The
-        certificates are time-limited and maintained through continuing
-        assessment (ongoing question banks, education requirements, and
-        quality-improvement work) on cycles that the boards are moving from
-        ten years to five. A currently certified pain physician is, by
-        construction, one who has kept proving it.
+        In the 2023–2024 school year, 118 accredited programs were training 414 pain
+        medicine fellows.
       </P>
 
-      <H2 id="verify">How to verify, in minutes</H2>
+      <H2 id="one-standard">What does board-certified mean?</H2>
       <P>
-        All of this exists so that you do not have to take anyone&rsquo;s word
-        for it. The ABMS runs a free public lookup –{" "}
-        <strong>Is My Doctor Certified?</strong>, reached from
-        abms.org/verify-certification – that confirms a physician&rsquo;s
-        board certification, including the pain medicine subspecialty. Your
-        state medical board&rsquo;s website confirms the license and any
-        disciplinary history; the NIH&rsquo;s National Library of Medicine
-        points patients to both routes. The{" "}
-        <Link
-          href="/find-help"
-          className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
-        >
-          find help
-        </Link>{" "}
-        page walks through the steps.
+        It means that a doctor has met a board&rsquo;s training rules and passed its
+        exam. Six boards in the American Board of Medical Specialties (ABMS) certify
+        doctors in pain medicine:
       </P>
 
-      <H2 id="distinctions">Two distinctions worth knowing</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>anesthesiology</li>
+        <li>physical medicine and rehabilitation</li>
+        <li>psychiatry and neurology</li>
+        <li>emergency medicine</li>
+        <li>family medicine</li>
+        <li>radiology</li>
+      </ul>
+
       <P>
-        First: pain medicine is not the same as{" "}
-        <strong>hospice and palliative medicine</strong> – a separate,
-        similarly rigorous subspecialty centered on serious illness and
-        end-of-life care. Second: not every &ldquo;board certification&rdquo;
-        in pain is the ABMS credential described here. Independent
-        certifying organizations exist outside the ABMS system with their own
-        exams and standards. That is a matter of fact rather than judgment, but when this site says <em>board-certified pain physician</em>, it
-        means the ACGME-fellowship-plus-ABMS pathway, because that is the one
-        with a single national standard behind it and a public registry you
-        can check. How that plays out when you are sizing up an actual clinic
-        is the subject of{" "}
-        <Link
-          href="/what-is-pain-medicine/pain-clinics-vs-pain-medicine"
-          className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
-        >
-          pain clinics vs. pain medicine
-        </Link>
-        .
+        All six require a year of training in pain medicine. The American Board of
+        Anesthesiology has run the exam since 1993.
+      </P>
+
+      <P>
+        Certification shows training and knowledge. It cannot tell you how well a doctor
+        listens, or whether they are right for you. Here are{" "}
+        <Link className={link} href="/what-is-pain-medicine/your-first-visit">questions to ask at your first visit</Link>.
+      </P>
+
+      <H2 id="kept-current">Does certification last forever?</H2>
+      <P>
+        No. Doctors have to keep it up. For example, the American Board of
+        Anesthesiology asks its doctors to take courses, answer questions throughout the
+        year and work on improving care. Doctors newly certified by that board must meet
+        these rules every five years. So check that a certificate is current, not just
+        that the doctor earned one.
+      </P>
+
+      <H2 id="verify">How do I check a doctor?</H2>
+      <P>
+        Get the doctor&rsquo;s full name. Ask for the person you will actually see, not
+        just the clinic&rsquo;s name. Then check two things:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li><strong>Board certification.</strong> Search <a className={link} href="https://www.certificationmatters.org/" target="_blank" rel="noreferrer">Certification Matters</a>, the ABMS lookup for patients. Look for &ldquo;Pain Medicine&rdquo;, not just the doctor&rsquo;s main field.</li>
+        <li><strong>License.</strong> Search the website of the medical board in your state. Many also list discipline, such as a suspended license.</li>
+      </ul>
+
+      <P>
+        If you cannot find the doctor, do not assume the worst. Names change, and
+        records can be out of date. Ask the office which board certified them, then
+        check with that board. Our{" "}
+        <Link className={link} href="/find-help">find help</Link> page has the links.
+      </P>
+
+      <H2 id="distinctions">What else should I know?</H2>
+      <P>
+        <strong>Other groups also certify doctors in pain.</strong> Some are not part of
+        ABMS. They have their own exams and rules, and some hospitals accept them. Ask
+        what training the board requires. On this site, &ldquo;board-certified pain
+        physician&rdquo; means a doctor with an ABMS certificate in pain medicine.
+      </P>
+
+      <P>
+        <strong>Hospice and palliative medicine is a different field.</strong> It cares
+        for people with a serious illness. It has its own training and certificate.
+      </P>
+
+      <P>
+        <strong>Anyone can use the words &ldquo;pain clinic&rdquo;.</strong> The name
+        does not tell you who works there. See{" "}
+        <Link className={link} href="/what-is-pain-medicine/pain-clinics-vs-pain-medicine">how to tell what a pain clinic offers</Link>.
       </P>
     </div>
   );

@@ -171,24 +171,24 @@ export const SPECIALTY_ARTICLES: Article[] = [
     description:
       "Follow the path from residency to pain medicine fellowship and board exams. Learn how to verify a specialist’s credentials.",
     status: "sourced",
-    lastUpdated: LAST_UPDATED,
+    lastUpdated: "2027-01-02",
     answer:
-      "A US pain medicine fellowship accredited by the ACGME lasts 12 months after residency. Residency length varies by specialty. Six ABMS member boards offer pain medicine certification. Each board sets requirements for its candidates, so fellowship training alone does not confirm certification.",
+      "Most pain specialists finish medical school and a residency, then a 12-month fellowship in pain medicine. Six national boards certify doctors in pain medicine, and all use the same exam. Training alone does not prove that a doctor is certified. You can check both the certificate and the license online.",
     faqs: [
       {
         question: "How many years does a pain specialist train?",
         answer:
-          "One example is nine years after college, with four years in medical school, four years in residency and a 12-month pain medicine fellowship. The total depends on the residency.",
+          "Often about nine years after college. That is four years of medical school, about four years of residency and one year of pain medicine fellowship. The total depends on the residency.",
       },
       {
         question: "How do I check whether a doctor is board-certified in pain medicine?",
         answer:
-          "Use the ABMS's free “Is My Doctor Certified?” lookup, reached from abms.org/verify-certification, to confirm the pain medicine subspecialty certificate, and your state medical board's site to confirm the license and check disciplinary history. Both take minutes and are exactly what the credential system is built for.",
+          "Search the doctor’s name on Certification Matters, the ABMS lookup for patients. Look for “Pain Medicine”, not just the doctor’s main field. Then check their license with your state medical board. Many state boards also list discipline. If you cannot find the doctor, ask the office which board certified them.",
       },
       {
         question: "Is “board-certified in pain medicine” a single credential?",
         answer:
-          "The ABMS-recognized version is one standard: a shared exam developed and administered by the American Board of Anesthesiology, with six ABMS member boards (anesthesiology, PM&R, psychiatry & neurology, emergency medicine, family medicine, and radiology) certifying their own physicians to the same passing bar. Other pain “boards” exist outside the ABMS system; some institutions recognize them, some do not.",
+          "Not quite. Six boards in the American Board of Medical Specialties certify doctors in pain medicine, and all use the same exam. Other groups outside ABMS also certify doctors, with their own exams and rules. Ask which board it is and what training it requires.",
       },
     ],
     references: [
@@ -226,7 +226,7 @@ export const SPECIALTY_ARTICLES: Article[] = [
       },
       {
         source: "ABMS",
-        title: "Verify Certification – Is My Doctor Certified?",
+        title: "What is ABMS board certification?",
         url: "https://www.abms.org/verify-certification/",
       },
       {
@@ -240,17 +240,17 @@ export const SPECIALTY_ARTICLES: Article[] = [
       {
         title: "The pain team",
         href: "/what-is-pain-medicine/the-pain-team",
-        blurb: "What all that training leads: a multidisciplinary care model.",
+        blurb: "Who else may be part of your care, and what each person does.",
       },
       {
         title: "Pain clinics vs. pain medicine",
         href: "/what-is-pain-medicine/pain-clinics-vs-pain-medicine",
-        blurb: "Why the credential matters when anyone can hang a “pain clinic” sign.",
+        blurb: "What to check, because anyone can use the name “pain clinic”.",
       },
       {
         title: "Find help",
         href: "/find-help",
-        blurb: "Step-by-step credential verification, with the lookup links.",
+        blurb: "Steps and links for checking a doctor.",
       },
     ],
   },

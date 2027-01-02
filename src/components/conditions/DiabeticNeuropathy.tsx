@@ -23,113 +23,170 @@ export default function DiabeticNeuropathy() {
   return (
     <div>
       <P>
-        Diabetes can injure nerves throughout the body, but the most common form
-        is <strong>distal symmetric polyneuropathy</strong>: damage that begins
-        at the far ends of the longest nerves. It is not only a pain condition.
-        Some damaged nerves fire false alarms; others stop carrying protective
-        sensation. A foot can therefore burn at night and still fail to feel a
-        blister the next morning.
+        Over time, diabetes can damage nerves. This often starts in the feet. Up to half
+        of people with diabetes get it. Your feet may burn or tingle, go numb, or both.
+        Numb feet are a risk of their own, because you may not feel a cut or a blister.
       </P>
 
       <KeyTakeaways
         items={[
-          <>The most common form, <strong>distal symmetric polyneuropathy</strong>, begins at the far ends of the longest nerves – the toes first.</>,
-          <>Numbness removes the alarm that protects skin, so <strong>daily visual foot checks</strong> and properly fitting footwear are part of medical prevention.</>,
-          <>Treatment has two jobs: <strong>reducing future damage</strong>, with glucose management central, and controlling symptoms.</>,
-          <>The American Diabetes Association recommends neuropathy assessment <strong>at least annually</strong> after the initial assessment.</>,
+          <>It usually starts <strong>in the toes of both feet</strong> and moves up.</>,
+          <><strong>Check your feet every day</strong>, even if they do not hurt.</>,
+          <><strong>Managing your blood sugar</strong> can slow the damage. It will not undo it.</>,
+          <><strong>Several medicines can ease the pain.</strong> If one does not help, another may.</>,
         ]}
       />
 
-      <H2 id="toes-first">Why it starts in the toes</H2>
+      <H2 id="toes-first">What does it feel like?</H2>
       <LengthFigure />
       <P>
-        The nerves reaching the toes have the longest journey in the body and
-        are especially vulnerable to years of metabolic and vascular stress.
-        Symptoms usually appear in both feet, spread upward in a
-        &ldquo;stocking&rdquo; pattern, and may reach the hands later in a
-        &ldquo;glove&rdquo; pattern. Burning, shocks, stabbing, pins and needles,
-        pain from a bedsheet, and numbness can coexist because different fibers
-        are failing and misfiring at the same time.
-      </P>
-      <P>
-        Diabetes is common enough that it can become an easy explanation for
-        every numb foot. The pattern still deserves diagnosis. Rapid onset,
-        marked asymmetry, early weakness, symptoms mainly in the hands, or a
-        sudden change can point toward another cause. Clinicians may check for
-        contributors such as vitamin B12 deficiency, thyroid or kidney disease,
-        alcohol exposure, medication effects, circulation problems, or a nerve
-        compressed elsewhere.
+        The longest nerves in your body run to your toes, so they are often damaged
+        first. You may notice:
       </P>
 
-      <H2 id="screening">The exam is simple, and it matters</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>burning, stabbing or electric shocks</li>
+        <li>tingling, or pins and needles</li>
+        <li>pain from a light touch, such as a bedsheet</li>
+        <li>numbness, or trouble feeling heat and cold</li>
+        <li>poor balance</li>
+      </ul>
+
       <P>
-        The American Diabetes Association recommends neuropathy assessment when
-        type 2 diabetes is diagnosed, beginning five years after type 1 diabetes
-        is diagnosed, and at least annually thereafter. The bedside examination
-        checks small-fiber sensation with pinprick or temperature, large-fiber
-        function with vibration, reflexes, and whether a 10-gram monofilament is
-        felt at key points on the foot. That last test asks a practical question:
-        can the foot still feel pressure strongly enough to protect itself?
-      </P>
-      <P>
-        Nerve-conduction studies are not required for every typical case. They
-        test large fibers and become more useful when the presentation is rapid,
-        asymmetric, weakness-heavy, or otherwise atypical. Small-fiber disease
-        can be painful while standard nerve conduction remains normal; a
-        specialist may use other testing when the clinical question warrants it.
+        You can have pain and numbness at the same time. Some nerves send false pain
+        signals while others stop working. Symptoms often get worse at night. Learn{" "}
+        <Link className={link} href="/understanding-pain/pain-and-sleep#night">why burning feet can feel worse at bedtime</Link>.
       </P>
 
-      <H2 id="two-jobs">Treatment has two different jobs</H2>
       <P>
-        The first job is to reduce future damage. Glucose management is central,
-        particularly early in the disease, alongside attention to blood
-        pressure, lipids, smoking, activity, weight, kidney health, and other
-        risks that affect nerves and circulation. This can slow progression, but
-        it should not be sold as instant pain relief or a guarantee that
-        established nerve loss will reverse.
-      </P>
-      <P>
-        The second job is symptom control. The{" "}
-        <Link href="/conditions/neuropathic-pain" className={link}>
-          neuropathic-pain
-        </Link>{" "}
-        toolbox differs from ordinary analgesia because the nerve itself is
-        generating the signal. Current guidelines support several oral classes:
-        serotonin-norepinephrine reuptake inhibitors, gabapentinoids, tricyclic
-        antidepressants, and sodium-channel blockers, plus selected topical
-        treatments. No class works for everyone. Sleep, mood, fall risk, kidney
-        function, heart rhythm, side effects, cost, and other medications help
-        determine which option a clinician discusses first.
-      </P>
-      <P>
-        The American Academy of Neurology advises trying a different effective
-        class when the first provides too little relief or unacceptable adverse
-        effects and advises against opioid pain medicines for diabetic neuropathy.
-        If opioid use is becoming hard to control, confidential help is available
-        from the SAMHSA National Helpline at <strong>1-800-662-HELP (4357)</strong>.
-        A realistic goal is meaningful relief, better sleep, and improved function,
-        not necessarily zero sensation. Medication choices and combinations
-        belong with a clinician; this page provides no dosing guidance.
+        Not all numbness comes from diabetes. Your clinician may check for other causes,
+        such as low vitamin B12, thyroid or kidney disease, alcohol, or some medicines.
+        Long-term use of metformin, a common diabetes medicine, can lower B12.
       </P>
 
-      <H2 id="feet">How to check your feet and when to get urgent help</H2>
+      <H2 id="screening">How is it diagnosed?</H2>
       <P>
-        Look at both feet every day, including the soles. Use a mirror or ask
-        someone to help. Look for blisters, cuts and changes in skin color.
-        Check inside your shoes for pebbles or rough seams. Numbness can
-        hide an injury, and diabetes can slow healing.
+        Usually with your history and a simple foot exam. Your clinician may touch your
+        foot with a thin plastic thread, a pin and a tuning fork. These show whether you
+        can feel pressure, sharpness and vibration.
       </P>
+
       <P>
-        Broken skin, drainage, spreading redness, swelling, dark tissue, a bad
-        smell, or fever needs prompt medical attention. A foot that becomes hot,
-        red, and swollen, especially with little pain, can signal infection or
-        acute Charcot neuroarthropathy and should not be walked on while waiting
-        to see whether it settles. Regular professional foot examinations should
-        assess sensation, skin, deformity, footwear, and circulation.
+        The American Diabetes Association (ADA) says to get checked:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>when you are told you have type 2 diabetes, then every year</li>
+        <li>five years after you are told you have type 1 diabetes, then every year</li>
+      </ul>
+
+      <P>
+        Most people do not need nerve tests or an MRI. They may help if symptoms came on
+        quickly, are worse on one side, or cause more weakness than numbness.
+      </P>
+
+      <H2 id="two-jobs">How is it treated?</H2>
+      <P>
+        Treatment has two goals: to protect your nerves and to ease your pain.
+      </P>
+
+      <P>
+        <strong>Protect your nerves.</strong> No treatment can repair the damage yet.
+        Good blood sugar control helps prevent it in type 1 diabetes. In type 2, it may
+        slow it a little. Very tight control can also cause dangerous low blood sugar,
+        so set your target with your clinician. Blood pressure, cholesterol, weight and
+        smoking matter too.
+      </P>
+
+      <P>
+        <strong>Ease the pain.</strong> The ADA&rsquo;s 2027 standards list three kinds
+        of medicine to try first:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>gabapentin or pregabalin</li>
+        <li>duloxetine, an antidepressant that also treats nerve pain</li>
+        <li>older antidepressants called tricyclics, such as amitriptyline</li>
+      </ul>
+
+      <P>
+        A trial in 130 people compared amitriptyline, duloxetine and pregabalin. All
+        three worked about equally well. Average pain fell from about 7 to 3 out of 10.
+        If one medicine was not enough, adding a second helped some people. The trial
+        had no placebo group, so we cannot tell how much of the change was due to the
+        medicines.
+      </P>
+
+      <P>
+        So side effects often decide the choice. These medicines can make you dizzy or
+        sleepy, which raises your risk of falling. Tell your clinician about any heart,
+        kidney or balance problems.{" "}
+        <Link className={link} href="/treatments/antidepressants-and-anticonvulsants#duloxetine-vs-pregabalin">Compare duloxetine and pregabalin</Link>{" "}
+        if gabapentin has not helped enough.
+      </P>
+
+      <P>
+        A strong capsaicin patch, put on at a clinic, is approved for this pain.
+        Medicines that block sodium channels may be an option if the first choices do
+        not suit you.
+      </P>
+
+      <P>
+        <strong>Opioids are not recommended</strong> for this pain. That includes
+        tramadol and tapentadol. If you already take one, do not stop suddenly. If your
+        use feels hard to control, call the SAMHSA National Helpline at{" "}
+        <strong>1-800-662-HELP (4357)</strong>. It is free and confidential.
+      </P>
+
+      <P>
+        <strong>Exercise may help.</strong> A 2026 review of 18 trials found less pain
+        with some programs, especially those that mixed types of exercise. Ask which
+        activities are safe if your feet are numb. Read more about{" "}
+        <Link className={link} href="/conditions/neuropathic-pain">nerve pain</Link>.
+      </P>
+
+      <H2 id="feet">How do I protect my feet?</H2>
+      <P>
+        <strong>Every day:</strong>
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>look at the tops, soles and between the toes of both feet. Use a mirror or ask someone to help</li>
+        <li>look for blisters, cuts, sores, swelling and changes in color</li>
+        <li>feel inside your shoes for stones or rough seams before you put them on</li>
+        <li>wear shoes that fit, even indoors. Do not walk barefoot or in socks alone</li>
+      </ul>
+
+      <P>
+        Have a clinician examine your feet at least once a year. If you have lost
+        feeling or had a foot sore before, they should be checked at every visit.
+      </P>
+
+      <P>
+        <strong>Go to an emergency department</strong> for:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>a foot wound or infection with fever, chills or feeling very sick</li>
+        <li>redness or swelling that is spreading quickly</li>
+        <li>skin that is turning black</li>
+        <li>a foot that is suddenly cold, pale or blue</li>
+      </ul>
+
+      <P>
+        <strong>Get care the same day</strong> for an open sore, fluid or a bad smell
+        from a wound, or a foot that is hot, red and swollen.{" "}
+        <strong>Stay off a hot, swollen foot</strong>, even if it hardly hurts. The
+        bones may be breaking down. This is called Charcot foot.
       </P>
 
       <H2 id="visit-questions">What should I ask at my appointment?</H2>
-      <P>For a routine visit, describe both pain and changes in feeling. For example, “My toes burn at night, but I barely felt a blister last week.” Mention any current wound promptly, even if it does not hurt.</P>
+      <P>
+        Describe both the pain and the numbness. For example: &ldquo;My toes burn at
+        night, but I barely felt a blister last week.&rdquo; Take off your shoes and
+        socks in the exam room.
+      </P>
+
       <VisitQuestions questions={[
         "Can you check the feeling and circulation in my feet today?",
         "How can I check the soles of my feet if I cannot see them easily?",
@@ -137,71 +194,57 @@ export default function DiabeticNeuropathy() {
         "What can help with burning at night, and could it affect my balance?",
         "How will we check whether treatment is helping me sleep?",
       ]} />
+
       <P>
-        Use a <Link className={link} href="/pain-diary">weekly pain diary</Link>{" "}
-        to track changes in activity and sleep, or{" "}
+        Use a <Link className={link} href="/pain-diary">weekly pain diary</Link> to
+        track changes in activity and sleep, or{" "}
         <Link className={link} href="/visit-checklist">print the first visit checklist</Link>.
       </P>
 
+      <H2 id="refractory">What if the first treatments do not work?</H2>
       <P>
-        <Link className={link} href="/treatments/antidepressants-and-anticonvulsants#duloxetine-vs-pregabalin">
-          Compare duloxetine and pregabalin after gabapentin gave too little relief
-        </Link>.
-      </P>
-
-      <H2 id="refractory">When first-line pain treatment is not enough</H2>
-      <P>
-        Persistent severe pain deserves a fresh look before simple escalation:
-        confirm the diagnosis, review adherence and adverse effects, treat sleep
-        and mood alongside pain, and ask whether a different medication class or
-        topical approach fits better. For carefully selected people with
-        refractory painful diabetic neuropathy, high-frequency spinal cord
-        stimulation has shown substantial benefit in a randomized trial, but the
-        study was not blinded and an implanted device brings procedural risks,
-        follow-up needs, and cost. The evidence is promising, not a reason to
-        skip the fundamentals.
-      </P>
-
-      <H2 id="whats-coming">What&rsquo;s coming</H2>
-      <P>
-        Better care is moving in two directions: detecting nerve injury before
-        protective sensation is lost, and targeting pain without whole-body side
-        effects. The{" "}
-        <Link href="/future-of-pain-medicine/pipeline" className={link}>
-          pain-treatment pipeline
-        </Link>{" "}
-        includes non-opioid ion-channel drugs being studied in diabetic nerve
-        pain, while newer{" "}
-        <Link href="/future-of-pain-medicine/neuromodulation" className={link}>
-          neuromodulation
-        </Link>{" "}
-        systems aim to make stimulation more responsive and durable.
-      </P>
-
-      <P>What counts as improvement in a nerve pain study? The <Link href="/future-of-pain-medicine/vx-993" className={link}>VX-993 trial profile</Link> explains how researchers use a week of daily pain scores. You can also <Link href="/research-observatory/nerve-pain" className={link}>compare the studies and their time frames</Link>.</P>
-
-      <P>
-        <Link className={link} href="/future-of-pain-medicine/microbiome#nerve-pain">What gut microbiome research tells us about nerve pain</Link>
+        Your clinician should check that the diagnosis is right and ask about sleep and
+        mood. You may then try a different kind of medicine, or two together.
       </P>
 
       <P>
-        <Link className={link} href="/future-of-pain-medicine/mitochondria#neuropathy">Did adding CoQ10 to pregabalin improve pain and sleep?</Link>
+        <strong>Spinal cord stimulation</strong> is an option for severe pain that other
+        treatments have not helped. A small device sends electrical pulses to the spinal
+        cord. In one trial, 75 of 95 people with the device had their pain cut by at
+        least half after three months. Only 5 of 94 people who kept their usual care
+        did. But everyone knew which treatment they had, and that can affect how people
+        rate pain. Two people had the device taken out because of infection. Read more
+        about{" "}
+        <Link className={link} href="/treatments/spinal-cord-stimulation">spinal cord stimulation</Link>.
       </P>
 
+      <H2 id="whats-coming">What are researchers studying?</H2>
       <P>
-        <Link className={link} href="/understanding-pain/pain-and-sleep#night">Why burning feet can feel worse at bedtime</Link>
+        Researchers are testing new medicines and better nerve stimulators, and looking
+        for ways to find nerve damage sooner. To learn more:
       </P>
 
-      <H2 id="specialist">When to seek specialist care</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>See the <Link className={link} href="/future-of-pain-medicine/pipeline">pain treatment pipeline</Link> and <Link className={link} href="/future-of-pain-medicine/neuromodulation">new nerve stimulators</Link>.</li>
+        <li><Link className={link} href="/research-observatory/nerve-pain">Compare nerve pain studies</Link>, or see <Link className={link} href="/future-of-pain-medicine/vx-993">how the VX-993 trial measures pain</Link>.</li>
+        <li>Read about <Link className={link} href="/future-of-pain-medicine/microbiome#nerve-pain">gut bacteria and nerve pain</Link>.</li>
+        <li><Link className={link} href="/future-of-pain-medicine/mitochondria#neuropathy">Did adding CoQ10 to pregabalin help?</Link></li>
+      </ul>
+
+      <H2 id="specialist">When should I see a specialist?</H2>
       <P>
-        Ask for prompt assessment when symptoms progress quickly, affect one
-        side much more than the other, cause significant weakness or falls, or
-        do not fit the usual feet-first pattern. A neurologist can investigate an
-        atypical neuropathy; a podiatry or multidisciplinary foot team can manage
-        loss of protective sensation, deformity, wounds, or Charcot risk; and a
-        pain specialist can help when neuropathic pain remains disabling despite
-        well-run first-line care. Any open or changing foot wound takes priority
-        over the pain score.
+        Ask for a visit soon if symptoms are getting worse quickly, are much worse on
+        one side, or cause weakness or falls.
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li><strong>A neurologist</strong> can look for other causes.</li>
+        <li><strong>A podiatrist or foot clinic</strong> can help with numb feet, sores and shoes.</li>
+        <li><strong>A pain specialist</strong> can help if the pain still limits your life after you have tried treatment.</li>
+      </ul>
+
+      <P>
+        If you have a foot wound, get that treated first.
       </P>
     </div>
   );
