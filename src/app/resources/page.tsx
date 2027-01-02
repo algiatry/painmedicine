@@ -67,6 +67,14 @@ const resources = [
   },
   {
     number: "07",
+    title: "Neuromodulation update briefing methodology",
+    format: "Markdown methodology · editable",
+    description: "Explains how the registry change archive is summarized, what counts are displayed and why observed changes are not clinical conclusions.",
+    href: "/resources/neuromodulation-update-briefing-methodology.md",
+    filename: "neuromodulation-update-briefing-methodology.md",
+  },
+  {
+    number: "08",
     title: "Professional collaboration inquiry",
     format: "One-page outline · editable",
     description:

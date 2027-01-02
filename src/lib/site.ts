@@ -81,6 +81,8 @@ export const SUPPORT_LINKS = [
   { label: "Neuromodulation trial registry", href: "/trial-registry" },
   { label: "Trial-to-publication evidence graph", href: "/trial-registry/evidence-graph" },
   { label: "Neuromodulation research change ledger", href: "/trial-registry/change-ledger" },
+  { label: "Neuromodulation evidence update briefing", href: "/research-briefings/neuromodulation-updates" },
+  { label: "Neuromodulation publication watch", href: "/trial-registry/publication-watch" },
   { label: "Professional collaboration", href: "/collaborate" },
   { label: "Medical review", href: "/reviewers" },
   { label: "Medical disclaimer", href: "/medical-disclaimer" },

@@ -31,6 +31,7 @@ export default function ChangeLedgerPage() {
         <p className="max-w-3xl text-body">An observed change is not necessarily the date of the underlying study event, and registry data is not independent verification or evidence of efficacy.</p>
         <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
           <Link href="/trial-registry" className="font-semibold text-brand-strong underline underline-offset-4">Trial registry</Link>
+          <Link href="/research-briefings/neuromodulation-updates" className="font-semibold text-brand-strong underline underline-offset-4">Evidence update briefing</Link>
           <Link href="/trial-registry/evidence-graph" className="font-semibold text-brand-strong underline underline-offset-4">Trial-to-publication graph</Link>
           <a href="/resources/neuromodulation-change-ledger-methodology.md" download className="font-semibold text-brand-strong underline underline-offset-4">Download methodology</a>
         </div>
