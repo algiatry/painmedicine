@@ -52,7 +52,7 @@ export default function NeuromodulationUpdateBriefingPage() {
       {!ledger.initializedAt ? (
         <section className="space-y-3 border border-line bg-well p-5">
           <h2 className="text-xl font-semibold text-ink">Baseline not yet established</h2>
-          <p className="text-sm text-body">The archive currently contains no successful snapshot. The briefing will begin reporting observed changes after the first successful run establishes a baseline and a later run detects differences. No historical developments are inferred in the meantime.</p>
+          <p className="text-sm text-body">The archive has no successful snapshot yet. The briefing will begin reporting observed changes after the first successful run establishes a baseline and a later run detects differences. No historical developments are inferred in the meantime.</p>
         </section>
       ) : (
         <>

@@ -46,7 +46,7 @@ for (let offset = 0; offset < ids.length; offset += 10) {
       fetchUrl.searchParams.set("id", pmids.join(","));
       fetchUrl.searchParams.set("retmode", "xml");
       const xml = await get(fetchUrl);
-      const articles = xml.match(/<PubmedArticle>[\\s\\S]*?<\\/PubmedArticle>/g) ?? [];
+      const articles = xml.split("<PubmedArticle>").slice(1).map(part => "<PubmedArticle>" + part.split("</PubmedArticle>")[0]).filter(article => article.includes("</PubmedArticle>"));
       for (const article of articles) {
         const pmid = tag(article, "PMID");
         const title = tag(article, "ArticleTitle");
