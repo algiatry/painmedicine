@@ -476,13 +476,13 @@ export const HUBS: Hub[] = [
       {
         title: "Neck pain",
         blurb:
-          "Mostly mechanical, rarely dangerous: what arm symptoms reveal about a nerve or the spinal cord, when imaging helps, and the guideline-backed options.",
+          "What arm symptoms can mean, when a scan helps, what eases neck pain, and the signs that need urgent care.",
         href: "/conditions/neck-pain",
       },
       {
         title: "Lumbar spinal stenosis",
         blurb:
-          "The shopping-cart sign: why standing and walking hurt and sitting helps, why a narrow MRI is not a diagnosis by itself, and when decompression enters the conversation.",
+          "Why walking hurts and leaning on a shopping cart helps, what an MRI can and cannot tell you, and how therapy and surgery compare.",
         href: "/conditions/spinal-stenosis",
       },
       {
@@ -512,7 +512,7 @@ export const HUBS: Hub[] = [
       {
         title: "Chronic pelvic pain",
         blurb:
-          "One neighborhood, many tenants: the shared nerve supply, the pelvic floor muscles found in most cases, the six-domain approach for men and women, and why a normal scan is not the end of the story.",
+          "Why pelvic pain can have more than one cause, what normal tests can miss, and which treatments have been shown to help.",
         href: "/conditions/chronic-pelvic-pain",
       },
       {
@@ -524,7 +524,7 @@ export const HUBS: Hub[] = [
       {
         title: "Shoulder pain",
         blurb:
-          "Rotator cuff, bursa, frozen shoulder, or the neck in disguise: why a cortisone shot works faster but exercise tends to hold, what a scan can mislead about, and the signs that need urgent care.",
+          "Common causes, how a cortisone shot compares with exercise, what a scan can show, and the signs that need urgent care.",
         href: "/conditions/shoulder-pain",
       },
       {
