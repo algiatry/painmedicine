@@ -75,7 +75,7 @@ export default function NeuromodulationUpdateBriefingPage() {
         <h2 className="text-xl font-semibold text-ink">Interpretation and limits</h2>
         <ul className="list-disc space-y-2 pl-6 text-sm text-body">
           <li>Observation time is when this project detected a difference, not necessarily when a study event occurred.</li>
-          <li>Coverage is limited to records returned by the project's discovery queries and selected fields.</li>
+          <li>Coverage is limited to records returned by the project&apos;s discovery queries and selected fields.</li>
           <li>Registry updates and posted results are not independently adjudicated evidence of efficacy or safety.</li>
           <li>A registry-listed reference does not establish that it is the definitive or primary publication.</li>
           <li>Absence of a detected change is not evidence that no change occurred.</li>
