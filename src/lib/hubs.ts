@@ -646,7 +646,7 @@ export const HUBS: Hub[] = [
       {
         title: "Biologics & gene-targeted therapy",
         blurb:
-          "How do antibody treatments for migraine work, and what are researchers studying in gene therapy for pain?",
+          "Which targeted treatments work now for migraine, and what trials show so far for arthritis and gene therapy.",
         href: "/future-of-pain-medicine/biologics-and-gene-therapy",
       },
       {

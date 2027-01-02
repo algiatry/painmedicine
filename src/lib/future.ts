@@ -533,24 +533,24 @@ export const FUTURE_ARTICLES: Article[] = [
     description:
       "Find out how CGRP antibodies work for migraine and what researchers are studying in gene therapy for pain.",
     status: "sourced",
-    lastUpdated: "2026-10-04",
+    lastUpdated: "2027-01-02",
     answer:
-      "Instead of broadly dialing down the nervous system, a new generation of treatments targets single, specific molecules in the pain pathway. Antibodies against the CGRP protein transformed migraine prevention – proof that blocking one pain signal can work. Now that precision is reaching further: drugs aimed at nerve-growth factors, and gene therapies designed to quiet the master pain gene, NaV1.7, at its source.",
+      "Some newer treatments aim at one target in the body. Antibody shots that block a protein called CGRP are approved and can prevent migraine attacks. Similar medicines for arthritis pain are not approved. No gene therapy is approved for pain. One large trial missed its main goal, and another is on hold.",
     faqs: [
       {
         question: "What is a biologic, and how is it different from a normal drug?",
         answer:
-          "A biologic is a large, precisely-engineered molecule, often an antibody, built to block one specific target, whereas familiar small-molecule drugs act more broadly. The CGRP antibodies for migraine are the pain field's landmark example of how targeting a single molecule can prevent pain.",
+          "A biologic is a medicine made from living cells. Many are antibodies, which are large proteins that stick to one target. Most pills are small molecules made with chemicals. Biologics are usually given as a shot or through a vein, because the stomach would break them down.",
       },
       {
         question: "Did the CGRP migraine drugs really change things?",
         answer:
-          "Yes. Erenumab, approved in 2018, was the first antibody designed to prevent migraine by blocking the CGRP pathway, and the first approved antibody against this kind of receptor. It proved a precisely-targeted biologic can prevent pain, and a whole class of migraine drugs followed.",
+          "Yes, for many people with migraine. In a trial of 955 people who had about 8 migraine days a month, erenumab cut that by 3 to 4 days. A placebo cut it by about 2 days. These medicines help to prevent attacks, but they do not help everyone.",
       },
       {
         question: "Is gene therapy for pain real?",
         answer:
-          "It is at the earliest stage. Experimental therapies that turn down the SCN9A / NaV1.7 pain gene have produced durable relief in animals and are only now entering first-in-human trials. The idea is powerful, a one-time treatment at the genetic source, but it is unproven in people and years from routine use.",
+          "It is being studied, but none is approved. In a trial of 500 people with painful diabetic nerve damage, one gene therapy missed its main goal. Another, called ST-503, is on hold while the company looks for someone to take over the trial. Be careful if a clinic offers gene therapy for pain.",
       },
     ],
     references: [
@@ -579,27 +579,62 @@ export const FUTURE_ARTICLES: Article[] = [
         title: "ST-503 – NaV1.7 gene-therapy Phase 1/2 (NCT06980948)",
         url: "https://clinicaltrials.gov/study/NCT06980948",
       },
+      {
+        source: "N Engl J Med / PubMed",
+        title: "Goadsby et al. – A controlled trial of erenumab for episodic migraine (2017)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/29171821/",
+      },
+      {
+        source: "Arthritis Rheumatol / PubMed",
+        title: "Hochberg et al. – Long-term safety and efficacy of subcutaneous tanezumab versus NSAIDs for hip or knee osteoarthritis (2021)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/33538113/",
+      },
+      {
+        source: "Clin Transl Sci / PubMed",
+        title: "Gene therapy for diabetic peripheral neuropathy: a randomized, placebo-controlled phase III study of VM202 (2021)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/33465273/",
+      },
+      {
+        source: "Cochrane Database Syst Rev / PubMed",
+        title: "Stem cell injections for osteoarthritis of the knee (2025)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/40169165/",
+      },
+      {
+        source: "JAMA / PubMed",
+        title: "Bennell et al. – Platelet-rich plasma vs placebo injection in knee osteoarthritis: the RESTORE trial (2021)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/34812863/",
+      },
+      {
+        source: "Int J Rheum Dis / PubMed",
+        title: "Effectiveness of platelet-rich plasma in knee osteoarthritis: a systematic review and meta-analysis (2026)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/42590894/",
+      },
+      {
+        source: "FDA",
+        title: "Consumer alert on regenerative medicine products including stem cells and exosomes",
+        url: "https://www.fda.gov/vaccines-blood-biologics/consumers-biologics/consumer-alert-regenerative-medicine-products-including-stem-cells-and-exosomes",
+      },
     ],
     related: [
       {
         title: "CGRP therapies and headache medications",
         href: "/treatments/cgrp-and-headache-treatments",
-        blurb: "The CGRP antibodies and gepants in clinical use, not as a future story.",
+        blurb: "How CGRP medicines are used now, and their risks.",
       },
       {
         title: "The pain treatment pipeline",
         href: "/future-of-pain-medicine/pipeline",
-        blurb: "Track these biologics and gene therapies by phase.",
+        blurb: "Which treatments are being tested, and how far along they are.",
       },
       {
         title: "The three types of pain",
         href: "/understanding-pain/types-of-pain",
-        blurb: "Why matching the target to the mechanism matters.",
+        blurb: "How the type of pain you have affects what may help.",
       },
       {
         title: "Pain Research Observatory",
         href: "/research-observatory",
-        blurb: "Browse dated research updates, trial stages and original sources.",
+        blurb: "Recent research news, with links to the sources.",
       },
     ],
   },
