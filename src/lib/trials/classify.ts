@@ -31,13 +31,13 @@ export function classifyPlatform(study: JsonRecord): {
     ...interventions.flatMap((item) => [text(item.name), text(item.description)]),
   ].join(" ").toLowerCase();
 
-  if (/dorsal root ganglion|\\bdrg stimulation\\b/.test(haystack)) {
+  if (/dorsal root ganglion|\bdrg stimulation\b/.test(haystack)) {
     return { platform: "DRG", rationale: "Editorial classification based on the study title or intervention text identifying dorsal root ganglion stimulation." };
   }
-  if (/peripheral nerve stimulation|\\bpns\\b|peripheral neuromodulation/.test(haystack)) {
+  if (/peripheral nerve stimulation|\bpns\b|peripheral neuromodulation/.test(haystack)) {
     return { platform: "PNS", rationale: "Editorial classification based on the study title or intervention text identifying peripheral nerve stimulation." };
   }
-  if (/spinal cord stimulation|\\bscs\\b|dorsal column stimulation/.test(haystack)) {
+  if (/spinal cord stimulation|\bscs\b|dorsal column stimulation/.test(haystack)) {
     return { platform: "SCS", rationale: "Editorial classification based on the study title or intervention text identifying spinal cord stimulation." };
   }
   if (/neuromodulat|nerve stimulation|neurostimulation/.test(haystack)) {
@@ -59,8 +59,8 @@ export function classifyDesign(study: JsonRecord): StudyDesign[] {
     text(designInfo.allocation),
     text(designInfo.interventionModel),
     text(maskingInfo.masking),
-    ...arms.map((item) => `${text(item.label)} ${text(item.description)}`),
-    ...interventions.map((item) => `${text(item.name)} ${text(item.description)}`),
+    ...arms.map((item) => text(item.label) + " " + text(item.description)),
+    ...interventions.map((item) => text(item.name) + " " + text(item.description)),
   ].join(" ").toLowerCase();
 
   const labels: StudyDesign[] = [];
