@@ -1,13 +1,3041 @@
 {
   "schemaVersion": 1,
-  "generatedAt": null,
+  "generatedAt": "2027-01-02T06:09:45.157Z",
   "source": "NCBI PubMed via E-utilities",
-  "status": "awaiting-registry-baseline",
-  "studiesChecked": 0,
-  "publicationMatches": 0,
-  "records": [],
+  "status": "complete",
+  "studiesChecked": 200,
+  "publicationMatches": 59,
+  "records": [
+    {
+      "nctId": "NCT00453505",
+      "title": "Modulation of Motor Function by Stimulation of the Central and Peripheral Nervous System",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT00453505",
+      "publications": []
+    },
+    {
+      "nctId": "NCT00873171",
+      "title": "Osteopathic Manipulation Therapy in the Treatment of Interstitial Cystitis",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT00873171",
+      "publications": []
+    },
+    {
+      "nctId": "NCT00991237",
+      "title": "PRF Treatment for Patients With Chronic Lumbosacral Radicular Pain Compared to Conventional Medical Management",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT00991237",
+      "publications": []
+    },
+    {
+      "nctId": "NCT01019343",
+      "title": "Physiological Investigations of Movement Disorders",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT01019343",
+      "publications": []
+    },
+    {
+      "nctId": "NCT01117870",
+      "title": "Assess the Effectiveness of Pulse RadioFrequency in Patients With Chronic Lumbar Radicular Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT01117870",
+      "publications": [
+        {
+          "pmid": "22540851",
+          "title": "Assessing the effectiveness of 'pulse radiofrequency treatment of dorsal root ganglion' in patients with chronic lumbar radicular pain: study protocol for a randomized control trial.",
+          "publicationDate": "2012",
+          "publicationTypes": [
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "22540851"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC3404908"
+            },
+            {
+              "type": "doi",
+              "value": "10.1186/1745-6215-13-52"
+            },
+            {
+              "type": "pii",
+              "value": "1745-6215-13-52"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/22540851/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT01207336",
+      "title": "Combined tDCS+PNS After Acute Stroke",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT01207336",
+      "publications": [
+        {
+          "pmid": "33175411",
+          "title": "Transcranial direct current stimulation (tDCS) for improving activities of daily living, and physical and cognitive functioning, in people after stroke.",
+          "publicationDate": "2020",
+          "publicationTypes": [
+            "Journal Article",
+            "Meta-Analysis",
+            "Research Support, Non-U.S. Gov't",
+            "Systematic Review"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "33175411"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC8095012"
+            },
+            {
+              "type": "doi",
+              "value": "10.1002/14651858.CD009645.pub4"
+            }
+          ],
+          "corrections": [
+            {
+              "type": "UpdateOf",
+              "citation": "Cochrane Database Syst Rev. 2016 Mar 21;3:CD009645. doi: 10.1002/14651858.CD009645.pub3.",
+              "pmid": "26996760"
+            }
+          ],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/33175411/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT01278225",
+      "title": "Effects of Neurofeedback on Neural Function, Neuromodulation, and Chemotherapy-Induced Neuropathic Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT01278225",
+      "publications": [
+        {
+          "pmid": "29421164",
+          "title": "The Long-Term Impact of Neurofeedback on Symptom Burden and Interference in Patients With Chronic Chemotherapy-Induced Neuropathy: Analysis of a Randomized Controlled Trial.",
+          "publicationDate": "2018",
+          "publicationTypes": [
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "29421164"
+            },
+            {
+              "type": "doi",
+              "value": "10.1016/j.jpainsymman.2018.01.010"
+            },
+            {
+              "type": "pii",
+              "value": "S0885-3924(18)30030-7"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/29421164/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT01550575",
+      "title": "Patient Retrospective Outcomes (PRO)",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT01550575",
+      "publications": [
+        {
+          "pmid": "40603812",
+          "title": "Automated Neural Dosing for Fast-Acting Subperception Therapy: Sustained Spinal Cord Stimulation Outcomes from a Multicenter Study.",
+          "publicationDate": "2025",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "40603812"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC12279662"
+            },
+            {
+              "type": "doi",
+              "value": "10.1007/s40122-025-00758-y"
+            },
+            {
+              "type": "pii",
+              "value": "10.1007/s40122-025-00758-y"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40603812/"
+        },
+        {
+          "pmid": "39819320",
+          "title": "Two-year outcomes using fast-acting sub-perception therapy for spinal cord stimulation: results of a real-world multicenter study in the United States.",
+          "publicationDate": "2025",
+          "publicationTypes": [
+            "Journal Article",
+            "Multicenter Study"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "39819320"
+            },
+            {
+              "type": "doi",
+              "value": "10.1080/17434440.2025.2453554"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39819320/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT01797172",
+      "title": "Is Treatment of the Intervertebral Disc More Effective at Short-term Than the Nerve Root in Patients With a Neck Hernia?",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT01797172",
+      "publications": []
+    },
+    {
+      "nctId": "NCT01894802",
+      "title": "Cortical Recording and Stimulating Array Brain-Machine Interface",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT01894802",
+      "publications": [
+        {
+          "pmid": "42804399",
+          "title": "Sensory Survey 3-D: An Open Source Utility for the Annotation of Projected Fields for Sensory Neural Interfaces.",
+          "publicationDate": "2026",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, U.S. Gov't, Non-P.H.S.",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, U.S. Gov't, P.H.S."
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "42804399"
+            },
+            {
+              "type": "mid",
+              "value": "NIHMS2215361"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC13792367"
+            },
+            {
+              "type": "doi",
+              "value": "10.1109/TNSRE.2026.3737698"
+            }
+          ],
+          "corrections": [
+            {
+              "type": "UpdateOf",
+              "citation": "Res Sq. 2026 Apr 01:rs.3.rs-9252777. doi: 10.21203/rs.3.rs-9252777/v1.",
+              "pmid": "41960346"
+            }
+          ],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42804399/"
+        },
+        {
+          "pmid": "42455900",
+          "title": "Long-term safety and efficacy of intracortical microstimulation in humans.",
+          "publicationDate": "2026",
+          "publicationTypes": [
+            "Journal Article",
+            "Clinical Trial"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "42455900"
+            },
+            {
+              "type": "mid",
+              "value": "NIHMS2206652"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC13633572"
+            },
+            {
+              "type": "doi",
+              "value": "10.1126/scitranslmed.aec3728"
+            }
+          ],
+          "corrections": [
+            {
+              "type": "UpdateOf",
+              "citation": "medRxiv. 2025 Aug 13:2025.08.11.25332271. doi: 10.1101/2025.08.11.25332271.",
+              "pmid": "40832410"
+            }
+          ],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42455900/"
+        },
+        {
+          "pmid": "40832410",
+          "title": "Intracortical microstimulation in humans: a decade of safety and efficacy.",
+          "publicationDate": "2025",
+          "publicationTypes": [
+            "Journal Article",
+            "Preprint"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "40832410"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC12363726"
+            },
+            {
+              "type": "doi",
+              "value": "10.1101/2025.08.11.25332271"
+            },
+            {
+              "type": "pii",
+              "value": "2025.08.11.25332271"
+            }
+          ],
+          "corrections": [
+            {
+              "type": "UpdateIn",
+              "citation": "Sci Transl Med. 2026 Jul 15;18(858):eaec3728. doi: 10.1126/scitranslmed.aec3728.",
+              "pmid": "42455900"
+            }
+          ],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40832410/"
+        },
+        {
+          "pmid": "40106898",
+          "title": "Biomimetic stimulation patterns drive natural artificial touch percepts using intracortical microstimulation in humans.",
+          "publicationDate": "2025",
+          "publicationTypes": [
+            "Journal Article",
+            "Multicenter Study",
+            "Clinical Trial"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "40106898"
+            },
+            {
+              "type": "mid",
+              "value": "NIHMS2206654"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC13571258"
+            },
+            {
+              "type": "doi",
+              "value": "10.1088/1741-2552/adc2d4"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40106898/"
+        },
+        {
+          "pmid": "39993333",
+          "title": "Motor somatotopy impacts imagery strategy success in human intracortical brain-computer interfaces.",
+          "publicationDate": "2025",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't",
+            "Research Support, N.I.H., Extramural"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "39993333"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC12203477"
+            },
+            {
+              "type": "doi",
+              "value": "10.1088/1741-2552/adb995"
+            }
+          ],
+          "corrections": [
+            {
+              "type": "UpdateOf",
+              "citation": "medRxiv. 2024 Aug 03:2024.08.01.24311180. doi: 10.1101/2024.08.01.24311180.",
+              "pmid": "39132484"
+            }
+          ],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39993333/"
+        },
+        {
+          "pmid": "39883960",
+          "title": "How different immersive environments affect intracortical brain computer interfaces.",
+          "publicationDate": "2025",
+          "publicationTypes": [
+            "Clinical Trial",
+            "Journal Article",
+            "Multicenter Study",
+            "Research Support, N.I.H., Extramural"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "39883960"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC11809280"
+            },
+            {
+              "type": "doi",
+              "value": "10.1088/1741-2552/adb078"
+            }
+          ],
+          "corrections": [
+            {
+              "type": "UpdateOf",
+              "citation": "bioRxiv. 2024 Jul 31:2024.07.30.605911. doi: 10.1101/2024.07.30.605911.",
+              "pmid": "39131333"
+            }
+          ],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39883960/"
+        },
+        {
+          "pmid": "39808922",
+          "title": "Using transient, effector-specific neural responses to gate decoding for brain-computer interfaces.",
+          "publicationDate": "2025",
+          "publicationTypes": [
+            "Journal Article",
+            "Clinical Trial",
+            "Research Support, N.I.H., Extramural"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "39808922"
+            },
+            {
+              "type": "mid",
+              "value": "NIHMS2085790"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC12164726"
+            },
+            {
+              "type": "doi",
+              "value": "10.1088/1741-2552/adaa1f"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39808922/"
+        },
+        {
+          "pmid": "39720868",
+          "title": "A Roadmap for Implanting Electrode Arrays to Evoke Tactile Sensations Through Intracortical Stimulation.",
+          "publicationDate": "2024",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "39720868"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC11669040"
+            },
+            {
+              "type": "doi",
+              "value": "10.1002/hbm.70118"
+            }
+          ],
+          "corrections": [
+            {
+              "type": "UpdateOf",
+              "citation": "medRxiv. 2024 Apr 28:2024.04.26.24306239. doi: 10.1101/2024.04.26.24306239.",
+              "pmid": "38712177"
+            }
+          ],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39720868/"
+        },
+        {
+          "pmid": "37949923",
+          "title": "Microstimulation of human somatosensory cortex evokes task-dependent, spatially patterned responses in motor cortex.",
+          "publicationDate": "2023",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "37949923"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC10638421"
+            },
+            {
+              "type": "doi",
+              "value": "10.1038/s41467-023-43140-2"
+            },
+            {
+              "type": "pii",
+              "value": "10.1038/s41467-023-43140-2"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/37949923/"
+        },
+        {
+          "pmid": "34847547",
+          "title": "Longevity and reliability of chronic unit recordings using the Utah, intracortical multi-electrode arrays.",
+          "publicationDate": "2021",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, U.S. Gov't, Non-P.H.S."
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "34847547"
+            },
+            {
+              "type": "mid",
+              "value": "NIHMS1767548"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC8981395"
+            },
+            {
+              "type": "doi",
+              "value": "10.1088/1741-2552/ac3eaf"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/34847547/"
+        },
+        {
+          "pmid": "32494819",
+          "title": "The Motor Cortex Has Independent Representations for Ipsilateral and Contralateral Arm Movements But Correlated Representations for Grasping.",
+          "publicationDate": "2020",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, U.S. Gov't, Non-P.H.S."
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "32494819"
+            },
+            {
+              "type": "doi",
+              "value": "10.1093/cercor/bhaa120"
+            },
+            {
+              "type": "pii",
+              "value": "5850971"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/32494819/"
+        },
+        {
+          "pmid": "30429772",
+          "title": "Implicit Grasp Force Representation in Human Motor Cortical Recordings.",
+          "publicationDate": "2018",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "30429772"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC6220062"
+            },
+            {
+              "type": "doi",
+              "value": "10.3389/fnins.2018.00801"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/30429772/"
+        },
+        {
+          "pmid": "29553484",
+          "title": "Intracortical recording stability in human brain-computer interface users.",
+          "publicationDate": "2018",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, U.S. Gov't, Non-P.H.S.",
+            "Research Support, U.S. Gov't, P.H.S."
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "29553484"
+            },
+            {
+              "type": "doi",
+              "value": "10.1088/1741-2552/aab7a0"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/29553484/"
+        },
+        {
+          "pmid": "29209023",
+          "title": "Motor cortical activity changes during neuroprosthetic-controlled object interaction.",
+          "publicationDate": "2017",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, U.S. Gov't, Non-P.H.S.",
+            "Video-Audio Media"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "29209023"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC5717217"
+            },
+            {
+              "type": "doi",
+              "value": "10.1038/s41598-017-17222-3"
+            },
+            {
+              "type": "pii",
+              "value": "10.1038/s41598-017-17222-3"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/29209023/"
+        },
+        {
+          "pmid": "26987662",
+          "title": "Blending of brain-machine interface and vision-guided autonomous robotics improves neuroprosthetic arm performance during grasping.",
+          "publicationDate": "2016",
+          "publicationTypes": [
+            "Clinical Trial",
+            "Journal Article",
+            "Research Support, U.S. Gov't, Non-P.H.S."
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "26987662"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC4797113"
+            },
+            {
+              "type": "doi",
+              "value": "10.1186/s12984-016-0134-9"
+            },
+            {
+              "type": "pii",
+              "value": "10.1186/s12984-016-0134-9"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/26987662/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT01923285",
+      "title": "A Safety and Effectiveness Trial of Spinal Cord Stimulation of the Dorsal Root Ganglion for Chronic Lower Limb Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT01923285",
+      "publications": [
+        {
+          "pmid": "31494275",
+          "title": "Therapy Habituation at 12 Months: Spinal Cord Stimulation Versus Dorsal Root Ganglion Stimulation for Complex Regional Pain Syndrome Type I and II.",
+          "publicationDate": "2020",
+          "publicationTypes": [
+            "Comparative Study",
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "31494275"
+            },
+            {
+              "type": "doi",
+              "value": "10.1016/j.jpain.2019.08.005"
+            },
+            {
+              "type": "pii",
+              "value": "S1526-5900(18)30681-3"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/31494275/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT02250469",
+      "title": "A Randomised Pilot Study to Assess Differences in Stimulation Induced Paresthesia Between 2 Spinal Cord Stimulation Systems",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02250469",
+      "publications": []
+    },
+    {
+      "nctId": "NCT02335216",
+      "title": "A Post Market Study on Dorsal Root Ganglion (DRG) Stimulation in Failed Back Surgery Syndrome (FBSS)",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02335216",
+      "publications": []
+    },
+    {
+      "nctId": "NCT02337699",
+      "title": "Dorsal Root Ganglion Stimulation as Treatment for Post-surgical Groin Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02337699",
+      "publications": []
+    },
+    {
+      "nctId": "NCT02346656",
+      "title": "a BavaRiAn eValuatiOn of Dorsal Root Ganglion (DRG) Stimulation for the Treatment for Chronic Post Surgical Pain of the Groin",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02346656",
+      "publications": []
+    },
+    {
+      "nctId": "NCT02349659",
+      "title": "A Multi-Centre RCT of the Axium® Neurostimulator for the Treatment of Chronic Inguinal Pain Following Surgery",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02349659",
+      "publications": [
+        {
+          "pmid": "36456417",
+          "title": "Comparing the Efficacy of Dorsal Root Ganglion Stimulation With Conventional Medical Management in Patients With Chronic Postsurgical Inguinal Pain: Post Hoc Analyzed Results of the SMASHING Study.",
+          "publicationDate": "2023",
+          "publicationTypes": [
+            "Randomized Controlled Trial",
+            "Multicenter Study",
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "36456417"
+            },
+            {
+              "type": "doi",
+              "value": "10.1016/j.neurom.2022.09.014"
+            },
+            {
+              "type": "pii",
+              "value": "S1094-7159(22)01347-2"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/36456417/"
+        },
+        {
+          "pmid": "29587729",
+          "title": "Comparing the efficacy of targeted spinal cord stimulation (SCS) of the dorsal root ganglion with conventional medical management (CMM) in patients with chronic post-surgical inguinal pain: the SMASHING trial.",
+          "publicationDate": "2018",
+          "publicationTypes": [
+            "Comparative Study",
+            "Journal Article",
+            "Multicenter Study",
+            "Randomized Controlled Trial"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "29587729"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC5872506"
+            },
+            {
+              "type": "doi",
+              "value": "10.1186/s12893-018-0349-8"
+            },
+            {
+              "type": "pii",
+              "value": "10.1186/s12893-018-0349-8"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/29587729/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT02369003",
+      "title": "Cont. of a Study to Evaluate Implanting Peripheral Nerve Grafts Into Subjects With Parkinson's Disease (PD) During DBS",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02369003",
+      "publications": [
+        {
+          "pmid": "35949912",
+          "title": "Direct delivery of an investigational cell therapy in patients with Parkinson's disease: an interim analysis of feasibility and safety of an open-label study using DBS-Plus clinical trial design.",
+          "publicationDate": "2022",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "35949912"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC9295654"
+            },
+            {
+              "type": "doi",
+              "value": "10.1136/bmjno-2022-000301"
+            },
+            {
+              "type": "pii",
+              "value": "bmjno-2022-000301"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/35949912/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT02435004",
+      "title": "Dorsal Root Ganglion Stimulation for the Management of Painful Intractable Small Fibre Neuropathy:",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02435004",
+      "publications": [
+        {
+          "pmid": "36192280",
+          "title": "Dorsal Root Ganglion Stimulation in Chronic Painful Polyneuropathy: A Potential Modulator for Small Nerve Fiber Regeneration.",
+          "publicationDate": "2023",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "36192280"
+            },
+            {
+              "type": "doi",
+              "value": "10.1016/j.neurom.2022.08.455"
+            },
+            {
+              "type": "pii",
+              "value": "S1094-7159(22)01252-1"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/36192280/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT02553876",
+      "title": "Dorsal Root Ganglion Stimulation for Hand and Upper Limb Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02553876",
+      "publications": []
+    },
+    {
+      "nctId": "NCT02573766",
+      "title": "Neuromodulation as a Treatment for Chemotherapy-Induced Peripheral Neuropathy",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02573766",
+      "publications": []
+    },
+    {
+      "nctId": "NCT02587637",
+      "title": "Study to Evaluate the Effectiveness of DRG Stimulation for Discogenic Low Back Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02587637",
+      "publications": []
+    },
+    {
+      "nctId": "NCT02800863",
+      "title": "TARGET Post-Approval Study",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02800863",
+      "publications": []
+    },
+    {
+      "nctId": "NCT02930057",
+      "title": "Transforaminal Epidural Steroid Injection With Pulsed Radiofrequency for Chronic Lumbosacral Radicular Pain Management",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02930057",
+      "publications": []
+    },
+    {
+      "nctId": "NCT03029884",
+      "title": "Closed-loop Deep Brain Stimulation to Treat Refractory Neuropathic Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03029884",
+      "publications": []
+    },
+    {
+      "nctId": "NCT03037684",
+      "title": "Depolarising Electrical Skin Stimulation in Neuropathic and Postoperative Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03037684",
+      "publications": []
+    },
+    {
+      "nctId": "NCT03148106",
+      "title": "Hand Rehabilitation Study for Stroke Patients",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03148106",
+      "publications": []
+    },
+    {
+      "nctId": "NCT03185442",
+      "title": "Cerebral Effects of Pulsed Radiofrequency on the Lumbar Dorsal Root Ganglion With Functional Magnetic Resonance Imaging.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03185442",
+      "publications": []
+    },
+    {
+      "nctId": "NCT03204942",
+      "title": "Dorsal Root Ganglion Thermal Radiofrequency Versus Pulsed Radiofrequency for Metastatic Pain in Thoracic Vertebral Body",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03204942",
+      "publications": []
+    },
+    {
+      "nctId": "NCT03228316",
+      "title": "Superior Hypogastric Plexus Block Versus Pulsed Radiofrequency for Chronic Pelvic Cancer Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03228316",
+      "publications": [
+        {
+          "pmid": "32214294",
+          "title": "Pulsed Radiofrequency of the Sacral Roots Improves the Success Rate of Superior Hypogastric Plexus Neurolysis in Controlling Pelvic and Perineal Cancer Pain.",
+          "publicationDate": "2020",
+          "publicationTypes": [
+            "Journal Article",
+            "Randomized Controlled Trial"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "32214294"
+            }
+          ],
+          "corrections": [
+            {
+              "type": "CommentIn",
+              "citation": "Pain Physician. 2020 Jul;23(4):E428.",
+              "pmid": "32709190"
+            }
+          ],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/32214294/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT03285113",
+      "title": "A Study to Confirm the Safety of High Frequency DRG Stimulator in Patients With Chronic Lower Limb Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03285113",
+      "publications": []
+    },
+    {
+      "nctId": "NCT03318250",
+      "title": "TransGrade Multimodal Neuromodulation of the Dorsal Root Ganglion Ensemble for Refractory Neuropathic Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03318250",
+      "publications": []
+    },
+    {
+      "nctId": "NCT03374423",
+      "title": "Radiofrequency for Chronic Post-mastectomy Pain: is it Better to Target Intercostal Nerves or Corresponding Dorsal Root Ganglia?",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03374423",
+      "publications": []
+    },
+    {
+      "nctId": "NCT03417973",
+      "title": "Quality of Life and Pain Changes Due to DRG Stimulation for Chronic Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03417973",
+      "publications": []
+    },
+    {
+      "nctId": "NCT03421951",
+      "title": "Change in Pain and Quality of Life Following SCS for Chronic Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03421951",
+      "publications": []
+    },
+    {
+      "nctId": "NCT03428139",
+      "title": "Alpha Lipoic Acid and Chronic Lumbosacral Radicular Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03428139",
+      "publications": []
+    },
+    {
+      "nctId": "NCT03472599",
+      "title": "Chronic Electrical Stimulation to Reduce Bladder Hyperreflexia",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03472599",
+      "publications": []
+    },
+    {
+      "nctId": "NCT03794024",
+      "title": "Comparison of Dorsal Column Stimulation to Dorsal Root Ganglion Stimulation for Complex Regional Pain Syndrome",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03794024",
+      "publications": []
+    },
+    {
+      "nctId": "NCT03876054",
+      "title": "Long-Term Real-World Outcomes Study on Patients Implanted With a Neurostimulator",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03876054",
+      "publications": [
+        {
+          "pmid": "37474950",
+          "title": "Core patient-reported outcome measures for chronic pain patients treated with spinal cord stimulation or dorsal root ganglia stimulation.",
+          "publicationDate": "2023",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "37474950"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC10357671"
+            },
+            {
+              "type": "doi",
+              "value": "10.1186/s12955-023-02158-2"
+            },
+            {
+              "type": "pii",
+              "value": "10.1186/s12955-023-02158-2"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/37474950/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT03908476",
+      "title": "PROLONG Prospective, Multi-center, Open-label, Post-market Study",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03908476",
+      "publications": []
+    },
+    {
+      "nctId": "NCT03954093",
+      "title": "Paired Acute Invasive/Non-invasive Stimulation Trial",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03954093",
+      "publications": []
+    },
+    {
+      "nctId": "NCT03965299",
+      "title": "Transcutaneous Tibial Nerve Stimulation in Acute Spinal Cord Injury",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03965299",
+      "publications": [
+        {
+          "pmid": "32792454",
+          "title": "TASCI-transcutaneous tibial nerve stimulation in patients with acute spinal cord injury to prevent neurogenic detrusor overactivity: protocol for a nationwide, randomised, sham-controlled, double-blind clinical trial.",
+          "publicationDate": "2020",
+          "publicationTypes": [
+            "Clinical Trial Protocol",
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "32792454"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC7430472"
+            },
+            {
+              "type": "doi",
+              "value": "10.1136/bmjopen-2020-039164"
+            },
+            {
+              "type": "pii",
+              "value": "bmjopen-2020-039164"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/32792454/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT04042363",
+      "title": "Effect of Transorbital Electrical STIMulation of Optic Nerve on Remyelination After an Acute Optic Neuritis",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04042363",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04077346",
+      "title": "Neuromodulation of Spinal Locomotor Circuitry to Elicit Stepping After Pediatric Spinal Cord Injury",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04077346",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04124341",
+      "title": "PCS in Severe Treatment Resistant Depression",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04124341",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04137159",
+      "title": "An Exercise Intervention to Reduce Neuropathic Pain and Brain Inflammation After Spinal Cord Injury",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04137159",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04209322",
+      "title": "Trial of Pulsed Radiofrequency for Sciatica and Disc Herniation",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04209322",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04451252",
+      "title": "Predicting Response to Interventional Pain Management Techniques in Chronic Low Back Pain in a Prospective Cohort.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04451252",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04453943",
+      "title": "Modeling, Optimization, and Control Methods for a Personalized Hybrid Walking Exoskeleton",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04453943",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04503109",
+      "title": "Spinal Cord Stimulation in the Treatment of Chronic, Intractable Pain Using the Nalu™ Neurostimulation System",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04503109",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04542798",
+      "title": "CRF vs WCRF or PRF-DRG in CLBP of FJ Origin and RFA Failure of MBDR: Central Sensitization and Aberrant Nerve Sprouting",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04542798",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04583215",
+      "title": "Enhancing Frontal Lobes Plasticity in Mild Cognitive Impairment",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04583215",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04598035",
+      "title": "Epidural Spinal Cord Stimulation for Hypertension in Patients With Neuropathic Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04598035",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04618471",
+      "title": "Paresthesia-Free Fast-Acting Subperception (FAST) Study",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04618471",
+      "publications": [
+        {
+          "pmid": "41803572",
+          "title": "Pain Relief and Multidimensional Outcomes of Fast-Acting Subperception Spinal Cord Stimulation Therapy for Chronic Pain: The FAST Prospective, Multicenter Study.",
+          "publicationDate": "2026",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "41803572"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC13172182"
+            },
+            {
+              "type": "doi",
+              "value": "10.1007/s40122-026-00823-0"
+            },
+            {
+              "type": "pii",
+              "value": "10.1007/s40122-026-00823-0"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41803572/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT04632290",
+      "title": "Brain-controlled Spinal Cord Stimulation in Patients With Spinal Cord Injury",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04632290",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04658693",
+      "title": "Functional and Neuroprotective Effects of Restoring Lower Limb Sensation After Diabetic Peripheral Neuropathy",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04658693",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04713098",
+      "title": "Ultrasound-Guided Percutaneous Peripheral Nerve Stimulation: A Department of Defense Funded Pragmatic Clinical Trial",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04713098",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04725006",
+      "title": "Sensory Responses to Dorsal Root Stimulation",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04725006",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04727216",
+      "title": "Intermittent vs. Continuous Dorsal Root Ganglion Stimulation",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04727216",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04734847",
+      "title": "Motor Cortical Neuromodulation in Women With Interstitial Cystitis/Bladder Pain Syndrome",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04734847",
+      "publications": [
+        {
+          "pmid": "39261949",
+          "title": "Reducing pain by improving brain and muscle activity with motor cortical neuromodulation in women with interstitial cystitis/bladder pain syndrome: a study protocol for a randomized controlled trial.",
+          "publicationDate": "2024",
+          "publicationTypes": [
+            "Clinical Trial Protocol",
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "39261949"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC11391754"
+            },
+            {
+              "type": "doi",
+              "value": "10.1186/s13063-024-08450-w"
+            },
+            {
+              "type": "pii",
+              "value": "10.1186/s13063-024-08450-w"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39261949/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT04736849",
+      "title": "Epidural and Dorsal Root Stimulation in Humans With Spinal Cord Injury",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04736849",
+      "publications": [
+        {
+          "pmid": "42622482",
+          "title": "Off-target effects of percutaneous epidural spinal cord and dorsal root ganglion stimulation with task-specific training on lower urinary tract function in individuals with chronic spinal cord injury.",
+          "publicationDate": "2026",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "42622482"
+            },
+            {
+              "type": "mid",
+              "value": "NIHMS2207056"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC13585199"
+            },
+            {
+              "type": "doi",
+              "value": "10.1080/10790268.2026.2703371"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42622482/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT04746820",
+      "title": "Functional Near-infrared Spectroscopy in Unconscious Patients",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04746820",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04807764",
+      "title": "Transspinal Stimulation Plus Locomotor Training for SCI",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04807764",
+      "publications": [
+        {
+          "pmid": "43119945",
+          "title": "Transspinal stimulation preceding step training affects supraspinal modulation of spinal networks in human SCI: a pilot randomized controlled trial.",
+          "publicationDate": "2026",
+          "publicationTypes": [
+            "Journal Article",
+            "Multicenter Study",
+            "Randomized Controlled Trial"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "43119945"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC13824436"
+            },
+            {
+              "type": "doi",
+              "value": "10.1038/s41394-026-00759-9"
+            },
+            {
+              "type": "pii",
+              "value": "10.1038/s41394-026-00759-9"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43119945/"
+        },
+        {
+          "pmid": "36841773",
+          "title": "Priming locomotor training with transspinal stimulation in people with spinal cord injury: study protocol of a randomized clinical trial.",
+          "publicationDate": "2023",
+          "publicationTypes": [
+            "Clinical Trial Protocol",
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "36841773"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC9960224"
+            },
+            {
+              "type": "doi",
+              "value": "10.1186/s13063-023-07193-4"
+            },
+            {
+              "type": "pii",
+              "value": "10.1186/s13063-023-07193-4"
+            }
+          ],
+          "corrections": [
+            {
+              "type": "UpdateOf",
+              "citation": "Res Sq. 2023 Feb 16:rs.3.rs-2527617. doi: 10.21203/rs.3.rs-2527617/v1.",
+              "pmid": "36824823"
+            }
+          ],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/36841773/"
+        },
+        {
+          "pmid": "36824823",
+          "title": "Priming locomotor training with transspinal stimulation in people with spinal cord injury: study protocol of a randomized clinical trial.",
+          "publicationDate": "2023",
+          "publicationTypes": [
+            "Preprint",
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "36824823"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC9949167"
+            },
+            {
+              "type": "doi",
+              "value": "10.21203/rs.3.rs-2527617/v1"
+            },
+            {
+              "type": "pii",
+              "value": "rs.3.rs-2527617"
+            }
+          ],
+          "corrections": [
+            {
+              "type": "UpdateIn",
+              "citation": "Trials. 2023 Feb 25;24(1):145. doi: 10.1186/s13063-023-07193-4.",
+              "pmid": "36841773"
+            }
+          ],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/36824823/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT04852107",
+      "title": "Comparative Study in Patients With Refractory Chronic Lower Limb Neuropathic Pain and/or Back Neuropathic Pain.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04852107",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04868123",
+      "title": "Effects of TENS and Mindfulness Meditation in Persons With HIV-related Neuropathy",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04868123",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04894734",
+      "title": "Spinal Cord Stimulation (SCS) for Spinal Cord Injury (SCI)",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04894734",
+      "publications": [
+        {
+          "pmid": "34854473",
+          "title": "Implanted spinal neuromodulation interventions for chronic pain in adults.",
+          "publicationDate": "2021",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't",
+            "Systematic Review"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "34854473"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC8638262"
+            },
+            {
+              "type": "doi",
+              "value": "10.1002/14651858.CD013756.pub2"
+            }
+          ],
+          "corrections": [
+            {
+              "type": "CommentIn",
+              "citation": "Neuromodulation. 2023 Jul;26(5):897-904. doi: 10.1016/j.neurom.2023.03.005.",
+              "pmid": "37029022"
+            }
+          ],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/34854473/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT04909138",
+      "title": "Intermittent Dosing of Dorsal Root Ganglion Stimulation as an Alternate Paradigm to Continuous Low-Frequency Therapy",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04909138",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04917796",
+      "title": "The Effect of Electroacupuncture on Nerve Pain Caused by Chemotherapy (Chemotherapy-Induced Peripheral Neuropathy)",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04917796",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04921592",
+      "title": "Upper Extremity Training for Chronic Cervical Spinal Cord Injury",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04921592",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04938245",
+      "title": "Improving Spinal Cord Stimulation With ECAPS",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04938245",
+      "publications": [
+        {
+          "pmid": "40073452",
+          "title": "Feature extraction and prediction of spinal cord stimulation evoked compound action potentials in humans.",
+          "publicationDate": "2025",
+          "publicationTypes": [
+            "Journal Article",
+            "Observational Study",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "40073452"
+            },
+            {
+              "type": "doi",
+              "value": "10.1088/1741-2552/adbfbe"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40073452/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT04947462",
+      "title": "Proprioceptive Sensorimotor Integration With Neural Interfaces for Hand Prostheses",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04947462",
+      "publications": [
+        {
+          "pmid": "42804399",
+          "title": "Sensory Survey 3-D: An Open Source Utility for the Annotation of Projected Fields for Sensory Neural Interfaces.",
+          "publicationDate": "2026",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, U.S. Gov't, Non-P.H.S.",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, U.S. Gov't, P.H.S."
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "42804399"
+            },
+            {
+              "type": "mid",
+              "value": "NIHMS2215361"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC13792367"
+            },
+            {
+              "type": "doi",
+              "value": "10.1109/TNSRE.2026.3737698"
+            }
+          ],
+          "corrections": [
+            {
+              "type": "UpdateOf",
+              "citation": "Res Sq. 2026 Apr 01:rs.3.rs-9252777. doi: 10.21203/rs.3.rs-9252777/v1.",
+              "pmid": "41960346"
+            }
+          ],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42804399/"
+        },
+        {
+          "pmid": "42001150",
+          "title": "Mind the gap: the temporal discrimination threshold of tactile sensation from implanted peripheral nerve stimulation.",
+          "publicationDate": "2026",
+          "publicationTypes": [
+            "Clinical Trial",
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "42001150"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC13235127"
+            },
+            {
+              "type": "doi",
+              "value": "10.1186/s12984-026-01986-9"
+            },
+            {
+              "type": "pii",
+              "value": "10.1186/s12984-026-01986-9"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42001150/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT04947865",
+      "title": "Reflex Excitability in Post-stroke Stiff-Knee Gait",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04947865",
+      "publications": []
+    },
+    {
+      "nctId": "NCT04960592",
+      "title": "Epigenetic Mechanisms and Symptom Clusters Associated With Resolution of Pain Following Spinal Cord Stimulation",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04960592",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05013736",
+      "title": "Baby Brain Recovery Study",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05013736",
+      "publications": [
+        {
+          "pmid": "39851449",
+          "title": "Preservation of Bilateral Corticospinal Projections from Injured Hemisphere After Perinatal Stroke.",
+          "publicationDate": "2025",
+          "publicationTypes": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "39851449"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC11763787"
+            },
+            {
+              "type": "doi",
+              "value": "10.3390/brainsci15010082"
+            },
+            {
+              "type": "pii",
+              "value": "brainsci15010082"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39851449/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT05052736",
+      "title": "Non Invasive Neurostimulation Technology for the Treatment of Type I Complex Regional Pain Syndrome (CRPS I)",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05052736",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05068011",
+      "title": "Differential Target Multiplexed Spinal Cord Stimulation",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05068011",
+      "publications": [
+        {
+          "pmid": "39521475",
+          "title": "Differential target multiplexed spinal cord stimulation in patients with Persistent Spinal Pain Syndrome Type II: a study protocol for a 12-month multicentre cohort study (DETECT).",
+          "publicationDate": "2024",
+          "publicationTypes": [
+            "Clinical Trial Protocol",
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "39521475"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC11551985"
+            },
+            {
+              "type": "doi",
+              "value": "10.1136/bmjopen-2023-083610"
+            },
+            {
+              "type": "pii",
+              "value": "bmjopen-2023-083610"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39521475/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT05103527",
+      "title": "Dorsal Root Ganglion Stimulation for the Treatment of Arthritic Knee Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05103527",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05111093",
+      "title": "Epidural Electrical Stimulation to Restore Hemodynamic Stability and Trunk Control in People With Spinal Cord Injury",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05111093",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05157282",
+      "title": "Spinal Cord Stimulation for Functional Recovery in Humans With Tetraplegia",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05157282",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05165901",
+      "title": "Clinical Effect of LG Medipain for Managing Chronic Pain Disorders",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05165901",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05169047",
+      "title": "Subthreshold SCS or BMT",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05169047",
+      "publications": [
+        {
+          "pmid": "36803412",
+          "title": "Proportion of clinical holistic responders in patients with persistent spinal pain syndrome type II treated by subthreshold spinal cord stimulation compared to best medical treatment: a study protocol for a multicentric randomised controlled trial (TRADITION).",
+          "publicationDate": "2023",
+          "publicationTypes": [
+            "Clinical Trial Protocol",
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "36803412"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC9940414"
+            },
+            {
+              "type": "doi",
+              "value": "10.1186/s13063-023-07140-3"
+            },
+            {
+              "type": "pii",
+              "value": "10.1186/s13063-023-07140-3"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/36803412/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT05193461",
+      "title": "The Potential Role of SI00B and Brain Derived Neurotrophic Factor in Predicting Outcome From Using Pulsed Radiofrequency in Treatment of Patients With Lumbar Disc Prolapsed",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05193461",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05247892",
+      "title": "Effectiveness of Ultrasound Versus Fluoroscopy Guided S1 Injections and Radiofrequency",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05247892",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05269212",
+      "title": "Return to Work for Persistent Spinal Pain Syndrome Type II Patients",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05269212",
+      "publications": [
+        {
+          "pmid": "36471349",
+          "title": "Personalised rehabilitation to improve return to work in patients with persistent spinal pain syndrome type II after spinal cord stimulation implantation: a study protocol for a 12-month randomised controlled trial-the OPERA study.",
+          "publicationDate": "2022",
+          "publicationTypes": [
+            "Clinical Trial Protocol",
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "36471349"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC9721015"
+            },
+            {
+              "type": "doi",
+              "value": "10.1186/s13063-022-06895-5"
+            },
+            {
+              "type": "pii",
+              "value": "10.1186/s13063-022-06895-5"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/36471349/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT05287373",
+      "title": "Clinical Study Of a Micro-Implantable Pulse Generator For The Treatment of Peripheral Neuropathic Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05287373",
+      "publications": [
+        {
+          "pmid": "39572166",
+          "title": "Clinical study of a micro-implantable pulse generator for the treatment of peripheral neuropathic pain: 12-month results from the COMFORT-randomized controlled trial.",
+          "publicationDate": "2026",
+          "publicationTypes": [
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Multicenter Study",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "39572166"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC13018827"
+            },
+            {
+              "type": "doi",
+              "value": "10.1136/rapm-2024-106099"
+            },
+            {
+              "type": "pii",
+              "value": "rapm-2024-106099"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39572166/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT05350332",
+      "title": "Effects of Lung Volume on Upper Airway Patency During Drug Induced Sleep Endoscopy",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05350332",
+      "publications": [
+        {
+          "pmid": "43033285",
+          "title": "Characterizing the effects of phrenic nerve stimulation on ventilation during drug induced sleep endoscopy: a proof-of-concept study.",
+          "publicationDate": "2026",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "43033285"
+            },
+            {
+              "type": "mid",
+              "value": "NIHMS2229413"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC13900346"
+            },
+            {
+              "type": "doi",
+              "value": "10.1007/s11325-026-03813-w"
+            },
+            {
+              "type": "pii",
+              "value": "10.1007/s11325-026-03813-w"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43033285/"
+        },
+        {
+          "pmid": "38606621",
+          "title": "The Repeatability of Pharyngeal Opening Pressure Under Drug-Induced Sleep Endoscopy.",
+          "publicationDate": "2024",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "38606621"
+            },
+            {
+              "type": "mid",
+              "value": "NIHMS1979562"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC11211064"
+            },
+            {
+              "type": "doi",
+              "value": "10.1002/ohn.730"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38606621/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT05377281",
+      "title": "Feasibility and Safety of autoloGous UncondItioneD pEripheral Nerve Tissue Delivery to the Substantia Nigra (GUIDE)",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05377281",
+      "publications": [
+        {
+          "pmid": "38973168",
+          "title": "Identification of cellular and noncellular components of mature intact human peripheral nerve.",
+          "publicationDate": "2024",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, U.S. Gov't, Non-P.H.S.",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "38973168"
+            },
+            {
+              "type": "mid",
+              "value": "NIHMS2003743"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC12707587"
+            },
+            {
+              "type": "doi",
+              "value": "10.1111/jns.12643"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38973168/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT05398003",
+      "title": "Medullary Stimulation for the Treatment of Refractory Neck Pain (S2M)",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05398003",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05404581",
+      "title": "Insula Neuromodulation for Chronic Neuropathic Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05404581",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05422716",
+      "title": "\"Epidural Spinal Cord Stimulation: Addressing Spasticity and Motor Function\"",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05422716",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05423600",
+      "title": "Transspinal Stimulation With and Without Blood Flow Restricted Exercise Via Telehealth in Persons With Tetraplegia",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05423600",
+      "publications": [
+        {
+          "pmid": "42763327",
+          "title": "Blood flow restricted exercise with and without transcutaneous spinal cord stimulation via telehealth in persons with tetraplegia. A protocol for randomized clinical trial.",
+          "publicationDate": "2026",
+          "publicationTypes": [
+            "Clinical Trial Protocol",
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "42763327"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC13668687"
+            },
+            {
+              "type": "doi",
+              "value": "10.1038/s41393-026-01275-1"
+            },
+            {
+              "type": "pii",
+              "value": "10.1038/s41393-026-01275-1"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42763327/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT05434403",
+      "title": "Transauricular Vagus Nerve Stimulation in the Treatment of Chemotherapy-induced Peripheral Neuropathy",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05434403",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05491915",
+      "title": "The MONARCH Case Series Study: SPRINT® Peripheral Nerve Stimulation for the Treatment of Head Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05491915",
+      "publications": [
+        {
+          "pmid": "40391557",
+          "title": "A multicenter, prospective, single-arm study of 60-day peripheral nerve stimulation of the occipital nerves for the treatment of headache.",
+          "publicationDate": "2025",
+          "publicationTypes": [
+            "Clinical Trial",
+            "Journal Article",
+            "Multicenter Study",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "40391557"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC12638517"
+            },
+            {
+              "type": "doi",
+              "value": "10.1111/head.14948"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40391557/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT05553353",
+      "title": "Determining the Dose of Repetitive Transcranial Magnetic Stimulation for Depression After Spinal Cord Injury",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05553353",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05563103",
+      "title": "Combination Therapy to Improve SCI Recovery.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05563103",
+      "publications": [
+        {
+          "pmid": "38028272",
+          "title": "A Research Protocol to Study the Priming Effects of Breathing Low Oxygen on Enhancing Training-Related Gains in Walking Function for Persons With Spinal Cord Injury: The BO 2 ST Trial.",
+          "publicationDate": "2023",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "38028272"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC10659019"
+            },
+            {
+              "type": "doi",
+              "value": "10.1089/neur.2023.0036"
+            },
+            {
+              "type": "pii",
+              "value": "10.1089/neur.2023.0036"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38028272/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT05593237",
+      "title": "Transcranial Magnetic Stimulation for Chronic Neuropathic Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05593237",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05649917",
+      "title": "SPR PNS for Chronic Shoulder Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05649917",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05653583",
+      "title": "Peripheral Nerve Stimulation Therapy for Atrial Fibrillation",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05653583",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05756894",
+      "title": "Neurostimulation for Respiratory Function After Spinal Cord Injury",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05756894",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05770700",
+      "title": "Effectiveness and Safety of Implantable Neurostimulation Systems for Chronic Pain: A Spanish Multicenter Study (STIM-RENASED)",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05770700",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05777889",
+      "title": "Infrared Images for Spinal Cord Stimulation in Complex Regional Pain Syndrome Patients",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05777889",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05780450",
+      "title": "Effectiveness of Transcranial Direct Current in Patients With Persistent COVID-19 With Headaches and Chronic Pain.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05780450",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05811312",
+      "title": "Brain Connectivity Changes With Spinal Cord Stimulation and Treatment of Chronic Pain: A Resting State NIRS/EEG Study",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05811312",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05858801",
+      "title": "First Evaluation of a Craniofacial Nerve Stimulation System in Chronic Migraine",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05858801",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05861609",
+      "title": "Pain Medication Tapering for Patients With Persistent Spinal Pain Syndrome Type 2, Treated With Spinal Cord Stimulation.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05861609",
+      "publications": [
+        {
+          "pmid": "39133680",
+          "title": "Pain medication tapering for patients with Persistent Spinal Pain Syndrome Type II, treated with Spinal Cord Stimulation: A RCT-study protocol of the PIANISSIMO study.",
+          "publicationDate": "2024",
+          "publicationTypes": [
+            "Clinical Trial Protocol",
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "39133680"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC11318931"
+            },
+            {
+              "type": "doi",
+              "value": "10.1371/journal.pone.0302842"
+            },
+            {
+              "type": "pii",
+              "value": "PONE-D-24-08889"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39133680/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT05870124",
+      "title": "Clinical Study of a Micro-Implantable Pulse Generator for the Treatment of Peripheral Neuropathic Pain (COMFORT 2)",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05870124",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05884125",
+      "title": "Promoting Healing of Injured Nerves With Electrical Stimulation Therapy",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05884125",
+      "publications": []
+    },
+    {
+      "nctId": "NCT05926843",
+      "title": "Spinal Cord Stimulation Assisted by Motor Rehabilitation Training for Restoring Motor Function After Spinal Cord Injury",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05926843",
+      "publications": [
+        {
+          "pmid": "40436013",
+          "title": "Epidural electrical stimulation facilitates motor recovery in spinal cord injury involving the conus medullaris: A case study.",
+          "publicationDate": "2025",
+          "publicationTypes": [
+            "Journal Article",
+            "Case Reports",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "40436013"
+            },
+            {
+              "type": "doi",
+              "value": "10.1016/j.medj.2025.100706"
+            },
+            {
+              "type": "pii",
+              "value": "S2666-6340(25)00133-3"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40436013/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT05952518",
+      "title": "PNS vs RFA for Facet Joint Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05952518",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06004882",
+      "title": "Peripheral Nerve Stimulation of Genicular Nerves Versus Conventional Therapy With Intra-articular Steroid Injection for Chronic Knee Pain: A Prospective, Randomized Pilot Study",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06004882",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06006299",
+      "title": "Investigating the Use of taVNS to Treat Insomnia in Individuals With Breast Cancer (taVNS-insomnia-BC)",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06006299",
+      "publications": [
+        {
+          "pmid": "41345210",
+          "title": "Bilateral transcutaneous auricular vagus nerve stimulation for the treatment of insomnia in breast cancer.",
+          "publicationDate": "2025",
+          "publicationTypes": [
+            "Journal Article",
+            "Clinical Trial",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "41345210"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC12783635"
+            },
+            {
+              "type": "doi",
+              "value": "10.1038/s41598-025-30600-6"
+            },
+            {
+              "type": "pii",
+              "value": "10.1038/s41598-025-30600-6"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41345210/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT06010251",
+      "title": "Utility of Multisensory Body-Representation in Spinal Cord Injury (SCI) With Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06010251",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06019611",
+      "title": "Epidural Stimulation in Multiple Sclerosis",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06019611",
+      "publications": [
+        {
+          "pmid": "42112095",
+          "title": "Percutaneous spinal stimulation to enhance gait and alleviate functional impairments in multiple sclerosis: A pilot study.",
+          "publicationDate": "2026",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "42112095"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC13150125"
+            },
+            {
+              "type": "doi",
+              "value": "10.1177/20552173261432301"
+            },
+            {
+              "type": "pii",
+              "value": "10.1177_20552173261432301"
+            }
+          ],
+          "corrections": [
+            {
+              "type": "UpdateOf",
+              "citation": "medRxiv. 2025 Jun 24:2025.06.23.25329591. doi: 10.1101/2025.06.23.25329591.",
+              "pmid": "40666339"
+            }
+          ],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42112095/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT06030297",
+      "title": "Diode Laser as a Biomarker for Neuropathic Pain of Peripheral Origin.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06030297",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06112093",
+      "title": "Repetitive Transcranial Magnetic Stimulation for Post-concussion Headaches",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06112093",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06150599",
+      "title": "Sacral Neuromodulation for Chronic Pelvic Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06150599",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06162403",
+      "title": "Exploring the Benefit of Peripheral Nerve Stimulation in Treating Pain From Chemo-induced Peripheral Neuropathy: A Longitudinal Single Center Feasibility Study",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06162403",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06214208",
+      "title": "Influence of Spinal Stimulation Frequency on Spasticity, Motor Control, and Pain After Spinal Cord Injury",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06214208",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06225960",
+      "title": "Dorsal Root Ganglion Stimulation in Postherpetic Neuropathy",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06225960",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06243952",
+      "title": "Brain Controlled Spinal Cord Stimulation In Participants With Spinal Cord Injury For Lower Limb Rehabilitation",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06243952",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06249724",
+      "title": "Noninvasive Modulation of Chronic Neuropathic Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06249724",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06272539",
+      "title": "Spinal Cord Stimulation Combined With Exercise in Persistent Spinal Pain Syndrome",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06272539",
+      "publications": [
+        {
+          "pmid": "39480792",
+          "title": "Spinal cord stimulation combined with exercise in patients diagnosed with persistent spinal pain syndrome. Study protocol for a randomized control trial.",
+          "publicationDate": "2024",
+          "publicationTypes": [
+            "Clinical Trial Protocol",
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "39480792"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC11527166"
+            },
+            {
+              "type": "doi",
+              "value": "10.1371/journal.pone.0309935"
+            },
+            {
+              "type": "pii",
+              "value": "PONE-D-24-23912"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39480792/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT06295614",
+      "title": "Study on Preliminary Safety and Efficacy of the ARC-IM Therapy to Alleviate Locomotor Deficits in People With Parkinson's Disease",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06295614",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06313515",
+      "title": "Transcutaneous Spinal Cord Stimulation Combined With Arm Bike for Cardiovascular Recovery in SCI",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06313515",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06397612",
+      "title": "Efficacy of Low-dose Percutaneous Electrical Stimulation in Patients With Erectile Dysfunction.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06397612",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06397625",
+      "title": "Treatment With Peripheral Nerve Stimulation of the Pudendal Nerve in Patients With Erectile Dysfunction",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06397625",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06416878",
+      "title": "Brief ES for Recovery of Autonomic Function in CES",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06416878",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06428526",
+      "title": "Impact of Sensory Electrical Stimulation on Sensation and Tremor",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06428526",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06440538",
+      "title": "Rebuilding Inter-limb Transfer in Cervical SCI",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06440538",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06453291",
+      "title": "Assessment of Different Clinical Techniques to Treat Patients With Chronic Low Back Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06453291",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06456268",
+      "title": "VibraCool Device to Reduce Pain and Opioid Use After Anterior Cruciate Ligament Reconstruction (ACLR)",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06456268",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06456502",
+      "title": "Effectiveness of Non-invasive Neuromodulation in Patients With Long-COVID",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06456502",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06480786",
+      "title": "SCS for Patient With Painful Diabetic Neuropathy and Peripheral Arterial Disease",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06480786",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06482021",
+      "title": "Comparative Effectiveness Of Low Extra-Corporeal Shock Wave Versus Acetylcholine Iontophoresis On Type2 Diabetic Neuropathy",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06482021",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06486038",
+      "title": "Quatitative MRI of the Spinal Cord in Cervical Myelopathy: Assessment of Microstuctural Damage for Outcome Improvement",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06486038",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06494059",
+      "title": "A Novel Repetitive Synchronized Associative Stimulation Neuromodulation Approach for Spinal Cord Injury Patients",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06494059",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06517043",
+      "title": "Spinal Networks of Balance Learning and Retention in Older Adults",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06517043",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06522685",
+      "title": "Neural and Immune Correlates of CIPN and Possible Analgesic Effect of Non-invasive Motor Cortex Stimulation",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06522685",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06529783",
+      "title": "Ultrasound-Guided Percutaneous Neuromodulation on the Superior Gluteal Nerve in Patients With Greater Trochanteric Pain Syndrome: A Pilot Study",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06529783",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06540859",
+      "title": "Spinal Cord Stimulation for Autonomic Recovery in Inpatient Rehabilitation After Acute SCI",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06540859",
+      "publications": [
+        {
+          "pmid": "42008493",
+          "title": "Effects of non-invasive spinal cord stimulation on autonomic function in individuals with subacute spinal cord injury: A pilot clinical trial protocol.",
+          "publicationDate": "2026",
+          "publicationTypes": [
+            "Journal Article",
+            "Clinical Trial Protocol",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "42008493"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC13094951"
+            },
+            {
+              "type": "doi",
+              "value": "10.1371/journal.pone.0347211"
+            },
+            {
+              "type": "pii",
+              "value": "PONE-D-26-05863"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42008493/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT06558552",
+      "title": "Transcutaneous Pulsed Radiofrequency Targeting the Tibial Nerve Versus Radial Extracorporeal Shock Wave Therapy for Painful Calcaneal Spur: a Randomized Controlled Trial",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06558552",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06566664",
+      "title": "Peripheral Neurostimulation",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06566664",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06585033",
+      "title": "Placebo Effect In Spinal Cord Electrical Stimulation for Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06585033",
+      "publications": [
+        {
+          "pmid": "43154643",
+          "title": "Spinal cord stimulation for therapy-resistant neuropathic pain after lumbar spinal surgery in Sweden, Norway and the Netherlands: protocol for a multicentre, randomised, double-blind, sham-controlled crossover trial (PISCES).",
+          "publicationDate": "2026",
+          "publicationTypes": [
+            "Journal Article",
+            "Clinical Trial Protocol"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "43154643"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC13875266"
+            },
+            {
+              "type": "doi",
+              "value": "10.1136/bmjopen-2026-126557"
+            },
+            {
+              "type": "pii",
+              "value": "bmjopen-2026-126557"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43154643/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT06611748",
+      "title": "Restoration of Hand Function in Cervical SCI",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06611748",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06628180",
+      "title": "LIFU for Chronic Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06628180",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06630702",
+      "title": "Application of Thoracic Epidural SCS for Managing FOG in Patients With Advanced Parkinson's Disease",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06630702",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06644807",
+      "title": "Study of Phantom Limb Pain Suppression Using Neuromodulation Methods",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06644807",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06650202",
+      "title": "Improving Balance After Spinal Cord Injury Using a Robotic Upright Stand Trainer and Spinal Cord Epidural Stimulation",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06650202",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06662422",
+      "title": "Auricular Neuromodulation for FESS",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06662422",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06670430",
+      "title": "Effectiveness of Electrical Stimulation Evaluated Using Digital and Sensorimotor Outcomes in Patients With Sensorimotor Diabetic Peripheral Neuropathy",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06670430",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06683378",
+      "title": "A Study to Evaluate Feasibility, Safety, and Clinical Responses of Implanting Autologous Peripheral Nerve Tissue Into the Brain for Non-motor or Motor Symptoms in Patients With Parkinson's Disease Undergoing DBS Surgery",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06683378",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06685302",
+      "title": "Addition of Ultrasound-guided Percutaneous Neuromodulation to Ultrasound-guided Percutaneous Electrolysis and Eccentric Exercises in Patellar Tendinopathy.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06685302",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06695949",
+      "title": "Percutaneous Neuromodulation and Therapeutic Exercise in Patients With Chronic Neck Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06695949",
+      "publications": [
+        {
+          "pmid": "40506078",
+          "title": "Comparison of percutaneous neuromodulation and therapeutic exercise in patients with chronic non-specific neck pain: a study protocol for a randomised controlled trial.",
+          "publicationDate": "2025",
+          "publicationTypes": [
+            "Clinical Trial Protocol",
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "40506078"
+            },
+            {
+              "type": "pmc",
+              "value": "PMC12161351"
+            },
+            {
+              "type": "doi",
+              "value": "10.1136/bmjopen-2024-097193"
+            },
+            {
+              "type": "pii",
+              "value": "bmjopen-2024-097193"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40506078/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT06702631",
+      "title": "Nitrous Oxide Neuroimaging",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06702631",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06702904",
+      "title": "Evaluation of Neuroprosthesis with Sensory Feedback for Modulation of Phantom Limb Pain and Enhancing Quality of Life",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06702904",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06741579",
+      "title": "Mechanisms of Stimulation for Pain Alleviation",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06741579",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06755593",
+      "title": "Intravascular Laser and Electroacupuncture for Sciatica With Insomnia: A Pilot Trial",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06755593",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06756893",
+      "title": "The Effect of Sensory Stimulation Threshold on the Efficacy of Pulsed Radiofrequency Applied to the Dorsal Root Ganglion in Patients with Chronic Lumbar Radicular Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06756893",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06796920",
+      "title": "Epidural Spinal Cord Stimulation for Lower-limb Impairment in Adrenomyeloneuropathy",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06796920",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06801431",
+      "title": "Transcutaneous Spinal Cord Stimulation for Bowel Management in Individuals With Motor Complete Spinal Cord Injury",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06801431",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06838013",
+      "title": "Effect of Combining Central and Peripheral Cutaneous Electrical Stimulation on Lower Limb Motor Function in People With Stroke",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06838013",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06841198",
+      "title": "Cardiovascular Function and Response to Stimulation Within the First Year After Spinal Cord Injury",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06841198",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06873386",
+      "title": "Ultrasound-guided Percutaneous Electrical Stimulation for Gluteus Muscle Dysfunction After Low Back Pain Episode",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06873386",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06885931",
+      "title": "Augmenting Urinary Reflex Activity Study 4 (Including eXtended Indications)",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06885931",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06906211",
+      "title": "Low Intensity Focused Ultrasound for Chronic Pain: High Resolution Targeting of The Human Insula",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06906211",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06920134",
+      "title": "Epidural Electrical Stimulation to Support Hemodynamic Management in Individuals With Parkinson's Disease",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06920134",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06931756",
+      "title": "Effects of Uremia on Brachial Plexus Electrophysiology and Brachial Plexus Block",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06931756",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06956209",
+      "title": "Akyva First In Human",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06956209",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06974773",
+      "title": "Remote Electrical Stimulation as a Long-term Intervention for Endometriosis Flare Ups",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06974773",
+      "publications": []
+    },
+    {
+      "nctId": "NCT06982027",
+      "title": "Peripheral Regional Blockade and EMG",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06982027",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07006571",
+      "title": "At-home Treatment With Cortico-spinal tDCS for Amyotrophic Lateral Sclerosis",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07006571",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07037628",
+      "title": "Investigating the Impact of Spinal Cord Electrical Stimulation Combined With Individualized Physical Therapy on Lower Extremity Function in Patients With Spinal Cord Injury",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07037628",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07042815",
+      "title": "Long-term Follow-up for Epidural Stimulation in SCI",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07042815",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07052721",
+      "title": "Randomized Study of an Analgesic Device Enabling Local Anesthetic Delivery and Neuromodulation After Shoulder/Foot Surgery",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07052721",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07065396",
+      "title": "Virtual Reality and Cranial Nerve Neuromodulation to Manage Chronic Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07065396",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07079865",
+      "title": "Effect of 60-day Peripheral Nerve Stimulation (PNS) in Alleviating Pain and Improving Function After Acute Thoracolumbar Compression Fracture",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07079865",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07097532",
+      "title": "Cutaneous Silent Period-Based Comparison of DRG-PRF and TFESI in Lumbar Radicular Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07097532",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07109804",
+      "title": "Cuneiform Nucleus (CnF) Deep Brain Stimulation for Gait Facilitation Following Spinal Cord Injury",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07109804",
+      "publications": [
+        {
+          "pmid": "41786287",
+          "title": "Stereotactic rodent-to-human approximation of the mesencephalic cuneiform nucleus to guide deep brain stimulation.",
+          "publicationDate": "2026",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "41786287"
+            },
+            {
+              "type": "doi",
+              "value": "10.1016/j.brs.2026.103066"
+            },
+            {
+              "type": "pii",
+              "value": "S1935-861X(26)00043-4"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41786287/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT07112404",
+      "title": "Pain Intervention With Needling: Pilot Of Integrated Neuromodulation Techniques",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07112404",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07122973",
+      "title": "Topographical Distribution of Itch and Pain Receptors",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07122973",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07123987",
+      "title": "Transcutaneous Auricular Vagus Nerve Stimulation on Post-Herpetic Neuralgia",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07123987",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07137845",
+      "title": "Virtual Reality and Cranial Nerve Non-invasive Neuromodulation to Improve Quality of Life for Veterans",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07137845",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07144436",
+      "title": "Post-stroke Pain tAN-fMRI",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07144436",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07147140",
+      "title": "Physiological Parameters in CRPS Patients Treated With Dorsal Root Ganglion Stimulation",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07147140",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07147296",
+      "title": "ARC-IM System to Manage Symptomatic Blood Pressure Instability Secondary to Chronic Spinal Cord Injury",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07147296",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07158567",
+      "title": "Veterans' Intervention Blending NeuRomodulation and YogA for Chronic Low BackPaiN Treatment: VIBRANT",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07158567",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07160049",
+      "title": "Wearable Focused Ultrasound Stimulation for Peripheral Nerve Pain Management",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07160049",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07166952",
+      "title": "Peripheral Nerve Stimulation With the SPRINT® System in Chronic PSIJC Pain",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07166952",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07170722",
+      "title": "Sub-threshold DRG Stimulation vs Sham in Established Responders",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07170722",
+      "publications": [
+        {
+          "pmid": "42128597",
+          "title": "Subperception dorsal root ganglion stimulation versus sham stimulation in established responders: a randomized, double-blind crossover clinical trial.",
+          "publicationDate": "2026",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "articleIds": [
+            {
+              "type": "pubmed",
+              "value": "42128597"
+            },
+            {
+              "type": "doi",
+              "value": "10.1136/rapm-2026-107906"
+            },
+            {
+              "type": "pii",
+              "value": "rapm-2026-107906"
+            }
+          ],
+          "corrections": [],
+          "matchBasis": "Exact NCT identifier present in the PubMed record XML",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42128597/"
+        }
+      ]
+    },
+    {
+      "nctId": "NCT07174609",
+      "title": "Scrambler Therapy in Chronic Pancreatitis",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07174609",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07190807",
+      "title": "Managing Pain Using Optimized Sequences by Adjusting Parameters With Independent Current Control",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07190807",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07199361",
+      "title": "Uncovering the Mechanism of Pain Relief by Peripheral Transcutaneous Magnetic Stimulation",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07199361",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07213986",
+      "title": "Vibrant Capsule for Spinal Cord Injury Neurogenic Bowel Dysfunction",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07213986",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07217314",
+      "title": "Testing Non-Invasive Spinal Stimulation Devices",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07217314",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07222046",
+      "title": "Spinal Neurorehabilitation for Veterans With SCI",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07222046",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07237165",
+      "title": "Evaluation of the Analgesic Effect of Direct Current Stimulation in the Treatment of Pelvic Pain, Comparing Three Groups: Trans-spinal Stimulation, Ganglionic Stimulation, and Placebo. A Randomized Double-blind Study",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07237165",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07237867",
+      "title": "Frequency-Dependent Effects of Percutaneous Femoral Nerve Stimulation on Quadriceps Strength",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07237867",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07255092",
+      "title": "Mechanisms Underlying the Nocibo Effect of Contagious Itch. in Both Histaminergic and Nonhistaminergic Itch",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07255092",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07258693",
+      "title": "Multimodal Treatment of Knee Osteoarthritis: Therapeutic Exercise and Noninvasive Neuromodulation (NESA) Versus Therapeutic Exercise and Transcutaneous Electrical Nerve Stimulation (TENS) in People Over 60 Years of Age.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07258693",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07274124",
+      "title": "Pain Neuroscience Education and Vagus Nerve Stimulation on Recovery in Individuals With Rheumatoid Arthritis",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07274124",
+      "publications": []
+    },
+    {
+      "nctId": "NCT07298460",
+      "title": "Stimulation-based Therapy to Improve Balance in DCM",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07298460",
+      "publications": []
+    }
+  ],
   "failures": [],
   "notes": [
-    "The ClinicalTrials.gov change-ledger baseline must be established before the PubMed publication watch can run."
+    "This is a bounded search of up to 200 study identifiers present in the project-maintained ClinicalTrials.gov snapshot.",
+    "A match is included only when the exact NCT identifier occurs in the retrieved PubMed record XML.",
+    "This search does not establish that all publications arising from a study have been found.",
+    "PubMed indexing, metadata and publication-type labels may change; this snapshot is not a systematic literature review.",
+    "Registry-listed citations and independently indexed PubMed records are distinct relationship types.",
+    "Publication metadata and correction/retraction relationships are not interpreted as evidence of treatment efficacy or safety."
   ]
 }
