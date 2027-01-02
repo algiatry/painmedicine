@@ -1,6 +1,5 @@
 import { readFile, writeFile } from "node:fs/promises";
 
-const ROOT = new URL("../", import.meta.url);
 const LEDGER = new URL("../public/data/neuromodulation-change-ledger.json", import.meta.url);
 const OUTPUT = new URL("../public/data/neuromodulation-publication-watch.json", import.meta.url);
 const BASE = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/";
