@@ -120,229 +120,103 @@ export default function ChronicPelvicPain() {
   return (
     <div>
       <P>
-        <strong>Chronic pelvic pain</strong> is pain felt below the navel and
-        between the hips that has lasted six months or more. It is common, it
-        affects every sex, and it is one of the most misunderstood conditions
-        in medicine, because the pelvis is a crowded place and pain there is
-        routinely blamed on a single organ. Surveys put the prevalence among
-        women anywhere from about 6% to 27% depending on the country and the
-        definition. In men it most often carries the label chronic
-        prostatitis / chronic pelvic pain syndrome, a name that itself admits
-        the prostate is usually not infected.
+        <strong>Chronic pelvic pain</strong> is pain below your belly button that has lasted six
+        months or more. It can affect anyone. Studies have found it in about 6% to 27% of women,
+        depending on the country and how it was measured. Men get it too. It often has more than one cause.
       </P>
 
       <KeyTakeaways
         items={[
-          <>Chronic pelvic pain has lasted <strong>six months or more</strong> and is routinely blamed on a single organ.</>,
-          <>Among women, the origin is <strong>not gynecologic in about 80% of cases</strong>, and musculoskeletal dysfunction is found in 50% to 90% of patients.</>,
-          <>A normal scan or scope does not mean nothing is wrong – the pain is usually coming from a structure those tests <strong>do not see</strong>.</>,
-          <>Because the sources are plural, treatment is too: <strong>pelvic floor physical therapy</strong> produced a moderate-or-better response in 59%, versus 26% with general massage.</>,
+          <>Normal tests do <strong>not</strong> mean that nothing is wrong. Scans do not show muscle pain.</>,
+          <>Tight or tender <strong>pelvic floor muscles</strong> are often part of the problem.</>,
+          <><strong>Pelvic floor physical therapy</strong> has some of the best evidence, especially for women.</>,
+          <>In a large trial, <strong>gabapentin</strong> did not help more than placebo, and it caused more side effects.</>,
         ]}
       />
 
-      <H2 id="neighborhood">One neighborhood, many tenants</H2>
+      <H2 id="neighborhood">Why can pelvic pain have more than one cause?</H2>
       <NeighborhoodFigure />
       <P>
-        The bladder, bowel, reproductive organs, and the muscular floor that
-        holds them all up sit within centimeters of each other, and their
-        nerves converge on the same lower segments of the spinal cord. That
-        wiring means the nervous system is often unsure which structure is
-        complaining. Bladder irritation feels like cramping; a tight pelvic
-        floor feels like a bladder or bowel problem; and once one source has
-        been hurting for months, the shared circuitry sensitizes and the
-        neighbors start to hurt too.
-      </P>
-      <P>
-        A 2021 review in <em>JAMA</em> put a number on the consequence. Among
-        women with chronic pelvic pain, the origin is not gynecologic in about
-        80% of cases, yet the condition accounts for 40% of laparoscopies and
-        12% of hysterectomies performed in the United States each year.
-        Musculoskeletal pain and dysfunction, meaning the pelvic floor and
-        surrounding muscles, is found in 50% to 90% of patients. The single
-        most useful idea on this page is that a normal scan or scope does not
-        mean nothing is wrong. It usually means the pain is coming from a
-        structure those tests do not see.
+        Your bladder, bowel, reproductive organs and pelvic floor muscles sit close together. They
+        also share nerve pathways. Pain in one can feel as if it comes from another. Over time,
+        nerves can become more sensitive, and nearby areas may start to hurt too.
       </P>
 
-      <H2 id="sources">The usual sources</H2>
       <P>
-        The conditions below are contributors, not competitors. Most people
-        with long-standing pelvic pain have more than one, and the best
-        evaluations look for all of them:
+        A 2021 review looked at chronic pelvic pain in women. In about 80%, the cause was not in the
+        reproductive organs. Muscle and joint problems were found in 50% to 90%.
       </P>
-      <ul className="mt-4 space-y-3 text-body">
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>Pelvic floor muscle pain.</strong> The most common and
-            most overlooked. Muscles that clench in response to pain, stress,
-            or a past injury develop tender trigger points that reproduce the
-            person&rsquo;s pain when pressed. A trained examiner can find them
-            in minutes; a scan cannot.
-          </span>
-        </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>Endometriosis.</strong> Tissue like the uterine lining
-            growing outside the uterus, covered in its own guide:{" "}
-            <Link href="/conditions/endometriosis" className={link}>
-              endometriosis
-            </Link>
-            . Often present alongside muscle and bladder pain rather than
-            instead of them.
-          </span>
-        </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>Bladder pain syndrome (interstitial cystitis).</strong>{" "}
-            Bladder pain that builds as it fills and eases with emptying, with
-            urgency and frequency, and repeatedly negative urine cultures.
-          </span>
-        </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>Irritable bowel syndrome.</strong> Cramping tied to bowel
-            habit. It shares nerve supply and sensitization mechanisms with the
-            rest of the pelvis and is a frequent co-traveler.
-          </span>
-        </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>Chronic prostatitis / CPPS in men.</strong> The NIH
-            classification (1999) reserved a true bacterial cause for a small
-            minority; category III, the pain syndrome without infection, is
-            the large majority. Repeated courses of antibiotics for a culture
-            that was never positive are a common and unhelpful pattern.
-          </span>
-        </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>Nerve entrapment and post-surgical pain.</strong> The
-            pudendal, ilioinguinal, and related nerves can be compressed or
-            injured, often after surgery or childbirth, producing burning,
-            sitting-provoked pain in a specific territory. See{" "}
-            <Link href="/conditions/persistent-postsurgical-pain" className={link}>
-              persistent postsurgical pain
-            </Link>
-            .
-          </span>
-        </li>
+
+      <H2 id="sources">What can cause chronic pelvic pain?</H2>
+      <P>
+        You may have more than one of these:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li><strong>Pelvic floor muscle pain.</strong> These muscles can become tight and sore. A trained clinician can check by pressing on them gently. A scan cannot show this.</li>
+        <li><strong>Endometriosis.</strong> Tissue like the lining of the uterus grows outside it. Read our{" "}<Link href="/conditions/endometriosis" className={link}>endometriosis guide</Link>.</li>
+        <li><strong>Bladder pain syndrome,</strong> also called interstitial cystitis. Pain builds as the bladder fills and eases after you urinate. Tests do not find an infection.</li>
+        <li><strong>Irritable bowel syndrome.</strong> Cramps come with changes in your bowel habits.</li>
+        <li><strong>Chronic prostatitis, or chronic pelvic pain syndrome, in men.</strong> Most men with long-lasting symptoms do not have a bacterial infection. If tests find no infection, ask why you need more antibiotics.</li>
+        <li><strong>Nerve injury.</strong> A nerve can be hurt or squeezed, sometimes after surgery or childbirth. This can cause burning pain that is worse when you sit. See{" "}<Link href="/conditions/persistent-postsurgical-pain" className={link}>pain after surgery</Link>.</li>
       </ul>
 
-      <H2 id="phenotyping">Sorting by system, not by organ</H2>
+      <H2 id="phenotyping">How do clinicians find the causes?</H2>
       <DomainsFigure />
       <P>
-        Urologists treating men with chronic pelvic pain syndrome developed a
-        practical fix for the one-organ trap: the UPOINT system, which groups findings into six domains. Men with more active domains reported more severe symptoms in the original study. The same logic now runs through the American College of
-        Obstetricians and Gynecologists&rsquo; 2020 practice bulletin for
-        women: a systematic history and examination that covers the
-        gynecologic, urologic, gastrointestinal, musculoskeletal, and
-        psychosocial systems before anything is attributed to a single cause.
+        A good exam looks at more than one organ. It covers your bladder, bowel, reproductive organs,
+        muscles, nerves, mood and sleep. You can ask the clinician to explain each step. You can also
+        ask for someone to be with you, and you can say stop at any time.
       </P>
 
-      <H2 id="treatment">What treatment looks like today</H2>
       <P>
-        Because the sources are plural, the treatment is too. Described, not
-        prescribed, the pieces a pain team draws on:
+        The chart above shows UPOINT, a checklist made for men with pelvic pain. Men with problems in
+        more areas had worse symptoms.
       </P>
-      <ul className="mt-4 space-y-3 text-body">
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>Pelvic floor physical therapy.</strong> The strongest
-            single trial in the field: in women with bladder pain syndrome and
-            pelvic floor tenderness, targeted myofascial physical therapy
-            produced a moderate-or-better response in 59%, versus 26% with
-            general massage. It is skilled, specific, internal-and-external
-            hands-on work, not a handout of Kegels. For a tight, painful pelvic
-            floor, strengthening exercises can make things worse.
-          </span>
-        </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>Organ-directed treatment where an organ is involved.</strong>{" "}
-            Hormonal therapy or surgery for endometriosis, bladder-directed
-            therapies for bladder pain syndrome, dietary and gut-directed
-            care for irritable bowel. Each helps its own domain and rarely the
-            others.
-          </span>
-        </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>Nervous-system medications.</strong> For the sensitized
-            component, the same classes used for other centralized pain, with
-            the trade-offs described in{" "}
-            <Link href="/treatments/medications-for-pain" className={link}>
-              medications for pain
-            </Link>
-            . Opioids have a poor record in chronic pelvic pain and are not
-            recommended as ongoing treatment.
-          </span>
-        </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>Targeted injections and neuromodulation.</strong> Trigger
-            point injections, nerve blocks for an entrapped nerve, and in
-            selected cases sacral or pudendal nerve stimulation, covered in{" "}
-            <Link href="/treatments/interventional-procedures" className={link}>
-              interventional procedures
-            </Link>
-            .
-          </span>
-        </li>
-        <li className="flex gap-3">
-          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-          <span>
-            <strong>Psychological and pain-science care.</strong> The pain is not
-            psychological. A pelvis that has hurt for years has trained the
-            nervous system, and cognitive behavioral and
-            pain-reprocessing approaches measurably retrain it. Sexual pain and
-            the relationships around it deserve their own attention here.
-          </span>
-        </li>
+
+      <H2 id="treatment">What treatments can help?</H2>
+      <P>
+        Treatment depends on the causes. You may need more than one.
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li><strong>Pelvic floor physical therapy.</strong> A 2025 review of trials in women found that physical therapy using several methods lowered pain. In a trial of 81 women with bladder pain and tender pelvic muscles, 59% felt at least moderately better. With general massage, it was 26%. If your muscles are already tight, strengthening exercises such as Kegels may not be right for you. Ask the therapist.</li>
+        <li><strong>Treatment for a specific organ.</strong> This may mean hormones or surgery for endometriosis, or changes in diet for irritable bowel.</li>
+        <li><strong>Medicines for nerve pain.</strong> In a trial of 306 women with no clear cause on a laparoscopy, gabapentin did not lower pain more than placebo. Serious side effects were more common with it. Other medicines have been studied less. Read about{" "}<Link href="/treatments/medications-for-pain" className={link}>medicines for pain</Link>.</li>
+        <li><strong>Injections or nerve stimulation.</strong> These may be an option for some people. See{" "}<Link href="/treatments/interventional-procedures" className={link}>pain procedures</Link>.</li>
+        <li><strong>Counseling.</strong> In the 2025 review, it did not lower pain by itself, but it slightly improved sexual function. It may also help you cope. Being offered counseling does not mean that the pain is in your head.</li>
       </ul>
+
       <P>
-        Since opioids came up: if you or someone you love is struggling with
-        opioid or other substance use, the SAMHSA National Helpline is free,
-        confidential, and open 24/7 at <strong>1-800-662-HELP (4357)</strong>.
+        Opioids are not usually advised for long-term pelvic pain. If you or someone you love is
+        struggling with opioid or other substance use, call the SAMHSA National Helpline at{" "}
+        <strong>1-800-662-HELP (4357)</strong>. It is free, private and open 24/7.
       </P>
 
-      <H2 id="whats-coming">What&rsquo;s coming</H2>
+      <H2 id="whats-coming">What are researchers studying?</H2>
       <P>
-        The research direction is phenotyping done properly: identifying, for
-        each person, which domains are active and matching treatment to them,
-        rather than trialing one organ-specific therapy after another. The
-        precision approach described in{" "}
-        <Link href="/future-of-pain-medicine/precision-pain-medicine" className={link}>
-          precision pain medicine
-        </Link>{" "}
-        is being tested most actively in exactly these overlapping pain
-        conditions, and pelvic pain is one of the model cases.
+        Researchers are testing ways to match treatment to the causes each person has. Read about{" "}
+        <Link href="/future-of-pain-medicine/precision-pain-medicine" className={link}>precision pain medicine</Link>.
       </P>
 
-      <H2 id="specialist">When to seek specialist care</H2>
+      <H2 id="specialist">When should I get help?</H2>
       <P>
-        Seek prompt care for pelvic pain with fever, unexplained bleeding,
-        blood in urine or stool, a new mass, unintended weight loss, or pain
-        that came on suddenly and severely. For pain that has lasted months
-        and has had a normal workup, the right next step is usually not
-        another scope. It is a clinician who examines the pelvic floor and
-        thinks in domains: a pelvic pain specialist, a urogynecologist or
-        urologist with a pelvic pain focus, or a{" "}
-        <Link href="/find-help" className={link}>
-          pain medicine physician
-        </Link>
-        , working with a pelvic floor physical therapist. If you have been
-        told your tests are normal and therefore nothing is wrong, that is a
-        sign to change clinicians, not to give up.
+        <strong>Get emergency care</strong> for pelvic pain that is severe or getting worse, or that
+        comes with fainting, heavy vaginal bleeding or trouble breathing.
+      </P>
+
+      <P>
+        <strong>Get urgent care</strong> for pelvic pain with fever, vomiting, blood in your urine or
+        stool, or trouble passing urine or stool, or if you could be pregnant. See a clinician soon
+        for bleeding you cannot explain, a new lump or weight loss.
+      </P>
+
+      <P>
+        If pain has lasted for months and your tests are normal, ask for someone who checks the pelvic
+        floor muscles. This may be a gynecologist, a urologist or a{" "}
+        <Link href="/find-help" className={link}>pain specialist</Link>{" "}who works with a pelvic floor physical therapist. If
+        someone tells you nothing is wrong because your tests are normal, it is reasonable to get a
+        second opinion.
       </P>
     </div>
   );
