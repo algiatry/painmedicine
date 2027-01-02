@@ -138,222 +138,179 @@ function InfusionVersusHomeFigure() {
 export default function Ketamine() {
   return (
     <div>
+      <P>
+        Ketamine is a medicine used to put people to sleep for surgery. Some clinics
+        give smaller amounts through a vein for chronic pain. It may ease pain for a
+        short time in some people, but the proof is weak. It is not approved by the FDA
+        for pain.
+      </P>
+
       <KeyTakeaways
         items={[
-          <>
-            Ketamine is <strong>not FDA-approved for any pain condition</strong>; every use for pain is off-label, and its only FDA-approved use is as a surgical anesthetic.
-          </>,
-          <>
-            The 2025 Cochrane review found <strong>&ldquo;no clear evidence&rdquo;</strong> that ketamine reduces chronic pain intensity, with low to very low certainty.
-          </>,
-          <>
-            For some people with stubborn neuropathic or CRPS pain, a <strong>monitored infusion</strong> can bring relief for days to a few weeks.
-          </>,
-          <>
-            Home ketamine lacks the monitoring of a clinic, and regular use can injure the <strong>bladder</strong> and cause dependence.
-          </>,
+          <>A 2025 Cochrane review found <strong>no clear evidence</strong> that ketamine eases chronic pain.</>,
+          <>If it does help, relief may last <strong>days to a couple of weeks</strong>.</>,
+          <>It can make you very sleepy, raise your blood pressure and slow your breathing. <strong>Someone trained should watch you.</strong></>,
+          <>Using it often can <strong>damage your bladder</strong> and lead to addiction.</>,
         ]}
       />
 
       <InfusionVersusHomeFigure />
 
-      <H2 id="what-it-is">An anesthetic with a second life</H2>
+      <H2 id="what-it-is">What is ketamine?</H2>
       <P>
-        Ketamine was approved in 1970 as a surgical anesthetic, and that is
-        still its only FDA-approved use. Hospitals have relied on it for more
-        than fifty years because, unlike most anesthetics, it tends to keep
-        people breathing and keeps blood pressure up. Over the past two
-        decades it has found a second life in much smaller amounts: first for
-        hard-to-treat depression, then for chronic pain, and lately as a
-        product sold through telehealth clinics and mailed to patients&rsquo;
-        homes. The DEA lists ketamine in <strong>Schedule III</strong> – a
-        controlled substance with accepted medical uses and a real potential
-        for misuse.
+        The FDA approved ketamine in 1970 to put people to sleep for surgery. Doctors
+        may also use it in other ways. This is legal and is called off-label use. It
+        means the FDA has not checked whether ketamine is safe and works for pain.
       </P>
 
       <P>
-        If you have been living with pain that nothing seems to touch, it is
-        natural to wonder about it. This page explains what ketamine does in
-        the nervous system, what the evidence for chronic pain shows,
-        and why the setting it is given in matters so much. It describes; it
-        does not prescribe.
+        A related medicine, esketamine (Spravato), is a nasal spray approved for some
+        types of depression. It is given in certified clinics. It is not approved for
+        pain.
       </P>
 
-      <H2 id="how-it-works">How it works: turning down the volume knob</H2>
       <P>
-        Ketamine is not an opioid. Its main target is the{" "}
-        <strong>NMDA receptor</strong>, a docking site on nerve cells that
-        helps pain signals get louder as they pass through the spinal cord.
-        When pain goes on for months, these receptors can become
-        over-responsive – part of what scientists call{" "}
-        <Link href="/understanding-pain/how-pain-works" className={link}>
-          central sensitization
-        </Link>
-        , where the nervous system amplifies signals that would once have
-        been faint. Ketamine blocks the NMDA receptor, which is a bit like
-        turning a volume knob down at the spinal cord rather than at the
-        source of the pain.
-      </P>
-      <P>
-        That is the theory behind using it for nerve pain and for{" "}
-        <Link href="/conditions/crps" className={link}>
-          complex regional pain syndrome (CRPS)
-        </Link>
-        , conditions where the amplifier seems stuck on. It is also why the
-        effects feel strange: NMDA receptors are everywhere in the brain, so
-        blocking them produces <strong>dissociation</strong> – a dreamlike
-        sense of being detached from your body or surroundings – along with
-        drowsiness, blurred vision, nausea, and a rise in blood pressure and
-        heart rate. These are not rare side effects. They are the drug
-        working, in places other than the pain pathway.
+        Ketamine is a controlled drug because people can misuse it.
       </P>
 
-      <H2 id="evidence">What the evidence shows, and doesn&rsquo;t</H2>
+      <H2 id="how-it-works">How does it work?</H2>
       <P>
-        The strongest claim the evidence supports is a modest one. In 2018,
-        three professional societies – the American Society of Regional
-        Anesthesia and Pain Medicine, the American Academy of Pain Medicine,
-        and the American Society of Anesthesiologists – published consensus
-        guidelines on IV ketamine infusions for chronic pain. Their reading of
-        the literature: evidence supports its use, but it &ldquo;varies by
-        condition and dose range,&rdquo; and most studies were small,
-        uncontrolled, and poorly blinded. The clearest signal was for
-        <strong> CRPS</strong> and for some neuropathic pain; the data for
-        fibromyalgia, headache, and spinal pain were weaker.
-      </P>
-      <P>
-        A 2019 meta-analysis in <em>Anesthesia &amp; Analgesia</em> pooled
-        seven randomized trials, 211 patients in all, and found a{" "}
-        <strong>small benefit lasting up to about two weeks</strong> after an
-        infusion: roughly 1.8 points on a 0-to-10 pain scale, with about half
-        of ketamine patients counted as responders versus a fifth on placebo.
-        Six of the seven trials were at high risk of bias. The 2025 Cochrane
-        review, the most rigorous look so far, went further in its caution: in
-        39 ketamine trials it found &ldquo;no clear evidence&rdquo; that IV,
-        oral, or topical ketamine reduces chronic pain intensity, rated the
-        evidence low to very low certainty, and found that IV ketamine may
-        raise the risk of adverse events.
-      </P>
-      <P>
-        So the summary is this: for some people with stubborn
-        neuropathic or CRPS pain, a monitored infusion can bring real relief
-        for days to a few weeks. Whether that relief lasts, whether repeated
-        infusions are safe over years, and whether lozenges or nasal sprays do
-        anything comparable – none of that has been settled. Ketamine is{" "}
-        <strong>not FDA-approved for any pain condition</strong>; every use
-        for pain is off-label, which is legal and common in medicine but means
-        the usual proof of benefit and safety has not been gathered.
+        Ketamine is not an opioid. It blocks <strong>NMDA receptors</strong> on nerve
+        cells. These help pain signals get louder in the spinal cord. When pain goes on
+        for a long time, the system can become too sensitive. Ketamine may turn it down
+        for a while. Learn{" "}
+        <Link href="/understanding-pain/how-pain-works" className={link}>how pain works</Link>.
       </P>
 
-      <P>For a comparison with classic psychedelics, see <Link className={link} href="/future-of-pain-medicine/psychedelics#ketamine">how ketamine differs from psilocybin and LSD</Link>.</P>
-
-      <H2 id="infusion-vs-home">Why a monitored infusion is a different thing</H2>
       <P>
-        An infusion for pain is given in a clinic, through an IV, over hours,
-        often on several days in a row. The 2018 guidelines describe what
-        that setting is supposed to include: a clinician trained in airway
-        management and resuscitation, continuous monitoring of oxygen, heart
-        rate, and blood pressure, and medications on hand to blunt nausea or
-        a sharp rise in blood pressure. The reason is simple. Ketamine&rsquo;s
-        effects (sedation, dissociation, blood-pressure swings, and in rare
-        cases slowed breathing) arrive quickly, and someone has to be
-        watching for them.
-      </P>
-      <P>
-        At-home ketamine is usually a compounded lozenge, tablet, or nasal
-        spray, prescribed after a video visit and shipped to the door. The
-        molecule is the same. What is missing is everyone and everything in
-        the left half of the figure above. In October 2023 the FDA warned that
-        taking compounded ketamine at home carries added risk precisely because
-        no provider is present to monitor for sedation and dissociation, that
-        the amount of drug in these products can vary, and that it has never
-        found ketamine safe or effective for any psychiatric use. Compounded
-        products are not FDA-approved, and the agency does not check their
-        quality before they are sold.
+        NMDA receptors are also found all over the brain. That is why ketamine can make
+        you feel dreamy, or as if you are outside your body. It can also cause
+        sleepiness, blurred vision, nausea, and higher blood pressure and heart rate.
+        Here is{" "}
+        <Link href="/future-of-pain-medicine/psychedelics#ketamine" className={link}>how ketamine differs from psychedelics</Link>.
       </P>
 
-      <H2 id="asa">What the anesthesiologists are asking for</H2>
+      <H2 id="evidence">Does it help chronic pain?</H2>
       <P>
-        The American Society of Anesthesiologists, the specialty that has
-        used ketamine longest, has spent 2026 pressing lawmakers and state
-        medical boards on this point. In a June 2026 statement, ASA President
-        Patrick Giam put it plainly: &ldquo;We have grave concerns about the
-        home delivery and use of ketamine. You can move very quickly from
-        feeling relaxed to becoming deeply sedated, and without proper
-        monitoring and supervision, this can become dangerous.&rdquo; The
-        society&rsquo;s updated guidance says ketamine used outside the
-        operating room should meet the same safety standards as any
-        anesthetic: in-person evaluation, a physician immediately available,
-        a monitored setting with rescue equipment, and it states that a
-        telehealth visit does not satisfy that requirement.
-      </P>
-      <P>
-        Concretely, the ASA is asking states to require direct physician
-        supervision for ketamine given by injection or infusion, to limit
-        prescribing for unsupervised home use, and to back the bills now
-        moving in Texas, Georgia, Missouri, and Utah. The stance is not that
-        ketamine is bad; it is that a powerful anesthetic should not be
-        handed out faster than the safety rules around it.
+        <strong>We do not know for sure.</strong> The studies are small, and they do not
+        all agree.
       </P>
 
-      <H2 id="risks">Risks with repeated use</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li><strong>2019 review:</strong> seven trials with 211 people. Pain was about 2 points lower out of 10 than with a placebo, for up to two weeks. Six of the seven trials had serious flaws.</li>
+        <li><strong>2025 Cochrane review:</strong> a stricter look at 39 ketamine studies. It found no clear evidence that ketamine eases chronic pain, whether given through a vein, by mouth or on the skin. Ketamine given through a vein may cause more side effects.</li>
+      </ul>
+
       <P>
-        One infusion in a monitored setting is, for most people, uneventful
-        beyond the strange hours it produces. The concerns grow with
-        repetition. Regular use can injure the <strong>bladder</strong> –
-        inflammation, urgency, pain, and blood in the urine, a pattern seen
-        most in people who use ketamine often and sometimes slow to reverse.
-        Liver and memory effects have been reported with heavy use. And
-        ketamine can produce <strong>dependence</strong>: tolerance builds,
-        the dissociative effects can become something people seek, and
-        stopping after sustained use can be hard. None of this means a
-        supervised course for pain will lead there; it means that frequency
-        and oversight matter, and that a plan should have an endpoint.
-      </P>
-      <P>
-        Ketamine is also riskier combined with other sedating drugs. Taking it
-        alongside opioids, benzodiazepines, or alcohol stacks the effects on
-        breathing and alertness – one more reason monitored settings screen
-        for these first. If ketamine, opioids, or any substance use has
-        become hard to control, the SAMHSA helpline,{" "}
-        <strong>1-800-662-4357</strong>, is free, confidential, and answers
-        around the clock.
-      </P>
-      <P>
-        Seek urgent care if someone who has used ketamine cannot be roused,
-        is breathing slowly or irregularly, has chest pain, a seizure, or
-        severe agitation – call 911. Blood in the urine or new, persistent
-        bladder pain should be reported to your physician promptly.
+        It is also hard to run a fair test. Ketamine feels so different from a placebo
+        that people can often guess which one they got. That can change how they rate
+        their pain.
       </P>
 
-      <H2 id="fit">How it fits with other options</H2>
       <P>
-        In pain medicine, ketamine infusion is a late rung on the ladder: a
-        specialist option for pain that has not responded to the{" "}
-        <Link href="/treatments/medications-for-pain" className={link}>
-          nerve-pain medications
-        </Link>
-        , physical and psychological therapies, and{" "}
-        <Link href="/treatments/interventional-procedures" className={link}>
-          interventional procedures
-        </Link>{" "}
-        with better long-term track records. It is usually offered as a
-        short course with a clear goal, a window of lower pain in which
-        rehabilitation can gain ground, rather than as a maintenance drug.
-        Insurance often does not cover it for pain, and cash prices vary
-        widely, which is part of why the at-home market grew.
+        Ketamine is used most often for{" "}
+        <Link href="/conditions/crps" className={link}>complex regional pain syndrome (CRPS)</Link>{" "}
+        and some kinds of{" "}
+        <Link href="/conditions/neuropathic-pain" className={link}>nerve pain</Link>.
+        Most CRPS studies reported less pain, but many had no placebo group or were
+        small.
       </P>
+
       <P>
-        If you are considering it, the questions worth bringing to a pain
-        physician are the ones the evidence leaves open: what condition is
-        being treated, what response would count as success, how many
-        sessions, who will be monitoring, and what the plan is if it does not
-        help. A{" "}
-        <Link href="/find-help" className={link}>
-          fellowship-trained pain specialist
-        </Link>{" "}
-        can answer those. Your pain is real; the goal is a treatment
-        whose benefits and risks are just as real to the people giving it.
+        We do not know whether repeat treatments are safe over many years.
+      </P>
+
+      <H2 id="infusion-vs-home">Is it safe to use at home?</H2>
+      <P>
+        It is riskier than at a clinic. Ketamine can act quickly, and{" "}
+        <strong>no one may be there to help</strong> if you become too sleepy or have
+        trouble breathing.
+      </P>
+
+      <P>
+        <strong>At a clinic,</strong> staff should check your oxygen, heart rate and
+        blood pressure. Someone trained to help you breathe should be there, with
+        emergency equipment.
+      </P>
+
+      <P>
+        <strong>At home,</strong> ketamine usually comes as a lozenge, tablet or nasal
+        spray made by a compounding pharmacy. The FDA does not approve these products or
+        check their quality before they are sold. In 2023, it warned that taking them at
+        home is especially risky because no one is watching for problems. It described a
+        person who took ketamine by mouth outside a clinic and had slowed breathing.
+      </P>
+
+      <H2 id="asa">What do anesthesiologists say?</H2>
+      <P>
+        The American Society of Anesthesiologists (ASA) has called for stricter rules.
+        In June 2026, it raised &ldquo;grave concerns&rdquo; about ketamine sent to
+        people&rsquo;s homes. It also warned about clinics where no doctor is in charge.
+      </P>
+
+      <P>
+        Its guidance covers ketamine given by needle for depression and other mood
+        problems. It says that a doctor should be close by and ready to help in person.
+        A video visit does not count. The same questions are worth asking at a pain
+        clinic.
+      </P>
+
+      <H2 id="risks">What are the risks?</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li><strong>During treatment:</strong> feeling detached or confused, sleepiness, nausea, and higher blood pressure and heart rate. Slow breathing can also happen.</li>
+        <li><strong>Bladder damage:</strong> people who use ketamine often may need to pass urine more often or urgently, or have pain or blood in the urine. Stopping ketamine is important for recovery.</li>
+        <li><strong>Addiction:</strong> you may need more to get the same effect, and find it hard to stop.</li>
+        <li><strong>Memory and mood problems:</strong> these are linked to heavy use over a long time.</li>
+      </ul>
+
+      <P>
+        The danger is greater if you mix ketamine with opioids, alcohol, or sedatives
+        such as Xanax. Tell the clinic about everything you take. Do not drive after
+        treatment until your clinic says it is safe.
+      </P>
+
+      <P>
+        <strong>Call 911</strong> if someone who has used ketamine cannot be woken, is
+        breathing slowly, has chest pain or a seizure, or is very agitated. Give
+        naloxone if they may have taken an opioid too. Naloxone does not reverse
+        ketamine.
+      </P>
+
+      <P>
+        Call your doctor soon if you have bladder pain, blood in your urine, or need to
+        go much more often.
+      </P>
+
+      <P>
+        If ketamine or any other drug feels hard to control, call the SAMHSA National
+        Helpline at <strong>1-800-662-HELP (4357)</strong>. It is free and confidential.
+      </P>
+
+      <H2 id="fit">Is it right for me?</H2>
+      <P>
+        Ketamine is not a first choice for pain. A specialist may suggest it when pain
+        is severe and other care has not helped enough. That includes{" "}
+        <Link href="/treatments/medications-for-pain" className={link}>other medicines</Link>,
+        physical therapy, pain skills and{" "}
+        <Link href="/treatments/interventional-procedures" className={link}>procedures</Link>.
+        Insurance may not pay for it, so ask about the full cost first.
+      </P>
+
+      <P>
+        Questions to ask the clinic:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>What is causing my pain, and why might ketamine help?</li>
+        <li>Who will watch me, and what are they trained to do?</li>
+        <li>How many treatments would I have, and when would we stop?</li>
+        <li>How will we know whether it is working?</li>
+        <li>What is the plan if it does not help?</li>
+      </ul>
+
+      <P>
+        Our <Link href="/find-help" className={link}>find help</Link> page shows how to
+        check a pain specialist.
       </P>
     </div>
   );

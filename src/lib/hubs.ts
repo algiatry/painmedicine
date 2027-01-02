@@ -377,13 +377,13 @@ export const HUBS: Hub[] = [
       {
         title: "Opioids for acute pain",
         blurb:
-          "What the largest evidence overview found: real relief after procedures and in abdominal emergencies, very little for sprains and strains, none for acute back or neck pain, and why ibuprofen is often the evidence working.",
+          "Which kinds of short-term pain opioids help, when ibuprofen works as well, and how to stay safe if you need one.",
         href: "/treatments/opioids-for-acute-pain",
       },
       {
         title: "Ketamine",
         blurb:
-          "The anesthetic now sold by mail: what blocking NMDA receptors does to amplified pain, what infusion trials show, and why a monitored clinic differs from a lozenge at home.",
+          "What trials show about ketamine for chronic pain, why home use is riskier, and what to ask a clinic.",
         href: "/treatments/ketamine",
       },
       {
