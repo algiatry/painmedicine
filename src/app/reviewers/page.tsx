@@ -82,6 +82,10 @@ export default function ReviewersPage() {
           <a href="#join" className="font-semibold text-brand-strong underline underline-offset-2">
             See what reviewing involves
           </a>
+          {" "}· Are you a researcher or educator?{" "}
+          <Link href="/collaborate" className="font-semibold text-brand-strong underline underline-offset-2">
+            Explore scientific collaboration
+          </Link>
         </p>
       </header>
 
