@@ -34,6 +34,7 @@ const STATIC_PAGES: { path: string; lastModified: string }[] = [
   { path: "/trial-registry/change-ledger", lastModified: "2027-01-01" },
   { path: "/research-briefings/neuromodulation-updates", lastModified: "2027-01-02" },
   { path: "/trial-registry/publication-watch", lastModified: "2027-01-02" },
+  { path: "/research-briefings/neuromodulation-provenance", lastModified: "2027-01-02" },
   { path: "/privacy", lastModified: "2026-12-26" },
   { path: "/terms", lastModified: "2026-12-23" },
 ];
