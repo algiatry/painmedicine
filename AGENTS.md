@@ -41,3 +41,11 @@ each PubMed/PMC ID points at the paper the citation names. Dead or mismatched
 citations fail the run and open (or update) one GitHub issue. It is kept out
 of **verify** on purpose so a publisher outage cannot block a merge. Run it
 locally after adding or editing references.
+
+# Neuromodulation data snapshots
+
+`.github/workflows/trial-registry-snapshot.yml` refreshes the two JSON files in
+`public/data/` (trial registry each weekday, PubMed on Mondays). It never
+pushes to `main`: it keeps one pull request open from
+`automation/neuromodulation-data` and starts **verify** on it. Each run
+force-pushes that branch, so don't commit to it by hand.

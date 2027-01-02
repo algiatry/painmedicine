@@ -1,31 +1,95 @@
-name: Neuromodulation trial registry snapshot
+name: Neuromodulation data snapshot
+
+# Refreshes the trial registry ledger each weekday and the PubMed publication
+# watch on Mondays. main only accepts commits that passed "verify", so the
+# data goes into one rolling pull request that each run updates.
 on:
-  workflow_dispatch:
   schedule:
     - cron: "41 10 * * 1-5"
+  workflow_dispatch:
+
 permissions:
   contents: write
+  pull-requests: write
+  actions: write # to start CI on the data branch
+
 concurrency:
-  group: trial-registry-snapshot
+  group: neuromodulation-data-snapshot
   cancel-in-progress: false
+
+env:
+  BRANCH: automation/neuromodulation-data
+  LEDGER: public/data/neuromodulation-change-ledger.json
+  WATCH: public/data/neuromodulation-publication-watch.json
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+
 jobs:
   snapshot:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
         with:
           node-version: 24
+
+      # Build on data still waiting for a merge, so changes recorded by an
+      # earlier run keep their original observation time.
+      - name: Continue from the open pull request
+        run: |
+          pr=$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')
+          echo "PR=$pr" >> "$GITHUB_ENV"
+          if [ -n "$pr" ]; then
+            git fetch --depth=1 origin "$BRANCH"
+            git checkout FETCH_HEAD -- "$LEDGER" "$WATCH"
+          fi
+
       - name: Capture registry snapshot and observed changes
         run: node scripts/snapshot-trial-registry.mjs
-      - name: Commit changed snapshot
+
+      # Runs second because it searches for the study IDs in the ledger.
+      - name: Capture PubMed publication relationships
         run: |
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] || [ "$(date -u +%u)" = "1" ]; then
+            node scripts/snapshot-neuromodulation-publications.mjs
+          fi
+
+      - name: Open or update the pull request
+        run: |
+          # Every run changes the timestamps, so compare the data without them.
+          data() { jq -S 'del(.lastRunAt, .generatedAt, .sourceDataTimestamp)'; }
+          changed=
+          for file in "$LEDGER" "$WATCH"; do
+            if ! diff -q <(git show "HEAD:$file" | data) <(data < "$file") > /dev/null; then changed=1; fi
+          done
+          if [ -z "$changed" ]; then
+            echo "No data changes to record."
+            exit 0
+          fi
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data/neuromodulation-change-ledger.json
-          if git diff --cached --quiet; then
-            echo "No registry changes to record."
+          git checkout -B "$BRANCH"
+          git add "$LEDGER" "$WATCH"
+          git commit -m "chore: update neuromodulation data snapshots"
+          git push --force origin "$BRANCH"
+
+          {
+            echo "Automated data refresh. Each run updates this pull request until it is merged."
+            echo
+            jq -r '"- **Trial registry:** \(.records | length) studies, \(.events | length) recorded changes, last run \(.lastRunAt)"' "$LEDGER"
+            jq -r '"- **PubMed watch:** \(.status), \(.studiesChecked) studies checked, \(.publicationMatches) matches, \(.failures | length) failed batches, last run \(.generatedAt // "never")"' "$WATCH"
+          } > "$RUNNER_TEMP/body.md"
+          if [ -n "$PR" ]; then
+            gh api -X PATCH "repos/$GH_REPO/pulls/$PR" -F body=@"$RUNNER_TEMP/body.md" > /dev/null
           else
-            git commit -m "chore: update neuromodulation trial registry snapshot"
-            git push
+            gh pr create --head "$BRANCH" --base main --title "Update neuromodulation data snapshots" --body-file "$RUNNER_TEMP/body.md"
           fi
+
+          # A push made with the Actions token does not start CI by itself.
+          gh workflow run ci.yml --ref "$BRANCH"
