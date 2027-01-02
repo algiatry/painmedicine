@@ -78,6 +78,7 @@ export default function NeuromodulationDossierPage() {
             Download the dossier
           </a>
           <Link href="/resources" className={linkClass}>Research appraisal tools</Link>
+          <Link href="/trial-registry" className={linkClass}>Explore the trial registry</Link>
           <Link href="/collaborate" className={linkClass}>Discuss a research collaboration</Link>
         </div>
       </header>
