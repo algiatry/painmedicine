@@ -3,6 +3,9 @@ import Link from "next/link";
 import { Figure, H2, KeyTakeaways, P } from "@/components/science/Figure";
 import { FIG } from "@/lib/fig";
 
+const link =
+  "text-brand underline decoration-faint underline-offset-2 hover:decoration-brand";
+
 function LeafForkFigure() {
   return (
     <Figure
@@ -116,176 +119,171 @@ function LeafForkFigure() {
 export default function Kratom() {
   return (
     <div>
+      <P>
+        Kratom is a tree from Southeast Asia. People take its leaves as a powder,
+        capsule, tea or extract. Some use it for pain. It acts on the same receptors in
+        the brain as opioid medicines. We do not know yet whether it is safe or works
+        for chronic pain.
+      </P>
+
       <KeyTakeaways
         items={[
-          <>
-            Kratom&rsquo;s main compound, mitragynine, is a <strong>partial agonist at mu-opioid receptors</strong> – which is why researchers call it an &ldquo;atypical opioid.&rdquo;
-          </>,
-          <>
-            No large randomized trial has tested kratom in chronic pain; the best human trial <strong>doubled pain tolerance</strong> in an ice-water test but enrolled only 26 long-term users.
-          </>,
-          <>
-            Regular use can cause <strong>physical dependence</strong> and opioid-like withdrawal, and danger concentrates in mixing it with opioids, benzodiazepines, or alcohol.
-          </>,
-          <>
-            Concentrated 7-OH pills are <strong>not kratom</strong> in any traditional sense, and natural leaf kratom remains federally unscheduled.
-          </>,
+          <>Kratom has <strong>not been proven to help chronic pain</strong>. No large trial has tested it.</>,
+          <>You can become <strong>dependent</strong> on it. Stopping can cause withdrawal.</>,
+          <><strong>Mixing it with opioids, alcohol or sedatives</strong> is especially dangerous.</>,
+          <><strong>7-OH products are much stronger</strong> than kratom leaf. Above a set level, they are now illegal under federal law.</>,
         ]}
       />
 
       <LeafForkFigure />
 
-      <H2 id="what-it-is">A tree in the coffee family</H2>
+      <H2 id="what-it-is">What is kratom?</H2>
       <P>
-        Kratom comes from the leaves of <em>Mitragyna speciosa</em>, a tropical
-        tree native to Southeast Asia – botanically a cousin of the coffee
-        plant. Farmers and laborers in Thailand and Malaysia have chewed the
-        leaf or brewed it as tea for centuries: small amounts for energy
-        through a workday, larger amounts for pain and rest at the end of one.
-        In the United States it arrives as powder, capsules, and extracts, and
-        federal survey data suggest roughly <strong>1.7 million Americans</strong>{" "}
-        use it in a given year, with pain the most commonly reported reason.
+        Kratom is a tree in the coffee family. People in Southeast Asia have chewed its
+        leaves or made tea from them for hundreds of years. In the United States, it is
+        sold as powder, capsules, drinks and strong extracts. About 1.7 million
+        Americans used it in 2021. Many say they take it for pain, anxiety, low mood or
+        opioid withdrawal.
       </P>
 
-
-      <H2 id="how-it-works">How it works in the body</H2>
+      <H2 id="how-it-works">How does it work?</H2>
       <P>
-        The leaf&rsquo;s main active compound is <strong>mitragynine</strong>,
-        which makes up about one to two percent of dried leaf. Mitragynine is a{" "}
-        <strong>partial agonist at mu-opioid receptors</strong> – the same
-        receptors morphine and oxycodone act on, which is why researchers call
-        kratom an &ldquo;atypical opioid&rdquo; even though the plant is
-        unrelated to the opium poppy. It also touches adrenergic and serotonin
-        systems, which fits what users describe: stimulant-like effects at low
-        amounts, opioid-like effects at higher ones.
-      </P>
-      <P>
-        In laboratory studies, mitragynine activates opioid receptors in a
-        biased way that recruits less of the signaling associated with
-        respiratory depression, and animal studies have found less breathing
-        suppression than with classic opioids. That pharmacology is genuinely
-        interesting; it is part of why NIH-funded labs study kratom compounds
-        as leads for safer analgesics. But &ldquo;less in animal
-        studies&rdquo; is not &ldquo;safe in humans,&rdquo; and no controlled
-        human data yet establish that margin.
+        The main active chemical is <strong>mitragynine</strong>. It partly turns on
+        opioid receptors, the same ones that morphine acts on. That is why some
+        scientists call it an &ldquo;atypical opioid&rdquo;. It may also act on other
+        brain chemicals. People often say that small amounts make them alert and larger
+        amounts make them sleepy, but studies have not confirmed this.
       </P>
 
-      <H2 id="evidence">What the evidence shows, and doesn&rsquo;t</H2>
       <P>
-        Surveys of tens of thousands of users consistently report relief from
-        pain, and some people with chronic pain report substituting kratom for
-        prescription opioids. Controlled evidence is far thinner. The
-        best-known human trial, a randomized, placebo-controlled,
-        double-blind study published in 2020, found that a kratom decoction
-        roughly <strong>doubled pain tolerance</strong> in an ice-water test –
-        a real, measurable analgesic signal. But it enrolled 26 long-term
-        users, measured experimental pain rather than a pain condition, and
-        lasted one afternoon.
-      </P>
-      <P>
-        That is the entire top shelf of the evidence: no large randomized
-        trial has ever tested kratom in people with chronic pain. So the
-        honest summary is not &ldquo;kratom doesn&rsquo;t work&rdquo; – it is
-        that nobody has yet measured how well it works, at what cost, compared
-        to treatments that have been through that process. NIDA is funding the
-        studies that could close that gap.
+        In lab studies, mitragynine seems to slow breathing less than standard opioids
+        do. That does not prove that kratom is safe for people. Your body also turns
+        some of it into a stronger chemical called <strong>7-OH</strong>.
       </P>
 
-      <H2 id="risks">The risks</H2>
+      <H2 id="evidence">Does kratom help with pain?</H2>
       <P>
-        Because mitragynine works through opioid receptors, regular use can
-        produce <strong>physical dependence</strong>, and stopping can bring an
-        opioid-like withdrawal: muscle aches, irritability, insomnia, runny
-        nose, low mood. Reported harms also include nausea and constipation,
-        rare but documented liver injury, and seizures – mostly with heavy use
-        or combinations. Calls to U.S. poison centers about kratom have risen
-        sharply. Deaths involving kratom are rare relative to the number of
-        users and almost always involve other drugs, but that is itself the
-        warning: kratom is processed by the same liver enzymes as many common
-        medications, and mixing it with opioids, benzodiazepines, or alcohol
-        is where the danger concentrates.
-      </P>
-      <P>
-        The other risk is the product itself. Because kratom is sold as a
-        botanical outside FDA oversight, the powder in one package can differ
-        from the next, in alkaloid content, in purity, and occasionally in
-        contamination. A 2018 multistate <em>Salmonella</em> outbreak was
-        traced to kratom products, and testing has found heavy metals in some.
-        None of this is unique to kratom; it is what an unregulated supply
-        chain looks like.
-      </P>
-      <P>
-        If you or someone you love is struggling with kratom, opioid, or other
-        substance use, the SAMHSA National Helpline is free, confidential, and
-        open 24/7 at <strong>1-800-662-HELP (4357)</strong>.
+        <strong>We do not know.</strong> Many users say it helps them. But people who
+        feel better are more likely to keep using it and to say so. Surveys cannot show
+        how well it works.
       </P>
 
-      <H2 id="seven-oh">7-OH: when the leaf becomes a pill</H2>
       <P>
-        The leaf also contains a trace alkaloid called{" "}
-        <strong>7-hydroxymitragynine (7-OH)</strong> – present below 0.05% in
-        the plant, but many times more potent than mitragynine at opioid
-        receptors. Around 2023, manufacturers began selling tablets, gummies,
-        and drink shots of concentrated or synthetic 7-OH at gas stations and
-        smoke shops. The FDA&rsquo;s assessment was blunt: these products
-        are <em>not kratom</em> in any traditional sense – they are potent,
-        untested opioid products wearing the leaf&rsquo;s name.
-      </P>
-      <P>
-        In July 2026 the DEA filed notice of intent to temporarily place 7-OH
-        above that natural threshold, along with three related synthetic
-        compounds, into <strong>Schedule I</strong>. That process went
-        through several revisions as new threshold recommendations came in
-        from HHS, and it reached a final result on{" "}
-        <strong>December 9, 2026</strong>: DEA issued a temporary order
-        placing 7-OH and a related compound, mitragynine pseudoindoxyl, into
-        Schedule I whenever either one, or their combined amount, is present
-        above roughly 1 milligram per gram of solid product (or per
-        milliliter of liquid), or whenever the ratio of mitragynine to 7-OH
-        falls below 100 to 1. A companion order keeps two other synthetic
-        relatives, MGM-15 and MGM-16, in Schedule I as well, continuing
-        without interruption from their original August 26, 2026 placement.
-        Both orders took effect immediately on publication and run for two
-        years. None of this touches the traditional leaf: natural kratom,
-        where 7-OH occurs only in trace amounts below that threshold, remains
-        federally unscheduled.
+        The best-known trial was small. It included 26 young men who already used kratom
+        every day. They held a hand in ice water before and after a kratom drink. On
+        average, they lasted about 11 seconds before it and 25 seconds after. A placebo
+        drink made no difference.
       </P>
 
-      <H2 id="legal-status">Where the law stands</H2>
       <P>
-        Leaf kratom is not a federally controlled substance; the DEA proposed
-        scheduling it in 2016 and withdrew the proposal after significant
-        public and congressional pushback, an unusual reversal. It is also not
-        FDA-approved for any medical use, and the agency has warned against
-        using it for pain, mood, or opioid withdrawal. Concentrated and
-        synthetic 7-OH above the threshold described above is now a Schedule I
-        controlled substance, alongside mitragynine pseudoindoxyl, MGM-15, and
-        MGM-16; that line is drawn specifically around the isolated compound,
-        not the traditional leaf. States have gone different ways on the leaf
-        itself: a half-dozen ban it outright, while a growing number regulate
-        it through Kratom Consumer Protection Acts that set age limits,
-        labeling rules, and purity standards. What is legal, and in what form,
-        depends on where you live.
+        That is a sign that kratom can dull short-term pain. It does not show that it
+        helps back pain, arthritis or nerve pain, or that it is safe to use for months.
+        No large trial has tested it in people with chronic pain.
       </P>
 
-      <H2 id="talk">Talking with your physician</H2>
+      <H2 id="risks">What are the risks?</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li><strong>Common side effects</strong> include nausea, constipation, dizziness and sleepiness.</li>
+        <li><strong>Dependence.</strong> If you use it often, stopping can cause muscle aches, poor sleep, a runny nose, irritability and low mood.</li>
+        <li><strong>Serious harm is less common.</strong> It includes seizures, liver damage and slowed breathing.</li>
+        <li><strong>You may not know what you are taking.</strong> Strength varies between products. Some have contained heavy metals. In 2018, kratom products were linked to a Salmonella outbreak in many states.</li>
+      </ul>
+
       <P>
-        If you use kratom or are weighing it, the single most useful step is
-        to tell your physician – before surgery, before a new prescription,
-        and at routine visits. This is not an invitation to be lectured. It
-        changes real decisions: anesthesia planning, drug-interaction
-        checks, and how withdrawal or dependence would be recognized and
-        treated if they arise. Pain medicine&rsquo;s regulated pipeline is
-        working on the same target kratom points at, opioid-receptor relief
-        with less harm, and you can follow those candidates in the{" "}
-        <Link
-          href="/future-of-pain-medicine/pipeline"
-          className="text-brand underline decoration-faint underline-offset-2 hover:decoration-brand"
-        >
-          pain treatment pipeline
-        </Link>
-        . This page describes; it does not prescribe. The decision belongs in
-        an open conversation with your care team.
+        Poison centers received 258 reports about kratom in 2015 and 3,434 in 2025.
+        Between those years, 233 of the people in these reports died. About 4 in 5
+        deaths involved other substances too, most often opioids.{" "}
+        <strong>That leaves about 1 in 5 in which no other substance was reported.</strong>{" "}
+        These reports do not prove that kratom was the cause.
+      </P>
+
+      <P>
+        Kratom can also change how your body handles other medicines. Check with a
+        pharmacist or doctor before you mix them.
+      </P>
+
+      <P>
+        <strong>Call 911</strong> if someone cannot be woken, is breathing slowly or
+        gasping, has blue lips or has a seizure. Give naloxone if you have it. It may
+        help if an opioid or 7-OH is involved. If the person is awake and you are
+        worried, call Poison Help at <strong>1-800-222-1222</strong>.
+      </P>
+
+      <P>
+        If you use kratom every day, do not stop suddenly without talking to a
+        clinician. They can help you cut down. Medicines used for opioid addiction have
+        helped some people stop, but this has mostly been shown in small case reports.
+      </P>
+
+      <P>
+        For free, confidential help with kratom, opioids or other drugs, call the SAMHSA
+        National Helpline at <strong>1-800-662-HELP (4357)</strong>. It is open 24 hours
+        a day.
+      </P>
+
+      <H2 id="seven-oh">What is 7-OH?</H2>
+      <P>
+        7-OH is short for 7-hydroxymitragynine. Kratom leaf has only tiny amounts. It is{" "}
+        <strong>much stronger</strong> at opioid receptors than mitragynine. In lab
+        studies, it slowed breathing the way opioids do.
+      </P>
+
+      <P>
+        Companies sell 7-OH as tablets, gummies and drinks, often in gas stations and
+        smoke shops. It may be made in a lab. The FDA says that these products are not
+        the same as kratom leaf. The label may still say &ldquo;kratom&rdquo;, so check
+        for &ldquo;7-OH&rdquo; or &ldquo;7-hydroxymitragynine&rdquo;.
+      </P>
+
+      <P>
+        On December 9, 2026, the Drug Enforcement Administration (DEA) put these
+        products in <strong>Schedule I</strong>, the strictest group of controlled
+        drugs. The order covers 7-OH and a related chemical, mitragynine pseudoindoxyl.
+        It applies when:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>a product has more than 1 milligram of them per gram, or per milliliter of liquid, or</li>
+        <li>there is less than 100 times as much mitragynine as 7-OH.</li>
+      </ul>
+
+      <P>
+        The order lasts until December 9, 2028, unless the DEA changes it. Two lab-made
+        relatives, MGM-15 and MGM-16, are in Schedule I in any amount.
+      </P>
+
+      <H2 id="legal-status">Is kratom legal?</H2>
+      <P>
+        <strong>Federal law:</strong> Kratom leaf with only its natural trace of 7-OH is
+        not a controlled drug. But the FDA has not approved it for any use. The FDA also
+        says that it cannot legally be sold as a medicine or a dietary supplement, or
+        added to food.
+      </P>
+
+      <P>
+        <strong>State law:</strong> In December 2026, the DEA counted 11 states that ban
+        7-OH: Alabama, Arkansas, Connecticut, Indiana, Kansas, Louisiana, Massachusetts,
+        North Dakota, Tennessee, Vermont and Wisconsin. Some of these laws also ban
+        kratom leaf. About 19 states have rules for how kratom is made, labeled and
+        sold. Laws change often, and some cities have their own. Check before you buy or
+        travel.
+      </P>
+
+      <H2 id="talk">What should I tell my doctor?</H2>
+      <P>
+        Say that you use kratom, or are thinking about it. Tell them what product you
+        take, how often and why. Bring the package if you can. This matters most before
+        surgery, before a new prescription, and if you are pregnant or have liver
+        disease.
+      </P>
+
+      <P>
+        You are not asking for permission. Your doctor needs to know so that they can
+        check for drug interactions, plan anesthesia and help with withdrawal. They can
+        also go over{" "}
+        <Link href="/treatments/comparing-your-options" className={link}>other ways to treat your pain</Link>.
+        Researchers are testing new pain medicines too. See the{" "}
+        <Link href="/future-of-pain-medicine/pipeline" className={link}>pain treatment pipeline</Link>.
       </P>
     </div>
   );

@@ -107,7 +107,7 @@ export const readingMap: Record<string, Partial<Record<Focus, Destination>>> = {
     daily: "Do I still need exercise?",
   },
   "piriformis-syndrome": {
-    benefits: ["what-pt-does", "What physical therapy is built to do"],
+    benefits: ["what-pt-does", "What can physical therapy do?"],
   },
   "comparing-your-options": {
     evidence: ["four-rules", "Four rules for reading the evidence"],
@@ -150,9 +150,9 @@ export const readingMap: Record<string, Partial<Record<Focus, Destination>>> = {
     daily: ["switching", "What switching involves, in general terms"],
   },
   "kratom": {
-    evidence: ["evidence", "What the evidence shows, and doesn’t"],
+    evidence: ["evidence", "Does kratom help with pain?"],
     benefits: "Does kratom work for chronic pain?",
-    safety: ["risks", "The risks"],
+    safety: ["risks", "What are the risks?"],
   },
   "cannabis-and-cannabinoids": {
     evidence: ["evidence", "What the trials found"],

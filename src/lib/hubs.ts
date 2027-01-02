@@ -337,7 +337,7 @@ export const HUBS: Hub[] = [
       {
         title: "Piriformis syndrome and the deep hip",
         blurb:
-          "The sciatica that does not start at the spine: the deep-hip muscle over the nerve, the four-feature diagnosis, and what a physical therapy program for it is built to do.",
+          "Buttock and leg pain from a deep hip muscle: the signs, what physical therapy involves, and when injections are used.",
         href: "/treatments/piriformis-syndrome",
       },
       {
@@ -494,13 +494,13 @@ export const HUBS: Hub[] = [
       {
         title: "Endometriosis",
         blurb:
-          "Why pain spreads beyond the visible lesions, how diagnosis moved past mandatory surgery, and how hormones, surgery, pelvic-floor care, and fertility goals shape a plan.",
+          "What it feels like, why you may not need surgery to find out, and how hormones, surgery and plans for pregnancy affect treatment.",
         href: "/conditions/endometriosis",
       },
       {
         title: "Persistent postsurgical pain",
         blurb:
-          "When pain outlasts the healing: the three-month definition, nerve injury and sensitization, who is at higher risk, and how transitional pain care prevents a hard recovery from becoming a chronic one.",
+          "Why pain can last after surgery, who is more at risk, what can help, and the signs that need urgent care.",
         href: "/conditions/persistent-postsurgical-pain",
       },
       {

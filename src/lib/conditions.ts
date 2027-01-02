@@ -974,39 +974,39 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn about persistent postsurgical pain, nerve injury and sensitization, what clinicians check for and how transitional pain clinics help.",
     status: "sourced",
-    lastUpdated: "2027-01-01",
+    lastUpdated: "2027-01-02",
     answer:
-      "Persistent postsurgical pain is new pain, or pain made worse by an operation, that continues for at least three months and is localized to the surgical area or a related nerve territory. It is not automatically evidence that the operation failed. Infection, recurrence, mechanical complications, and other causes must be excluded; then treatment is matched to tissue, nerve, and sensitization mechanisms.",
+      "Persistent postsurgical pain is new or worse pain that lasts at least three months after an operation. It is in the area of the surgery or an area served by a nerve there. It affects about 1 in 10 people who have surgery. It does not always mean the operation failed. A clinician should first check for other causes, such as an infection. Treatment then depends on the likely cause.",
     faqs: [
       {
         question: "How long is pain normal after surgery?",
         answer:
-          "Recovery time depends on the operation, but pain should generally trend toward less intensity and less interference as healing progresses. Persistent postsurgical pain is formally considered when new or increased pain lasts at least three months and other causes have been excluded. Severe pain, worsening pain, or pain accompanied by fever, drainage, swelling, chest symptoms, or new weakness should be assessed sooner rather than waiting for that threshold.",
+          "It depends on the operation. Week by week, you should hurt less and do more. Pain that is new or worse and lasts three months or more may be persistent postsurgical pain. Do not wait three months if your pain is severe or getting worse. Call your surgical team sooner.",
       },
       {
         question: "Does pain after surgery mean something went wrong?",
         answer:
-          "Not necessarily. An operation can be technically successful while injured small nerves, scar sensitivity, altered movement, or nervous-system amplification continue to generate pain. But persistent or worsening pain still deserves evaluation for infection, poor healing, recurrence, implant or structural problems, and a new condition. Chronic pain should be diagnosed after those alternatives are considered, not instead of considering them.",
+          "Not always. An operation can go well and still leave an injured nerve, a sore scar, weak muscles or a more sensitive nervous system. But pain that lasts or gets worse should be checked. Causes such as an infection, a loose implant or a problem that has come back need their own treatment.",
       },
       {
         question: "What does nerve pain after surgery feel like?",
         answer:
-          "Neuropathic postsurgical pain may feel burning, electric, shooting, stabbing, numb yet painful, or intensely sensitive to light touch around a scar or along a nerve territory. A patch of numbness alone can be expected after some incisions; expanding numbness, new weakness, or severe electric pain deserves clinical assessment.",
+          "It may burn, shoot, stab or feel like an electric shock. Skin near the scar may be numb but still hurt, or light touch may hurt. A small numb patch can be normal after some cuts. Go to an emergency department for new weakness or new loss of feeling.",
       },
       {
         question: "Who is more likely to develop persistent postsurgical pain?",
         answer:
-          "Risk is higher with pain already present before surgery, severe or prolonged acute postoperative pain, prior chronic pain, repeated operations, nerve injury, and some psychological and social stressors. Certain procedures carry higher risk because major nerves or sensitive tissues are involved. Risk factors are not destiny or blame; they identify people who may benefit from earlier, better-coordinated pain care.",
+          "Risk is higher if you had pain or took opioids before surgery, had severe pain right after it, had a nerve injured or had repeat operations. Anxiety, depression and poor sleep can raise the risk too. None of this is your fault. It tells your team that you may need more support.",
       },
       {
         question: "How is persistent pain after surgery treated?",
         answer:
-          "Treatment begins by identifying the dominant mechanism. Options may include graded rehabilitation, scar and sensory desensitization, treatment for neuropathic pain, psychological pain therapies, sleep support, and selected diagnostic or therapeutic procedures. A transitional or multidisciplinary pain service can coordinate these pieces and manage medication safely while function returns.",
+          "Your surgical team should first check for a problem they can fix. After that, care may include physical therapy, treatment for nerve pain, pain coping skills, sleep treatment and, for some people, a nerve block. In one trial after knee replacement, a planned check and follow-up eased pain a little more than usual care.",
       },
       {
         question: "When should postoperative pain be evaluated urgently?",
         answer:
-          "Seek urgent care for trouble breathing, chest pain, fainting, sudden confusion, uncontrolled bleeding, new one-sided leg swelling, rapidly worsening pain, fever with spreading redness or drainage, a cold or pale limb, new loss of strength or sensation, or loss of bladder or bowel control. Follow the operation-specific emergency instructions from the surgical team.",
+          "Call 911 for trouble breathing, chest pain, fainting, sudden confusion or bleeding that will not stop. Go to an emergency department for a cold or pale arm or leg, new weakness or loss of feeling, new loss of bladder or bowel control, or pain that is quickly getting worse. Get care the same day for new swelling in one leg, or for a fever with spreading redness or fluid from the wound.",
       },
     ],
     references: [
@@ -1040,22 +1040,37 @@ export const CONDITION_ARTICLES: Article[] = [
         title: "Katz et al. – Toronto General Hospital Transitional Pain Service: development and implementation",
         url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4610888/",
       },
+      {
+        source: "Lancet Rheumatology / PubMed",
+        title: "Wylde et al. – The STAR care pathway for patients with pain at 3 months after total knee replacement: a randomised controlled trial",
+        url: "https://pubmed.ncbi.nlm.nih.gov/35243362/",
+      },
+      {
+        source: "Anesthesiology / PubMed",
+        title: "Shanthanna & Khaled – Transitional pain service for preventing chronic postsurgical pain: a scoping review",
+        url: "https://pubmed.ncbi.nlm.nih.gov/40853027/",
+      },
+      {
+        source: "Cochrane / PubMed",
+        title: "Chaparro et al. – Pharmacotherapy for the prevention of chronic pain after surgery in adults",
+        url: "https://pubmed.ncbi.nlm.nih.gov/23881791/",
+      },
     ],
     related: [
       {
         title: "Acute vs. chronic pain",
         href: "/understanding-pain/acute-vs-chronic-pain",
-        blurb: "What changes when a protective postoperative signal persists beyond healing.",
+        blurb: "What changes when pain lasts longer than healing.",
       },
       {
         title: "Neuropathic pain",
         href: "/conditions/neuropathic-pain",
-        blurb: "How injured nerves generate burning, electric, numb-yet-painful symptoms.",
+        blurb: "Why an injured nerve can burn, shock or feel numb and sore at once.",
       },
       {
         title: "Physical and behavioral therapies",
         href: "/treatments/physical-and-behavioral-therapies",
-        blurb: "The rehabilitation and pain-skills side of postsurgical recovery.",
+        blurb: "How exercise, therapy and pain skills can help you do more.",
       },
       {
         title: "The pain treatment pipeline",
@@ -1074,39 +1089,39 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn why pain can extend beyond visible lesions and how hormones, surgery, pelvic floor care and fertility goals shape treatment decisions.",
     status: "sourced",
-    lastUpdated: "2027-01-01",
+    lastUpdated: "2027-01-02",
     answer:
-      "Endometriosis is a chronic inflammatory disease in which tissue similar to the uterine lining grows outside the uterus. It can cause severe menstrual pain, persistent pelvic pain, pain with sex, bowel or bladder symptoms, and infertility. A normal scan does not exclude it, pain severity does not reliably reveal how much disease is visible, and surgery is no longer required before every clinical diagnosis or treatment plan.",
+      "In endometriosis, tissue like the lining of the uterus grows outside the uterus. It can cause severe period pain, persistent pelvic pain, pain with sex, and trouble getting pregnant. A normal scan does not rule it out. You do not always need surgery to be diagnosed or to start treatment. Treatment may include pain relievers, hormones and surgery.",
     faqs: [
       {
         question: "What does endometriosis pain feel like?",
         answer:
-          "The pattern varies. Common clues include menstrual pain that disrupts normal life, pelvic pain between periods, deep pain during or after sex, and cyclical pain with bowel movements or urination. Pain may reach the back, hips, or legs. Symptoms can be severe with limited visible disease, mild with extensive disease, or absent altogether.",
+          "It varies. Common signs are period pain that keeps you from school, work or sleep, pelvic pain between periods, deep pain during or after sex, and pain with bowel movements or passing urine. Pain may spread to your back, hips or legs. How bad it feels does not tell you how much endometriosis there is. Some people have no symptoms.",
       },
       {
         question: "Can an ultrasound or MRI rule out endometriosis?",
         answer:
-          "No. Expert ultrasound and MRI can identify ovarian endometriomas and many forms of deep endometriosis, but superficial disease may remain invisible. A normal scan therefore does not prove that endometriosis is absent. Imaging is still useful for finding other causes, mapping visible disease, and planning specialist surgery when needed.",
+          "No. These scans can often show cysts on the ovaries and deep endometriosis. They often miss small patches on the surface of the pelvis. A scan is still useful. It can find other causes and help plan surgery.",
       },
       {
         question: "Do I need surgery to be diagnosed with endometriosis?",
         answer:
-          "Not always. Current ACOG and ESHRE guidance supports clinical diagnosis and shared decision-making: some patients choose treatment based on symptoms and imaging, while others choose laparoscopy for diagnosis and possible treatment. Surgery remains important in selected cases, but it is no longer the mandatory first gate to having symptoms taken seriously.",
+          "Not always. Current guidelines allow a clinician to make a likely diagnosis from your symptoms, an exam and scans, then start treatment. Surgery may still make sense if the cause is unclear, treatment has not helped, or it could change a decision about pregnancy.",
       },
       {
         question: "How is endometriosis pain treated?",
         answer:
-          "Options include analgesics, hormonal suppression, and surgery, chosen around symptoms, side effects, pregnancy goals, prior response, cost, and preference. Pelvic-floor physical therapy and broader multidisciplinary pain care may help when muscle guarding or persistent pain mechanisms coexist. Treatment controls disease activity and pain; no option guarantees that symptoms will never return.",
+          "Options include pain relievers, hormone treatment and surgery. The choice depends on your symptoms, side effects, cost and whether you want to get pregnant. Pelvic floor therapy may help with tight, sore muscles. Pain can come back after treatment, so follow-up matters.",
       },
       {
         question: "Does a hysterectomy eliminate endometriosis?",
         answer:
-          "Not necessarily. A hysterectomy removes the uterus, not every endometriosis lesion outside it, and persistent pain may also involve pelvic-floor muscles or a sensitized nervous system. It can fit selected situations, especially when uterine conditions also contribute and pregnancy is no longer desired, but guidelines require counseling that it may not eliminate symptoms or disease.",
+          "Not always. A hysterectomy removes the uterus, but not endometriosis in other places. Pain may continue. Guidelines say it can be considered when other treatments have not helped and you do not want to get pregnant. Ask what else would be removed and what to expect.",
       },
       {
         question: "When should pelvic pain be evaluated urgently?",
         answer:
-          "Seek urgent care for sudden severe pelvic pain, fainting, heavy bleeding, fever, persistent vomiting, a rigid or rapidly swelling abdomen, or pain with a possible pregnancy. These can signal ectopic pregnancy, ovarian torsion, a ruptured cyst, infection, appendicitis, or another acute condition rather than an ordinary endometriosis flare.",
+          "Go to an emergency department for sudden severe pelvic pain, fainting, very heavy bleeding, a hard or quickly swelling belly, or pelvic pain when you are or could be pregnant. Get care the same day for pelvic pain with a fever, or if you keep vomiting. These can be signs of a pregnancy outside the uterus, a twisted ovary, a burst cyst, appendicitis or an infection.",
       },
     ],
     references: [
@@ -1141,6 +1156,36 @@ export const CONDITION_ARTICLES: Article[] = [
         title: "Endometriosis – fact sheet",
         url: "https://www.who.int/news-room/fact-sheets/detail/endometriosis",
       },
+      {
+        source: "Cochrane / PubMed",
+        title: "Chen et al. – Progestagens for pain symptoms associated with endometriosis (2025)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/41065045/",
+      },
+      {
+        source: "The Lancet / PubMed",
+        title: "Giudice et al. – Once daily oral relugolix combination therapy versus placebo in patients with endometriosis-associated pain (SPIRIT 1 and 2)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/35717987/",
+      },
+      {
+        source: "Cochrane / PubMed",
+        title: "Bafort et al. – Laparoscopic surgery for endometriosis",
+        url: "https://pubmed.ncbi.nlm.nih.gov/33095458/",
+      },
+      {
+        source: "BMJ / PubMed",
+        title: "Cooper et al. – Long acting progestogens versus combined oral contraceptive pill for preventing recurrence of endometriosis related pain: PRE-EMPT",
+        url: "https://pubmed.ncbi.nlm.nih.gov/38749550/",
+      },
+      {
+        source: "J Physiother / PubMed",
+        title: "Gabrielsen et al. – Supervised exercise and pelvic floor muscle training in women with endometriosis: a randomised trial",
+        url: "https://pubmed.ncbi.nlm.nih.gov/41006088/",
+      },
+      {
+        source: "Trials / PubMed",
+        title: "Mackenzie et al. – Effectiveness of laparoscopic removal of isolated superficial peritoneal endometriosis (ESPriT2): trial protocol",
+        url: "https://pubmed.ncbi.nlm.nih.gov/37349849/",
+      },
     ],
     related: [
       {
@@ -1151,17 +1196,17 @@ export const CONDITION_ARTICLES: Article[] = [
       {
         title: "The three types of pain",
         href: "/understanding-pain/types-of-pain",
-        blurb: "Why inflammation, nerve signaling, muscle guarding, and sensitization can overlap.",
+        blurb: "Why more than one kind of pain can be present at once.",
       },
       {
         title: "Physical and behavioral therapies",
         href: "/treatments/physical-and-behavioral-therapies",
-        blurb: "Where pelvic-floor rehabilitation and broader pain skills fit.",
+        blurb: "What physical therapy and pain skills can do.",
       },
       {
         title: "Pain and emotion",
         href: "/understanding-pain/pain-and-emotion",
-        blurb: "Why distress changes pain without making it psychological or imagined.",
+        blurb: "Why stress can change pain, and why the pain is still real.",
       },
       {
         title: "Precision pain medicine",

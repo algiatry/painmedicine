@@ -132,185 +132,147 @@ export default function PiriformisSyndrome() {
   return (
     <div>
       <P>
-        Most{" "}
-        <Link href="/conditions/sciatica" className={link}>
-          sciatica
-        </Link>{" "}
-        starts at the spine. This page is about the minority that does not
-        – the buttock-and-leg pain whose address is a small, deep muscle
-        in the hip called the <strong>piriformis</strong>, which the sciatic
-        nerve has to pass beneath on its way out of the pelvis. Piriformis
-        syndrome has been described for the better part of a century and
-        argued about for nearly as long: the literature is mostly case
-        series, nobody has a clean number for how common it is, and its
-        signature features overlap with half a dozen other reasons a
-        buttock can hurt. What the evidence does agree on is worth knowing,
-        because it changes what a physical therapy plan is built to do.
+        The piriformis is a small muscle deep in the buttock. The sciatic nerve, the
+        main nerve of the leg, usually runs just below it. In piriformis syndrome, the
+        muscle presses on or irritates the nerve. This causes pain in the buttock and
+        sometimes down the leg. Most{" "}
+        <Link href="/conditions/sciatica" className={link}>sciatica</Link> starts in the
+        lower back instead.
       </P>
 
       <KeyTakeaways
         items={[
-          <>
-            Piriformis syndrome is recognized by <strong>pattern</strong>, not a single test: buttock pain, worse with sitting, notch tenderness, and pain reproduced by stretching or contracting the muscle.
-          </>,
-          <>
-            It is a diagnosis of <strong>pattern and exclusion</strong>, so a careful clinician checks the spine, sacroiliac joint, hip joint, and hamstring tendons first.
-          </>,
-          <>
-            The first-line answer across every review is <strong>conservative care led by physical therapy</strong>, aimed at the muscle, the hips around it, and the nerve.
-          </>,
-          <>
-            Injections are positioned as a way to <strong>let the exercise work</strong> rather than as a plan in themselves, and surgery is reserved for a rare chronic minority.
-          </>,
+          <>The usual signs are <strong>buttock pain that gets worse when you sit</strong>, a tender spot, and pain when the muscle is stretched or tightened.</>,
+          <><strong>No single test can prove it.</strong> Your clinician should check your back, hip and pelvis too.</>,
+          <><strong>Physical therapy</strong> is usually tried first. We do not know which exercises work best.</>,
+          <><strong>New loss of bladder or bowel control</strong> is an emergency. It is not caused by the piriformis.</>,
         ]}
       />
 
-      <H2 id="where-it-lives">Where it lives</H2>
+      <H2 id="where-it-lives">Where is the piriformis?</H2>
       <DeepHipFigure />
       <P>
-        Piriformis runs from the front of the sacrum out through the
-        greater sciatic notch to the top of the thigh bone. It is a hip
-        rotator: it turns the thigh outward when the hip is straight and
-        helps pull it sideways when the hip is bent. The sciatic nerve (the largest nerve in the body, formed from the lower spinal nerve
-        roots) leaves the pelvis through the same notch, almost always
-        emerging just <em>below</em> the muscle&rsquo;s lower edge. That
-        shared doorway is the whole anatomy of the problem. A piriformis
-        that is thickened, in spasm, shortened, or irritated by a fall or
-        by hours of sitting on a hard edge can press on or inflame the nerve
-        beneath it, and the nerve reports the trouble the only way it knows
-        how: as pain down its territory, the back of the thigh and
-        sometimes the calf.
-      </P>
-      <P>
-        For decades the favorite explanation was an anatomical variant: in
-        roughly one person in six, the nerve or one of its two divisions
-        pierces the muscle rather than passing beneath it. That figure is
-        real (a pooled analysis of more than six thousand cadavers put it
-        at about 17%) but the same review found the variant no more
-        common in people operated on for piriformis syndrome than in the
-        general population. So the nerve&rsquo;s route is mostly not the
-        culprit. What the muscle is <em>doing</em> matters
-        more than where the nerve threads through it.
+        It runs from the base of your spine to the top of your thigh bone. It helps turn
+        your leg outward. The sciatic nerve leaves the pelvis through the same opening.
+        If the muscle is tight, swollen or injured, it may press on the nerve. A fall or
+        long hours of sitting may set it off.
       </P>
 
-      <H2 id="recognizing">The quartet</H2>
+      <P>
+        In about 1 in 6 people, the nerve takes a different path, such as through the
+        muscle. This is probably not the cause. A review of more than 6,000 bodies found
+        it just as often as in people who had surgery for piriformis syndrome.
+      </P>
+
+      <H2 id="recognizing">How is it diagnosed?</H2>
       <QuartetFigure />
       <P>
-        Because there is no blood test, no imaging finding, and no single
-        physical test that settles the diagnosis, clinicians recognize
-        piriformis syndrome by pattern. The two systematic reviews of the
-        world&rsquo;s reported cases (one covering 55 studies, and an
-        update eight years later) kept finding the same four features:
-        pain in the buttock itself rather than centered on the low back,
-        pain that worsens with sitting, tenderness when the examiner
-        presses over the greater sciatic notch, and pain reproduced by
-        maneuvers that stretch or contract the piriformis. The best-known
-        of those maneuvers folds the hip up, across, and inward – flexion,
-        adduction, internal rotation, the &ldquo;FAIR&rdquo; position, which
-        wraps the muscle tightly over the nerve.
-      </P>
-      <P>
-        Two caveats travel with the quartet. First, a positive
-        straight-leg raise, the classic disc test, does <em>not</em> rule
-        piriformis syndrome out; the updated review found it limited in a
-        substantial share of cases. Second, the accuracy of every one of
-        these signs is unproven, because the studies that could prove it (comparing sciatica patients with and without disc disease, blind to
-        the answer) have barely been done. The diagnosis is, as one review
-        put it, roughly where the herniated disc was a generation ago:
-        clearly real, poorly measured. A careful clinician therefore treats
-        it as a diagnosis of pattern <em>and</em> exclusion – checking the
-        spine, the sacroiliac joint, the hip joint, and the hamstring
-        tendons before pinning it on the piriformis, and a broader label,{" "}
-        <strong>deep gluteal syndrome</strong>, now covers every way the
-        nerve can be caught in that space, of which piriformis is only the
-        most famous.
+        Your clinician looks for a pattern. Two reviews of reported cases found these
+        signs most often:
       </P>
 
-      <H2 id="what-pt-does">What physical therapy is built to do</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>pain in the buttock</li>
+        <li>pain that gets worse when you sit</li>
+        <li>a sore spot when the clinician presses deep in the buttock</li>
+        <li>pain when the muscle is stretched or tightened</li>
+      </ul>
+
       <P>
-        The first-line answer, across every review, is conservative care
-        led by{" "}
-        <Link href="/treatments/physical-and-behavioral-therapies" className={link}>
-          physical therapy
-        </Link>
-        . The 2023 systematic review of treatment trials is candid about
-        why: thirteen studies, 508 patients, mostly comparing one injection
-        to another, and quality low enough that no single conservative
-        treatment could be recommended over any other. Its conclusion was
-        to follow the general guidelines for back pain and sciatica, physiotherapy first, with surgery reserved for a chronic minority.
-        That is less an endorsement of any particular exercise than a
-        statement about where the burden of proof sits.
-      </P>
-      <P>
-        What a good program contains follows from the anatomy. A
-        therapist works on three fronts at once. The first is the muscle
-        itself: stretching piriformis and the surrounding rotators,
-        typically in that same FAIR direction, and easing the spasm and
-        guarding around it. The second is the reason the muscle was
-        overworking, which is usually the hips around it – weak or slow
-        gluteal muscles, a stiff hip joint, a pelvis that drops on one side
-        when you stand on one leg, so progressive strengthening of the hip
-        abductors and rotators is the part of the plan that tends to last.
-        The third is the nerve: gentle mobilization that slides the sciatic
-        nerve through its tunnel, and a hard look at the sitting that
-        provoked everything – the wallet in the back pocket, the low chair,
-        the hours in the car. Like every{" "}
-        <Link href="/treatments/physical-and-behavioral-therapies#pacing" className={link}>
-          paced program
-        </Link>
-        , it starts below the flare line and progresses by plan.
-      </P>
-      <P>
-        The largest outcome series ever published on this condition is
-        encouraging about that kind of care. Over ten years, a New York
-        rehabilitation group followed 918 patients diagnosed by a nerve
-        test in the FAIR position; among those who tested positive and
-        were treated with an injection plus physical therapy, 79% improved
-        by half or more, with average improvement around 71% at ten
-        months, and only about one in fifteen went on to surgery. It is a
-        before-and-after series, not a randomized trial, and the injection
-        is bundled in with the exercise, but it is the clearest picture
-        anyone has of how this condition behaves when the deep hip is
-        treated as the target.
+        One common test bends your hip, then brings your knee across your body and turns
+        your leg inward.
       </P>
 
-      <H2 id="beyond-pt">When the plan needs more</H2>
       <P>
-        When a well-run program stalls, the next layer is a{" "}
-        <Link href="/treatments/interventional-procedures" className={link}>
-          targeted injection
-        </Link>{" "}
-        into the muscle – local anesthetic with a steroid, or botulinum
-        toxin to relax it for months at a time, usually guided by
-        ultrasound so the needle finds a small muscle sitting under a large
-        one. Trials of these injections are the bulk of the treatment
-        evidence, and only a few reached a clinically meaningful reduction
-        in pain, which is why they are positioned as a way to let the
-        exercise work rather than as a plan in themselves. Surgical
-        release of the muscle exists for the rare chronic case that has
-        exhausted everything else; the surgical case series show
-        before-and-after improvement, and the reviews describe it as
-        &ldquo;may have a place&rdquo; rather than as a destination. Nerve-pain
-        medications are used case by case, as they are for any{" "}
-        <Link href="/conditions/neuropathic-pain" className={link}>
-          neuropathic pain
-        </Link>
-        , with the same modest expectations.
+        None of these signs proves that you have it. Studies have not shown how accurate
+        they are. Doctors also do not agree on how common it is.
       </P>
 
-      <H2 id="specialist">When to bring in a specialist</H2>
       <P>
-        Buttock-dominant pain that has outlasted six to eight weeks of
-        first-line care, pain that keeps you from sitting through a working
-        day, or any weakness, numbness, or change in bladder or bowel
-        control are reasons to be seen – the last of those urgently, because
-        it points to the spine, not the hip. A pain physician or a
-        physiatrist can sort out which of the overlapping causes you have,
-        arrange the guided injection if the program needs it, and keep the
-        plan honest about what it is treating. The work of the diagnosis is
-        mostly the work of ruling other things out; that is a job for a
-        clinician, with your history and an examination, and not for a
-        page.
+        Other problems can feel the same. Your clinician should check your lower back,
+        hip joint, the joint at the base of your spine, and the tendon at the top of
+        your hamstring. A scan may help rule these out. You may also hear the term{" "}
+        <strong>deep gluteal syndrome</strong>. It covers any cause of a trapped sciatic
+        nerve in the buttock.
+      </P>
+
+      <H2 id="what-pt-does">What can physical therapy do?</H2>
+      <P>
+        <Link href="/treatments/physical-and-behavioral-therapies" className={link}>Physical therapy</Link>{" "}
+        is usually the first step. A plan may include:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>stretches for the piriformis and the muscles around it</li>
+        <li>exercises to make your hips and buttocks stronger</li>
+        <li>gentle movements for the sciatic nerve</li>
+        <li>changes to how you sit, such as more breaks or taking your wallet out of your back pocket</li>
+      </ul>
+
+      <P>
+        These steps make sense, but they have not been well tested for this condition. A
+        2023 review found 13 studies with 508 people. Most tested injections or surgery,
+        not exercise. The review could not say that one treatment was better than
+        another. It advised starting with physical therapy, as for other back pain and
+        sciatica.
+      </P>
+
+      <P>
+        The largest study followed people over 10 years. They got an injection along
+        with physical therapy. About 8 in 10 of those with a positive nerve test
+        improved by at least half. But everyone was treated, so we cannot tell how many
+        would have improved anyway. We also cannot tell how much the exercise helped on
+        its own.
+      </P>
+
+      <P>
+        Start at a level that does not cause a flare, then build up slowly. Learn about{" "}
+        <Link href="/treatments/physical-and-behavioral-therapies#pacing" className={link}>pacing</Link>.
+      </P>
+
+      <H2 id="beyond-pt">What if physical therapy is not enough?</H2>
+      <P>
+        Your clinician may suggest an{" "}
+        <Link href="/treatments/interventional-procedures" className={link}>injection</Link>{" "}
+        into the muscle. It may contain a numbing medicine, a steroid or botulinum
+        toxin. Ultrasound is often used to guide the needle. Botulinum toxin is not
+        FDA-approved for this use. In the 2023 review, only three trials of any
+        treatment showed a drop in pain big enough to matter to patients.
+      </P>
+
+      <P>
+        Surgery to release the muscle or nerve is rare. In the largest study, about 1 in
+        15 people had it. Many people in these studies improved, but there was no fair
+        comparison with other care. It may be an option if pain has lasted a long time
+        and nothing else has helped.
+      </P>
+
+      <P>
+        Some people try medicines for{" "}
+        <Link href="/conditions/neuropathic-pain" className={link}>nerve pain</Link>.
+        They have not been well studied for piriformis syndrome.
+      </P>
+
+      <H2 id="specialist">When should I see a doctor?</H2>
+      <P>
+        <strong>Go to an emergency department</strong> for:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>new loss of bladder or bowel control, or trouble passing urine</li>
+        <li>new numbness in your groin or inner thighs</li>
+        <li>leg weakness that is getting worse</li>
+      </ul>
+
+      <P>
+        These can mean pressure on nerves in the spine.
+      </P>
+
+      <P>
+        Make an appointment if the pain has lasted more than six to eight weeks, if you
+        cannot sit through the day, or if you have any numbness or weakness in your leg.
+        A pain doctor or a rehabilitation doctor can look for the cause and plan what to
+        do next.
       </P>
     </div>
   );

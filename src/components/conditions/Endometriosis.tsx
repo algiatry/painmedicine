@@ -51,157 +51,207 @@ export default function Endometriosis() {
   return (
     <div>
       <P>
-        Endometriosis is defined by tissue similar to the lining of the uterus
-        growing elsewhere – commonly on the pelvic lining, ovaries, and tissue
-        around pelvic organs. It is not simply &ldquo;bad periods.&rdquo; It can
-        drive pain throughout the month, pain during sex, bowel or bladder pain,
-        fatigue, and infertility. The amount seen at surgery does not reliably
-        predict how much a person hurts.
+        In endometriosis, tissue like the lining of the uterus grows in other places. It
+        is often found on the ovaries and the lining of the pelvis. It can cause severe
+        period pain, pain at other times, and trouble getting pregnant. It affects about
+        1 in 10 women and girls of reproductive age around the world.
       </P>
 
       <KeyTakeaways
         items={[
-          <>It is not simply &ldquo;bad periods&rdquo;: it can drive pain <strong>throughout the month</strong>, pain during sex, bowel or bladder pain, fatigue, and infertility.</>,
-          <>Diagnosis <strong>no longer has to begin with surgery</strong> – a working diagnosis can come from symptoms, examination, and imaging.</>,
-          <>Pain can outgrow the visible lesions because of layers such as nerve involvement, muscle guarding, and <strong>sensitization</strong>.</>,
-          <>Hormonal suppression can control pain but <strong>prevents conception during treatment</strong>, so pain and fertility plans need coordination.</>,
+          <>Period pain that <strong>stops you from living your life</strong> is worth checking. It is not something you have to put up with.</>,
+          <>You <strong>do not always need surgery</strong> to be diagnosed or to start treatment.</>,
+          <>A <strong>normal scan does not rule it out</strong>.</>,
+          <>Hormone treatment can ease pain, but <strong>it is not a fertility treatment</strong>. Tell your clinician if you want to get pregnant.</>,
         ]}
       />
 
-      <H2 id="pattern">The symptom pattern matters</H2>
+      <H2 id="pattern">What does endometriosis feel like?</H2>
       <P>
-        The classic clue is pain that follows the menstrual cycle: cramps severe
-        enough to stop school, work, sleep, or ordinary life; deep pain during or
-        after sex; and bowel movements or urination that become painful around a
-        period. But endometriosis can also produce non-cyclical pelvic pain, back
-        or hip pain, and symptoms that overlap irritable bowel syndrome, bladder
-        pain syndrome, adenomyosis, ovarian cysts, and pelvic-floor muscle pain.
-      </P>
-      <P>
-        That overlap is one reason diagnosis is delayed. Another is the false
-        idea that severe menstrual pain must be normal if bleeding is regular.
-        A symptom diary can reveal timing and triggers, but no single symptom
-        proves the disease. The job of evaluation is to take the pattern
-        seriously while checking for other causes that can coexist.
+        Common signs include:
       </P>
 
-      <H2 id="diagnosis">Diagnosis no longer has to begin with surgery</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>period pain bad enough to keep you from school, work or sleep</li>
+        <li>pelvic pain between periods</li>
+        <li>deep pain during or after sex</li>
+        <li>pain with bowel movements or passing urine, often around your period</li>
+        <li>feeling very tired</li>
+        <li>trouble getting pregnant</li>
+      </ul>
+
       <P>
-        Older care pathways treated laparoscopy, keyhole surgery to look inside
-        the pelvis, as the required diagnostic gate. Current ACOG and ESHRE
-        guidance has moved beyond that rule. A clinician can form a working
-        diagnosis from symptoms, examination, and imaging, then discuss either
-        empiric medical treatment or surgery according to the person&rsquo;s
-        priorities. Not needing surgery first does not mean guessing; it means
-        the diagnostic pathway can be individualized.
-      </P>
-      <P>
-        Expert transvaginal ultrasound and MRI can identify ovarian endometriomas
-        and many deep lesions and can map disease before specialist surgery.
-        They are much less reliable for superficial endometriosis. A normal scan
-        therefore does not close the case. Laparoscopy remains useful when the
-        diagnosis is uncertain, treatment has not worked, fertility or anatomy
-        changes the decision, or the patient prefers diagnosis and possible
-        surgical treatment together.
+        Pain may spread to your back, hips or legs. Some people have no symptoms.
       </P>
 
-      <H2 id="layers">Why pain can outgrow the visible lesions</H2>
+      <P>
+        Other conditions can feel much the same. They include irritable bowel syndrome,
+        bladder pain and tight pelvic floor muscles. You can have more than one. A{" "}
+        <Link href="/pain-diary" className={link}>pain diary</Link> that also tracks
+        your periods can help your clinician see the pattern.
+      </P>
+
+      <H2 id="diagnosis">Do I need surgery to find out?</H2>
+      <P>
+        Not always. In the past, doctors often relied on keyhole surgery, called
+        laparoscopy, to confirm endometriosis. Current guidelines allow a clinician to
+        make a likely diagnosis from your symptoms, an exam and scans. You can then
+        start treatment.
+      </P>
+
+      <P>
+        Ultrasound and MRI can often show cysts on the ovaries and deep endometriosis.
+        They often miss small patches on the surface of the pelvis. That is why a normal
+        scan does not rule it out.
+      </P>
+
+      <P>
+        Surgery may still make sense if your scans are normal but symptoms go on, if
+        treatment has not helped, or if it could change a decision about pregnancy.
+      </P>
+
+      <H2 id="layers">Why can the pain be worse than the scan looks?</H2>
       <PainLayersFigure />
       <P>
-        Lesions can bleed microscopically, inflame surrounding tissue, irritate
-        nerves, and tether organs through fibrosis or adhesions. Repeated pain
-        can also teach pelvic-floor muscles to guard. Over time, the spinal cord
-        and brain may become more responsive to pelvic signals – a real process
-        called sensitization. These layers explain why stage and pain often fail
-        to match, and why removing lesions may help greatly without guaranteeing
-        that every part of persistent pain disappears.
-      </P>
-      <P>
-        None of this makes the disease psychological. It makes endometriosis a
-        good example of{" "}
-        <Link href="/understanding-pain/types-of-pain" className={link}>
-          mixed-mechanism pain
-        </Link>
-        : inflammatory tissue signals, nerve involvement, muscle guarding, and
-        sometimes nociplastic amplification can occupy the same pelvis.
+        How much endometriosis a surgeon sees does not tell you how much it hurts.
+        Several things can add to the pain:
       </P>
 
-      <H2 id="treatment">How endometriosis pain is treated today</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>the patches can cause swelling and irritate nerves</li>
+        <li>scar tissue can make organs stick together</li>
+        <li>pelvic floor muscles can tighten and become sore</li>
+        <li>the spinal cord and brain can become more sensitive to signals from the pelvis</li>
+      </ul>
+
       <P>
-        Treatment is chosen around two goals that may coexist but are not
-        identical: controlling pain and pursuing pregnancy. Analgesics can help
-        symptoms. Hormonal treatments aim to suppress the cyclical stimulation
-        of lesions and include combined hormonal contraceptives, progestogens,
-        and, when appropriate, medications acting on the GnRH pathway. These
-        options differ in adverse effects, contraceptive action, bone-health
-        considerations, cost, and reversibility. The choice and monitoring
-        belong with a clinician; this page gives no dosing guidance.
-      </P>
-      <P>
-        Surgery can diagnose disease, remove lesions, restore anatomy, and reduce
-        pain for selected patients. Deep disease involving bowel, bladder,
-        ureter, or other organs should be managed by an experienced
-        multidisciplinary center because benefit must be weighed against organ
-        injury, complications, recurrence, and effects on ovarian reserve.
-        Hysterectomy removes the uterus, not every lesion outside it, and does not
-        guarantee the end of pain.
-      </P>
-      <P>
-        Pelvic-floor physical therapy can address painful guarding, movement,
-        and pain with sex. Broader multidisciplinary care can treat sleep,
-        gastrointestinal or bladder overlap, sexual pain, and nervous-system
-        sensitivity alongside the disease itself. That is not consolation care;
-        it is treatment for mechanisms that hormones or lesion surgery do not
-        directly reach.
+        This is why treating the patches may help a lot but leave some pain behind. The
+        pain is still real. Learn about the{" "}
+        <Link href="/understanding-pain/types-of-pain" className={link}>types of pain</Link>.
       </P>
 
-      <H2 id="fertility">Pain treatment and fertility treatment are different maps</H2>
+      <H2 id="treatment">What treatments can help?</H2>
       <P>
-        Hormonal suppression can control pain while it is used, but it prevents
-        conception during treatment and is not a fertility treatment. Surgery
-        may help fertility in selected circumstances but can also reduce ovarian
-        reserve, particularly with repeated surgery on ovarian endometriomas.
-        Age, ovarian reserve, lesion location, prior operations, other infertility
-        factors, and time priorities all matter. When pregnancy is a current
-        goal, early coordination with gynecology or reproductive endocrinology
-        can prevent a pain plan and fertility plan from working against each
-        other.
+        The right choice depends on your symptoms, side effects, cost, and whether you
+        want to get pregnant now or later.
       </P>
 
-      <H2 id="urgent">When pelvic pain needs urgent evaluation</H2>
       <P>
-        Not every severe pelvic event is an endometriosis flare. Seek urgent care
-        for sudden severe pain, fainting, heavy bleeding, fever, persistent
-        vomiting, a rigid or rapidly swelling abdomen, or pain when pregnancy is
-        possible. Ectopic pregnancy, ovarian torsion, a ruptured cyst, infection,
-        appendicitis, or another acute abdominal condition can overlap the same
-        territory and may be time-critical.
+        <strong>Pain relievers.</strong> Anti-inflammatory medicines are often tried
+        first, alone or with hormones.
       </P>
 
-      <H2 id="whats-coming">What&rsquo;s coming</H2>
       <P>
-        The field needs noninvasive biomarkers, imaging that reliably sees
-        superficial disease, and treatments that suppress lesions without
-        trading pain for intolerable hormonal effects. Research is also moving
-        toward matching therapies to lesion biology and treating the nervous
-        system and pelvic floor earlier, before years of repeated pain create
-        additional layers. The site&rsquo;s{" "}
-        <Link href="/future-of-pain-medicine/precision-pain-medicine" className={link}>
-          precision pain medicine
-        </Link>{" "}
-        guide explains why mechanism-based matching matters.
+        <strong>Hormone treatment.</strong> This includes birth control pills, patches
+        and rings, and progestogens. Progestogens come as pills, shots, implants or a
+        hormonal IUD. A 2025 Cochrane review found that progestogen pills probably ease
+        overall pain more than a placebo does. They eased pelvic pain about as well as
+        birth control pills did.
       </P>
 
-      <H2 id="specialist">When to seek specialist care</H2>
       <P>
-        Evaluation is warranted when menstrual or pelvic pain disrupts life,
-        sex, bowel or bladder function, school, work, or fertility plans. Seek an
-        endometriosis-experienced gynecologist when symptoms persist despite
-        first-line care, imaging suggests deep disease or an endometrioma, or
-        surgery is being considered. A pelvic-floor therapist, fertility
-        specialist, gastroenterologist, urologist, and pain physician may all
-        have roles. Complex pelvic pain is not evidence that nothing is wrong;
-        it is evidence that one specialty may not be enough.
+        <strong>GnRH medicines</strong> lower estrogen further. They are usually used
+        when other hormones have not helped. In two trials of one of these, about 3 in 4
+        people had clearly less period pain, compared with about 3 in 10 on placebo. The
+        gain was smaller for pain between periods. These medicines can cause hot flashes
+        and bone loss, so ask how your bones will be protected.
+      </P>
+
+      <P>
+        <strong>Surgery.</strong> A surgeon can remove or destroy the patches and free
+        organs that are stuck. Guidelines list it as an option for pain. But a Cochrane
+        review could not say for certain how much it helps, because the trials were
+        small and few. Pain can come back. In one trial, people used hormones after
+        surgery. Three years later, their pain scores were about 40% better than before
+        the operation. This was true for both birth control pills and longer-acting
+        hormones.
+      </P>
+
+      <P>
+        <strong>Deep endometriosis</strong> can involve the bowel, bladder or tubes from
+        the kidneys. Ask to be seen at a center that does this surgery often.
+      </P>
+
+      <P>
+        <strong>Hysterectomy</strong> removes the uterus. It does not remove
+        endometriosis in other places, so pain may continue. It also ends the chance of
+        getting pregnant.
+      </P>
+
+      <P>
+        <strong>Exercise and pelvic floor therapy.</strong> In a 2025 trial, adding
+        these to pain care made current pain a little better, but not the worst pain. A
+        pelvic floor therapist may still be able to help with tight, sore muscles and
+        pain with sex.
+      </P>
+
+      <H2 id="fertility">What if I want to get pregnant?</H2>
+      <P>
+        Say so early. It changes which treatments make sense.
+      </P>
+
+      <P>
+        Hormone treatment for pain can stop you from getting pregnant while you use it,
+        and it does not improve fertility later. But{" "}
+        <strong>do not count on every hormone treatment as birth control</strong>. Some
+        are not approved for that. Ask whether you need another method.
+      </P>
+
+      <P>
+        Keyhole surgery can raise the chance of pregnancy for some people. Surgery on an
+        ovarian cyst can also lower the number of eggs you have left. A fertility
+        specialist can help you weigh this.
+      </P>
+
+      <H2 id="urgent">When is pelvic pain an emergency?</H2>
+      <P>
+        <strong>Go to an emergency department</strong> for:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>sudden, severe pelvic pain</li>
+        <li>fainting</li>
+        <li>very heavy bleeding</li>
+        <li>a hard belly, or a belly that swells quickly</li>
+        <li>pelvic pain when you are or could be pregnant</li>
+      </ul>
+
+      <P>
+        <strong>Get care the same day</strong> for pelvic pain with a fever, or if you
+        keep vomiting.
+      </P>
+
+      <P>
+        These may not be a flare. They can be signs of a pregnancy outside the uterus, a
+        twisted ovary, a burst cyst, appendicitis or an infection.
+      </P>
+
+      <H2 id="whats-coming">What are researchers studying?</H2>
+      <P>
+        Researchers are looking for a blood test or a better scan, so that fewer people
+        need surgery to find out. A large UK trial called ESPriT2 is testing whether
+        removing small surface patches eases pain. As of January 2027, we found no
+        published results. Read more about{" "}
+        <Link href="/future-of-pain-medicine/precision-pain-medicine" className={link}>precision pain medicine</Link>.
+      </P>
+
+      <H2 id="specialist">When should I see a specialist?</H2>
+      <P>
+        See a clinician if pelvic or period pain gets in the way of school, work, sex or
+        sleep. Ask for a gynecologist who often treats endometriosis if:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>the first treatments have not helped</li>
+        <li>a scan shows deep endometriosis or an ovarian cyst that may be endometriosis</li>
+        <li>you are thinking about surgery</li>
+        <li>you are having trouble getting pregnant</li>
+      </ul>
+
+      <P>
+        You may need more than one kind of help, such as a pelvic floor therapist, a
+        fertility specialist or a pain doctor. That does not mean your pain is a
+        mystery.
       </P>
     </div>
   );
