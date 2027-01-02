@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "initializedAt": null,
+  "lastRunAt": null,
+  "source": "ClinicalTrials.gov API v2",
+  "sourceDataTimestamp": null,
+  "records": [],
+  "events": [],
+  "notes": [
+    "Baseline not yet established. The first successful scheduled or manual workflow run will initialize this archive.",
+    "This is an archive of changes observed by this project, not the complete historical record of any study."
+  ]
+}
