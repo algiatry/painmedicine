@@ -77,169 +77,140 @@ export default function NeckPain() {
   return (
     <div>
       <P>
-        Seven small vertebrae hold up the head while allowing it to turn, tip,
-        and bend. Between them sit discs; behind them are paired joints; around
-        them are muscles and ligaments; through them pass the spinal cord and
-        the nerve roots serving the arms. That crowded anatomy explains both
-        why neck pain is common and why the first useful question is not
-        &ldquo;which bone is damaged?&rdquo; but &ldquo;which clinical pattern is
-        this?&rdquo;
+        Most neck pain comes from the muscles, joints and discs of the neck. It is usually not
+        dangerous, and it often gets better within weeks. Where you feel it and what comes with
+        it help show whether a nerve or the spinal cord is involved.
       </P>
 
       <KeyTakeaways
         items={[
-          <>The first useful question is <strong>which clinical pattern</strong> this is: local or non-specific, cervical radiculopathy, or myelopathy.</>,
-          <>Non-specific does not mean imagined – the pain is real while the <strong>anatomical label</strong> is less certain.</>,
-          <>Your posture is not a diagnosis, and a scan answers a clinical question rather than <strong>automatically finding the cause</strong>.</>,
-          <>The center of care is <strong>active</strong>: clear explanation, staying engaged with ordinary activity, and exercise-based rehabilitation.</>,
+          <>Pain that stays in the neck is <strong>common and rarely serious</strong>.</>,
+          <>Pain, tingling or weakness <strong>down one arm</strong> can mean an irritated nerve.</>,
+          <><strong>Clumsy hands or trouble walking</strong> can mean pressure on the spinal cord. Get checked promptly.</>,
+          <><strong>Exercise and staying active</strong> have the best support for neck pain that lasts.</>,
         ]}
       />
 
-      <H2 id="patterns">Three patterns hidden inside one phrase</H2>
+      <H2 id="patterns">What kind of neck pain do I have?</H2>
       <PatternFigure />
       <P>
-        <strong>Local or non-specific neck pain</strong> is the everyday pattern:
-        aching, stiffness, and pain changed by movement, often spreading into
-        the shoulder blade or back of the head. Several tissues may contribute,
-        but examination and imaging usually cannot name one guilty structure
-        with confidence. Non-specific does not mean imagined. It means the pain
-        is real while the anatomical label remains less certain than the
-        symptom.
-      </P>
-      <P>
-        <strong>Cervical radiculopathy</strong> is different. A nerve root is
-        irritated or compressed, usually by a disc or age-related narrowing,
-        and the loudest symptom often travels into one arm. Burning or electric
-        pain, tingling, numbness, altered reflexes, or weakness form a pattern a
-        clinician can test. Rarer but more urgent is <strong>myelopathy</strong>:
-        pressure on the spinal cord itself. Clumsy hands, dropping objects,
-        difficulty with buttons, an unsteady or stiff-legged walk, or symptoms
-        in more than one limb deserve prompt assessment.
+        <strong>Pain in the neck itself</strong> is the most common kind. Your neck may ache or
+        feel stiff, and moving may change the pain. It can spread to the shoulder blade or the
+        back of the head. Doctors often cannot point to one cause. The pain is still real.
       </P>
 
-      <H2 id="posture">Your posture is not a diagnosis</H2>
       <P>
-        Looking down at a screen can provoke symptoms, just as any position held
-        long enough can. But &ldquo;text neck&rdquo; turns a modifiable exposure into
-        a story of structural ruin. There is no single correct posture that
-        guarantees a pain-free neck, and a photograph of head position cannot
-        explain the whole condition. A more useful rule is variability: change
-        position, take movement breaks, arrange repeated tasks so they demand
-        less strain, and build the strength and tolerance to do what matters.
-      </P>
-      <P>
-        Persistent pain also changes the system receiving signals from the neck.
-        Sleep disruption, fear of movement, stress, and repeated flare-ups can
-        raise sensitivity without making the pain less physical or less real.
-        That is why long-lasting neck pain may become a{" "}
-        <Link href="/understanding-pain/types-of-pain" className={link}>
-          mixed-mechanism pain
-        </Link>{" "}
-        rather than a simple worn-part problem.
+        <strong>Nerve pain in the arm</strong> is called cervical radiculopathy. A disc or a
+        narrowed space irritates a nerve in the neck. You may feel burning or electric pain,
+        tingling, numbness or weakness in one arm. It is often worse than the neck pain.
       </P>
 
-      <H2 id="imaging">What an X-ray or MRI can, and cannot, settle</H2>
       <P>
-        A scan answers a clinical question; it does not automatically discover
-        the cause of pain. Age-related disc and joint changes are common, so
-        words such as degeneration, narrowing, and bulge must be matched to the
-        examination rather than treated as a verdict. The American College of
-        Radiology notes that plain films may be appropriate in some persistent
-        cases, while MRI is usually more useful for new or increasing
-        radiculopathy because it shows nerve roots and soft tissue.
-      </P>
-      <P>
-        Imaging becomes more important after significant trauma, with
-        progressive neurological loss, or when infection, cancer, inflammatory
-        disease, or spinal cord compression is suspected. Without those clues,
-        a scan may add alarming nouns without changing the early plan. Your
-        clinician can decide whether an image would answer a question that
-        matters now.
+        <strong>Pressure on the spinal cord</strong> is called myelopathy. It is less common and
+        more serious. Your hands may feel clumsy, buttons may be hard to do, or walking may feel
+        unsteady. Get checked promptly.
       </P>
 
-      <H2 id="red-flags">When neck pain needs urgent care</H2>
+      <H2 id="posture">Is my posture or phone to blame?</H2>
       <P>
-        Seek emergency care after major trauma, or when neck pain arrives with
-        signs of a possible stroke or arterial emergency: sudden one-sided
-        weakness or numbness, facial droop, trouble speaking, severe new
-        imbalance, loss of consciousness, or a sudden severe unfamiliar
-        headache. These symptoms should not be watched at home.
-      </P>
-      <P>
-        Prompt assessment is also warranted for new clumsy hands, trouble
-        walking, weakness affecting several limbs, or loss of bladder or bowel
-        control – a possible spinal-cord pattern. Fever, recent serious
-        infection, immune suppression, a history of cancer, unexplained weight
-        loss, or steadily worsening pain at night also change the picture.
-        Red flags are not diagnoses by themselves: a 2024 review found poor
-        agreement among guidelines and weak evidence for many individual flags.
-        They work as reasons for a clinician to investigate the whole pattern,
-        not as a checklist for self-diagnosis.
+        Probably not by itself. One study measured how far people bent their necks while texting,
+        then followed 396 of them for a year. Bending farther did not raise the chance of neck
+        pain. <strong>Poor sleep and too little activity did.</strong>
       </P>
 
-      <H2 id="treatment">How neck pain is treated today</H2>
       <P>
-        Across clinical guidelines, the center of care is active rather than
-        passive: a clear explanation, reassurance when serious disease has been
-        excluded, staying engaged with ordinary activity, and exercise-based
-        rehabilitation. Physical therapy can restore comfortable motion and
-        progressively build the neck, shoulder, and upper-back capacity that
-        work and daily life demand. Manual therapy may help some people,
-        especially when paired with exercise, but repeated short-lived relief
-        is not the same as regained function.
-      </P>
-      <P>
-        Medication may provide short-term symptom relief for selected people;
-        which class is safe depends on health history and belongs in a
-        conversation with a clinician. Psychological or multidisciplinary pain
-        care can help when sleep, fear, distress, and sensitization are keeping
-        disability high. The pain is not imaginary. These are real parts of
-        the pain system. The broader{" "}
-        <Link href="/treatments/physical-and-behavioral-therapies" className={link}>
-          physical and behavioral treatment map
-        </Link>{" "}
-        explains how these pieces fit together.
-      </P>
-      <P>
-        Procedures and surgery have narrower jobs. An injection may be discussed
-        for selected, confirmed nerve-root pain; surgery becomes a more direct
-        conversation when spinal-cord compression or progressive weakness is
-        present, or when disabling radiculopathy persists despite well-run
-        non-surgical care. Neither is a routine answer to an aching neck. The
-        goal is to match the tool to the mechanism, not escalate simply because
-        pain has lasted.
+        Any position can ache if you hold it long enough. Change position often and take breaks to
+        move. You do not need perfect posture.
       </P>
 
-      <H2 id="whats-coming">What&rsquo;s coming</H2>
       <P>
-        The most credible future is not one universal neck-pain procedure. It is
-        better matching: identifying who has a tissue-dominant, nerve-root, or
-        sensitization-heavy pattern; tracking function rather than scan language
-        alone; and using more adaptive{" "}
-        <Link href="/future-of-pain-medicine/neuromodulation" className={link}>
-          neuromodulation
-        </Link>{" "}
-        for carefully selected nerve-related pain. The{" "}
-        <Link href="/future-of-pain-medicine/pipeline" className={link}>
-          pain-treatment pipeline
-        </Link>{" "}
-        follows the new drugs and devices moving through trials.
+        When pain lasts, poor sleep, stress and fear of moving can make it worse. That does not
+        mean the pain is in your head. Learn about the{" "}
+        <Link href="/understanding-pain/types-of-pain" className={link}>types of pain</Link>.
       </P>
 
-      <H2 id="specialist">When to see a pain specialist</H2>
+      <H2 id="imaging">Do I need an X-ray or MRI?</H2>
       <P>
-        See a clinician sooner for arm weakness, persistent numbness, severe
-        radiating arm pain, trauma, or any warning signs above. When neck pain
-        remains substantially limiting after a well-run course of first-line
-        care, a{" "}
-        <Link href="/what-is-pain-medicine" className={link}>
-          pain physician
-        </Link>{" "}
-        can revisit the diagnosis, separate nerve-root or joint-mediated pain
-        from a broader persistent-pain pattern, and coordinate rehabilitation,
-        medication, and appropriately selected procedures. The aim is not a
-        more dramatic label. It is a plan that fits the pattern you actually
-        have.
+        Often not. Discs and joints change with age, and many people with worn discs have no pain.
+        A scan can show a change that is not the cause.
+      </P>
+
+      <P>
+        A scan helps when the result could change your care, such as after a serious injury, or if
+        an infection, cancer or pressure on the spinal cord is possible. For new or worsening nerve
+        pain in the arm, MRI is usually the most useful scan because it shows the nerves.
+      </P>
+
+      <H2 id="red-flags">When does neck pain need urgent care?</H2>
+      <P>
+        <strong>Call 911</strong> for neck pain after a serious injury, or with any of these:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>sudden weakness or numbness on one side</li>
+        <li>a drooping face or trouble speaking</li>
+        <li>sudden severe trouble with balance</li>
+        <li>passing out</li>
+        <li>a sudden, severe headache that is new for you</li>
+      </ul>
+
+      <P>
+        These can be signs of a stroke or a torn artery.
+      </P>
+
+      <P>
+        <strong>Go to an emergency department</strong> for new loss of bladder or bowel control.
+        It can mean pressure on the spinal cord.
+      </P>
+
+      <P>
+        <strong>Get prompt care</strong> for new clumsy hands, trouble walking, or weakness in more
+        than one limb. Also get checked soon if you have neck pain with a fever, a weak immune
+        system, a history of cancer, weight loss you cannot explain, or night pain that keeps
+        getting worse. These signs do not prove that something is wrong, but a clinician should
+        look into them.
+      </P>
+
+      <H2 id="treatment">What helps neck pain?</H2>
+      <P>
+        <strong>Staying active and exercise</strong> are the main treatments. A Cochrane review found
+        that strengthening and stretching the neck, shoulders and upper back can ease long-lasting
+        neck pain. It found no good studies of exercise for new neck pain. Hands-on therapy may also
+        help.
+      </P>
+
+      <P>
+        <strong>Medicines</strong> may ease pain for a short time. Anti-inflammatories and muscle
+        relaxants can help new neck pain. Which one is safe depends on your health, so check with a
+        pharmacist or clinician.
+      </P>
+
+      <P>
+        <strong>Support for sleep, stress and worry</strong> can help if pain has taken over your days.
+        See{" "}<Link href="/treatments/physical-and-behavioral-therapies" className={link}>physical and behavioral therapies</Link>.
+      </P>
+
+      <P>
+        <strong>Nerve pain in the arm often improves.</strong> In studies of people with a slipped disc
+        in the neck, most got much better within four to six months. An injection may bring
+        short-term relief for some. Surgery may be considered if arm pain stays severe, weakness is
+        getting worse, or the spinal cord is under pressure. For arm pain, surgery may help more at
+        first, but studies disagree about whether the benefit lasts.
+      </P>
+
+      <H2 id="whats-coming">What are researchers studying?</H2>
+      <P>
+        Researchers are testing ways to match treatment to each type of neck pain. They are also
+        studying{" "}<Link href="/future-of-pain-medicine/neuromodulation" className={link}>nerve stimulation</Link>{" "}and
+        <Link href="/future-of-pain-medicine/pipeline" className={link}>new medicines</Link>.
+      </P>
+
+      <H2 id="specialist">When should I see a specialist?</H2>
+      <P>
+        See a clinician soon for arm weakness, numbness that does not go away, or severe arm pain.
+        Ask about a{" "}<Link href="/what-is-pain-medicine" className={link}>pain specialist</Link>{" "}
+        if neck pain still limits you after you have tried exercise and other first steps. They can
+        check the cause again and help you plan what to try next.
       </P>
     </div>
   );

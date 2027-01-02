@@ -1290,39 +1290,39 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn why leaning forward may ease symptoms, how clinicians interpret MRI findings and how therapy, injections and surgery compare.",
     status: "sourced",
-    lastUpdated: "2027-01-01",
+    lastUpdated: "2027-01-02",
     answer:
-      "Lumbar spinal stenosis is narrowing around the nerves in the lower spine. It becomes a clinical condition when that narrowing produces neurogenic claudication: pain, heaviness, tingling, or weakness in the buttocks or legs brought on by standing or walking and eased by sitting or bending forward. A narrow-looking scan alone is not the disease; the symptoms and image must match.",
+      "Lumbar spinal stenosis is a narrowing around the nerves in the lower spine. It can cause pain, heaviness, tingling or weakness in the buttocks or legs when you stand or walk. Sitting or bending forward usually helps. A narrow spine on a scan is not enough for a diagnosis. Your symptoms have to match.",
     faqs: [
       {
         question: "What does spinal stenosis feel like?",
         answer:
-          "The classic pattern is neurogenic claudication: aching, burning, heaviness, tingling, numbness, or weakness in one or both buttocks and legs that builds while standing or walking. Sitting or bending forward usually settles it, which is why leaning over a shopping cart can extend walking distance. Back pain may be present, but the walking-limited leg pattern is the stronger clue.",
+          "You may feel aching, burning, heavy legs, tingling, numbness or weakness in one or both buttocks and legs when standing or walking. It usually eases when you sit or bend forward. That is why leaning on a shopping cart can help you walk farther. Doctors call this neurogenic claudication.",
       },
       {
         question: "Is spinal stenosis the same as a pinched nerve?",
         answer:
-          "They overlap but are not identical. Stenosis means space around nerves has narrowed, often at several levels. It can produce neurogenic claudication affecting both legs, or it can narrow one nerve exit and cause sciatica-like radicular pain. A person can also have substantial narrowing on MRI without symptoms, so the clinical pattern matters more than the word on the report.",
+          "Not quite. Stenosis means the space around the nerves is narrow, often in more than one place. It can cause symptoms in both legs when you walk. It can also pinch one nerve and cause pain down one leg, like sciatica. Some people have a narrow spine and no symptoms.",
       },
       {
         question: "Why does leaning forward help spinal stenosis?",
         answer:
-          "Bending forward slightly increases space in parts of the lumbar canal and takes the spine out of the extended position that commonly provokes symptoms. Sitting, cycling, or leaning on a cart can therefore quiet leg symptoms faster than simply standing still. This posture-response is useful diagnostic evidence, but it does not by itself prove the diagnosis.",
+          "Bending forward makes a little more room around the nerves in your lower back. Standing up straight does the opposite. That is why sitting, cycling or leaning on a cart can ease leg symptoms faster than standing still. This is a useful clue, but it does not prove that you have stenosis.",
       },
       {
         question: "Can exercise help lumbar spinal stenosis?",
         answer:
-          "Yes. The better-supported nonsurgical approach combines education with supervised exercise and rehabilitation, sometimes alongside manual therapy and psychologically informed care. The target is practical: greater walking capacity, leg and trunk strength, balance, and confidence. Exercise does not need to make the MRI look wider to improve what a person can do.",
+          "Yes. The best support is for a program that combines exercise, hands-on therapy and education. In one study, this helped people walk farther than exercising at home on their own. Exercise does not widen the spine, but it can help you do more.",
       },
       {
         question: "Do epidural steroid injections work for spinal stenosis?",
         answer:
-          "High-quality reviews have not found clinically important, durable benefit from adding steroid for neurogenic claudication, and a 2021 multidisciplinary guideline recommended against epidural steroid injections for this specific condition. That is different from some cases of acute disc-related radicular pain. Whether an injection fits a different pain mechanism is a discussion for a clinician.",
+          "They are not likely to help much. A 2022 review found no meaningful benefit from adding a steroid, and a 2021 guideline advised against these injections for leg symptoms from stenosis. A later review found that they may ease disability for some people, but not pain. They may help more with pain from a slipped disc.",
       },
       {
         question: "When is surgery considered for spinal stenosis?",
         answer:
-          "Decompression surgery is generally discussed when leg symptoms and walking limits remain disabling despite a well-run nonsurgical plan, and imaging matches the clinical level. Progressive weakness or cauda equina symptoms make evaluation more urgent. Fusion is a separate decision usually tied to instability or another specific reason; it is not an automatic companion to decompression.",
+          "Surgery may be an option when leg symptoms still limit your life after other care, and your scan matches them. In one trial, people assigned to surgery or physical therapy improved by about the same amount, but many in the therapy group went on to have surgery. Worsening weakness or trouble with your bladder or bowels needs emergency care. Fusion is a separate decision, so ask why you need it.",
       },
     ],
     references: [
@@ -1355,6 +1355,26 @@ export const CONDITION_ARTICLES: Article[] = [
         source: "NIH / MedlinePlus",
         title: "Spinal stenosis – patient information",
         url: "https://medlineplus.gov/spinalstenosis.html",
+      },
+      {
+        source: "Cochrane / PubMed",
+        title: "Zaina et al. – Surgical versus non-surgical treatment for lumbar spinal stenosis (2016)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/26824399/",
+      },
+      {
+        source: "NEJM / PubMed",
+        title: "Försth et al. – A Randomized, Controlled Trial of Fusion Surgery for Lumbar Spinal Stenosis (2016)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/27074066/",
+      },
+      {
+        source: "NEJM / PubMed",
+        title: "Austevoll et al. – Decompression with or without Fusion in Degenerative Lumbar Spondylolisthesis (2021)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/34347953/",
+      },
+      {
+        source: "Neurology / PubMed",
+        title: "Epidural Steroids for Cervical and Lumbar Radicular Pain and Spinal Stenosis Systematic Review Summary: Report of the AAN Guidelines Subcommittee (2025)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/39938000/",
       },
     ],
     related: [
@@ -1401,39 +1421,39 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Find out when arm symptoms can point to a nerve or spinal cord problem, when imaging helps and how clinicians approach neck pain.",
     status: "sourced",
-    lastUpdated: "2027-01-01",
+    lastUpdated: "2027-01-02",
     answer:
-      "Neck pain usually comes from the muscles, joints, discs, and other tissues that support and move the cervical spine, without one structure that can be named with certainty. Most cases are not dangerous. The important divide is between local neck pain, pain from an irritated nerve running into an arm, and rare warning signs of spinal cord, vascular, infectious, cancerous, or traumatic disease.",
+      "Most neck pain comes from the muscles, joints and discs of the neck, also called the cervical spine. It is usually not dangerous and often improves within weeks. Pain, tingling or weakness can also come from an irritated nerve running into an arm. Clumsy hands or trouble walking can mean pressure on the spinal cord and need prompt care.",
     faqs: [
       {
         question: "What causes neck pain?",
         answer:
-          "Most neck pain is non-specific or mechanical: several nearby muscles, joints, discs, and ligaments can contribute, but no single structure can be proved to be the source. A smaller group has cervical radiculopathy, where an irritated nerve root causes arm-dominant pain, tingling, numbness, or weakness. Serious causes such as fracture, infection, cancer, arterial disease, or spinal cord compression are uncommon but matter because they change the urgency of care.",
+          "Most neck pain comes from the muscles, joints, discs and ligaments of the neck. Doctors often cannot point to one cause. Sometimes a nerve in the neck is irritated, which can cause pain, tingling or weakness in one arm. Serious causes, such as a fracture, infection, cancer or pressure on the spinal cord, are uncommon.",
       },
       {
         question: "Is neck pain from bad posture or looking down at a phone?",
         answer:
-          "A sustained position can make a sensitive neck ache, but posture is not a simple verdict on tissue damage. There is no single perfect posture that prevents neck pain. More useful targets are changing position, taking movement breaks, building strength and tolerance, and adjusting a task when it repeatedly aggravates symptoms. Your posture can be one contributor without being the whole diagnosis.",
+          "Probably not by itself. In a one-year study, people who bent their necks more while texting were not more likely to get neck pain. Poor sleep and too little activity did raise the chance. Changing position often and taking breaks to move may help more than trying to hold a perfect posture.",
       },
       {
         question: "When is neck pain an emergency?",
         answer:
-          "Seek emergency care after major trauma, or for neck pain with sudden one-sided weakness, facial droop, trouble speaking, severe imbalance, loss of consciousness, or a sudden severe unfamiliar headache. Prompt assessment is also important for new clumsy hands, trouble walking, weakness in more than one limb, or loss of bladder or bowel control, which can signal spinal cord involvement. Fever, cancer history, immune suppression, unexplained weight loss, or steadily worsening night pain also deserve timely clinical evaluation.",
+          "Call 911 for neck pain after a serious injury, or with sudden weakness on one side, a drooping face, trouble speaking, severe trouble with balance, passing out, or a sudden severe headache. Go to an emergency department for new loss of bladder or bowel control. Get prompt care for clumsy hands, trouble walking, weakness in more than one limb, or neck pain with a fever.",
       },
       {
         question: "Do I need an X-ray or MRI for neck pain?",
         answer:
-          "Not automatically. Imaging is most useful when the history or examination suggests trauma, infection, cancer, progressive neurological loss, or another result that would change care. MRI is usually the most useful scan for new or worsening nerve-root symptoms because it shows nerves and other soft tissues. Scans also find age-related changes in people without symptoms, so an image must be interpreted alongside the clinical story.",
+          "Often not. Scans commonly show worn discs in people with no pain. A scan helps when the result could change your care, such as after a serious injury, or if an infection, cancer or pressure on the spinal cord is possible. MRI is usually the most useful scan for new or worsening nerve pain in the arm.",
       },
       {
         question: "What does a pinched nerve in the neck feel like?",
         answer:
-          "Cervical radiculopathy usually produces arm-dominant symptoms: sharp, electric, burning, or shooting pain from the neck or shoulder into an arm, often with tingling, numbness, altered reflexes, or weakness in a pattern linked to one nerve root. Neck pain alone does not prove a pinched nerve. New or worsening weakness deserves prompt assessment.",
+          "You may feel sharp, electric or burning pain that runs from your neck or shoulder into one arm. Tingling, numbness or weakness often comes with it. Most people with a slipped disc in the neck get much better within four to six months. Get checked soon if your arm is weak or getting weaker.",
       },
       {
         question: "What treatments help neck pain?",
         answer:
-          "Guidelines converge on education, continued activity, and exercise-based rehabilitation, with manual therapy sometimes used as one part of a broader plan. Medication may offer short-term symptom relief for selected people, but it does not replace rebuilding movement and capacity. Injections or surgery are reserved for narrower situations, especially confirmed nerve or spinal cord compression. The right mix depends on the pattern and should be discussed with a clinician.",
+          "Staying active and exercise are the main treatments. Strengthening and stretching the neck, shoulders and upper back can ease long-lasting neck pain. Hands-on therapy may also help. Medicines may bring short-term relief. Injections and surgery are mostly for nerve pain in the arm or pressure on the spinal cord.",
       },
     ],
     references: [
@@ -1466,6 +1486,31 @@ export const CONDITION_ARTICLES: Article[] = [
         source: "NIH / MedlinePlus",
         title: "Neck injuries and disorders – patient information",
         url: "https://medlineplus.gov/neckinjuriesanddisorders.html",
+      },
+      {
+        source: "Cochrane / PubMed",
+        title: "Gross et al. – Exercises for mechanical neck disorders (2015)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/25629215/",
+      },
+      {
+        source: "Braz J Phys Ther / PubMed",
+        title: "Cervical flexion posture during smartphone use was not a risk factor for neck pain, but low sleep quality and insufficient levels of physical activity were. A longitudinal investigation (2025)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/40845624/",
+      },
+      {
+        source: "Spine J / PubMed",
+        title: "The course and prognostic factors of symptomatic cervical disc herniation with radiculopathy: a systematic review of the literature (2014)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/24614255/",
+      },
+      {
+        source: "Eur J Orthop Surg Traumatol / PubMed",
+        title: "Nonsurgical versus surgical treatment for cervical radiculopathy: a systematic review and meta-analysis of randomized controlled trials (2026)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/42029974/",
+      },
+      {
+        source: "Neurology / PubMed",
+        title: "Epidural Steroids for Cervical and Lumbar Radicular Pain and Spinal Stenosis Systematic Review Summary: Report of the AAN Guidelines Subcommittee (2025)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/39938000/",
       },
     ],
     related: [
@@ -1738,34 +1783,34 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn how shared nerves and pelvic floor muscles contribute to pelvic pain, what scans can miss and how clinicians assess symptoms.",
     status: "sourced",
-    lastUpdated: "2027-01-01",
+    lastUpdated: "2027-01-02",
     answer:
-      "Chronic pelvic pain is pain below the navel lasting six months or more, in any sex. The pelvis packs bladder, bowel, reproductive organs, and a muscular floor into a small space with shared nerves, so pain usually has more than one source. In women the origin is not gynecologic in about 80% of cases, and pelvic floor muscle pain is found in most. Evaluation sorts contributors by system; treatment addresses each active one, with pelvic floor physical therapy often central.",
+      "Chronic pelvic pain is pain below the belly button that lasts six months or more. It can affect anyone, and it often has more than one cause. Tight or tender pelvic floor muscles are often involved, and scans do not show them. Pelvic floor physical therapy helps many people.",
     faqs: [
       {
         question: "What causes chronic pelvic pain?",
         answer:
-          "Usually several things at once: pelvic floor muscle pain, endometriosis, bladder pain syndrome, irritable bowel syndrome, nerve entrapment or post-surgical pain, and in men chronic prostatitis / chronic pelvic pain syndrome, which is rarely a true infection. Because these structures share nerve supply, one source sensitizes the neighbors, and long-standing pain often has two or three active contributors.",
+          "Often more than one thing. Common causes include sore pelvic floor muscles, endometriosis, bladder pain syndrome and irritable bowel syndrome. Nerve injury after surgery or childbirth is another. Men may have chronic prostatitis, also called chronic pelvic pain syndrome. These areas share nerve pathways, so pain in one can affect the others.",
       },
       {
         question: "My tests are all normal. Why do I still have pelvic pain?",
         answer:
-          "Because the most common source, the pelvic floor muscles, does not show on scans or scopes. A 2021 JAMA review found musculoskeletal pain and dysfunction in 50% to 90% of women with chronic pelvic pain, and a non-gynecologic origin in about 80%. A clinician who examines the pelvic floor for tender trigger points can find in minutes what imaging cannot.",
+          "Scans and scopes do not show muscle pain. A 2021 review found muscle and joint problems in 50% to 90% of women with chronic pelvic pain. A trained clinician can check whether your pelvic floor muscles are tight or sore. Normal tests do not mean that nothing is wrong.",
       },
       {
         question: "Does pelvic floor physical therapy work?",
         answer:
-          "For the muscle component, it has the strongest single trial in the field: in women with bladder pain syndrome and pelvic floor tenderness, targeted myofascial physical therapy produced a moderate-or-better response in 59% versus 26% with general massage. It is specific hands-on work by a trained therapist, not a Kegel handout. For a tight, painful pelvic floor, strengthening exercises can make pain worse.",
+          "It helps many people. A 2025 review of trials in women found that physical therapy using several methods lowered pain. In a trial of women with bladder pain and tender pelvic muscles, 59% felt at least moderately better, compared with 26% who had general massage. If your muscles are already tight, Kegels may not be right for you, so ask the therapist.",
       },
       {
         question: "Do men get chronic pelvic pain?",
         answer:
-          "Yes. In men it usually carries the label chronic prostatitis / chronic pelvic pain syndrome. The NIH classification reserves a true bacterial cause for a small minority; most men have the pain syndrome without infection, and repeated antibiotic courses for a culture that was never positive do not help. The UPOINT six-domain approach was developed for exactly this group.",
+          "Yes. In men it is often called chronic prostatitis or chronic pelvic pain syndrome. Most men with long-lasting symptoms do not have a bacterial infection. If tests find no infection, ask why you need more antibiotics. A clinician should also check your bladder, pelvic floor muscles and nerves.",
       },
       {
         question: "When should I see a specialist for pelvic pain?",
         answer:
-          "Promptly for fever, unexplained bleeding, blood in urine or stool, a new mass, weight loss, or sudden severe pain. For pain lasting months with a normal workup, the right next step is usually a clinician who examines the pelvic floor and thinks in domains, working with a pelvic floor physical therapist, rather than another scope or surgery.",
+          "Get emergency care for severe or worsening pelvic pain, or pain with fainting or heavy vaginal bleeding. Get urgent care for fever, vomiting, or blood in your urine or stool, or if you could be pregnant. If pain has lasted for months and tests are normal, ask for someone who checks the pelvic floor muscles and works with a pelvic floor physical therapist.",
       },
     ],
     references: [
@@ -1811,6 +1856,21 @@ export const CONDITION_ARTICLES: Article[] = [
         source: "ACOG",
         title: "Chronic Pelvic Pain – patient FAQ",
         url: "https://www.acog.org/womens-health/faqs/chronic-pelvic-pain",
+      },
+      {
+        source: "Am J Obstet Gynecol / PubMed",
+        title: "Effectiveness of nonpharmacological conservative therapies for chronic pelvic pain in women: a systematic review and meta-analysis (2025)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/39142363/",
+      },
+      {
+        source: "The Lancet / PubMed",
+        title: "Gabapentin for chronic pelvic pain in women (GaPP2): a multicentre, randomised, double-blind, placebo-controlled trial (2020)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/32979978/",
+      },
+      {
+        source: "J Urol / PubMed",
+        title: "Male Chronic Pelvic Pain: AUA Guideline: Part II Treatment of Chronic Prostatitis/Chronic Pelvic Pain Syndrome (2025)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/40243102/",
       },
     ],
     related: [
@@ -1962,39 +2022,39 @@ export const CONDITION_ARTICLES: Article[] = [
     description:
       "Learn about rotator cuff pain, frozen shoulder and urgent warning signs. Compare what trials found for cortisone shots and exercise therapy.",
     status: "sourced",
-    lastUpdated: "2027-01-01",
+    lastUpdated: "2027-01-02",
     answer:
-      "Most shoulder pain comes from the rotator cuff tendons and bursa under the shoulder's bony roof, from a stiff joint capsule (frozen shoulder), or from worn joint surfaces; some is referred from the neck. It is rarely dangerous. A cortisone shot tends to ease pain faster; exercise therapy tends to hold better over a year. Trauma, deformity, fever, or chest symptoms need urgent care.",
+      "Most shoulder pain comes from the tendons and cushion under the bone at the top of the shoulder. Other causes include frozen shoulder, arthritis and nerves in the neck. It is rarely dangerous. A cortisone shot may help sooner, while exercise may help more later. Call 911 if shoulder pain comes with chest pressure or trouble breathing.",
     faqs: [
       {
         question: "What causes shoulder pain?",
         answer:
-          "The most common source is the subacromial space, where the rotator cuff tendons and a cushioning bursa pass under the bony acromion; labels such as tendinopathy, impingement, and bursitis overlap and describe the same region. Other causes are frozen shoulder (a tight, inflamed joint capsule), osteoarthritis of the joint surfaces, instability after a dislocation, and pain referred from a nerve root in the neck. Rarely, the heart, lungs, or abdomen refer pain to the shoulder, which is why clinicians ask about chest and breathing symptoms.",
+          "The most common cause is soreness in the rotator cuff tendons and the cushion next to them, called the bursa. It may be called impingement, bursitis or tendinopathy. Other causes are frozen shoulder, arthritis, a shoulder that slips out of place, and a nerve in the neck. Less often, the pain comes from the heart, a lung or the gallbladder.",
       },
       {
         question: "Is a cortisone shot or physical therapy better for shoulder pain?",
         answer:
-          "It depends on what you need from the next few weeks versus the next year. In a one-year pragmatic trial in general practice, people given a corticosteroid injection improved more by six weeks, while people who completed twelve sessions of exercise therapy were doing better at six, nine, and twelve months, with wide uncertainty around the size of the difference. The larger GRASP trial found no long-term benefit from adding an injection. The summary is faster versus more durable, and the evidence cannot yet say who should start with which; that is a decision to make with your clinician.",
+          "A shot may help sooner, and exercise may help more later. In a trial of 200 people, the shot group was doing better at six weeks, and the exercise group was doing better from six months to a year. A larger trial found that several exercise sessions worked no better than one session of good advice. The choice may depend on how soon you need relief.",
       },
       {
         question: "How long does a cortisone shot last in the shoulder?",
         answer:
-          "Trials show the advantage of a corticosteroid injection is clearest in the first several weeks and then fades. In the SIX-Shoulder Study the injection group was ahead at six weeks but behind the exercise group from six months onward, and in the GRASP trial an injection added no benefit when measured over a year. How long any one person feels relief varies, and repeated injections carry their own cautions, so timing and number are questions for your clinician.",
+          "The benefit is clearest in the first weeks, then it fades. In one trial, the shot group was ahead at six weeks but behind the exercise group from six months. In another, a shot helped a little at eight weeks but not over a year. Repeated shots have risks, so ask your clinician how many are safe for you.",
       },
       {
         question: "Do I need an MRI for shoulder pain?",
         answer:
-          "Usually not at first. The American College of Radiology does not recommend early imaging for non-traumatic shoulder pain without suspicious features, because scans find changes that are common in pain-free shoulders: in a population screening study, about one in five adults had a full-thickness rotator cuff tear and two-thirds of those tears caused no symptoms, with tears far more common after sixty. Imaging becomes useful after significant trauma, when a dislocation, fracture, infection, or cancer is suspected, when the diagnosis is unclear, or when surgery is being planned.",
+          "Usually not at first, unless you had an injury or have a warning sign. Scans often show changes that are not the cause of the pain. In one study, about 1 in 5 people had a full rotator cuff tear, and about two-thirds of those tears caused no symptoms. If you need a test, an X-ray is often the first one.",
       },
       {
         question: "What is a frozen shoulder?",
         answer:
-          "Frozen shoulder, or adhesive capsulitis, is inflammation and thickening of the joint capsule that makes the shoulder painful and then stiff in every direction, even when someone else moves the arm. It is more common in middle age and in people with diabetes, and symptoms can last months or years. The old teaching that it passes through three phases and fully resolves on its own is not well supported by a 2017 systematic review, so it is worth an active plan; a joint injection for the painful phase and movement work afterwards are commonly discussed with a clinician.",
+          "The lining of the joint becomes thick and tight. The shoulder hurts, then gets stiff in every direction. It is more common in middle age and in people with diabetes, and it can last for months or years. It does not always go away completely by itself. A steroid shot into the joint can ease pain in the first weeks, and exercise can help with movement.",
       },
       {
         question: "When is shoulder pain serious?",
         answer:
-          "Seek emergency care if shoulder pain comes with chest pressure, breathlessness, sweating, or nausea, because the heart can refer pain to the shoulder. Get urgent help after a fall or accident if you cannot move the arm, the shoulder has changed shape or is badly swollen, or the hand is numb, cold, or pale. A hot, swollen shoulder with fever, severe new pain in both shoulders, steadily worsening night pain with weight loss or a cancer history, or weakness and pins and needles that do not settle also need prompt assessment.",
+          "Call 911 for shoulder pain with chest pressure, trouble breathing, sweating or nausea. Get emergency care after a fall if you cannot move your arm, your shoulder has changed shape, or your hand is numb, cold or pale. Get prompt care for a hot, swollen shoulder with fever, new severe pain in both shoulders, or night pain with weight loss or a history of cancer.",
       },
     ],
     references: [
@@ -2048,6 +2108,11 @@ export const CONDITION_ARTICLES: Article[] = [
         source: "NIH / MedlinePlus",
         title: "Shoulder injuries and disorders – patient information",
         url: "https://medlineplus.gov/shoulderinjuriesanddisorders.html",
+      },
+      {
+        source: "JAMA Network Open / PubMed",
+        title: "Comparison of Treatments for Frozen Shoulder: A Systematic Review and Meta-analysis (2020)",
+        url: "https://pubmed.ncbi.nlm.nih.gov/33326025/",
       },
     ],
     related: [

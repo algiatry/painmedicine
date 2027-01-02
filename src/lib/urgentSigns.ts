@@ -41,8 +41,8 @@ export const URGENT_SIGNS: Record<string, UrgentSigns> = {
     section: "urgent",
   },
   "neck-pain": {
-    now: "Call 911 for neck pain after major trauma, or with sudden one-sided weakness or numbness, a drooping face, trouble speaking, severe new imbalance, loss of consciousness, or a sudden severe headache.",
-    soon: "Get prompt care for new clumsy hands, trouble walking, weakness in several limbs, or loss of bladder or bowel control.",
+    now: "Call 911 for neck pain after major trauma, or with sudden one-sided weakness or numbness, a drooping face, trouble speaking, severe new imbalance, loss of consciousness, or a sudden severe headache. Go to an emergency department for new loss of bladder or bowel control.",
+    soon: "Get prompt care for new clumsy hands, trouble walking, or weakness in several limbs.",
     section: "red-flags",
   },
   "shoulder-pain": {

@@ -21,147 +21,152 @@ export default function SpinalStenosis() {
   return (
     <div>
       <P>
-        Spinal stenosis literally means a narrowing of space in the spine. In
-        the lower back, discs can lose height, facet joints can enlarge, and
-        ligaments can thicken as the spine ages. Those changes may crowd the
-        nerve roots, but the scan is only half the story. Many people have a
-        narrow-looking canal without the walking-limited leg symptoms that make
-        stenosis a clinical condition.
+        Lumbar spinal stenosis means that the space around the nerves in the lower back
+        has become narrow. This often comes with age, as discs shrink and joints and
+        ligaments thicken. Many people have a narrow spine on a scan and no symptoms.
       </P>
 
       <KeyTakeaways
         items={[
-          <>The signature is <strong>neurogenic claudication</strong>: leg or buttock symptoms that build with standing or walking and ease with sitting or bending forward.</>,
-          <>A narrow MRI is not the diagnosis – <strong>anatomical narrowing and the matching symptom pattern</strong> must line up.</>,
-          <>The strongest nonsurgical evidence supports a <strong>multimodal rehabilitation plan</strong>.</>,
-          <>Decompression is generally considered when walking and daily function remain <strong>severely limited</strong> after a well-run nonsurgical plan and the imaging matches the symptoms.</>,
+          <>The main sign is <strong>leg or buttock pain when you stand or walk</strong> that eases when you sit or bend forward.</>,
+          <>A <strong>narrow spine on an MRI</strong> is not enough for a diagnosis. Your symptoms have to match.</>,
+          <>The best-supported care without surgery is <strong>exercise, hands-on therapy and education together</strong>.</>,
+          <><strong>New numbness in the groin</strong>, trouble passing urine, or new loss of bladder or bowel control is an emergency.</>,
         ]}
       />
 
-      <H2 id="claudication">The shopping-cart sign</H2>
+      <H2 id="claudication">What does spinal stenosis feel like?</H2>
       <PostureFigure />
       <P>
-        The signature is <strong>neurogenic claudication</strong>: pain,
-        heaviness, tingling, numbness, or weakness in the buttocks or legs that
-        builds with standing or walking. Sitting or bending forward brings
-        relief. People often discover this before they know its name – they can
-        walk farther leaning over a shopping cart, ride a bicycle more easily
-        than they can stroll, or recover by sitting rather than merely standing
-        still.
-      </P>
-      <P>
-        That posture response separates stenosis from several look-alikes.
-        Circulation-related claudication also hurts with walking, but relief is
-        tied more closely to stopping exertion and pulses may be reduced.
-        Hip disease, peripheral neuropathy, and a single irritated nerve root can
-        overlap. A clinician uses the exact pattern, a neurological and vascular
-        examination, and then imaging when it will confirm or change the plan.
+        You may feel pain, heaviness, tingling, numbness or weakness in your buttocks or
+        legs. It builds as you stand or walk. It eases when you sit or bend forward.
+        Doctors call this <strong>neurogenic claudication</strong>.
       </P>
 
-      <H2 id="scan">A narrow MRI is not the diagnosis</H2>
       <P>
-        MRI shows the canal, nerve exits, discs, and ligaments, but measurements
-        of narrowing correlate imperfectly with what a person feels or can do.
-        Clinical guidance therefore requires two things to line up: anatomical
-        narrowing and the matching symptom pattern. Treating the report instead
-        of the person risks turning a common age-related image into an illness
-        it is not causing.
-      </P>
-      <P>
-        Imaging matters when symptoms fit, especially if a procedure or surgery
-        is being considered. It also helps identify another cause when weakness
-        is progressing or the story is atypical. But it cannot measure pain or
-        walking tolerance, and it does not decide by itself whether treatment
-        should be conservative or surgical.
+        You may notice that you can walk farther while leaning on a shopping cart. Riding
+        a bike may be easier than walking.
       </P>
 
-      <H2 id="why-it-hurts">Why standing and walking bring it on</H2>
       <P>
-        Extending the lower back, the posture used in upright standing, tends
-        to reduce space around already crowded nerves. Walking also raises the
-        nerves&rsquo; demand for blood flow. The leading explanation combines
-        mechanical crowding with impaired circulation around the nerve roots,
-        which helps explain why symptoms build over distance and ease with
-        flexion. This is nerve-related pain, but not always the sharp one-root
-        line seen in{" "}
-        <Link href="/conditions/sciatica" className={link}>
-          classic sciatica
-        </Link>
-        . It may feel diffuse, heavy, weak, or bilateral.
+        Poor blood flow in the legs can also cause pain with walking. That pain tends to ease
+        when you stop, even if you stay standing. Hip problems and nerve damage can feel
+        similar too. A clinician can check your pulses, strength and reflexes to help tell
+        them apart.
       </P>
 
-      <H2 id="treatment">How lumbar spinal stenosis is treated today</H2>
+      <H2 id="scan">Does a narrow spine on an MRI mean I have it?</H2>
       <P>
-        The strongest nonsurgical evidence supports a multimodal rehabilitation
-        plan: education, supervised exercise, progressive walking or aerobic
-        training in tolerable positions, and sometimes manual therapy. Programs
-        also work on leg and trunk strength, balance, pacing, and confidence.
-        The goal is not to widen an MRI through exercise. It is to widen the
-        person&rsquo;s world – farther walking, steadier movement, and less
-        disruption from symptoms.
-      </P>
-      <P>
-        Medication evidence is thinner than many people expect. Choices depend
-        on other health conditions and should be discussed with a clinician. A
-        multidisciplinary 2021 guideline recommended against several commonly
-        used drugs for stenosis-related neurogenic claudication because benefit
-        was absent or uncertain, and recommended against epidural steroid
-        injections. An updated systematic review likewise found that adding
-        steroid did not produce clinically important improvement. That evidence
-        concerns stenosis with neurogenic claudication; another diagnosed pain
-        mechanism may lead to a different conversation.
+        Not by itself. In research on adults 55 and older with <strong>no symptoms</strong>,
+        21% to 30% had moderate narrowing on a scan. An MRI cannot show how much pain you have or how
+        far you can walk.
       </P>
 
-      <H2 id="surgery">What decompression surgery can, and cannot, promise</H2>
       <P>
-        Decompression removes bone or ligament that is crowding the nerves. It
-        is generally considered when walking and daily function remain severely
-        limited after a well-run nonsurgical plan and the imaging matches the
-        symptoms. Trials show that both surgery and structured physical therapy
-        can improve function, while comparisons are complicated by people
-        crossing from one treatment group to the other. Surgery may offer more
-        relief for selected patients, but it carries operative risks and does
-        not erase every source of back or leg pain.
-      </P>
-      <P>
-        Fusion is not synonymous with decompression. It adds stabilization and
-        its own risks, recovery burden, and cost; the decision usually depends
-        on instability, deformity, spondylolisthesis, or another specific
-        surgical reason. Asking &ldquo;why fusion in my case?&rdquo; is a reasonable
-        part of shared decision-making.
+        A scan helps most when your symptoms fit and the result could change your care, such
+        as when you are thinking about surgery. It can also look for another cause if
+        weakness is getting worse.
       </P>
 
-      <H2 id="urgent">When to seek urgent care</H2>
+      <H2 id="why-it-hurts">Why does standing and walking hurt?</H2>
       <P>
-        Slowly limited walking is different from sudden neurological loss. Go to an
-        emergency department immediately for worsening leg weakness, new numbness in
-        the groin or inner thighs, inability to urinate, or new loss of bladder
-        or bowel control. These can signal cauda equina compression, an
-        emergency. Falls, new major balance problems, fever with back pain, or
-        symptoms after significant trauma also warrant prompt evaluation.
+        Standing up straight can leave even less room around the nerves. Walking also makes
+        the nerves need more blood. Experts think that both play a part. Bending forward makes
+        more room, so symptoms ease.
       </P>
 
-      <H2 id="whats-coming">What&rsquo;s coming</H2>
       <P>
-        The useful frontier is better selection, not simply smaller incisions:
-        identifying which symptom and imaging patterns truly respond to
-        decompression, which patients improve with targeted rehabilitation, and
-        when fusion adds value rather than complexity. Less-invasive procedures
-        and adaptive{" "}
-        <Link href="/future-of-pain-medicine/neuromodulation" className={link}>
-          neuromodulation
-        </Link>{" "}
-        continue to evolve, but each needs comparison against good rehabilitation
-        and standard decompression, not just against doing nothing.
+        This is different from{" "}
+        <Link href="/conditions/sciatica" className={link}>sciatica</Link>, which usually affects one leg. Stenosis often affects both.
+      </P>
+
+      <H2 id="treatment">What helps without surgery?</H2>
+      <P>
+        A 2022 review found the best support for combining <strong>exercise, hands-on therapy
+        and education</strong>. In one program, people could walk farther than those who
+        exercised at home on their own. Exercise will not widen the spine, but it can help you
+        do more.
+      </P>
+
+      <P>
+        <strong>Medicines have little support</strong> for this kind of leg pain. A 2021
+        guideline advised against using these for it:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>anti-inflammatories and acetaminophen</li>
+        <li>muscle relaxants</li>
+        <li>gabapentin and pregabalin</li>
+        <li>opioids</li>
+      </ul>
+
+      <P>
+        It said that some antidepressants used for nerve pain could be tried, but the evidence
+        was very weak. You may take one of these medicines for another reason. Do not stop a
+        prescribed medicine without talking to your clinician.
+      </P>
+
+      <P>
+        <strong>Epidural steroid injections</strong> are not likely to help much. The 2022 review
+        found no meaningful benefit from adding a steroid, and the 2021 guideline advised against
+        them. A later review found that they may ease disability for some people, but not pain.
+        Read more about{" "}
+        <Link href="/treatments/epidural-steroid-injections" className={link}>epidural steroid injections</Link>.
+      </P>
+
+      <H2 id="surgery">When is surgery considered?</H2>
+      <P>
+        Surgery may be an option when leg symptoms still limit your life after other care, and
+        your scan matches them. <strong>Decompression</strong> removes bone or ligament that is
+        pressing on the nerves.
+      </P>
+
+      <P>
+        In one trial of 169 people, those assigned to surgery and those assigned to physical
+        therapy improved by about the same amount after two years. But more than half of the
+        therapy group chose to have surgery during that time, so the result is hard to read. A
+        2016 Cochrane review could not say with confidence which is better. Surgery also has
+        more risk of side effects.
+      </P>
+
+      <P>
+        <strong>Fusion</strong> joins bones in the spine together. It is a separate decision. In two
+        trials, adding fusion to decompression did not lead to better results after two years,
+        even when one bone had slipped forward. If you are offered fusion, ask why you need it.
+      </P>
+
+      <H2 id="urgent">When should I get urgent care?</H2>
+      <P>
+        Go to an emergency department right away for:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>leg weakness that is getting worse</li>
+        <li>new numbness in your groin or inner thighs</li>
+        <li>trouble passing urine, or new loss of bladder or bowel control</li>
+      </ul>
+
+      <P>
+        These can be signs of pressure on the nerves at the base of the spine, called cauda
+        equina syndrome. Get prompt care for falls, new major balance problems, fever with
+        back pain, or symptoms after a serious injury.
+      </P>
+
+      <H2 id="whats-coming">What are researchers studying?</H2>
+      <P>
+        Researchers want to know which people do well with therapy and which do better with
+        surgery. They are also testing smaller operations and{" "}
+        <Link href="/future-of-pain-medicine/neuromodulation" className={link}>nerve stimulation</Link>.
       </P>
 
       <H2 id="visit-questions">What should I tell my clinician?</H2>
       <P>
-        For a routine visit, give an example from your day.
-        “My legs feel heavy after five minutes of walking. Sitting down helps, and leaning on a shopping cart lets me walk farther.”
-        A <Link className={link} href="/pain-diary">weekly pain diary</Link>{" "}
+        Give an example from your day, such as: “My legs feel heavy after five minutes of
+        walking. Sitting down helps, and leaning on a shopping cart lets me walk farther.”
+        A{" "}<Link href="/pain-diary" className={link}>weekly pain diary</Link>{" "}
         can help you remember what changed.
       </P>
+
       <VisitQuestions questions={[
         "Could something besides spinal narrowing explain my walking limits?",
         "Do my symptoms and exam match the findings on my scan?",
@@ -170,15 +175,11 @@ export default function SpinalStenosis() {
         "What are the risks and recovery time for each option?",
       ]} />
 
-      <H2 id="specialist">When to see a specialist</H2>
+      <H2 id="specialist">When should I see a specialist?</H2>
       <P>
-        If leg symptoms repeatedly stop you from standing or walking, especially
-        with weakness, numbness, or falls, a clinical evaluation is worthwhile.
-        A pain or spine specialist can test whether the pattern is truly
-        stenosis, make sure the MRI matches it, and coordinate rehabilitation
-        before weighing procedures or surgery. The question is not how narrow
-        the canal looks. It is which option offers the most function for the
-        least burden in your specific case.
+        Ask for a visit if leg symptoms often stop you from standing or walking. A pain or spine
+        specialist can check whether stenosis is the cause and whether your scan matches. They
+        can also help you compare therapy and surgery.
       </P>
     </div>
   );

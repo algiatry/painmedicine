@@ -242,221 +242,152 @@ export default function ShoulderPain() {
   return (
     <div>
       <P>
-        The shoulder trades stability for range. A large ball sits against a
-        shallow socket, held in place less by bone than by a cuff of four
-        tendons, a capsule, and the muscles around them. That design lets you
-        reach overhead and behind your back, and it is why the tissues that do
-        the steering are the ones that most often hurt. Shoulder pain is the
-        third most common musculoskeletal reason people see a primary-care
-        clinician, and most of it is not dangerous.
+        Your shoulder moves more freely than any other joint. Muscles and tendons, more than bone, hold
+        it in place. Most shoulder pain comes from these soft tissues. It is usually not dangerous, but
+        it can take months to settle.
       </P>
 
       <KeyTakeaways
         items={[
-          <>Shoulder pain is the <strong>third most common</strong> musculoskeletal reason people see a primary-care clinician, and most of it is not dangerous.</>,
-          <>An injection buys <strong>speed</strong>; structured exercise or good advice tends to <strong>hold</strong>.</>,
-          <>Rotator cuff tears are common without symptoms – <strong>two-thirds</strong> of those found in one village screening caused no symptoms at all.</>,
-          <>Chest pressure, breathlessness, or sweating with shoulder pain needs <strong>emergency care</strong>, because the heart can refer pain here.</>,
+          <>A cortisone shot may <strong>help sooner</strong>. Exercise or good advice may do <strong>as well or better</strong> over a year.</>,
+          <>Tears in the rotator cuff are common with age. In one study, <strong>about two-thirds</strong> caused no pain.</>,
+          <>Surgery to make more room under the shoulder bone works <strong>no better than placebo surgery</strong>.</>,
+          <><strong>Call 911</strong> for shoulder pain with chest pressure, trouble breathing, sweating or nausea.</>,
         ]}
       />
 
-      <H2 id="what-hurts">What can hurt in a shoulder</H2>
+      <H2 id="what-hurts">What can cause shoulder pain?</H2>
       <ShoulderFigure />
       <P>
-        <strong>Subacromial pain</strong> is the most frequent source. The
-        rotator cuff tendons and a thin cushion called the bursa pass through a
-        narrow space under a bony roof, the acromion. Pain here is often felt on
-        the outside of the upper arm, worse when reaching up or lying on that
-        side. Older labels (rotator cuff tendinopathy, impingement, bursitis,
-        partial tear) overlap so much that a 2026 review in JAMA Internal
-        Medicine suggests the plainer term, subacromial pain, for all of them.
-      </P>
-      <P>
-        <strong>Frozen shoulder</strong> (adhesive capsulitis) is different: the
-        joint capsule itself becomes inflamed, thickened, and tight. Pain comes
-        first, often worst at night, and then stiffness that limits movement in
-        every direction, even when someone else moves the arm for you. It is
-        more common in people with diabetes and in middle age.{" "}
-        <strong>Osteoarthritis</strong> of the shoulder joint wears the
-        cartilage surfaces and tends to cause a deep, grinding ache with
-        stiffness. <strong>Instability</strong> – a shoulder that has
-        dislocated or feels as if it might – follows injury or very loose
-        joints and matters more in younger people.
-      </P>
-      <P>
-        Finally, some shoulder pain does not start in the shoulder.{" "}
-        <strong>Referred pain</strong> from an irritated nerve root in the
-        neck, and more rarely from the heart, the diaphragm, the top of a lung,
-        or the gallbladder, can be felt around the shoulder. A clinician asks
-        about neck movement, tingling, breathlessness, and chest symptoms for
-        exactly this reason; our{" "}
-        <Link href="/conditions/neck-pain" className={link}>
-          neck pain
-        </Link>{" "}
-        page explains the nerve-root pattern.
+        <strong>Subacromial pain</strong> is the most common kind. It comes from the tendons and
+        cushion under the bone at the top of your shoulder. You may feel it on the outside of your
+        upper arm, when you reach up or lie on that side. It is also called impingement, bursitis or
+        rotator cuff tendinopathy.
       </P>
 
-      <H2 id="why-it-hurts">Why it hurts</H2>
       <P>
-        Tendons are living tissue that adapts to load. When the load changes
-        faster than the tendon can (a new sport, a season of overhead work, a
-        fall, or simply years of use) the tendon and the bursa beside it become
-        sensitive and sore. Pain then changes how you move: the arm is held
-        close, the shoulder blade stops gliding, and the tissues are asked to
-        work in a position they tolerate badly. That loop, more than any single
-        structural flaw, is what most shoulder treatment tries to interrupt.
-      </P>
-      <P>
-        Persistent shoulder pain also changes the system receiving the signal.
-        Broken sleep, worry about damage, and repeated flare-ups can raise
-        sensitivity so the shoulder hurts with less provocation. That is a
-        normal property of the{" "}
-        <Link href="/understanding-pain/how-pain-works" className={link}>
-          pain system
-        </Link>
-        , not a sign that the pain is imagined. You are not imagining your pain.
-        It is a reason to treat sleep, confidence, and movement together with
-        the tendon.
+        <strong>Frozen shoulder</strong> makes the lining of the joint thick and tight. Pain often
+        comes first, then stiffness in every direction. It is more common in middle age and in people
+        with diabetes.
       </P>
 
-      <H2 id="injection-vs-rehab">Cortisone shot or exercise: fast versus durable</H2>
+      <P>
+        <strong>Osteoarthritis</strong> can cause a deep ache and stiffness. <strong>An unstable
+        shoulder</strong> may slip or feel loose, often after it has been dislocated.
+      </P>
+
+      <P>
+        <strong>Pain from somewhere else</strong> can show up in the shoulder. A nerve in the neck is
+        one cause. See our{" "}<Link href="/conditions/neck-pain" className={link}>neck pain guide</Link>. Less often, it is the heart, a
+        lung or the gallbladder.
+      </P>
+
+      <H2 id="why-it-hurts">Why does my shoulder hurt?</H2>
+      <P>
+        Tendons can get sore when you do more than they are used to. This can happen with a new sport,
+        a lot of overhead work or a fall. Sometimes there is no clear reason.
+      </P>
+
+      <P>
+        Poor sleep and worry can make pain worse. That is how the{" "}
+        <Link href="/understanding-pain/how-pain-works" className={link}>pain system</Link>{" "}works. It does not mean you are imagining it. See
+        <Link href="/understanding-pain/pain-and-sleep#tonight" className={link}>what to try when pain wakes you at night</Link>.
+      </P>
+
+      <H2 id="injection-vs-rehab">Is a cortisone shot or exercise better?</H2>
       <TradeoffFigure />
       <P>
-        Both options sit in current guidelines, and both are reasonable. What
-        the evidence can now describe is the shape of each. In the SIX-Shoulder
-        Study, a pragmatic one-year trial run in Dutch general practice, 183
-        people with a new episode of shoulder pain were randomly assigned to a
-        single corticosteroid injection or to twelve sessions of
-        physiotherapist-led exercise. At six weeks the injection group had
-        improved more. At six, nine, and twelve months the exercise group was
-        doing better on pain and function, though the confidence intervals were
-        wide and the authors call the result an indication rather than a
-        verdict. Side effects were reported more often with exercise (mostly
-        temporary soreness) than with injection.
-      </P>
-      <P>
-        The larger UK GRASP trial, 708 people with rotator cuff disorders,
-        looked at the same question from another angle. A progressive exercise
-        programme was not better over a year than a single best-practice advice
-        session with a physiotherapist, and adding a subacromial corticosteroid
-        injection brought no long-term benefit. Read together, the two trials
-        say something honest: an injection buys speed, structured exercise or
-        good advice tends to hold, and the evidence cannot yet say which person
-        should start with which. That is a conversation for you and your
-        clinician, weighing how much the next few weeks matter against the
-        longer run. The site&rsquo;s{" "}
-        <Link href="/treatments/comparing-your-options" className={link}>
-          comparing your options
-        </Link>{" "}
-        page describes the same trade-off across other treatments.
+        A shot may help sooner. Exercise may help more later, but studies disagree.
       </P>
 
-      <H2 id="other-treatments">The rest of the ladder</H2>
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li><strong>A Dutch trial of 200 people</strong> compared one shot with 12 sessions of exercise. The shot group was doing better at six weeks. The exercise group was doing better at 6, 9 and 12 months. The size of the difference is uncertain.</li>
+        <li><strong>A UK trial of 708 people</strong> with rotator cuff pain found that up to six exercise sessions worked no better over a year than one session of good advice. Adding a shot helped a little at eight weeks, but not over the year.</li>
+      </ul>
+
       <P>
-        For most non-traumatic shoulder pain, first-line care is the same
-        whatever the label: an explanation of what is going on, reassurance
-        that the natural history is usually favourable, keeping the arm moving
-        within tolerable limits, and adjusting the activity that keeps setting
-        it off. Short-term pain relief with over-the-counter medicines may be
-        discussed with a clinician or pharmacist; our{" "}
-        <Link href="/treatments/medications-for-pain" className={link}>
-          medications for pain
-        </Link>{" "}
-        page describes the classes without prescribing. Frozen shoulder is
-        managed somewhat differently – a corticosteroid injection into the
-        joint may be used for the painful early phase, with movement work
-        afterwards, and a 2017 systematic review found the old idea that it
-        reliably resolves on its own in three phases is not well supported, so
-        it deserves a plan rather than waiting it out.
-      </P>
-      <P>
-        Surgery has a narrower place than it once had. The Cochrane review of
-        subacromial decompression and the UK CSAW trial, which compared the
-        operation with placebo surgery, found no meaningful benefit over sham
-        surgery for subacromial pain at one year – high-certainty evidence that
-        has moved the operation to the margins. Surgery remains a real
-        conversation for traumatic full-thickness tears, recurrent instability,
-        advanced osteoarthritis, and selected frozen shoulders that have not
-        responded. The{" "}
-        <Link href="/treatments/interventional-procedures" className={link}>
-          interventional procedures
-        </Link>{" "}
-        page covers how injections and operations are selected.
+        So the choice may depend on how soon you need relief. Talk it over with your clinician. You can
+        also{" "}<Link href="/treatments/comparing-your-options" className={link}>compare your options</Link>.
       </P>
 
-      <H2 id="imaging">What a scan can, and cannot, settle</H2>
+      <H2 id="other-treatments">What else can help?</H2>
       <P>
-        The American College of Radiology does not recommend early imaging for
-        non-traumatic shoulder pain unless there are suspicious features. The
-        reason is in the data: when researchers scanned both shoulders of 664
-        people in one Japanese village, about one in five had a full-thickness
-        rotator cuff tear, and two-thirds of those tears caused no symptoms at
-        all. Tears were present in a quarter of people in their seventies and
-        more than a third in their eighties. A tear on an MRI of a painful
-        shoulder over sixty may be the cause, a bystander, or a finding that was
-        there years before the pain.
-      </P>
-      <P>
-        Imaging earns its place after significant trauma, when a dislocation or
-        fracture is suspected, when a frozen shoulder or arthritis diagnosis is
-        unclear, when surgery is being planned, or when fever, weight loss, or a
-        cancer history raise concern. An X-ray shows bone and arthritis;
-        ultrasound and MRI show tendons and the bursa. Your clinician can decide
-        whether a scan would answer a question that matters to the plan now.
-      </P>
-
-      <H2 id="red-flags">When shoulder pain needs urgent care</H2>
-      <P>
-        Seek emergency care if shoulder pain comes with chest pressure,
-        breathlessness, sweating, or nausea, especially pain in the left
-        shoulder or arm that starts with exertion, because the heart can refer
-        pain here. Go urgently after a fall or accident if you cannot move the
-        arm, the shoulder has changed shape or is badly swollen, or there is
-        numbness or a cold, pale hand, which can mean a fracture, dislocation,
-        or a blood-vessel or nerve injury.
-      </P>
-      <P>
-        Prompt assessment also matters for a hot, red, swollen shoulder with
-        fever or feeling unwell (possible infection), for severe pain in both
-        shoulders that arrived over days in someone over fifty (possible
-        inflammatory disease), for steadily worsening pain at night with weight
-        loss or a cancer history, and for pins and needles or weakness that do
-        not settle. None of these is a diagnosis on its own; they are reasons
-        for a clinician to look at the whole picture quickly rather than wait.
-      </P>
-
-      <H2 id="whats-coming">What&rsquo;s coming</H2>
-      <P>
-        The open question is not whether exercise or injection works but for
-        whom. Programmes such as the UK&rsquo;s PANDA-S project are building
-        prognostic tools to predict which shoulders settle quickly and which
-        need more help from the start. Better matching, rather than a new
-        operation, is the likeliest advance. The{" "}
-        <Link href="/future-of-pain-medicine/precision-pain-medicine" className={link}>
-          precision pain medicine
-        </Link>{" "}
-        page follows that work across conditions.
+        For most shoulder pain that did not start with an injury, the first steps are the same. Keep
+        moving your arm as much as you comfortably can. Cut back on what sets off the pain, but do not
+        stop using your shoulder. A pharmacist can help you choose a{" "}
+        <Link href="/treatments/medications-for-pain" className={link}>pain medicine</Link>{" "}that is safe for you.
       </P>
 
       <P>
-        <Link className={link} href="/understanding-pain/pain-and-sleep#tonight">What to try when pain wakes you at night</Link>
+        <strong>Frozen shoulder</strong> may need a different plan. In a 2020 review, a steroid shot into
+        the joint eased pain more than no treatment or physical therapy in the first 12 weeks. You may
+        hear that frozen shoulder always goes away by itself. A 2017 review did not support that. Without
+        treatment, people improved but not completely.
       </P>
 
-      <H2 id="specialist">When to see a specialist</H2>
       <P>
-        See a clinician sooner for the warning signs above, for pain after
-        injury, for a shoulder that is getting steadily stiffer, or for pain
-        that is not improving after a few weeks of sensible self-care. When
-        shoulder pain remains limiting after a well-run course of first-line
-        care, a physiotherapist, a musculoskeletal or sports physician, or a{" "}
-        <Link href="/what-is-pain-medicine" className={link}>
-          pain physician
-        </Link>{" "}
-        can revisit the diagnosis, separate shoulder-origin pain from neck or
-        referred pain, and help you choose between speed and durability with
-        your own life in view. An orthopaedic surgeon becomes the right call
-        when a tear after trauma, instability, or advanced arthritis is on the
-        table.
+        <strong>Surgery</strong> is not often needed. An operation to make more room under the bone,
+        called decompression, works no better than placebo surgery for pain or movement. Surgery may
+        still be discussed for a large tear after an injury, a shoulder that keeps slipping out, or
+        severe arthritis.
+      </P>
+
+      <H2 id="imaging">Do I need a scan?</H2>
+      <P>
+        Usually not at first, if there was no injury or warning sign. A 2026 review advised against early
+        scans because they often show changes that are not the cause of the pain.
+      </P>
+
+      <P>
+        In one Japanese village, researchers scanned 664 people. About 1 in 5 had a full tear in the
+        rotator cuff, and about two-thirds of those tears caused no symptoms. Tears were more common with
+        age.
+      </P>
+
+      <P>
+        A scan is useful after an injury, if the cause is unclear, or if surgery is being planned. It also
+        helps if you have a fever, weight loss or a history of cancer. An X-ray is often the first test.
+      </P>
+
+      <H2 id="red-flags">When does shoulder pain need urgent care?</H2>
+      <P>
+        <strong>Call 911</strong> for shoulder pain with chest pressure, trouble breathing, sweating or
+        nausea. It can be a heart attack.
+      </P>
+
+      <P>
+        <strong>Get emergency care</strong> after a fall or accident if:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>you cannot move your arm</li>
+        <li>your shoulder has changed shape or is badly swollen</li>
+        <li>your hand is numb, cold or pale</li>
+      </ul>
+
+      <P>
+        <strong>Get prompt care</strong> for:
+      </P>
+
+      <ul className="my-5 list-disc space-y-3 pl-6 text-body">
+        <li>a hot, red, swollen shoulder with fever, which can be an infection</li>
+        <li>new severe pain in both shoulders, especially after age 50</li>
+        <li>night pain that keeps getting worse, with weight loss or a history of cancer</li>
+        <li>weakness or pins and needles that do not go away</li>
+      </ul>
+
+      <H2 id="whats-coming">What are researchers studying?</H2>
+      <P>
+        Researchers want to predict whose shoulder will get better with time and who needs more help early
+        on. Read about{" "}<Link href="/future-of-pain-medicine/precision-pain-medicine" className={link}>precision pain medicine</Link>.
+      </P>
+
+      <H2 id="specialist">When should I see someone about it?</H2>
+      <P>
+        See a clinician if your shoulder is getting stiffer, if pain is getting worse, or if it has not
+        started to improve after about two weeks of care at home. A physical therapist or a{" "}
+        <Link href="/what-is-pain-medicine" className={link}>pain specialist</Link>{" "}can help if pain still limits you after that. You
+        may need a surgeon for a tear after an injury, an unstable shoulder or severe arthritis.
       </P>
     </div>
   );
