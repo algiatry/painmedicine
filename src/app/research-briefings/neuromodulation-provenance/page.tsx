@@ -39,7 +39,12 @@ function Metric({ label, value, detail }: { label: string; value: string | numbe
 }
 
 export default function NeuromodulationProvenancePage() {
-  const trail = breadcrumbTrail({ segments: ["research-briefings", "neuromodulation-provenance"], currentLabel: "Evidence provenance report" });
+  // There is no /research-briefings index page, so the trail goes through the
+  // trial registry, whose snapshot data this page reports on.
+  const trail = [
+    ...breadcrumbTrail({ segments: ["trial-registry"], currentLabel: "Neuromodulation trial registry" }),
+    { name: "Evidence provenance report", path: "/research-briefings/neuromodulation-provenance" },
+  ];
   const baselineReady = Boolean(ledger.initializedAt);
   const publicationReady = publications.status === "complete" || publications.status === "partial";
   const recordCount = ledger.records.length;

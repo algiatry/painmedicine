@@ -27,7 +27,12 @@ export const metadata = pageMetadata({
 });
 
 export default function NeuromodulationUpdateBriefingPage() {
-  const trail = breadcrumbTrail({ segments: ["research-briefings", "neuromodulation-updates"], currentLabel: "Neuromodulation update briefing" });
+  // There is no /research-briefings index page, so the trail goes through the
+  // trial registry, whose snapshot data this page reports on.
+  const trail = [
+    ...breadcrumbTrail({ segments: ["trial-registry"], currentLabel: "Neuromodulation trial registry" }),
+    { name: "Neuromodulation update briefing", path: "/research-briefings/neuromodulation-updates" },
+  ];
   const latest = ledger.events.slice(0, 30);
   return (
     <article className="editorial-shell space-y-9">
