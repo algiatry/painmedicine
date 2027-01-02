@@ -41,10 +41,13 @@ const sources = [
 ];
 
 export default function NeuromodulationDossierPage() {
-  const trail = breadcrumbTrail({
-    segments: ["research-dossiers", "neuromodulation"],
-    currentLabel: "Neuromodulation evidence landscape",
-  });
+  // There is no /research-dossiers index page, so the trail goes through the
+  // resource library.
+  const trail: ReturnType<typeof breadcrumbTrail> = [
+    { name: "Home", path: "/" },
+    { name: "Resources", path: "/resources" },
+    { name: "Neuromodulation evidence landscape", path: "/research-dossiers/neuromodulation" },
+  ];
 
   return (
     <article className="editorial-shell space-y-10">
@@ -198,7 +201,7 @@ export default function NeuromodulationDossierPage() {
           An authorization belongs to a device and an indication
         </h2>
         <p className="text-body">
-          The FDA's May 2024 supplement for Abbott's SCS systems describes
+          The FDA&rsquo;s May 2024 supplement for Abbott&rsquo;s SCS systems describes
           indications that include selected chronic intractable pain
           conditions, including non-surgical refractory back pain in people
           who are not candidates for surgery. The same record specifies

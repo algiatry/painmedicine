@@ -137,7 +137,7 @@ export default function ResourcesPage() {
         <div className="space-y-2">
           <h2 className="text-xl font-semibold text-ink">Follow the research</h2>
           <p className="text-body">
-            Use the site's Research Observatory to explore selected records
+            Use the site&rsquo;s Research Observatory to explore selected records
             and the briefing for a wider editorial view of emerging questions.
           </p>
           <div className="flex flex-wrap gap-x-5 gap-y-2">
