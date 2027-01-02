@@ -12,12 +12,12 @@ function pick(study) {
 const prior=JSON.parse(await readFile(FILE,"utf8"));
 const current=new Map();
 const version=await get(new URL(API+"/version"));
-for (const term of TERMS) { const u=new URL(API+"/studies"); u.searchParams.set("format","json"); u.searchParams.set("pageSize","100"); u.searchParams.set("sort","LastUpdatePostDate:desc"); u.searchParams.set("query.intr",term); const result=await get(u); for (const study of result.studies??[]) { const x=pick(study); if(x.nctId && /^NCT\\d{8}$/.test(x.nctId)) current.set(x.nctId,x); } }
+for (const term of TERMS) { const u=new URL(API+"/studies"); u.searchParams.set("format","json"); u.searchParams.set("pageSize","100"); u.searchParams.set("sort","LastUpdatePostDate:desc"); u.searchParams.set("query.intr",term); const result=await get(u); for (const study of result.studies??[]) { const x=pick(study); if(x.nctId && /^NCT\d{8}$/.test(x.nctId)) current.set(x.nctId,x); } }
 if(current.size===0) throw new Error("No records returned; refusing to overwrite the snapshot.");
 const previous=new Map((prior.records??[]).map(x=>[x.nctId,x])); const events=[...(prior.events??[])]; let observed=0;
 for(const item of current.values()){ const old=previous.get(item.nctId); if(!old){ if(prior.initializedAt){events.unshift({observedAt:now,nctId:item.nctId,title:item.title,field:"record_discovered",before:null,after:item.status,sourceUrl:item.sourceUrl}); observed++;} continue;}
  for(const field of ["status","startDate","primaryCompletionDate","completionDate","hasResults","studyType","phases","enrollment","interventions","primaryOutcomes","references"]){ const before=JSON.stringify(old[field]??null), after=JSON.stringify(item[field]??null); if(before!==after){events.unshift({observedAt:now,nctId:item.nctId,title:item.title,field,before:old[field]??null,after:item[field]??null,sourceUrl:item.sourceUrl}); observed++;} }
 }
 const next={schemaVersion:1,initializedAt:prior.initializedAt||now,lastRunAt:now,source:"ClinicalTrials.gov API v2",sourceDataTimestamp:version.dataTimestamp??null,records:[...current.values()].sort((a,b)=>a.nctId.localeCompare(b.nctId)),events:events.slice(0,5000),notes:["This archive records changes observed by this project; it is not the complete historical record of any study.","The first successful run establishes a baseline and creates no retrospective events.","An observed difference does not establish when the underlying study event occurred.","Registry fields and references are not independent verification or evidence of efficacy."]};
-await writeFile(FILE,JSON.stringify(next,null,2)+"\\n");
+await writeFile(FILE,JSON.stringify(next,null,2)+"\n");
 console.log("Snapshot complete: "+current.size+" records, "+observed+" observed changes.");
