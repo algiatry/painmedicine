@@ -11,6 +11,14 @@ export type StudyDesign =
 
 export type TrialDate = { date: string; type: "ACTUAL" | "ESTIMATED" | null };
 
+export type TrialPublicationReference = {
+  pmid: string | null;
+  citation: string | null;
+  isResultsReference: boolean | null;
+  pubmedUrl: string | null;
+  relationshipLabel: "Registry-designated results reference" | "Registry-listed related citation";
+};
+
 export type TrialRecord = {
   nctId: string;
   title: string;
@@ -21,6 +29,7 @@ export type TrialRecord = {
   conditions: string[];
   interventions: string[];
   primaryOutcomes: string[];
+  publications: TrialPublicationReference[];
   sponsor: string | null;
   enrollment: number | null;
   enrollmentType: string | null;
